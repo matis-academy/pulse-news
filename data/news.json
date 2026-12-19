@@ -246,15 +246,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-19",
       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The year AI got better, and the backlash got worse",
         "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
         "bullets": []
       },
       "ru": {
-        "title": "The year AI got better, and the backlash got worse",
-        "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+        "title": "Год, когда ИИ стал лучше, а негатив — сильнее",
+        "summary": "Сегодня Hayden Field, старший ИИ-репортер The Verge, возвращается к нашему итоговому обзору ИИ, где мы разбираем ваши вопросы об ИИ и о том, как мы освещаем эту тему. И нам было много о чем рассказать. Это был год, когда ИИ превратился из чат-ботов в агентов, модели стали шокирующе способными, а общественность стала [...]",
         "bullets": []
       }
     },
@@ -265,15 +265,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-19",
       "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Our favorite Installer things of 2026",
         "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching G…",
         "bullets": []
       },
       "ru": {
-        "title": "Our favorite Installer things of 2026",
-        "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching G…",
+        "title": "Наши любимые вещи Installer 2026 года",
+        "summary": "Привет, друзья! Добро пожаловать в Installer № 156 — ваш гид по лучшим и самым Verge-истым вещам в мире. (Если вы здесь впервые, добро пожаловать, устраивайтесь поудобнее, а также вы можете прочитать все старые выпуски на главной странице Installer.) На этой неделе я читал о Mira Murati и ИИ-компьютерах и профессиональных камнеочистителях, смотрел G…",
         "bullets": []
       }
     },
@@ -284,15 +284,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-19",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261219T064340Z-v1.0.7",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent canary canary.20261219T064340Z-v1.0.7",
         "summary": "Hermes Agent v1.0.7+canary.20261219T064340Z (canary.20261219T064340Z-v1.0.7) Release Date: December 19, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent canary canary.20261219T064340Z-v1.0.7",
-        "summary": "Hermes Agent v1.0.7+canary.20261219T064340Z (canary.20261219T064340Z-v1.0.7) Release Date: December 19, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "title": "Выход Hermes Agent canary canary.20261219T064340Z-v1.0.7",
+        "summary": "Дата выхода Hermes Agent v1.0.7+canary.20261219T064340Z (canary.20261219T064340Z-v1.0.7): 19 декабря 2026 года. Скачать для Hermes Desktop: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления)",
         "bullets": []
       }
     },
@@ -303,15 +303,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-19",
       "url": "https://petapixel.com/2026/12/19/we-retested-the-fujifilm-x-t6-autofocus-performance-with-boost-mode-on-and-off/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "We Retested the Fujifilm X-T6 Autofocus Performance with Boost Mode On and Off",
         "summary": "This one is going to require some context. Recently, we took a solid first look at the Fujifilm X-T6, and I found its autofocus performance noticeably improved over previous Fujifilm bodies. Judging focusing effectiveness comes down to evaluating multiple tests and trying the camera in different scenarios, but hard-won…",
         "bullets": []
       },
       "ru": {
-        "title": "We Retested the Fujifilm X-T6 Autofocus Performance with Boost Mode On and Off",
-        "summary": "This one is going to require some context. Recently, we took a solid first look at the Fujifilm X-T6, and I found its autofocus performance noticeably improved over previous Fujifilm bodies. Judging focusing effectiveness comes down to evaluating multiple tests and trying the camera in different scenarios, but hard-won…",
+        "title": "Мы повторно протестировали работу автофокуса Fujifilm X-T6 с включенным и выключенным режимом Boost",
+        "summary": "Здесь потребуется некоторый контекст. Недавно мы провели первый детальный обзор Fujifilm X-T6, и я заметил, что производительность автофокуса в ней заметно улучшилась по сравнению с предыдущими моделями Fujifilm. Оценка эффективности фокусировки сводится к анализу множества тестов и проверке камеры в различных сценариях, но труднодобытый...",
         "bullets": []
       }
     },
@@ -322,15 +322,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-19",
       "url": "https://petapixel.com/2026/12/19/a-three-year-journey-to-digitize-a-19th-century-astrophotography-glass-plate-collection/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The Three-Year Journey to Digitize a 19th-Century Astrophotography Glass Plate Collection",
         "summary": "Anaelle Nadia Roc, a second-year PhD student in the department of astronomy at Columbia University in New York City, has spent the past three years helping to digitize the astrophotography collection of Lewis Morris Rutherfurd (1816–1892), a lawyer-turned-astronomer. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "The Three-Year Journey to Digitize a 19th-Century Astrophotography Glass Plate Collection",
-        "summary": "Anaelle Nadia Roc, a second-year PhD student in the department of astronomy at Columbia University in New York City, has spent the past three years helping to digitize the astrophotography collection of Lewis Morris Rutherfurd (1816–1892), a lawyer-turned-astronomer. [ Read More ]",
+        "title": "Трехлетний путь оцифровки коллекции астрофотографий на стеклянных пластинах XIX века",
+        "summary": "Anaelle Nadia Roc, аспирантка второго курса факультета астрономии Columbia University в Нью-Йорке, последние три года помогала оцифровывать коллекцию астрофотографий Lewis Morris Rutherfurd (1816–1892) — юриста, ставшего астрономом.",
         "bullets": []
       }
     },
@@ -341,15 +341,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-19",
       "url": "https://petapixel.com/2026/12/19/photographer-spends-five-years-with-the-disappearing-fisherman-of-sicily/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Photographer Spends Five Years With The ‘Disappearing’ Fisherman of Sicily",
         "summary": "A photographer spent more than five years documenting fishermen in Sicily, Italy, whose traditional way of life is at risk of disappearing. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Photographer Spends Five Years With The ‘Disappearing’ Fisherman of Sicily",
-        "summary": "A photographer spent more than five years documenting fishermen in Sicily, Italy, whose traditional way of life is at risk of disappearing. [ Read More ]",
+        "title": "Фотограф провел пять лет с «исчезающими» рыбаками Сицилии",
+        "summary": "Фотограф посвятил более пяти лет документированию жизни рыбаков на Сицилии (Италия), чей традиционный уклад жизни находится под угрозой исчезновения.",
         "bullets": []
       }
     },
@@ -360,15 +360,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-19",
       "url": "https://www.dpreview.com/opinion/abbys-photo-of-the-year-the-shot-that-showed-me-what-i-want-to-make/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Abby’s 2026 Photo of the Year: The shot that showed me what I want to make",
         "summary": "A quiet, unremarkable scene in my neighborhood captured what I've been trying to say about my work all year.",
         "bullets": []
       },
       "ru": {
-        "title": "Abby’s 2026 Photo of the Year: The shot that showed me what I want to make",
-        "summary": "A quiet, unremarkable scene in my neighborhood captured what I've been trying to say about my work all year.",
+        "title": "Abby’s 2026 Photo of the Year: кадр, который показал мне, что я хочу создавать",
+        "summary": "Тихая, неприметная сцена в моем районе запечатлела то, что я пытался сказать о своей работе в течение всего года.",
         "bullets": []
       }
     },
@@ -379,15 +379,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-19",
       "url": "https://www.dpreview.com/opinion/revisiting-the-ricoh-gr-iiix-made-me-even-more-excited-for-the-gr-ivx/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Revisiting the Ricoh GR IIIx made me even more excited for the GR IVx",
         "summary": "It turns out that you miss even little improvements when they're gone.",
         "bullets": []
       },
       "ru": {
-        "title": "Revisiting the Ricoh GR IIIx made me even more excited for the GR IVx",
-        "summary": "It turns out that you miss even little improvements when they're gone.",
+        "title": "Повторное использование Ricoh GR IIIx заставило меня еще больше ждать GR IVx",
+        "summary": "Оказывается, даже небольшие улучшения начинают не хватать, когда они исчезают.",
         "bullets": []
       }
     },
@@ -398,15 +398,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-19",
       "url": "https://www.dpreview.com/news/acr-gets-film-processing-tools-better-reflection-removal-improved-masks-and-more/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "ACR gets film processing tools, better reflection removal, improved masks and more",
         "summary": "Adobe has quietly put out what looks like a big update to Camera Raw",
         "bullets": []
       },
       "ru": {
-        "title": "ACR gets film processing tools, better reflection removal, improved masks and more",
-        "summary": "Adobe has quietly put out what looks like a big update to Camera Raw",
+        "title": "ACR получил инструменты для обработки пленки, улучшенное удаление отражений, улучшенные маски и многое другое",
+        "summary": "Adobe незаметно выпустила масштабное обновление для Camera Raw",
         "bullets": []
       }
     },
@@ -417,15 +417,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-19",
       "url": "https://www.dpreview.com/news/peak-design-wants-your-opinions-on-dual-camera-straps/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Peak Design wants your opinions on dual camera straps",
         "summary": "The company is gathering \"hot takes\" from people who use two cameras at once.",
         "bullets": []
       },
       "ru": {
-        "title": "Peak Design wants your opinions on dual camera straps",
-        "summary": "The company is gathering \"hot takes\" from people who use two cameras at once.",
+        "title": "Peak Design хочет узнать ваше мнение о ремнях для двух камер",
+        "summary": "Компания собирает «горячие мнения» от пользователей, которые одновременно используют две камеры.",
         "bullets": []
       }
     },
@@ -436,15 +436,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-19",
       "url": "https://www.newsshooter.com/2026/12/18/save-1000-usd-on-the-apple-16-macbook-pro-m5-max-space-black/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Save $1,000 USD on the Apple 16″ MacBook Pro (M5 Max, Space Black)",
         "summary": "You can save $1,000 USD on the Apple 16″ MacBook Pro (M5 Max, Space Black) and purchase it for $6,999 USD. It features 128GB Unified RAM, a 4TB SSD, a 40-Core GPU, and a 16-Core Neural Engine. Key features The Apple 16″ MacBook Pro delivers advanced single- and multithreaded CPU performance and faster unified memory. .…",
         "bullets": []
       },
       "ru": {
-        "title": "Save $1,000 USD on the Apple 16″ MacBook Pro (M5 Max, Space Black)",
-        "summary": "You can save $1,000 USD on the Apple 16″ MacBook Pro (M5 Max, Space Black) and purchase it for $6,999 USD. It features 128GB Unified RAM, a 4TB SSD, a 40-Core GPU, and a 16-Core Neural Engine. Key features The Apple 16″ MacBook Pro delivers advanced single- and multithreaded CPU performance and faster unified memory. .…",
+        "title": "Сэкономьте $1,000 на Apple 16″ MacBook Pro (M5 Max, Space Black)",
+        "summary": "Вы можете сэкономить $1,000 на Apple 16″ MacBook Pro (M5 Max, Space Black) и приобрести его за $6,999. Модель оснащена 128 ГБ Unified RAM, SSD на 4 ТБ, 40-ядерным GPU и 16-ядерным Neural Engine. Ключевые особенности: Apple 16″ MacBook Pro обеспечивает высокую производительность процессора в одно- и многопоточных режимах, а также более быструю унифицированную память.",
         "bullets": []
       }
     },
@@ -455,7 +455,7 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-19",
       "url": "https://www.newsshooter.com/2026/12/18/beeble-agent/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Beeble Agent",
         "summary": "Beeble Agent is being touted as a new AI-native production environment that lets users execute complex VFX, editing, and compositing workflows through simple prompts. It combines AI VFX models with native editing, compositing, and 3D tools, and it integrates with established production pipelines, including Nuke, DaVinc…",
@@ -463,7 +463,7 @@
       },
       "ru": {
         "title": "Beeble Agent",
-        "summary": "Beeble Agent is being touted as a new AI-native production environment that lets users execute complex VFX, editing, and compositing workflows through simple prompts. It combines AI VFX models with native editing, compositing, and 3D tools, and it integrates with established production pipelines, including Nuke, DaVinc…",
+        "summary": "Beeble Agent позиционируется как новая AI-native среда для продакшена, позволяющая выполнять сложные рабочие процессы в области VFX, монтажа и композитинга с помощью простых промптов. Она объединяет AI-модели для VFX с инструментами для монтажа, композитинга и 3D, а также интегрируется с существующими пайплайнами продакшена, включая Nuke и DaVinci...",
         "bullets": []
       }
     },
@@ -474,15 +474,15 @@
       "sourceName": "Rock Paper Shotgun",
       "date": "2026-12-19",
       "url": "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years",
         "summary": "I'm going to share a take with you all, and you need to be normal about it, alright? Okay, thank you. I think that outside of the PS2, the greatest era of graphics belongs to the Nintendo 3DS. This is obviously a flattening statement that presupposes all 3DS games look the same, so I should clarify that I do mean this …",
         "bullets": []
       },
       "ru": {
-        "title": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years",
-        "summary": "I'm going to share a take with you all, and you need to be normal about it, alright? Okay, thank you. I think that outside of the PS2, the greatest era of graphics belongs to the Nintendo 3DS. This is obviously a flattening statement that presupposes all 3DS games look the same, so I should clarify that I do mean this …",
+        "title": "Moonblade: The Goddess of the Abyss — это metroidvania в стиле 3DS, действие которой разворачивается в выпотрошенной земле, скрытой за дверью, закрытой на 20 000 лет",
+        "summary": "Я хочу поделиться с вами своим мнением, и вам нужно отнестись к нему спокойно, хорошо? Ладно, спасибо. Я считаю, что, за исключением PS2, величайшая эра графики принадлежит Nintendo 3DS. Это, очевидно, упрощенное утверждение, которое предполагает, что все игры для 3DS выглядят одинаково, поэтому мне стоит уточнить, что я имею в виду…",
         "bullets": []
       }
     },
@@ -493,15 +493,15 @@
       "sourceName": "Rock Paper Shotgun",
       "date": "2026-12-19",
       "url": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities",
         "summary": "As a child myself and a friend were treated to a trip to Legoland by my parents. I got my drivers licence, I waited as my friend and dad went on a rollercoaster (I chickened out), and I went… on a log flume. As all log flumes start, it was a peaceful experience that slowly brought us towards the big drop. By the time I…",
         "bullets": []
       },
       "ru": {
-        "title": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities",
-        "summary": "As a child myself and a friend were treated to a trip to Legoland by my parents. I got my drivers licence, I waited as my friend and dad went on a rollercoaster (I chickened out), and I went… on a log flume. As all log flumes start, it was a peaceful experience that slowly brought us towards the big drop. By the time I…",
+        "title": "Первое дополнение к Raft — The Deep — похоже на кошмар для тех, кто боится глубины, и идеально подойдет любителям затонувших городов",
+        "summary": "Когда я был ребенком, мои родители с другом и мной отправились в Legoland. Я получил водительские права и ждал, пока мой друг и отец катались на американских горках (я струсил), а сам отправился… на сплав по бревнам. Как и все такие аттракционы, поначалу это было спокойное путешествие, которое медленно вело нас к большому падению. К тому моменту, когда я…",
         "bullets": []
       }
     },
@@ -512,15 +512,15 @@
       "sourceName": "Rock Paper Shotgun",
       "date": "2026-12-19",
       "url": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still",
         "summary": "Last month, Valve shared that they were cancelling the upcoming February edition of their now fairly regular Steam Next Fest. At one point in time the event was quite a useful way of getting demos in front of more eyeballs, but in recent years (as in the years where genAI has become an increasingly difficult to ignore …",
         "bullets": []
       },
       "ru": {
-        "title": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still",
-        "summary": "Last month, Valve shared that they were cancelling the upcoming February edition of their now fairly regular Steam Next Fest. At one point in time the event was quite a useful way of getting demos in front of more eyeballs, but in recent years (as in the years where genAI has become an increasingly difficult to ignore …",
+        "title": "Valve отказала разработчикам в проведении собственных фестивалей в стиле Steam Next Fest из-за проблемы с бэклогом, причина которой, вероятно, всё ещё связана с ИИ",
+        "summary": "В прошлом месяце Valve сообщила об отмене предстоящего февральского выпуска Steam Next Fest, который к настоящему времени стал довольно регулярным событием. Когда-то этот фестиваль был весьма полезным способом показать демо-версии игр широкой аудитории, но в последние годы (в те годы, когда genAI стало всё труднее игнорировать…",
         "bullets": []
       }
     },
