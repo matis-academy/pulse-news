@@ -1074,7 +1074,7 @@
       </div>
       <details class="section-panel" style="margin-bottom:16px;">
         <summary style="cursor:pointer;">📲 Перенести избранное и план на другое устройство</summary>
-        <p style="font-size:0.84rem; color:var(--mute);">Скопируйте ссылку и откройте её на другом устройстве. В приложении на экране «Домой» вставьте ссылку в поле ниже. Записи добавятся к тем, что там уже есть.</p>
+        <p style="font-size:0.84rem; color:var(--mute);">Скопируйте ссылку, откройте её на другом устройстве и нажмите «Добавить». В приложении на экране «Домой» вставьте ссылку в поле ниже. Записи добавятся к тем, что там уже есть.</p>
         <div class="inline-row">
           <button type="button" class="btn btn-sm" id="transfer-copy-btn">Скопировать ссылку</button>
           <input type="text" class="field-input" id="transfer-input" style="flex:1 1 160px; min-width:0; width:auto;" aria-label="Ссылка переноса" placeholder="Вставьте ссылку переноса">
@@ -2013,7 +2013,10 @@
             grainAnimated: state.grainAnimated,
             density: state.density
           }));
-        } catch (e) {}
+          return true;
+        } catch (e) {
+          return false;
+        }
       }
 
       let getAllArticles = function() {
@@ -2681,8 +2684,10 @@
 
       document.getElementById('open-claude-btn').addEventListener('click', () => {
         const txt = document.getElementById('study-prompt-box').value;
-        copyToClipboard(txt, 'Открываю Claude, запрос также скопирован');
-        window.open('https://claude.ai/new?q=' + encodeURIComponent(txt), '_blank', 'noopener');
+        const query = encodeURIComponent(txt);
+        const fits = query.length <= 12000; // longer links may be rejected: paste instead
+        copyToClipboard(txt, fits ? 'Открываю Claude, запрос также скопирован' : 'Запрос длинный: вставьте его в Claude из буфера');
+        window.open('https://claude.ai/new' + (fits ? '?q=' + query : ''), '_blank', 'noopener');
       });
 
       // Study all favorites in one prompt
@@ -2723,7 +2728,7 @@
 
       async function applyTransfer(text) {
         const m = /#import=([\w-]+)/.exec(text || '');
-        if (!m) throw new Error('no code');
+        if (!m || m[1].length > 500000) throw new Error('bad code');
         const bin = atob(m[1].replace(/-/g, '+').replace(/_/g, '/'));
         const raw = await pipeBytes(Uint8Array.from(bin, c => c.charCodeAt(0)), new DecompressionStream('gzip'));
         const data = JSON.parse(new TextDecoder().decode(raw));
@@ -2734,11 +2739,15 @@
             date: str(a.date), url: a.url, needsRuTranslate: a.needsRuTranslate === true, en: cleanText(a.en), ru: cleanText(a.ru)
           }));
         const have = new Map(getAllArticles().map(a => [a.url, a.id]));
+        const usedIds = new Set(have.values());
         const idMap = new Map();
-        incoming.forEach(a => {
+        incoming.forEach((a, i) => {
           if (have.has(a.url)) { idMap.set(a.id, have.get(a.url)); return; }
-          have.set(a.url, a.id);
-          idMap.set(a.id, a.id);
+          const localId = usedIds.has(a.id) ? `imp-${Date.now()}-${i}` : a.id; // same id, different article
+          idMap.set(a.id, localId);
+          a.id = localId;
+          usedIds.add(localId);
+          have.set(a.url, localId);
           state.savedArticles.push(a);
         });
         let added = 0;
@@ -2748,14 +2757,23 @@
         });
         (Array.isArray(data.plan) ? data.plan : []).forEach(p => {
           const local = p && idMap.get(p.id);
-          if (local && !state.plan.some(x => x.id === local)) {
+          if (!local) return;
+          const mine = state.plan.find(x => x.id === local);
+          if (!mine) {
             state.plan.push({ id: local, format: str(p.format), status: str(p.status), note: str(p.note) });
+            added++;
+          } else if (str(p.note) && !(mine.note || '').includes(p.note)) {
+            mine.note = mine.note ? `${mine.note} / ${p.note}` : p.note; // keep both notes, local status and format win
             added++;
           }
         });
-        saveState();
+        const stored = saveState();
         renderAll();
-        showToast(added ? `Добавлено записей: ${added}` : 'Всё из этой ссылки уже есть');
+        if (!stored) {
+          showToast('Не сохранилось: в браузере не хватает места');
+          return;
+        }
+        showToast(added ? `Добавлено или дополнено: ${added}` : 'Новых записей в ссылке нет');
       }
 
       document.getElementById('transfer-copy-btn').addEventListener('click', async () => {
@@ -2952,12 +2970,12 @@
           if (!tTitle) throw new Error('translation failed');
           if (tTitle) art.ru.title = tTitle;
           if (tSum) art.ru.summary = tSum;
-          art.needsRuTranslate = false;
+          art.needsRuTranslate = Boolean(art.en.summary && !tSum); // retry later if only the title came back
           renderAll();
           if (currentReaderId === art.id && document.getElementById('reader-modal').classList.contains('open')) {
             openReader(art.id);
           }
-          showToast('Переведено на русский ✓');
+          showToast(art.needsRuTranslate ? 'Переведён только заголовок' : 'Переведено на русский ✓');
         } catch (e) {
           showToast('Не удалось перевести автоматически — показан оригинал');
         }
@@ -2979,16 +2997,19 @@
       document.querySelectorAll('.density-btn').forEach(b => b.classList.toggle('active', b.dataset.density === state.density));
       syncAppearance();
       renderAll();
-      loadRemoteFeed().then(async () => {
+      loadRemoteFeed();
+      // A transfer link only fills the field: nothing is added until the person presses the button
+      function offerTransfer() {
         if (!location.hash.startsWith('#import=')) return;
-        const link = location.hash;
+        const input = document.getElementById('transfer-input');
+        input.value = location.hash;
         history.replaceState(null, '', location.pathname + location.search);
-        try {
-          await applyTransfer(link);
-        } catch (e) {
-          showToast('Ссылка переноса повреждена');
-        }
-      });
+        document.querySelector('.nav-tab[data-view="favorites"]').click();
+        input.closest('details').open = true;
+        showToast('Нажмите «Добавить», чтобы перенести записи');
+      }
+      offerTransfer();
+      window.addEventListener('hashchange', offerTransfer);
     })();
   </script>
 </body>
