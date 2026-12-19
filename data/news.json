@@ -3324,15 +3324,15 @@
       "sourceName": "Google AI Blog",
       "date": "2026-12-16",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Advancing frontier cyber defense with Gemini Titanium",
         "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
         "bullets": []
       },
       "ru": {
-        "title": "Advancing frontier cyber defense with Gemini Titanium",
-        "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+        "title": "Развитие передовых методов киберзащиты с помощью Gemini Titanium",
+        "summary": "Gemini Titanium — это наша передовая модель кибербезопасности с современными возможностями для защиты от киберугроз.",
         "bullets": []
       }
     },
@@ -3343,14 +3343,14 @@
       "sourceName": "Hugging Face Blog",
       "date": "2026-12-16",
       "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hugging Face Memo Series",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       },
       "ru": {
-        "title": "Hugging Face Memo Series",
+        "title": "Серия мемо от Hugging Face",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       }
@@ -3362,14 +3362,14 @@
       "sourceName": "Hugging Face Blog",
       "date": "2026-12-16",
       "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       },
       "ru": {
-        "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+        "title": "tokenizers v1.0.0: Быстрее. Корректнее. Везде",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       }
@@ -3381,15 +3381,15 @@
       "sourceName": "Cloudflare Blog",
       "date": "2026-12-16",
       "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "A year in milliseconds: 2026 Radar Year in Review",
         "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
         "bullets": []
       },
       "ru": {
-        "title": "A year in milliseconds: 2026 Radar Year in Review",
-        "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+        "title": "Год в миллисекундах: итоги 2026 года от Radar",
+        "summary": "Боты стали составлять большинство HTML-запросов, финал Чемпионата мира изменил глобальный трафик, Starlink охватил отдаленные уголки карты, а интернет стал безопаснее. Вот что зафиксировал Cloudflare Radar в 2026 году.",
         "bullets": []
       }
     },
@@ -3400,15 +3400,15 @@
       "sourceName": "Cloudflare Blog",
       "date": "2026-12-16",
       "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
         "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
         "bullets": []
       },
       "ru": {
-        "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
-        "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+        "title": "Вы не можете скомпрометировать OIDC-токен, который ваш Worker никогда не видел: OIDC bindings для Workers",
+        "summary": "Аутентифицируйте Workers в AWS, Google Cloud, Anthropic и OpenAI без использования статических ключей и без риска раскрытия OIDC JWT или краткосрочных access-токенов в вашем коде, логах или зависимостях.",
         "bullets": []
       }
     },
@@ -3419,15 +3419,15 @@
       "sourceName": "Cloudflare Blog",
       "date": "2026-12-16",
       "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "So much crawling goes to waste. We looked at how to make it smarter.",
         "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
         "bullets": []
       },
       "ru": {
-        "title": "So much crawling goes to waste. We looked at how to make it smarter.",
-        "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
+        "title": "Огромное количество данных при парсинге уходит впустую. Мы изучили, как сделать этот процесс умнее",
+        "summary": "Примерно каждый третий запрос краулера извлекает то, что у него уже есть. Вот что мы измерили, почему это происходит и что поможет краулерам возвращаться только тогда, когда что-то изменилось.",
         "bullets": []
       }
     },
@@ -3438,7 +3438,7 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-16",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent v1.0.6",
         "summary": "Hermes Agent v1.0.6 Mobile push notifications on Hermes Cloud Pairing could succeed while Team Gateway left push notifications disconnected. Restarting the gateway didn’t help. Hermes now keeps outgoing push notifications available in relay mode and remembers the result of a restart even when a new gateway process take…",
@@ -3446,7 +3446,7 @@
       },
       "ru": {
         "title": "Hermes Agent v1.0.6",
-        "summary": "Hermes Agent v1.0.6 Mobile push notifications on Hermes Cloud Pairing could succeed while Team Gateway left push notifications disconnected. Restarting the gateway didn’t help. Hermes now keeps outgoing push notifications available in relay mode and remembers the result of a restart even when a new gateway process take…",
+        "summary": "В версии Hermes Agent v1.0.6 push-уведомления на мобильных устройствах при сопряжении с Hermes Cloud могли успешно отправляться, в то время как Team Gateway оставлял их отключенными. Перезагрузка gateway не помогала. Теперь Hermes сохраняет доступность исходящих push-уведомлений в режиме relay и запоминает результат перезагрузки даже в том случае, если новый процесс gateway...",
         "bullets": []
       }
     },
@@ -3457,15 +3457,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-16",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.5",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent v1.0.5",
         "summary": "Hermes Agent v1.0.5 Release Date: December 16, 2026 This patch rolls up 358 PRs merged since v1.0.4 for the CLI, desktop apps, Microsoft Store, Docker and Hermes Cloud. Full curated notes follow in v1.1.0. Desktop downloads Platform Installer macOS · Apple Silicon Download Windows · Universal Download Windows · x64 Dow…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent v1.0.5",
-        "summary": "Hermes Agent v1.0.5 Release Date: December 16, 2026 This patch rolls up 358 PRs merged since v1.0.4 for the CLI, desktop apps, Microsoft Store, Docker and Hermes Cloud. Full curated notes follow in v1.1.0. Desktop downloads Platform Installer macOS · Apple Silicon Download Windows · Universal Download Windows · x64 Dow…",
+        "title": "Выход Hermes Agent v1.0.5",
+        "summary": "Дата выхода Hermes Agent v1.0.5: 16 декабря 2026 года. Этот патч объединяет 358 PR, объединенных с версии v1.0.4 для CLI, десктопных приложений, Microsoft Store, Docker и Hermes Cloud. Полные структурированные заметки будут представлены в версии v1.1.0. Загрузки для десктопа: Platform Installer, macOS · Apple Silicon, Windows · Universal, Windows · x64",
         "bullets": []
       }
     },
@@ -3476,7 +3476,7 @@
       "sourceName": "Claude Code Releases",
       "date": "2026-12-16",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "v2.1.351",
         "summary": "What's changed Bug fixes and reliability improvements",
@@ -3484,7 +3484,7 @@
       },
       "ru": {
         "title": "v2.1.351",
-        "summary": "What's changed Bug fixes and reliability improvements",
+        "summary": "Что нового: исправления ошибок и улучшения стабильности",
         "bullets": []
       }
     },
@@ -3495,7 +3495,7 @@
       "sourceName": "Claude Code Releases",
       "date": "2026-12-16",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "v2.1.350",
         "summary": "What's changed Bug fixes and reliability improvements",
@@ -3503,7 +3503,7 @@
       },
       "ru": {
         "title": "v2.1.350",
-        "summary": "What's changed Bug fixes and reliability improvements",
+        "summary": "Что нового: исправления ошибок и улучшения стабильности",
         "bullets": []
       }
     },
@@ -3514,7 +3514,7 @@
       "sourceName": "Claude Code Releases",
       "date": "2026-12-16",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "v2.1.349",
         "summary": "What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra…",
@@ -3522,7 +3522,7 @@
       },
       "ru": {
         "title": "v2.1.349",
-        "summary": "What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra…",
+        "summary": "Что нового\nДобавлена возможность подписки на события от MCP-серверов (опциональная бета-версия для Pro, Max и Ultra). Подробности смотрите на https://code.claude.com/docs/en/mcp и делитесь отзывами на https://github.com/anthropics/claude-code/issues\nДобавлена Claude Platform — встроенный плагин для поиска по документации Claude API в процессе разработки, доступен на Pro, Max и Ultra…",
         "bullets": []
       }
     },
@@ -3533,15 +3533,15 @@
       "sourceName": "GitHub Blog",
       "date": "2026-12-16",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "How to use evals to make GitHub Copilot more effective",
         "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
         "bullets": []
       },
       "ru": {
-        "title": "How to use evals to make GitHub Copilot more effective",
-        "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+        "title": "Как использовать evals для повышения эффективности GitHub Copilot",
+        "summary": "Это пошаговое руководство поможет вам создавать и совершенствовать навыки, которые вы используете каждый день. Пост How to use evals to make GitHub Copilot more effective впервые появился в The GitHub Blog.",
         "bullets": []
       }
     },
@@ -3552,15 +3552,15 @@
       "sourceName": "Google AI Blog",
       "date": "2026-12-15",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "A more helpful creative agent in Google Flow",
         "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
         "bullets": []
       },
       "ru": {
-        "title": "A more helpful creative agent in Google Flow",
-        "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+        "title": "Более полезный креативный агент в Google Flow",
+        "summary": "Агент Google Flow поступил в экспериментальный превью-режим для AI Ultra, помогая превращать брифы в готовые многокадровые видео в рамках одного рабочего пространства.",
         "bullets": []
       }
     },
@@ -3571,15 +3571,15 @@
       "sourceName": "Google AI Blog",
       "date": "2026-12-15",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "How Gemini 4 is helping scientists accelerate their research",
         "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
         "bullets": []
       },
       "ru": {
-        "title": "How Gemini 4 is helping scientists accelerate their research",
-        "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+        "title": "Как Gemini 4 помогает ученым ускорять исследования",
+        "summary": "Узнайте, как Gemini 4 и Google Antigravity ускоряют открытия в области квантовой физики, биологии белков и научного моделирования.",
         "bullets": []
       }
     },
@@ -3590,15 +3590,15 @@
       "sourceName": "Google AI Blog",
       "date": "2026-12-15",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "How scientists really use AI, according to new data",
         "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
         "bullets": []
       },
       "ru": {
-        "title": "How scientists really use AI, according to new data",
-        "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+        "title": "Как ученые на самом деле используют ИИ, согласно новым данным",
+        "summary": "Новое исследование Google, Google DeepMind и MIT FutureTech показывает, как ученые используют ИИ для экономии времени и поиска ответов на новые вопросы.",
         "bullets": []
       }
     },
