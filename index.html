@@ -2182,8 +2182,8 @@
                 <span class="source-tag">${escapeHtml(article.sourceName)}</span>
                 <span class="date-tag">${escapeHtml(article.date)}</span>
               </div>
-              <button type="button" class="translate-btn ${lang === 'ru' ? 'is-ru' : ''}" data-action="translate" data-id="${escapeHtml(article.id)}">
-                ${lang === 'ru' ? 'RU ✓ · EN' : 'Перевести RU'}
+              <button type="button" class="translate-btn ${lang === 'ru' && !article.needsRuTranslate ? 'is-ru' : ''}" data-action="translate" data-id="${escapeHtml(article.id)}">
+                ${lang === 'ru' && !article.needsRuTranslate ? 'RU ✓ · EN' : 'Перевести RU'}
               </button>
             </div>
 
@@ -2355,8 +2355,8 @@
           <span class="cat-tag">${escapeHtml(CATEGORY_LABELS[art.category] || art.category)}</span>
           <span class="source-tag">${escapeHtml(art.sourceName)}</span>
           <span class="date-tag">${escapeHtml(art.date)}</span>
-          <button type="button" class="translate-btn ${lang === 'ru' ? 'is-ru' : ''}" data-action="translate" data-id="${escapeHtml(art.id)}">
-            ${lang === 'ru' ? 'RU ✓ · Оригинал EN' : 'Перевести на RU'}
+          <button type="button" class="translate-btn ${lang === 'ru' && !art.needsRuTranslate ? 'is-ru' : ''}" data-action="translate" data-id="${escapeHtml(art.id)}">
+            ${lang === 'ru' && !art.needsRuTranslate ? 'RU ✓ · Оригинал EN' : 'Перевести на RU'}
           </button>
         `;
         document.getElementById('reader-title').textContent = data.title;
@@ -2730,8 +2730,19 @@
         const m = /#import=([\w-]+)/.exec(text || '');
         if (!m || m[1].length > 500000) throw new Error('bad code');
         const bin = atob(m[1].replace(/-/g, '+').replace(/_/g, '/'));
-        const raw = await pipeBytes(Uint8Array.from(bin, c => c.charCodeAt(0)), new DecompressionStream('gzip'));
-        const data = JSON.parse(new TextDecoder().decode(raw));
+        const reader = new Blob([Uint8Array.from(bin, c => c.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream('gzip')).getReader();
+        const decoder = new TextDecoder();
+        let json = '';
+        let size = 0;
+        for (let part = await reader.read(); !part.done; part = await reader.read()) {
+          size += part.value.length;
+          if (size > 5000000) {
+            await reader.cancel();
+            throw new Error('too large');
+          }
+          json += decoder.decode(part.value, { stream: true });
+        }
+        const data = JSON.parse(json + decoder.decode());
         const incoming = (Array.isArray(data.articles) ? data.articles : [])
           .filter(a => a && typeof a.id === 'string' && isWebUrl(a.url))
           .map(a => ({
@@ -2762,7 +2773,7 @@
           if (!mine) {
             state.plan.push({ id: local, format: str(p.format), status: str(p.status), note: str(p.note) });
             added++;
-          } else if (str(p.note) && !(mine.note || '').includes(p.note)) {
+          } else if (str(p.note) && !` / ${mine.note || ''} / `.includes(` / ${p.note} / `)) {
             mine.note = mine.note ? `${mine.note} / ${p.note}` : p.note; // keep both notes, local status and format win
             added++;
           }
@@ -2920,7 +2931,7 @@
       const origGetAllArticles = getAllArticles;
       getAllArticles = function () {
         const seen = new Set();
-        const combined = [...state.customArticles, ...remoteArticles, ...DEFAULT_ARTICLES, ...state.savedArticles];
+        const combined = [...state.customArticles, ...state.savedArticles, ...remoteArticles, ...DEFAULT_ARTICLES]; // saved first: their ids must survive a feed update;
         return combined.filter(a => {
           const key = a.url || a.id;
           if (seen.has(key)) return false;
@@ -2971,6 +2982,7 @@
           if (tTitle) art.ru.title = tTitle;
           if (tSum) art.ru.summary = tSum;
           art.needsRuTranslate = Boolean(art.en.summary && !tSum); // retry later if only the title came back
+          saveState();
           renderAll();
           if (currentReaderId === art.id && document.getElementById('reader-modal').classList.contains('open')) {
             openReader(art.id);
@@ -2984,6 +2996,13 @@
       // Hook translate button to call translateOnDemand when needed
       const origHandleAction = handleArticleAction;
       handleArticleAction = function (action, id) {
+        if (action === 'translate' && getArticleLang(id) === 'ru') {
+          const waiting = getAllArticles().find(a => a.id === id);
+          if (waiting && waiting.needsRuTranslate) { // already in RU mode but still untranslated: translate, don't toggle
+            translateOnDemand(waiting);
+            return;
+          }
+        }
         origHandleAction(action, id);
         if (action === 'translate' && state.perArticleLang[id] === 'ru') {
           const art = getAllArticles().find(a => a.id === id);
