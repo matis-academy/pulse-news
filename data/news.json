@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:51:31Z",
+  "updated_at": "2026-12-19T19:55:01Z",
   "sources": [
     {
       "id": "rss-google-ai",
@@ -2443,6 +2443,595 @@
       "ru": {
         "title": "A year in milliseconds: 2026 Radar Year in Review",
         "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-47a3318bfdaf",
+      "category": "skills",
+      "sourceId": "rss-cloudflare",
+      "sourceName": "Cloudflare Blog",
+      "date": "2026-12-16",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+        "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+        "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-b9bacbd0f5cc",
+      "category": "skills",
+      "sourceId": "rss-cloudflare",
+      "sourceName": "Cloudflare Blog",
+      "date": "2026-12-16",
+      "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+        "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+        "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-da14d926d9c1",
+      "category": "skills",
+      "sourceId": "rss-hermes",
+      "sourceName": "NousResearch / Hermes Agent",
+      "date": "2026-12-16",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Hermes Agent v1.0.6",
+        "summary": "Hermes Agent v1.0.6 Mobile push notifications on Hermes Cloud Pairing could succeed while Team Gateway left push notifications disconnected. Restarting the gateway didn’t help. Hermes now keeps outgoing push notifications available in relay mode and remembers the result of a restart even when a new gateway process take…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Hermes Agent v1.0.6",
+        "summary": "Hermes Agent v1.0.6 Mobile push notifications on Hermes Cloud Pairing could succeed while Team Gateway left push notifications disconnected. Restarting the gateway didn’t help. Hermes now keeps outgoing push notifications available in relay mode and remembers the result of a restart even when a new gateway process take…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-f9038fc08f10",
+      "category": "skills",
+      "sourceId": "rss-hermes",
+      "sourceName": "NousResearch / Hermes Agent",
+      "date": "2026-12-16",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.5",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Hermes Agent v1.0.5",
+        "summary": "Hermes Agent v1.0.5 Release Date: December 16, 2026 This patch rolls up 358 PRs merged since v1.0.4 for the CLI, desktop apps, Microsoft Store, Docker and Hermes Cloud. Full curated notes follow in v1.1.0. Desktop downloads Platform Installer macOS · Apple Silicon Download Windows · Universal Download Windows · x64 Dow…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Hermes Agent v1.0.5",
+        "summary": "Hermes Agent v1.0.5 Release Date: December 16, 2026 This patch rolls up 358 PRs merged since v1.0.4 for the CLI, desktop apps, Microsoft Store, Docker and Hermes Cloud. Full curated notes follow in v1.1.0. Desktop downloads Platform Installer macOS · Apple Silicon Download Windows · Universal Download Windows · x64 Dow…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-c4b45c593dc2",
+      "category": "practice",
+      "sourceId": "rss-claude-code",
+      "sourceName": "Claude Code Releases",
+      "date": "2026-12-16",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "v2.1.351",
+        "summary": "What's changed Bug fixes and reliability improvements",
+        "bullets": []
+      },
+      "ru": {
+        "title": "v2.1.351",
+        "summary": "What's changed Bug fixes and reliability improvements",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-e8c08f622510",
+      "category": "practice",
+      "sourceId": "rss-claude-code",
+      "sourceName": "Claude Code Releases",
+      "date": "2026-12-16",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "v2.1.350",
+        "summary": "What's changed Bug fixes and reliability improvements",
+        "bullets": []
+      },
+      "ru": {
+        "title": "v2.1.350",
+        "summary": "What's changed Bug fixes and reliability improvements",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-217ac3a9f5d8",
+      "category": "practice",
+      "sourceId": "rss-claude-code",
+      "sourceName": "Claude Code Releases",
+      "date": "2026-12-16",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "v2.1.349",
+        "summary": "What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "v2.1.349",
+        "summary": "What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-f3c823453d69",
+      "category": "github",
+      "sourceId": "rss-github-blog",
+      "sourceName": "GitHub Blog",
+      "date": "2026-12-16",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "How to use evals to make GitHub Copilot more effective",
+        "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+        "bullets": []
+      },
+      "ru": {
+        "title": "How to use evals to make GitHub Copilot more effective",
+        "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-cfa097ca476c",
+      "category": "ai",
+      "sourceId": "rss-google-ai",
+      "sourceName": "Google AI Blog",
+      "date": "2026-12-15",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "A more helpful creative agent in Google Flow",
+        "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "A more helpful creative agent in Google Flow",
+        "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-4655025a1918",
+      "category": "ai",
+      "sourceId": "rss-google-ai",
+      "sourceName": "Google AI Blog",
+      "date": "2026-12-15",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "How Gemini 4 is helping scientists accelerate their research",
+        "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "How Gemini 4 is helping scientists accelerate their research",
+        "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a4534d543522",
+      "category": "ai",
+      "sourceId": "rss-google-ai",
+      "sourceName": "Google AI Blog",
+      "date": "2026-12-15",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "How scientists really use AI, according to new data",
+        "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "How scientists really use AI, according to new data",
+        "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-31c5a99a1a50",
+      "category": "practice",
+      "sourceId": "rss-claude-code",
+      "sourceName": "Claude Code Releases",
+      "date": "2026-12-15",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "v2.1.348",
+        "summary": "What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the link under it Added CLAUD…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "v2.1.348",
+        "summary": "What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the link under it Added CLAUD…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-1f0500997857",
+      "category": "github",
+      "sourceId": "rss-github-blog",
+      "sourceName": "GitHub Blog",
+      "date": "2026-12-15",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+        "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+        "bullets": []
+      },
+      "ru": {
+        "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+        "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d171e60b31b4",
+      "category": "games",
+      "sourceId": "rss-steam",
+      "sourceName": "Steam News",
+      "date": "2026-12-15",
+      "url": "https://store.steampowered.com/news/299505/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Team Fortress 2 Update Released",
+        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security and stability improvements Fixed Explosive Headshot working on invulnerable target (community fix from HyperionCoding) Fixed missing BLU team normal map for Mr. …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Team Fortress 2 Update Released",
+        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security and stability improvements Fixed Explosive Headshot working on invulnerable target (community fix from HyperionCoding) Fixed missing BLU team normal map for Mr. …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-67dcb1748023",
+      "category": "skills",
+      "sourceId": "rss-cloudflare",
+      "sourceName": "Cloudflare Blog",
+      "date": "2026-12-14",
+      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+        "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+        "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-958916374fe5",
+      "category": "skills",
+      "sourceId": "rss-cloudflare",
+      "sourceName": "Cloudflare Blog",
+      "date": "2026-12-14",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Programmable Flow Protection is now generally available",
+        "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Programmable Flow Protection is now generally available",
+        "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-cdc4b529722d",
+      "category": "practice",
+      "sourceId": "rss-claude-code",
+      "sourceName": "Claude Code Releases",
+      "date": "2026-12-14",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "v2.1.347",
+        "summary": "What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o to…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "v2.1.347",
+        "summary": "What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o to…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-21edf935ab9d",
+      "category": "skills",
+      "sourceId": "rss-cloudflare",
+      "sourceName": "Cloudflare Blog",
+      "date": "2026-12-11",
+      "url": "https://blog.cloudflare.com/pq-your-domain/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+        "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+        "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-e0d5fc18a0e9",
+      "category": "skills",
+      "sourceId": "rss-cloudflare",
+      "sourceName": "Cloudflare Blog",
+      "date": "2026-12-11",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+        "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+        "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-53ea7966c36b",
+      "category": "practice",
+      "sourceId": "rss-claude-code",
+      "sourceName": "Claude Code Releases",
+      "date": "2026-12-11",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "v2.1.346",
+        "summary": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next Added OTEL_LOG_SYSTEM_PROMP…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "v2.1.346",
+        "summary": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next Added OTEL_LOG_SYSTEM_PROMP…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-e94e27377524",
+      "category": "games",
+      "sourceId": "rss-steam",
+      "sourceName": "Steam News",
+      "date": "2026-12-11",
+      "url": "https://store.steampowered.com/news/298873/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Team Fortress 2 Update Released",
+        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security and stability improvements Updated the Celestial Aegis, Celestial Dial, and Celestial Gyre Unusual effects to fix position and jittering issues",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Team Fortress 2 Update Released",
+        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security and stability improvements Updated the Celestial Aegis, Celestial Dial, and Celestial Gyre Unusual effects to fix position and jittering issues",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-55d125d93b23",
+      "category": "github",
+      "sourceId": "rss-github-blog",
+      "sourceName": "GitHub Blog",
+      "date": "2026-12-10",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Update on the May 2026 GitHub security incident",
+        "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Update on the May 2026 GitHub security incident",
+        "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-b25cf17518b7",
+      "category": "github",
+      "sourceId": "rss-github-blog",
+      "sourceName": "GitHub Blog",
+      "date": "2026-12-10",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "GitHub availability report: November 2026",
+        "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
+        "bullets": []
+      },
+      "ru": {
+        "title": "GitHub availability report: November 2026",
+        "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-059fff9f564f",
+      "category": "games",
+      "sourceId": "rss-steam",
+      "sourceName": "Steam News",
+      "date": "2026-12-10",
+      "url": "https://store.steampowered.com/news/298588/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Team Fortress 2 Update Released",
+        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed the Adjust Unusual slider also affecting the smoke effect for cosmetics Fixed Festivizer weapons appearing RED for BLU team in class select, player hud, and other a…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Team Fortress 2 Update Released",
+        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed the Adjust Unusual slider also affecting the smoke effect for cosmetics Fixed Festivizer weapons appearing RED for BLU team in class select, player hud, and other a…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-6f38421ab656",
+      "category": "github",
+      "sourceId": "rss-github-blog",
+      "sourceName": "GitHub Blog",
+      "date": "2026-12-09",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Creative coding from algoraves to quantum computing",
+        "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Creative coding from algoraves to quantum computing",
+        "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-9ca8b522ff15",
+      "category": "github",
+      "sourceId": "rss-github-blog",
+      "sourceName": "GitHub Blog",
+      "date": "2026-12-09",
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "12 years of the GitHub Security Bug Bounty program",
+        "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog .",
+        "bullets": []
+      },
+      "ru": {
+        "title": "12 years of the GitHub Security Bug Bounty program",
+        "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog .",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-1c37ec58bcc5",
+      "category": "games",
+      "sourceId": "rss-steam",
+      "sourceName": "Steam News",
+      "date": "2026-12-09",
+      "url": "https://store.steampowered.com/news/298269/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Team Fortress 2 Update Released",
+        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed PDA and Sapper Festivizer models not drawing in the loadout screen (community fix from Piogre) Fixed not being able to throw a Festivized Flying Guillotine Fixed mi…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Team Fortress 2 Update Released",
+        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed PDA and Sapper Festivizer models not drawing in the loadout screen (community fix from Piogre) Fixed not being able to throw a Festivized Flying Guillotine Fixed mi…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-05a97a458f45",
+      "category": "games",
+      "sourceId": "rss-steam",
+      "sourceName": "Steam News",
+      "date": "2026-12-08",
+      "url": "https://store.steampowered.com/news/298076/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Team Fortress 2 Update Released",
+        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security fixes for Mann vs. Machine",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Team Fortress 2 Update Released",
+        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security fixes for Mann vs. Machine",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-348892866c34",
+      "category": "games",
+      "sourceId": "rss-steam",
+      "sourceName": "Steam News",
+      "date": "2026-12-08",
+      "url": "https://store.steampowered.com/news/297840/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Team Fortress 2 Update Released",
+        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Happy Smissmas 2026! All players who play TF2 during the event will receive a Stuffed Stocking as a gift! Stockings contain goodies for good little Mercenaries. Featuring…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Team Fortress 2 Update Released",
+        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Happy Smissmas 2026! All players who play TF2 during the event will receive a Stuffed Stocking as a gift! Stockings contain goodies for good little Mercenaries. Featuring…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-db9b5e148411",
+      "category": "games",
+      "sourceId": "rss-steam",
+      "sourceName": "Steam News",
+      "date": "2026-11-25",
+      "url": "https://store.steampowered.com/news/295560/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Team Fortress 2 Update Released",
+        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed clients not respawning when killed",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Team Fortress 2 Update Released",
+        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed clients not respawning when killed",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-c06244d14c3e",
+      "category": "games",
+      "sourceId": "rss-steam",
+      "sourceName": "Steam News",
+      "date": "2026-11-25",
+      "url": "https://store.steampowered.com/news/295555/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Team Fortress 2 Update Released",
+        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: For mod developers: Updated Rubikon",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Team Fortress 2 Update Released",
+        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: For mod developers: Updated Rubikon",
         "bullets": []
       }
     }
