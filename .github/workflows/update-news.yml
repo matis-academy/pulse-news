@@ -3,15 +3,24 @@ name: Update PULSE News Feed
 on:
   schedule:
     # Runs every 4 hours (UTC)
-    - cron: '0 */4 * * *'
+    - cron: '17 */4 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+env:
+  MODEL_URL: https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf/resolve/29d097773436b69ff9feafd636ab4cf873786537/gemma-4-12b-it-qat-q4_0.gguf
+  LLAMA_IMAGE: ghcr.io/ggml-org/llama.cpp@sha256:1643806f19c11bb7fbc84716d09ca3a7ee66b39b944e53d05e84e7e8d04340c6
+
 jobs:
   update-feed:
     runs-on: ubuntu-latest
+    timeout-minutes: 140
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -26,14 +35,22 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 scripts/fetch_news.py
 
-      - name: Commit updated news.json if changed
+      - name: Publish fresh news
         run: |
           git config user.name "pulse-news-bot"
           git config user.email "pulse-news-bot@users.noreply.github.com"
-          git add data/news.json
-          if git diff --staged --quiet; then
-            echo "No news updates to commit."
-          else
-            git commit -m "chore: update news feed ($(date -u +'%Y-%m-%d %H:%M UTC'))"
-            git push
-          fi
+          bash scripts/publish.sh "chore: update news feed"
+
+      - name: Start translation model
+        run: |
+          mkdir -p "$RUNNER_TEMP/models"
+          curl -sSfL --retry 3 -o "$RUNNER_TEMP/models/model.gguf" "$MODEL_URL" &
+          model=$!
+          docker pull -q "$LLAMA_IMAGE"
+          wait $model
+          docker run -d --name llm -p 127.0.0.1:8080:8080 -v "$RUNNER_TEMP/models:/models:ro" "$LLAMA_IMAGE" \
+            -m /models/model.gguf -c 4096 -t 4 -np 1 --reasoning-budget 0
+          timeout 300 bash -c 'until curl -sf localhost:8080/health; do sleep 2; done' || { docker logs llm | tail -50; exit 1; }
+
+      - name: Translate new items into Russian
+        run: python3 scripts/translate.py

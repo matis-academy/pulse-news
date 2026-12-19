@@ -203,6 +203,8 @@ def main() -> None:
         url = item["url"]
         if url in merged_by_url and not merged_by_url[url].get("needsRuTranslate"):
             continue
+        if url in merged_by_url and merged_by_url[url].get("translateTries"):
+            item["translateTries"] = merged_by_url[url]["translateTries"]
         merged_by_url[url] = item
 
     articles = sorted(merged_by_url.values(), key=lambda x: x.get("date", ""), reverse=True)[:MAX_TOTAL_ARTICLES]

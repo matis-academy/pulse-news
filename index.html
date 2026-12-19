@@ -1952,7 +1952,7 @@
         search: '',
         sort: 'newest',
         density: 'grid',
-        globalLang: 'en', // Western sources start in EN; click "Перевести" to flip to RU!
+        globalLang: 'ru', // translations are prepared by the update workflow
         perArticleLang: {}, // { [id]: 'ru' | 'en' }
         favorites: [],
         plan: [], // [{ id, format, status, note }]
@@ -2608,7 +2608,7 @@
         state.perArticleLang = {};
         saveState();
         renderAll();
-        showToast(state.globalLang === 'ru' ? getAllArticles().some(a => a.needsRuTranslate) ? 'Показаны готовые переводы. Остальное переводится кнопкой на карточке' : 'Вся лента переведена на русский' : 'Вся лента на языке оригинала (EN)');
+        showToast(state.globalLang === 'ru' ? getAllArticles().some(a => a.needsRuTranslate) ? 'Показаны готовые переводы. Самые новые статьи ещё переводятся' : 'Вся лента переведена на русский' : 'Вся лента на языке оригинала (EN)');
       });
 
       // Appearance modal controls
@@ -2947,6 +2947,14 @@
           const payload = await res.json();
           if (payload && Array.isArray(payload.articles) && payload.articles.length) {
             remoteArticles = payload.articles;
+            // Favorites keep their own copies: hand them translations that became ready later
+            const ready = new Map(remoteArticles.filter(a => !a.needsRuTranslate).map(a => [a.url, a]));
+            state.savedArticles.forEach(a => {
+              if (a.needsRuTranslate && ready.has(a.url)) {
+                a.ru = ready.get(a.url).ru;
+                a.needsRuTranslate = false;
+              }
+            });
             if (Array.isArray(payload.sources)) {
               payload.sources.forEach(rs => {
                 const known = state.sources.find(s => s.id === rs.id);
