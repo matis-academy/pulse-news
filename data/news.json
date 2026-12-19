@@ -1,0 +1,169 @@
+{
+  "updated_at": "2026-12-19T07:20:00Z",
+  "sources": [
+    {
+      "id": "rss-google-ai",
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "category": "ai",
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "id": "rss-openai",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "category": "ai",
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "id": "rss-hf",
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "category": "ai",
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "id": "rss-tc-ai",
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "category": "ai",
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "id": "rss-verge-ai",
+      "name": "The Verge AI",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "category": "practice",
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "id": "rss-cloudflare",
+      "name": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/rss/",
+      "category": "skills",
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "id": "rss-hermes",
+      "name": "NousResearch / Hermes Agent",
+      "url": "https://github.com/NousResearch/hermes-agent/releases.atom",
+      "category": "skills",
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "id": "rss-claude-code",
+      "name": "Claude Code Releases",
+      "url": "https://github.com/anthropics/claude-code/releases.atom",
+      "category": "practice",
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "id": "rss-github-blog",
+      "name": "GitHub Blog",
+      "url": "https://github.blog/feed/",
+      "category": "github",
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "id": "rss-petapixel",
+      "name": "PetaPixel",
+      "url": "https://petapixel.com/feed/",
+      "category": "photo_video",
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "id": "rss-dpreview",
+      "name": "DPReview",
+      "url": "https://www.dpreview.com/feeds/news.xml",
+      "category": "photo_video",
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "id": "rss-cined",
+      "name": "CineD",
+      "url": "https://www.cined.com/feed/",
+      "category": "photo_video",
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "id": "rss-newsshooter",
+      "name": "Newsshooter",
+      "url": "https://www.newsshooter.com/feed/",
+      "category": "photo_video",
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "id": "rss-rps",
+      "name": "Rock Paper Shotgun",
+      "url": "https://www.rockpapershotgun.com/feed/news",
+      "category": "games",
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "id": "rss-pcgamer",
+      "name": "PC Gamer",
+      "url": "https://www.pcgamer.com/rss/",
+      "category": "games",
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "id": "rss-eurogamer",
+      "name": "Eurogamer",
+      "url": "https://www.eurogamer.net/feed/news",
+      "category": "games",
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "id": "rss-steam",
+      "name": "Steam News",
+      "url": "https://store.steampowered.com/feeds/news.xml",
+      "category": "games",
+      "lang": "en",
+      "enabled": true
+    },
+    {
+      "id": "rss-habr-ai",
+      "name": "Habr (тег: ИИ)",
+      "url": "https://habr.com/ru/rss/hub/artificial_intelligence/all/?fl=ru",
+      "category": "ai",
+      "lang": "ru",
+      "region": "RU",
+      "enabled": true
+    },
+    {
+      "id": "rss-habr-ml",
+      "name": "Habr (тег: ML)",
+      "url": "https://habr.com/ru/rss/hub/machine_learning/all/?fl=ru",
+      "category": "practice",
+      "lang": "ru",
+      "region": "RU",
+      "enabled": true
+    },
+    {
+      "id": "rss-vc-ai",
+      "name": "vc.ru / ИИ",
+      "url": "https://vc.ru/rss/ai",
+      "category": "practice",
+      "lang": "ru",
+      "region": "RU",
+      "enabled": true
+    }
+  ],
+  "articles": []
+}

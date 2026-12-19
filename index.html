@@ -1,0 +1,2852 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="obsidian" data-font="inter">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PULSE — Персональный агрегатор новостей ИИ, GitHub, Фото/Видео и ПК-игр</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --font-scale: 1;
+      --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      --radius: 14px;
+      --radius-sm: 9px;
+      --transition: 0.18s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    /* ===== THEME 1: OBSIDIAN (Строгая тёмная) ===== */
+    html[data-theme="obsidian"] {
+      --bg: #0B0D12;
+      --bg-grad: radial-gradient(ellipse at 15% 0%, rgba(56, 189, 248, 0.08) 0%, transparent 55%), radial-gradient(ellipse at 85% 10%, rgba(99, 102, 241, 0.08) 0%, transparent 50%);
+      --surface: #131720;
+      --surface-2: #1A202D;
+      --surface-hover: #1E2534;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(255, 255, 255, 0.18);
+      --text: #F1F5F9;
+      --text-2: #CBD5E1;
+      --mute: #8896AB;
+      --accent: #38BDF8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --accent-text: #7DD3FC;
+      --accent-contrast: #08121E;
+      --gold: #FBBF24;
+      --gold-soft: rgba(251, 191, 36, 0.15);
+      --green: #34D399;
+      --green-soft: rgba(52, 211, 153, 0.15);
+      --purple: #A78BFA;
+      --purple-soft: rgba(167, 139, 250, 0.16);
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
+      --grain-light: 220, 230, 255;
+      --grain-dark: 12, 15, 22;
+    }
+
+    /* ===== THEME 2: EDITORIAL (Строгая светлая) ===== */
+    html[data-theme="editorial"] {
+      --bg: #F6F7F9;
+      --bg-grad: none;
+      --surface: #FFFFFF;
+      --surface-2: #EEF1F5;
+      --surface-hover: #F2F4F8;
+      --border: #DDE2EA;
+      --border-strong: #B8C2D1;
+      --text: #111827;
+      --text-2: #374151;
+      --mute: #64748B;
+      --accent: #1D4ED8;
+      --accent-soft: rgba(29, 78, 216, 0.10);
+      --accent-text: #1E40AF;
+      --accent-contrast: #FFFFFF;
+      --gold: #B45309;
+      --gold-soft: rgba(217, 119, 6, 0.12);
+      --green: #047857;
+      --green-soft: rgba(4, 120, 87, 0.12);
+      --purple: #6D28D9;
+      --purple-soft: rgba(109, 40, 217, 0.11);
+      --shadow: 0 10px 28px rgba(15, 23, 42, 0.07);
+      --grain-light: 255, 255, 255;
+      --grain-dark: 40, 48, 62;
+    }
+
+    /* ===== THEME 3: WARM PAPER (Тёплая бумага) ===== */
+    html[data-theme="paper"] {
+      --bg: #F7EFD6;
+      --bg-grad: radial-gradient(ellipse at 20% 10%, rgba(255, 250, 232, 0.65) 0%, rgba(235, 219, 178, 0.30) 100%);
+      --surface: #FBF6E6;
+      --surface-2: #EFE4C4;
+      --surface-hover: #F3E9CB;
+      --border: #D5C7A4;
+      --border-strong: #B4A279;
+      --text: #1A1610;
+      --text-2: #2F281E;
+      --mute: #5A5041;
+      --accent: #1E3A8A;
+      --accent-soft: rgba(30, 58, 138, 0.11);
+      --accent-text: #1E3A8A;
+      --accent-contrast: #FFFDF7;
+      --gold: #9A5B08;
+      --gold-soft: rgba(180, 112, 16, 0.14);
+      --green: #0F5E57;
+      --green-soft: rgba(15, 118, 110, 0.13);
+      --purple: #5B21B6;
+      --purple-soft: rgba(91, 33, 182, 0.12);
+      --shadow: 0 10px 24px rgba(58, 44, 18, 0.08);
+      --grain-light: 230, 214, 178;
+      --grain-dark: 88, 74, 52;
+    }
+
+    /* ===== THEME 4: NEON PULSE (Яркий киберпанк) ===== */
+    html[data-theme="neon"] {
+      --bg: #0D071E;
+      --bg-grad: radial-gradient(circle at 12% 8%, rgba(255, 46, 147, 0.22) 0%, transparent 42%), radial-gradient(circle at 88% 14%, rgba(0, 240, 255, 0.18) 0%, transparent 45%), radial-gradient(circle at 50% 95%, rgba(124, 58, 237, 0.20) 0%, transparent 50%);
+      --surface: rgba(23, 15, 48, 0.88);
+      --surface-2: rgba(36, 24, 72, 0.90);
+      --surface-hover: rgba(45, 30, 88, 0.95);
+      --border: rgba(255, 46, 147, 0.24);
+      --border-strong: rgba(0, 240, 255, 0.45);
+      --text: #F8FAFC;
+      --text-2: #E2D9FF;
+      --mute: #A79AC9;
+      --accent: #FF2E93;
+      --accent-soft: rgba(255, 46, 147, 0.18);
+      --accent-text: #FF7BC0;
+      --accent-contrast: #FFFFFF;
+      --gold: #FDE047;
+      --gold-soft: rgba(253, 224, 71, 0.16);
+      --green: #00F0FF;
+      --green-soft: rgba(0, 240, 255, 0.15);
+      --purple: #C084FC;
+      --purple-soft: rgba(192, 132, 252, 0.20);
+      --shadow: 0 14px 36px rgba(6, 2, 18, 0.65);
+      --grain-light: 255, 160, 220;
+      --grain-dark: 14, 6, 34;
+    }
+
+    /* ===== THEME 5: SUNSET POP (Яркая светлая) ===== */
+    html[data-theme="sunset"] {
+      --bg: #FFF5EB;
+      --bg-grad: radial-gradient(circle at 8% 6%, rgba(255, 107, 74, 0.18) 0%, transparent 42%), radial-gradient(circle at 92% 12%, rgba(59, 130, 246, 0.14) 0%, transparent 44%);
+      --surface: #FFFFFF;
+      --surface-2: #FFEAD8;
+      --surface-hover: #FFF1E4;
+      --border: #F5CBA7;
+      --border-strong: #EA580C;
+      --text: #1F130B;
+      --text-2: #442C1D;
+      --mute: #7A5843;
+      --accent: #EA580C;
+      --accent-soft: rgba(234, 88, 12, 0.13);
+      --accent-text: #C2410C;
+      --accent-contrast: #FFFFFF;
+      --gold: #D97706;
+      --gold-soft: rgba(217, 119, 6, 0.15);
+      --green: #0D9488;
+      --green-soft: rgba(13, 148, 136, 0.14);
+      --purple: #4F46E5;
+      --purple-soft: rgba(79, 70, 229, 0.13);
+      --shadow: 0 12px 30px rgba(194, 65, 12, 0.10);
+      --grain-light: 255, 232, 210;
+      --grain-dark: 110, 58, 30;
+    }
+
+    /* ===== FONT FAMILIES ===== */
+    html[data-font="inter"] { --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    html[data-font="space"] { --font-ui: 'Space Grotesk', 'Inter', sans-serif; }
+    html[data-font="serif"] { --font-ui: 'Source Serif 4', Georgia, serif; }
+    html[data-font="mono"]  { --font-ui: 'IBM Plex Mono', ui-monospace, monospace; }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      background-color: var(--bg);
+      background-image: var(--bg-grad);
+      background-attachment: fixed;
+      color: var(--text);
+      font-family: var(--font-ui);
+      font-size: calc(15px * var(--font-scale));
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    #grain-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 9998;
+      opacity: 0.9;
+    }
+
+    /* ===== TOPBAR ===== */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--bg) 86%, transparent);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.12rem;
+      letter-spacing: -0.03em;
+      color: var(--text);
+      user-select: none;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 12px var(--accent);
+    }
+
+    .brand-sub {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--mute);
+      padding: 2px 7px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+    }
+
+    .nav-tabs {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .nav-tab {
+      appearance: none;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--mute);
+      font-family: var(--font-ui);
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: all var(--transition);
+    }
+
+    .nav-tab:hover {
+      color: var(--text);
+      background: var(--surface-2);
+    }
+
+    .nav-tab.active {
+      color: var(--accent-contrast);
+      background: var(--accent);
+    }
+
+    .badge-count {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: rgba(128, 128, 128, 0.22);
+      color: inherit;
+    }
+
+    .nav-tab.active .badge-count {
+      background: rgba(0, 0, 0, 0.22);
+    }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: var(--font-ui);
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-strong);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-contrast);
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.08);
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .btn-sm {
+      padding: 5px 10px;
+      font-size: 0.78rem;
+    }
+
+    /* ===== MAIN CONTAINER ===== */
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 22px 20px 80px;
+    }
+
+    /* ===== CONTROLS BAR (FEED) ===== */
+    .feed-toolbar {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .categories-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .cat-pill {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-2);
+      font-family: var(--font-ui);
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .cat-pill:hover {
+      border-color: var(--border-strong);
+      background: var(--surface-hover);
+    }
+
+    .cat-pill.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .search-filter-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-wrap {
+      flex: 1 1 260px;
+      position: relative;
+    }
+
+    .search-input, .field-input, .field-select, .field-textarea {
+      width: 100%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: var(--font-ui);
+      font-size: 0.9rem;
+      padding: 9px 14px;
+      border-radius: var(--radius-sm);
+      outline: none;
+      transition: border-color var(--transition);
+    }
+
+    .search-input:focus, .field-input:focus, .field-select:focus, .field-textarea:focus {
+      border-color: var(--accent);
+    }
+
+    .field-select {
+      width: auto;
+      cursor: pointer;
+    }
+
+    .density-group {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 2px;
+    }
+
+    .density-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--mute);
+      font-family: var(--font-ui);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .density-btn.active {
+      background: var(--surface-2);
+      color: var(--text);
+    }
+
+    /* ===== NEWS GRID / LIST ===== */
+    .feed-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 18px;
+    }
+
+    .feed-grid.compact {
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    .feed-grid.compact .news-card {
+      padding: 11px 14px;
+      gap: 7px;
+      border-radius: 10px;
+      box-shadow: none;
+    }
+
+    .feed-grid.compact .card-title {
+      font-size: calc(0.98rem * var(--font-scale));
+      line-height: 1.28;
+    }
+
+    .feed-grid.compact .card-summary,
+    .feed-grid.compact .card-footer {
+      display: none;
+    }
+
+    .feed-grid.compact .action-bar {
+      padding: 5px 0 0;
+      border-bottom: none;
+    }
+
+    .news-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: var(--shadow);
+      transition: transform var(--transition), border-color var(--transition), background var(--transition);
+      position: relative;
+    }
+
+    .news-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: nowrap;
+    }
+
+    .meta-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .cat-tag {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .source-tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-2);
+    }
+
+    .date-tag {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--mute);
+    }
+
+    .translate-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text-2);
+      font-family: var(--font-mono);
+      font-size: 0.71rem;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: all var(--transition);
+    }
+
+    .translate-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .translate-btn.is-ru {
+      background: var(--green-soft);
+      border-color: var(--green);
+      color: var(--green);
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: calc(1.12rem * var(--font-scale));
+      font-weight: 700;
+      line-height: 1.32;
+      letter-spacing: -0.015em;
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .card-title:hover {
+      color: var(--accent-text);
+    }
+
+    /* Action Bar right under headline */
+    .action-bar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      padding: 6px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .act-btn {
+      appearance: none;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--mute);
+      font-family: var(--font-ui);
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 4px 7px;
+      border-radius: 7px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      white-space: nowrap;
+      transition: all var(--transition);
+    }
+
+    .act-btn:hover {
+      background: var(--surface-2);
+      color: var(--text);
+    }
+
+    .act-btn.fav-active {
+      background: var(--gold-soft);
+      color: var(--gold);
+      border-color: color-mix(in srgb, var(--gold) 40%, transparent);
+    }
+
+    .act-btn.plan-active {
+      background: var(--green-soft);
+      color: var(--green);
+      border-color: color-mix(in srgb, var(--green) 40%, transparent);
+    }
+
+    .act-btn.study-btn {
+      background: var(--purple-soft);
+      color: var(--purple);
+      margin-left: auto;
+    }
+
+    .act-btn.study-btn:hover {
+      filter: brightness(1.1);
+    }
+
+    .card-summary {
+      margin: 0;
+      color: var(--text-2);
+      font-size: 0.93rem;
+      line-height: 1.56;
+    }
+
+    .card-footer {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 4px;
+    }
+
+    .read-more-btn {
+      appearance: none;
+      border: none;
+      background: none;
+      color: var(--accent-text);
+      font-family: var(--font-ui);
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 0;
+      cursor: pointer;
+    }
+
+    .read-more-btn:hover {
+      text-decoration: underline;
+    }
+
+    .ext-link {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--mute);
+      text-decoration: none;
+    }
+
+    .ext-link:hover {
+      color: var(--accent-text);
+      text-decoration: underline;
+    }
+
+    /* ===== APPEARANCE PANEL (POPOVER / DRAWER) ===== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 8, 16, 0.62);
+      backdrop-filter: blur(5px);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 18px;
+      width: 100%;
+      max-width: 760px;
+      max-height: 88vh;
+      overflow-y: auto;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.52);
+      padding: 24px 26px;
+      position: relative;
+    }
+
+    .modal-card.narrow {
+      max-width: 520px;
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .modal-close {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .modal-close:hover {
+      border-color: var(--accent);
+    }
+
+    .setting-block {
+      margin-bottom: 20px;
+    }
+
+    .setting-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .setting-label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--mute);
+      margin-bottom: 10px;
+    }
+
+    .theme-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 8px;
+    }
+
+    .theme-opt {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      padding: 10px 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-family: var(--font-ui);
+      font-size: 0.83rem;
+      font-weight: 600;
+      text-align: left;
+      transition: all var(--transition);
+    }
+
+    .theme-opt.active {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px var(--accent-soft);
+    }
+
+    .swatch {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      border: 1px solid rgba(128, 128, 128, 0.4);
+    }
+
+    .font-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .font-opt {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      padding: 9px 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-align: left;
+    }
+
+    .font-opt.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent-text);
+    }
+
+    .inline-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .range-slider {
+      flex: 1;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    /* ===== READER BODY ===== */
+    .reader-title {
+      margin: 0 0 12px;
+      font-size: calc(1.55rem * var(--font-scale));
+      font-weight: 800;
+      line-height: 1.24;
+      letter-spacing: -0.02em;
+    }
+
+    .reader-body p {
+      margin: 0 0 14px;
+      color: var(--text-2);
+      font-size: calc(1rem * var(--font-scale));
+      line-height: 1.68;
+    }
+
+    .reader-bullets {
+      margin: 0 0 18px;
+      padding-left: 20px;
+      color: var(--text-2);
+    }
+
+    .reader-bullets li {
+      margin-bottom: 8px;
+    }
+
+    /* ===== CONTENT PLAN & SOURCES VIEWS ===== */
+    .section-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      margin-bottom: 18px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+
+    .plan-list, .sources-grid {
+      display: grid;
+      gap: 12px;
+    }
+
+    .sources-grid {
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    }
+
+    .plan-item, .source-item {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .source-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .toggle-switch {
+      position: relative;
+      display: inline-block;
+      width: 42px;
+      height: 24px;
+      flex-shrink: 0;
+    }
+
+    .toggle-switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .toggle-track {
+      position: absolute;
+      inset: 0;
+      background: var(--border-strong);
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .toggle-track::before {
+      content: "";
+      position: absolute;
+      height: 18px;
+      width: 18px;
+      left: 3px;
+      bottom: 3px;
+      background: #fff;
+      border-radius: 50%;
+      transition: transform 0.2s;
+    }
+
+    .toggle-switch input:checked + .toggle-track {
+      background: var(--accent);
+    }
+
+    .toggle-switch input:checked + .toggle-track::before {
+      transform: translateX(18px);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+    }
+
+    .prompt-box {
+      width: 100%;
+      min-height: 160px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--text);
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      line-height: 1.5;
+      padding: 12px;
+      resize: vertical;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 48px 20px;
+      color: var(--mute);
+      background: var(--surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius);
+    }
+
+    .toast {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 9999;
+      background: var(--text);
+      color: var(--bg);
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 11px 16px;
+      border-radius: 10px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: all 0.2s ease;
+      max-width: 380px;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .hidden { display: none !important; }
+
+    @media (max-width: 680px) {
+      .topbar-inner { padding: 10px 14px; }
+      .container { padding: 16px 14px 72px; }
+      .feed-grid { grid-template-columns: 1fr; }
+      .act-btn.study-btn { margin-left: 0; }
+      .font-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="grain-canvas" aria-hidden="true"></canvas>
+
+  <!-- TOP NAVIGATION -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>PULSE</span>
+        <span class="brand-sub">AI · GH · MEDIA · PC</span>
+      </div>
+
+      <nav class="nav-tabs" aria-label="Разделы агрегатора">
+        <button type="button" class="nav-tab active" data-view="feed">Лента <span class="badge-count" id="count-feed">0</span></button>
+        <button type="button" class="nav-tab" data-view="favorites">★ Избранное <span class="badge-count" id="count-fav">0</span></button>
+        <button type="button" class="nav-tab" data-view="plan">📅 Контент-план <span class="badge-count" id="count-plan">0</span></button>
+        <button type="button" class="nav-tab" data-view="sources">⚡ Источники <span class="badge-count" id="count-sources">0</span></button>
+      </nav>
+
+      <div class="top-actions">
+        <button type="button" class="btn" id="global-lang-btn" title="Перевести всю ленту">🌐 Перевести всё: RU</button>
+        <button type="button" class="btn btn-primary" id="open-appearance-btn">🎨 Оформление</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- FEED VIEW -->
+    <section id="view-feed">
+      <div class="feed-toolbar">
+        <div class="categories-row" id="category-pills">
+          <button type="button" class="cat-pill active" data-cat="all">Все темы</button>
+          <button type="button" class="cat-pill" data-cat="ai">LLM и ИИ</button>
+          <button type="button" class="cat-pill" data-cat="practice">Практика</button>
+          <button type="button" class="cat-pill" data-cat="skills">Скилы и харнесы</button>
+          <button type="button" class="cat-pill" data-cat="github">GitHub</button>
+          <button type="button" class="cat-pill" data-cat="photo_video">Фото, видео и софт</button>
+          <button type="button" class="cat-pill" data-cat="games">Игры на ПК</button>
+        </div>
+
+        <div class="search-filter-row">
+          <div class="search-wrap">
+            <input type="search" id="search-input" class="search-input" placeholder="Поиск по заголовкам, моделям, GitHub, играм, источникам...">
+          </div>
+          <select id="sort-select" class="field-select" aria-label="Сортировка">
+            <option value="newest">Сначала свежие</option>
+            <option value="source">По источнику (A–Z)</option>
+          </select>
+          <div class="density-group" role="group" aria-label="Вид ленты">
+            <button type="button" class="density-btn active" data-density="grid">Карточки</button>
+            <button type="button" class="density-btn" data-density="compact">Список</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="feed-container" class="feed-grid"></div>
+    </section>
+
+    <!-- FAVORITES VIEW -->
+    <section id="view-favorites" class="hidden">
+      <div class="section-head">
+        <h2>★ Избранные новости</h2>
+        <button type="button" class="btn btn-sm" id="clear-fav-btn">Очистить избранное</button>
+      </div>
+      <div id="favorites-container" class="feed-grid"></div>
+    </section>
+
+    <!-- CONTENT PLAN VIEW -->
+    <section id="view-plan" class="hidden">
+      <div class="section-panel">
+        <div class="section-head">
+          <h2>📅 Контент-план</h2>
+          <div class="inline-row">
+            <button type="button" class="btn btn-primary btn-sm" id="export-plan-btn">📋 Экспорт в Markdown</button>
+          </div>
+        </div>
+        <div id="plan-container" class="plan-list"></div>
+      </div>
+    </section>
+
+    <!-- SOURCES MANAGER VIEW -->
+    <section id="view-sources" class="hidden">
+      <div class="section-panel">
+        <div class="section-head">
+          <h2>➕ Добавить свой источник или RSS</h2>
+        </div>
+        <form id="add-source-form" class="form-grid">
+          <input type="text" id="src-name" class="field-input" placeholder="Название (например, TechCrunch AI)" required>
+          <input type="url" id="src-url" class="field-input" placeholder="URL сайта или RSS (https://...)" required>
+          <select id="src-cat" class="field-select">
+            <option value="ai">LLM и ИИ</option>
+            <option value="practice">Практика</option>
+            <option value="skills">Скилы и харнесы</option>
+            <option value="github">GitHub</option>
+            <option value="photo_video">Фото, видео и софт</option>
+            <option value="games">Игры на ПК</option>
+          </select>
+          <button type="submit" class="btn btn-primary">Добавить источник</button>
+        </form>
+        <p style="margin: 10px 0 0; font-size: 0.8rem; color: var(--mute);">
+          Если указать прямую ссылку на RSS/Atom-ленту (например, <code>https://habr.com/ru/rss/hub/ТЕГ/all/?fl=ru</code> для любого хаба Хабра или RSS vc.ru), агрегатор попытается автоматически подгрузить свежие заголовки; также вы можете добавлять любые статьи вручную ниже.
+        </p>
+      </div>
+
+      <div class="section-panel">
+        <div class="section-head">
+          <h2>📝 Добавить новость вручную в ленту</h2>
+        </div>
+        <form id="add-article-form" style="display: grid; gap: 10px;">
+          <div class="form-grid">
+            <input type="text" id="art-title" class="field-input" placeholder="Заголовок новости (EN или RU)" required>
+            <input type="url" id="art-url" class="field-input" placeholder="Ссылка на первоисточник (https://...)" required>
+            <input type="text" id="art-source" class="field-input" placeholder="Источник (например, The Verge)" required>
+            <select id="art-cat" class="field-select">
+              <option value="ai">LLM и ИИ</option>
+              <option value="practice">Практика</option>
+              <option value="skills">Скилы и харнесы</option>
+              <option value="github">GitHub</option>
+              <option value="photo_video">Фото, видео и софт</option>
+              <option value="games">Игры на ПК</option>
+            </select>
+          </div>
+          <textarea id="art-summary" class="field-textarea" rows="2" placeholder="Короткое описание или заметка..." required></textarea>
+          <div>
+            <button type="submit" class="btn btn-primary">Сохранить в ленту</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="section-panel">
+        <div class="section-head">
+          <h2>🌐 Подключённые западные источники</h2>
+        </div>
+        <div id="sources-container" class="sources-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- APPEARANCE MODAL -->
+  <div id="appearance-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="app-modal-title">
+    <div class="modal-card narrow">
+      <div class="modal-header">
+        <div>
+          <h2 id="app-modal-title" style="margin:0; font-size:1.2rem;">🎨 Оформление и читаемость</h2>
+          <p style="margin:4px 0 0; font-size:0.84rem; color:var(--mute);">Все настройки сохраняются автоматически.</p>
+        </div>
+        <button type="button" class="modal-close" data-close="appearance-modal" aria-label="Закрыть">✕</button>
+      </div>
+
+      <div class="setting-block">
+        <span class="setting-label">Тема оформления (от строгой до яркой)</span>
+        <div class="theme-grid" id="theme-grid">
+          <button type="button" class="theme-opt active" data-theme-val="obsidian"><span class="swatch" style="background:linear-gradient(135deg,#0B0D12 50%,#38BDF8 50%)"></span>Строгая тёмная</button>
+          <button type="button" class="theme-opt" data-theme-val="editorial"><span class="swatch" style="background:linear-gradient(135deg,#FFFFFF 50%,#1D4ED8 50%)"></span>Строгая светлая</button>
+          <button type="button" class="theme-opt" data-theme-val="paper"><span class="swatch" style="background:linear-gradient(135deg,#F7EFD6 50%,#1E3A8A 50%)"></span>Тёплая бумага</button>
+          <button type="button" class="theme-opt" data-theme-val="neon"><span class="swatch" style="background:linear-gradient(135deg,#FF2E93 50%,#00F0FF 50%)"></span>Неоновый пульс</button>
+          <button type="button" class="theme-opt" data-theme-val="sunset"><span class="swatch" style="background:linear-gradient(135deg,#FFF5EB 45%,#EA580C 55%)"></span>Солнечный поп</button>
+        </div>
+      </div>
+
+      <div class="setting-block">
+        <span class="setting-label">Шрифт</span>
+        <div class="font-grid" id="font-grid">
+          <button type="button" class="font-opt active" data-font-val="inter" style="font-family:'Inter',sans-serif;">Inter — современный</button>
+          <button type="button" class="font-opt" data-font-val="space" style="font-family:'Space Grotesk',sans-serif;">Space Grotesk — медиа</button>
+          <button type="button" class="font-opt" data-font-val="serif" style="font-family:'Source Serif 4',serif;">Source Serif — журнал</button>
+          <button type="button" class="font-opt" data-font-val="mono" style="font-family:'IBM Plex Mono',monospace;">IBM Plex Mono — код</button>
+        </div>
+      </div>
+
+      <div class="setting-block">
+        <span class="setting-label">Размер шрифта</span>
+        <div class="inline-row">
+          <button type="button" class="btn" id="font-dec">A−</button>
+          <button type="button" class="btn" id="font-reset" style="min-width:74px;">100%</button>
+          <button type="button" class="btn" id="font-inc">A+</button>
+        </div>
+      </div>
+
+      <div class="setting-block">
+        <span class="setting-label">Эффект живого зерна</span>
+        <div class="inline-row">
+          <input type="range" id="grain-slider" class="range-slider" min="0" max="100" value="25" aria-label="Интенсивность зерна">
+          <span id="grain-val" style="font-family:var(--font-mono); font-size:0.84rem; min-width:42px;">25%</span>
+          <button type="button" class="btn btn-sm" id="grain-toggle">Живое: вкл</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ARTICLE READER MODAL (СТРАНИЦА НОВОСТИ) -->
+  <div id="reader-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="reader-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="meta-left" id="reader-meta"></div>
+        <button type="button" class="modal-close" data-close="reader-modal" aria-label="Закрыть">✕</button>
+      </div>
+      <h2 id="reader-title" class="reader-title"></h2>
+      <div id="reader-actions" class="action-bar" style="margin-bottom:16px;"></div>
+      <div id="reader-body" class="reader-body"></div>
+      <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; padding-top:14px; border-top:1px solid var(--border);">
+        <a id="reader-ext-link" href="https://blog.google" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Открыть оригинал ↗</a>
+        <button type="button" class="btn btn-sm" id="reader-copy-link">Скопировать URL</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- STUDY / GEMINI BREAKDOWN MODAL ("ИЗУЧИТЬ — ТЕБЕ НА РАЗБОР") -->
+  <div id="study-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="study-title">
+    <div class="modal-card narrow">
+      <div class="modal-header">
+        <div>
+          <h2 id="study-title" style="margin:0; font-size:1.15rem;">✦ Отправить Gemini на разбор</h2>
+          <p style="margin:4px 0 0; font-size:0.84rem; color:var(--mute);">Выберите фокус — промпт соберётся автоматически. Скопируйте и вставьте в чат.</p>
+        </div>
+        <button type="button" class="modal-close" data-close="study-modal" aria-label="Закрыть">✕</button>
+      </div>
+
+      <div class="setting-block">
+        <span class="setting-label">Угол разбора</span>
+        <div class="inline-row" id="study-angles">
+          <button type="button" class="cat-pill active" data-angle="deep">Глубокий техразбор</button>
+          <button type="button" class="cat-pill" data-angle="reels">Идея для Reels / видео</button>
+          <button type="button" class="cat-pill" data-angle="practice">Как внедрить в работу</button>
+        </div>
+      </div>
+
+      <div class="setting-block">
+        <textarea id="study-prompt-box" class="prompt-box" readonly></textarea>
+      </div>
+
+      <div class="inline-row" style="justify-content:flex-end;">
+        <button type="button" class="btn btn-primary" id="copy-study-btn">📋 Скопировать промпт для чата</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const CATEGORY_LABELS = {
+        ai: 'LLM и ИИ',
+        practice: 'Практика',
+        skills: 'Скилы и харнесы',
+        github: 'GitHub',
+        photo_video: 'Фото, видео и софт',
+        games: 'Игры на ПК'
+      };
+
+      const DEFAULT_SOURCES = [
+        { id: 'src-google', name: 'Google Blog', url: 'https://blog.google/innovation-and-ai/', category: 'ai', enabled: true },
+        { id: 'src-meta', name: 'Meta AI Research', url: 'https://research.meta.ai/blog/', category: 'ai', enabled: true },
+        { id: 'src-mistral', name: 'Mistral AI', url: 'https://mistral.ai/news/', category: 'ai', enabled: true },
+        { id: 'src-anthropic', name: 'Anthropic / Claude', url: 'https://claude.com/changelog', category: 'practice', enabled: true },
+        { id: 'src-elevenlabs', name: 'ElevenLabs / Cut.Pro', url: 'https://cut.pro/en/blog/', category: 'practice', enabled: true },
+        { id: 'src-renoise', name: 'Renoise Video Pricing', url: 'https://renoise.ai/blog/', category: 'practice', enabled: true },
+        { id: 'src-cartoonai', name: 'CartoonAI', url: 'https://cartoon-ai.studio/blog/', category: 'practice', enabled: true },
+        { id: 'src-cloudflare', name: 'Cloudflare Blog', url: 'https://blog.cloudflare.com/', category: 'skills', enabled: true },
+        { id: 'src-nous', name: 'Nous Research / Hermes', url: 'https://github.com/NousResearch/hermes-agent/releases', category: 'skills', enabled: true },
+        { id: 'src-kiro', name: 'Kiro Agent Skills', url: 'https://kiro.dev/docs/skills/', category: 'skills', enabled: true },
+        { id: 'src-github', name: 'GitHub Trending', url: 'https://github.com/trending', category: 'github', enabled: true },
+        { id: 'src-petapixel', name: 'PetaPixel', url: 'https://petapixel.com/', category: 'photo_video', enabled: true },
+        { id: 'src-dpreview', name: 'DPReview', url: 'https://www.dpreview.com/', category: 'photo_video', enabled: true },
+        { id: 'src-blackmagic', name: 'Blackmagic / DaVinci', url: 'https://habr.com/ru/articles/1115348/', category: 'photo_video', enabled: true },
+        { id: 'src-explainx', name: 'explainx.ai', url: 'https://explainx.ai/', category: 'photo_video', enabled: true },
+        { id: 'src-steam', name: 'Steam News', url: 'https://store.steampowered.com/news/', category: 'games', enabled: true },
+        { id: 'src-rps', name: 'Rock Paper Shotgun', url: 'https://www.rockpapershotgun.com/news', category: 'games', enabled: true },
+        { id: 'src-pcgamer', name: 'PC Gamer', url: 'https://www.pcgamer.com/', category: 'games', enabled: true },
+        { id: 'src-habr', name: 'Habr (тег: ИИ и LLM)', url: 'https://habr.com/ru/rss/hub/artificial_intelligence/all/?fl=ru', category: 'ai', enabled: true, region: 'RU' },
+        { id: 'src-vc', name: 'vc.ru / ИИ', url: 'https://vc.ru/ai', category: 'practice', enabled: true, region: 'RU' }
+      ];
+
+      const DEFAULT_ARTICLES = [
+        {
+          id: 'art-gemini-helium',
+          category: 'ai',
+          sourceId: 'src-google',
+          sourceName: 'Google Blog',
+          date: '2026-12-18',
+          url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/',
+          en: {
+            title: 'Introducing Gemini Helium: High-Speed Intelligence for High-Volume Agent Workflows',
+            summary: 'Google launched Gemini Helium at $1.50/$7.50 per 1M tokens with a 1M-token context window, restoring 5 thinking tiers (minimal to xhigh) across Gemini API, AI Studio, Google Antigravity, and Workspace.',
+            bullets: [
+              'Pricing: $1.50 input / $7.50 output per 1M tokens (Flex/Batch $0.75/$3.75, plus free API tier).',
+              'Built specifically for disciplined coding, parallel subagent execution, and low-latency automation.',
+              'Available immediately in Gemini API, Google Antigravity, Google Workspace, and Gemini app.'
+            ]
+          },
+          ru: {
+            title: 'Google представила Gemini Helium: скоростная модель для агентских потоков',
+            summary: 'Google выпустила Gemini Helium по цене $1.50/$7.50 за 1M токенов с контекстом 1 млн токенов и пятью уровнями размышлений (от minimal до xhigh) — уже доступна в Gemini API, AI Studio, Google Antigravity и Workspace.',
+            bullets: [
+              'Тарифы: $1.50 вход / $7.50 выход за 1M токенов (Flex/Batch — $0.75/$3.75, плюс бесплатный API-тир).',
+              'Заточена под дисциплинированный кодинг, параллельных субагентов и автоматизацию с низкой задержкой.',
+              'Уже работает в Gemini API, Google Antigravity, Google Workspace и приложении Gemini.'
+            ]
+          }
+        },
+        {
+          id: 'art-muse-glimmer',
+          category: 'ai',
+          sourceId: 'src-meta',
+          sourceName: 'Meta AI Research',
+          date: '2026-12-18',
+          url: 'https://research.meta.ai/blog/muse-glimmer-1-5',
+          en: {
+            title: 'Muse Glimmer 1.5: Open-Weight 29.6B Local Agentic Model with NVFP4 & DFlash-2',
+            summary: 'Meta released Muse Glimmer 1.5 under Apache 2.0 — a 29.6B multimodal model (text, image, video) with 1M+ context, NVFP4/INT4 consumer GPU checkpoints, and the new open-source muse-inference engine.',
+            bullets: [
+              'Native text, image, and video input with controllable reasoning effort (low to xhigh).',
+              'Ships with NVFP4 and INT4 quantized weights plus DFlash-2 speculative drafters for consumer GPUs.',
+              'Runs on llama.cpp, ExecuTorch, vLLM, and muse-inference (API on OpenRouter at $0.07/$0.35).'
+            ]
+          },
+          ru: {
+            title: 'Meta Muse Glimmer 1.5: открытая 29.6B локальная модель для агентов с NVFP4',
+            summary: 'Meta выложила под Apache 2.0 мультимодальную модель Muse Glimmer 1.5 (29.6B, контекст 1M+, текст/фото/видео) с чекпойнтами NVFP4/INT4 под домашние GPU и открытым движком muse-inference.',
+            bullets: [
+              'Понимает текст, изображения и видео с регулируемым уровнем размышлений (low → xhigh).',
+              'Веса NVFP4 и INT4 + спекулятивные драфтеры DFlash-2 идеально используют Blackwell (RTX 5060 Ti 16 ГБ).',
+              'Поддерживает llama.cpp, ExecuTorch, vLLM и muse-inference; в OpenRouter стоит $0.07/$0.35.'
+            ]
+          }
+        },
+        {
+          id: 'art-mistral-5',
+          category: 'ai',
+          sourceId: 'src-mistral',
+          sourceName: 'Mistral AI',
+          date: '2026-12-17',
+          url: 'https://mistral.ai/news/mistral-5/',
+          en: {
+            title: 'Mistral 5 Flash & Nano ("NemoChonk"): Open-Weight Multimodal MoE with 1M Context',
+            summary: 'Mistral AI unveiled Mistral 5 Flash (422B / 24B active) and Nano (95B / 7B active) built with NVIDIA — reading text and images across a 1-million-token window under a modified MIT license.',
+            bullets: [
+              'Weights live on Hugging Face; API starts around $0.105 per million input tokens.',
+              'Mixture-of-Experts architecture activates 10 specialized experts + 1 shared expert per token.',
+              'Strong cyber-defense benchmarks and high refusal precision on malicious prompts.'
+            ]
+          },
+          ru: {
+            title: 'Mistral 5 Flash и Nano («NemoChonk»): открытые мультимодальные MoE с окном 1M',
+            summary: 'Mistral AI показала две открытые MoE-модели, созданные с NVIDIA: Flash (422B / 24B активных) и Nano (95B / 7B активных) с поддержкой текста, картинок и контекста в 1 млн токенов.',
+            bullets: [
+              'Веса доступны на Hugging Face по модифицированной лицензии MIT; API — от $0.105 за 1M входных токенов.',
+              'На каждый токен активируются 10 профильных экспертов + 1 общий, что снижает стоимость инференса.',
+              'Высокие показатели в киберзащите и точное следование правилам безопасности.'
+            ]
+          }
+        },
+        {
+          id: 'art-muse-video-2',
+          category: 'ai',
+          sourceId: 'src-meta',
+          sourceName: 'Meta AI Research',
+          date: '2026-12-16',
+          url: 'https://research.meta.ai/blog/muse-video2-and-image2',
+          en: {
+            title: 'Meta Muse Video 2 Tops AI Video Leaderboards with 30s Multi-Shot Clips & Synced Audio',
+            summary: 'Meta launched Muse Video 2 and Muse Image 2, producing 4–30 second 720p clips with native synchronized audio, keyframe timestamp editing, and ~$0.08/sec API pricing across Muse, Runway, and Higgsfield.',
+            bullets: [
+              'Supports multi-shot storytelling, extending from last frame, and plain-language video editing.',
+              'Keyframe editing lets creators fix a single second without regenerating the whole clip.',
+              'Available via Meta API (~$2.40 per 30s clip), Runway, Higgsfield, and Muse apps.'
+            ]
+          },
+          ru: {
+            title: 'Meta Muse Video 2 возглавила рейтинги видеомоделей: 30 с со звуком и правка по кадрам',
+            summary: 'Meta выпустила Muse Video 2 и Muse Image 2 — ролики 4–30 с в 720p с синхронным звуком, точечным редактированием одной секунды и ценой ~$0.08/с через API, Runway и Higgsfield.',
+            bullets: [
+              'Генерирует многосценарные истории, продлевает клип от последнего кадра и редактирует видео текстом.',
+              'Точечный keyframe editing позволяет поправить один фрагмент без перегенерации всего клипа.',
+              'Доступна в приложении Muse, через Meta API (~$2.40 за 30 с), а также в Runway и Higgsfield.'
+            ]
+          }
+        },
+        {
+          id: 'art-eleven-lipsync',
+          category: 'practice',
+          sourceId: 'src-elevenlabs',
+          sourceName: 'ElevenLabs / Cut.Pro',
+          date: '2026-12-17',
+          url: 'https://cut.pro/en/blog/eleven-lipsync-lip-sync-dubbing-2026',
+          en: {
+            title: 'ElevenLabs Launches Eleven Lipsync with Hosted MCP Support for Video Dubbing',
+            summary: 'ElevenLabs released its first in-house lip-sync model: upload an existing video and new audio track to redraw only the active speaker’s mouth while keeping listeners untouched.',
+            bullets: [
+              'Practical constraint: the replacement audio must match the original line duration.',
+              'Ideal for fixing spoken mistakes in sponsored reads or localizing talking-head clips.',
+              'Available in ElevenCreative, ElevenAPI, and ElevenLabs Hosted MCP for AI agent pipelines.'
+            ]
+          },
+          ru: {
+            title: 'ElevenLabs выпустила Eleven Lipsync для дубляжа видео — сразу с MCP-сервером',
+            summary: 'Первая собственная модель липсинка от ElevenLabs перерисовывает губы только говорящего спикера под новую озвучку, не трогая остальных людей в кадре.',
+            bullets: [
+              'Главное практическое правило: хронометраж новой реплики должен совпадать с оригинальной дорожкой.',
+              'Удобно для исправления оговорок в роликах и локализации «говорящей головы» на другие языки.',
+              'Работает в ElevenCreative, API и через ElevenLabs Hosted MCP — можно вызывать прямо из агентов.'
+            ]
+          }
+        },
+        {
+          id: 'art-video-pricing',
+          category: 'practice',
+          sourceId: 'src-renoise',
+          sourceName: 'Renoise Video Pricing',
+          date: '2026-12-17',
+          url: 'https://renoise.ai/blog/ai-video-generator-pricing',
+          en: {
+            title: '16 AI Video Platforms Compared in $/Second: Same Model Can Cost 4× More',
+            summary: 'A unified December 17 pricing audit shows Seedance 2.5 (720p) ranges from $0.092/sec on Dreamina to $0.373/sec on Runway Pro, with HappyWan holiday promos (50–70% off) running through Dec 21.',
+            bullets: [
+              'APIs are not always cheaper: Runway API beats Runway Pro, while Higgsfield API costs more than its Ultra plan.',
+              'Credits expire monthly on most apps (Runway, Higgsfield, OpenArt), whereas Renoise and Magnific carry over.',
+              'Through Dec 21: OpenArt offers 50% off HappyWan for Pro; Higgsfield offers up to 70% off HappyWan.'
+            ]
+          },
+          ru: {
+            title: 'Аудит цен 16 ИИ-видеосервисов в $/сек: одна модель стоит в 4 раза по-разному',
+            summary: 'Свежее сравнение цен показало разброс для Seedance 2.5 (720p) от $0.092/с в Dreamina до $0.373/с в Runway Pro, а до 21 декабря действуют скидки 50–70% на HappyWan.',
+            bullets: [
+              'API не всегда дешевле подписки: у Runway API выгоднее Pro, а у Higgsfield API дороже тарифа Ultra.',
+              'На большинстве платформ кредиты сгорают каждый месяц, а у Renoise и Magnific переносятся.',
+              'До 21 декабря действуют скидки на HappyWan: −50% в OpenArt Pro и до −70% в Higgsfield.'
+            ]
+          }
+        },
+        {
+          id: 'art-kling-45',
+          category: 'practice',
+          sourceId: 'src-cartoonai',
+          sourceName: 'CartoonAI',
+          date: '2026-12-18',
+          url: 'https://cartoon-ai.studio/blog/what-is-kling-4-5-preview/',
+          en: {
+            title: 'Kling 4.5 Preview Deep Dive: 45-Second Single-Pass Video, $0.014/s Drafts & MCP',
+            summary: 'Kuaishou’s Kling 4.5 Preview generates 3–45s multi-shot clips with native audio from $0.014/s in 480p Draft Mode and $0.072/s at 1080p, plus subscriber MCP/CLI access — but lacks 4K and multi-image refs.',
+            bullets: [
+              '480p Draft Mode lets you test pacing, cuts, and camera moves cheaply before final 1080p render.',
+              'Subscribers receive official MCP server and CLI access for automated agent workflows.',
+              'Stay on Kling 4.0 if you need 4K output, clip editing, or up to 10 product reference images.'
+            ]
+          },
+          ru: {
+            title: 'Разбор Kling 4.5 Preview: 45 секунд за проход, черновики по $0.014/с и MCP',
+            summary: 'Ранний доступ к Kling 4.5 даёт ролики 3–45 с со звуком от $0.014/с в 480p Draft и $0.072/с в 1080p плюс MCP/CLI для подписчиков, но пока без 4K и мульти-референсов.',
+            bullets: [
+              'Режим 480p Draft позволяет дёшево проверить монтаж и движение камеры перед финалом в 1080p.',
+              'Подписчикам открыты официальный MCP-сервер и CLI для автоматизации видеопайплайнов.',
+              'Для 4K, редактирования готовых клипов и 10 референсов продукта пока лучше оставаться на Kling 4.0.'
+            ]
+          }
+        },
+        {
+          id: 'art-claude-code',
+          category: 'practice',
+          sourceId: 'src-anthropic',
+          sourceName: 'Anthropic / Claude',
+          date: '2026-12-18',
+          url: 'https://claude.com/changelog',
+          en: {
+            title: 'Claude Code Voice Conversations (Beta), Desktop SSH GA & CLI v2.1.352 (/ship)',
+            summary: 'Anthropic rolled out voice conversations in Claude Code (web & desktop), promoted Claude Desktop SSH sessions to GA, added /ship & MCP image returns, and shipped the Rust SDK in public beta.',
+            bullets: [
+              'Run Claude Code on remote Linux/macOS/Windows servers directly from Claude Desktop’s Code tab (GA).',
+              'Enable MCP server event reactions via CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1 on v2.1.345+.',
+              'Windows Desktop update fixes session-switch freezes and prevents quitting Claude from closing opened editors.'
+            ]
+          },
+          ru: {
+            title: 'Голосовой режим Claude Code (beta), SSH в Desktop (GA) и CLI v2.1.352 (/ship)',
+            summary: 'Anthropic запустила голосовые диалоги в Claude Code, вывела SSH-сессии в Claude Desktop в GA, добавила команду /ship, возврат изображений из MCP-инструментов и официальный Rust SDK.',
+            bullets: [
+              'SSH-сессии во вкладке Code позволяют запускать Claude Code на удалённых серверах прямо из десктопа.',
+              'Реакция на события MCP-серверов включается флагом CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1 (v2.1.345+).',
+              'В Windows-версии исправлены зависания при смене сессий и случайное закрытие сторонних редакторов.'
+            ]
+          }
+        },
+        {
+          id: 'art-cf-audit-skill',
+          category: 'skills',
+          sourceId: 'src-cloudflare',
+          sourceName: 'Cloudflare Blog',
+          date: '2026-12-15',
+          url: 'https://blog.cloudflare.com/new-security-audit-skill/',
+          en: {
+            title: 'Cloudflare Open-Sources security-audit-skill: 6-Phase Coding Agent Security Harness',
+            summary: 'Cloudflare released an MIT-licensed Agent Skill for Claude Code, Codex, and OpenCode that runs a 6-phase local security audit with an independent verifier agent to eliminate false positives.',
+            bullets: [
+              'Install in one command: npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit.',
+              'Produces structured REPORT.md and FINDINGS-DETAIL.md without sending code to third-party SaaS.',
+              'Uses a separate adversarial verification pass so only confirmed vulnerabilities reach the final report.'
+            ]
+          },
+          ru: {
+            title: 'Cloudflare открыла security-audit-skill: 6-фазный скилл аудита кода для агентов',
+            summary: 'Открытый MIT-навык от Cloudflare для Claude Code, Codex и OpenCode проводит 6-фазный локальный аудит безопасности с проверкой находок вторым независимым агентом.',
+            bullets: [
+              'Установка одной командой: npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit.',
+              'Формирует структурированные отчёты REPORT.md и FINDINGS-DETAIL.md полностью локально.',
+              'Вторая фаза верификации отсеивает ложные срабатывания до попадания в итоговый отчёт.'
+            ]
+          }
+        },
+        {
+          id: 'art-hermes-107',
+          category: 'skills',
+          sourceId: 'src-nous',
+          sourceName: 'Nous Research / Hermes',
+          date: '2026-12-18',
+          url: 'https://github.com/NousResearch/hermes-agent/releases',
+          en: {
+            title: 'Nous Research Ships Hermes Agent v1.0.7 & Launches Hermes Mobile for iOS and Android',
+            summary: 'Following the massive 358-PR v1.0.5 rollup and Live Voice in Hermes Desktop, Nous Research shipped stable Hermes Agent v1.0.7 alongside the official Hermes Mobile app.',
+            bullets: [
+              'Upgrade CLI via hermes update or pull the latest nousresearch/hermes-agent Docker image.',
+              'Hermes Mobile brings remote agent monitoring and control to iOS and Android devices.',
+              'Community showcase agy-connector also ported Corsen AI’s Hermes Connector to Google Antigravity CLI.'
+            ]
+          },
+          ru: {
+            title: 'Nous Research выпустила Hermes Agent v1.0.7 и мобильное приложение Hermes Mobile',
+            summary: 'Вслед за крупным релизом v1.0.5 (358 PR) и Live Voice в десктопе вышли стабильный Hermes Agent v1.0.7 и официальное приложение Hermes Mobile для iOS и Android.',
+            bullets: [
+              'Обновление CLI выполняется командой hermes update (также обновлён Docker-образ nousresearch/hermes-agent).',
+              'Hermes Mobile позволяет управлять задачами и контролировать агента со смартфона.',
+              'В сообществе также вышел agy-connector — порт Hermes Connector для Google Antigravity CLI.'
+            ]
+          }
+        },
+        {
+          id: 'art-kiro-mcp-skills',
+          category: 'skills',
+          sourceId: 'src-kiro',
+          sourceName: 'Kiro Agent Skills',
+          date: '2026-12-17',
+          url: 'https://kiro.dev/docs/skills/',
+          en: {
+            title: 'MCP-as-Skill-Provider: Agent Skills Served Directly by MCP Servers',
+            summary: 'Updated Agent Skills specifications confirm native discovery of SKILL.md modules served directly by connected MCP servers, unifying tool execution and behavioral instructions.',
+            bullets: [
+              'Eliminates manual copying of SKILL.md files when onboarding new team MCP servers.',
+              'Skills exposed by MCP servers appear automatically inside agent steering and harness registries.',
+              'Aligns with ElevenLabs Hosted MCP and Google Workspace MCP expansions released this week.'
+            ]
+          },
+          ru: {
+            title: 'MCP как поставщик скиллов: навыки SKILL.md теперь раздаются самими MCP-серверами',
+            summary: 'Обновлённая спецификация Agent Skills закрепляет автоматическое подключение модулей SKILL.md напрямую от MCP-серверов — инструменты и инструкции к ним доставляются единым пакетом.',
+            bullets: [
+              'Больше не нужно вручную копировать файлы SKILL.md при подключении нового MCP-сервера.',
+              'Навыки автоматически появляются в контуре управления и харнесе агента.',
+              'Тренд синхронизируется со свежими обновлениями ElevenLabs Hosted MCP и Google Workspace MCP.'
+            ]
+          }
+        },
+        {
+          id: 'art-gh-openai-plugins',
+          category: 'github',
+          sourceId: 'src-github',
+          sourceName: 'GitHub Trending',
+          date: '2026-12-18',
+          url: 'https://github.com/openai/plugins/insights',
+          en: {
+            title: 'openai/plugins Hits #1 on GitHub Trending (~11.3k ★): Official Codex Plugin Blueprints',
+            summary: 'OpenAI’s curated repository of example plugins for the Codex coding agent surged +1,200 stars in a single day, serving as a reference template for tool schemas and agent extensions.',
+            bullets: [
+              'Ranked #1 in daily AI GitHub Trending velocity on December 18, 2026.',
+              'Demonstrates clean plugin manifests, permission boundaries, and reusable action patterns.',
+              'Useful reference even if you build custom skills or MCP wrappers for Claude Code or Hermes.'
+            ]
+          },
+          ru: {
+            title: 'openai/plugins вышел на #1 в GitHub Trending (~11.3k ★): эталонные плагины для Codex',
+            summary: 'Официальная коллекция примеров плагинов для кодинг-агента OpenAI Codex набрала +1 200 звёзд за сутки и стала удобным ориентиром по архитектуре агентских расширений.',
+            bullets: [
+              'Лидер суточного роста звёзд среди AI-репозиториев на GitHub (18 декабря 2026).',
+              'Показывает чистые манифесты плагинов, границы прав и переиспользуемые паттерны инструментов.',
+              'Полезен как шаблон даже при разработке скиллов и MCP-обвязок для Claude Code и Hermes.'
+            ]
+          }
+        },
+        {
+          id: 'art-gh-llmfit',
+          category: 'github',
+          sourceId: 'src-github',
+          sourceName: 'GitHub Trending',
+          date: '2026-12-15',
+          url: 'https://github.com/AlexsJones/llmfit',
+          en: {
+            title: 'AlexsJones/llmfit (~40.8k ★, Rust): Instant Check for Which Local LLMs Fit Your GPU & RAM',
+            summary: 'A fast single-command Rust TUI/CLI that inspects your CPU, system RAM, and GPU VRAM to recommend optimal local models and quants for Ollama, llama.cpp, and LM Studio.',
+            bullets: [
+              'Available via WinGet on Windows — great for checking exact fits on 16 GB VRAM + 32 GB RAM rigs.',
+              'Includes hardware-aware quantization estimates and built-in local benchmark modes.',
+              'Eliminates guesswork when testing new releases like Muse Glimmer 1.5 or Qwen4 locally.'
+            ]
+          },
+          ru: {
+            title: 'AlexsJones/llmfit (~40.8k ★, Rust): проверка, какие локальные LLM влезут в ваш ПК',
+            summary: 'Быстрая консольная TUI-утилита на Rust сканирует CPU, ОЗУ и VRAM видеокарты и сразу подбирает подходящие локальные модели и кванты под Ollama, llama.cpp и LM Studio.',
+            bullets: [
+              'Устанавливается на Windows через WinGet — удобно проверять совместимость под 16 ГБ VRAM и 32 ГБ ОЗУ.',
+              'Рассчитывает точный расход памяти по квантам и включает встроенный режим бенчмарков.',
+              'Экономит время перед скачиванием тяжёлых весов вроде Muse Glimmer 1.5 или Qwen4.'
+            ]
+          }
+        },
+        {
+          id: 'art-gh-shannon',
+          category: 'github',
+          sourceId: 'src-github',
+          sourceName: 'GitHub Trending',
+          date: '2026-12-15',
+          url: 'https://github.com/KeygraphHQ/shannon',
+          en: {
+            title: 'KeygraphHQ/shannon (~54.2k ★, TypeScript): Autonomous AI Pentester with Proof-of-Exploit',
+            summary: 'Open-source autonomous pentesting agent (npx @keygraph/shannon@latest) that reads web app & API source code and reports only vulnerabilities backed by working exploit proofs.',
+            bullets: [
+              'Licensed under AGPL-3.0 for auditing your own authorized web apps and API endpoints.',
+              'Combines static source-code analysis with live verification to avoid noisy scanner alerts.',
+              'Trending alongside tt-a1i/archify (interactive HTML architecture diagrams from repos).'
+            ]
+          },
+          ru: {
+            title: 'KeygraphHQ/shannon (~54.2k ★, TypeScript): автономный ИИ-пентестер с доказательством уязвимостей',
+            summary: 'Открытый агент для тестирования веб-приложений и API (npx @keygraph/shannon@latest), который читает исходники и включает в отчёт только баги с рабочим эксплойтом.',
+            bullets: [
+              'Распространяется под AGPL-3.0 для аудита собственных и авторизованных веб-проектов.',
+              'Совмещает анализ исходного кода с живой проверкой, отсекая «шум» обычных сканеров.',
+              'Держится в топе трендов рядом с tt-a1i/archify (генератор интерактивных HTML-диаграмм из кода).'
+            ]
+          }
+        },
+        {
+          id: 'art-petapixel-awards',
+          category: 'photo_video',
+          sourceId: 'src-petapixel',
+          sourceName: 'PetaPixel',
+          date: '2026-12-09',
+          url: 'https://petapixel.com/2026/12/09/the-petapixel-awards-the-best-of-photo-and-video-gear-of-2026/',
+          en: {
+            title: 'The PetaPixel Awards 2026: Sony FX5, DaVinci Resolve & Sony a7R VI Take Top Honors',
+            summary: 'PetaPixel named Sony FX5 Video Camera of the Year (internal RAW, open-gate, 32-bit float audio), Sony a7R VI Camera of the Year, and DaVinci Resolve Software of the Year after adding native RAW photo editing.',
+            bullets: [
+              'DaVinci Resolve beat Capture One thanks to adding node-based native RAW photo editing in 2026.',
+              'Sony FX5 stood out for compact open-gate internal RAW and 32-bit float audio despite lacking internal NDs.',
+              'Apple MacBook Pro M5 Max (PROLED) won best creator workstation; Xiaomi 17 Ultra won best camera phone.'
+            ]
+          },
+          ru: {
+            title: 'Премия PetaPixel Awards 2026: Sony FX5, DaVinci Resolve и Sony a7R VI стали лучшими',
+            summary: 'PetaPixel назвала Sony FX5 видеокамерой года (внутренний RAW, open-gate, 32-bit float), Sony a7R VI — камерой года, а DaVinci Resolve — софтом года за добавление нативного RAW-фоторедактора.',
+            bullets: [
+              'DaVinci Resolve обошла Capture One благодаря нодовой обработке RAW-фото прямо внутри программы.',
+              'Sony FX5 отмечена за компактный корпус, open-gate RAW и 32-битный звук, несмотря на отсутствие встроенных ND.',
+              'Лучшим рабочим ноутбуком признан MacBook Pro M5 Max (PROLED), а камерофоном — Xiaomi 17 Ultra.'
+            ]
+          }
+        },
+        {
+          id: 'art-dpreview-cameras',
+          category: 'photo_video',
+          sourceId: 'src-dpreview',
+          sourceName: 'DPReview',
+          date: '2026-12-05',
+          url: 'https://www.dpreview.com/news/december-5-2026-camera-roundup-week-x-t6-z70-leica-q3-43-monochrom/',
+          en: {
+            title: 'DPReview December Roundup: Nikon Z70 Brings 8K Video to APS-C; Canon EOS R6 V Wins Best Video',
+            summary: 'A packed December camera week brought the 40.8MP Nikon Z70 (7.5EV IBIS, internal N-RAW & 8K video) and Fujifilm X-T6, while DPReview crowned Canon EOS R6 V its 2026 Best Video Camera.',
+            bullets: [
+              'Nikon Z70 packs a 40.8MP BSI APS-C sensor, CFexpress Type B, 17fps 14-bit RAW, and 8K video.',
+              'Canon EOS R6 V earned DPReview’s Video Camera of the Year for open-gate recording, C-Log2, and reliability.',
+              'Sigma 85mm f/1.2 DG Art and Canon RF 14mm f/1.4L VCM led the year’s lens highlights.'
+            ]
+          },
+          ru: {
+            title: 'Итоги DPReview: Nikon Z70 принесла 8K-видео в APS-C, а Canon EOS R6 V — лучшая видеокамера',
+            summary: 'Насыщенный декабрь принёс 40.8-МП Nikon Z70 (стабилизация 7.5EV, внутренний N-RAW и 8K) и Fujifilm X-T6, а лучшей видеокамерой года по версии DPReview стала Canon EOS R6 V.',
+            bullets: [
+              'Nikon Z70 получила 40.8 МП BSI-матрицу, CFexpress Type B, 17 к/с в 14-bit RAW и запись 8K-видео.',
+              'Canon EOS R6 V победила за open-gate, C-Log2, надёжный автофокус и удобство в длинных съёмках.',
+              'Среди объективов года выделились Sigma 85mm f/1.2 DG Art и Canon RF 14mm f/1.4L VCM.'
+            ]
+          }
+        },
+        {
+          id: 'art-resolve-2121',
+          category: 'photo_video',
+          sourceId: 'src-blackmagic',
+          sourceName: 'Blackmagic / DaVinci',
+          date: '2026-12-04',
+          url: 'https://habr.com/ru/articles/1115348/',
+          en: {
+            title: 'Blackmagic Releases DaVinci Resolve 21.2.1 with New Post-Production AI & Multicam Tools',
+            summary: 'DaVinci Resolve 21.2.1 builds on the v21 generation with updated AI post-production tools, expanded cinema camera support, refined multicam editing workflows, and 25 Krokodove graphics tools.',
+            bullets: [
+              'Free update for existing DaVinci Resolve and Resolve Studio 21 users.',
+              'Adds AI-assisted post-production workflows alongside deeper multicam timeline controls.',
+              'Reinforces Resolve’s momentum right after winning PetaPixel Software of the Year.'
+            ]
+          },
+          ru: {
+            title: 'Blackmagic выпустила DaVinci Resolve 21.2.1 с новыми ИИ-инструментами и мультикамом',
+            summary: 'Обновление DaVinci Resolve 21.2.1 развивает 21-ю линейку: новые ИИ-функции постпродакшна, расширенная поддержка камер, улучшенный мультикам и 25 графических инструментов Krokodove.',
+            bullets: [
+              'Бесплатное обновление для всех владельцев DaVinci Resolve и Studio 21.',
+              'Ускоряет рутину на постпродакшне и упрощает монтаж многокамерных проектов.',
+              'Укрепляет лидерство Resolve сразу после победы в номинации «Софт года» PetaPixel.'
+            ]
+          }
+        },
+        {
+          id: 'art-adobe-toggle',
+          category: 'photo_video',
+          sourceId: 'src-explainx',
+          sourceName: 'explainx.ai',
+          date: '2026-12-16',
+          url: 'https://explainx.ai/catch-up-on-ai/2026-12-16',
+          en: {
+            title: 'Adobe Adds Official GenAI Kill Switch to Photoshop 28.1 & Lightroom 16.1',
+            summary: 'Adobe introduced a single "Enable generative AI features" toggle in Photoshop 28.1, Lightroom Classic 16.1, and Lightroom 10.1 to cleanly disable Generative Fill, Remove, and Expand.',
+            bullets: [
+              'Useful for studios, journalism, and client contracts requiring strictly non-generative editing.',
+              'Illustrator and InDesign are scheduled to receive the same toggle in January 2027.',
+              'Available now via Creative Cloud desktop updates.'
+            ]
+          },
+          ru: {
+            title: 'Adobe добавила тумблер отключения генеративного ИИ в Photoshop 28.1 и Lightroom 16.1',
+            summary: 'В Photoshop 28.1, Lightroom Classic 16.1 и Lightroom 10.1 появилась единая настройка «Enable generative AI features», отключающая Generative Fill, Remove и Expand.',
+            bullets: [
+              'Полезно для коммерческих и документальных проектов, где по договору запрещена генеративная ретушь.',
+              'В Illustrator и InDesign аналогичный переключатель появится в январе 2027 года.',
+              'Обновление уже доступно в приложении Creative Cloud.'
+            ]
+          }
+        },
+        {
+          id: 'art-steam-winter',
+          category: 'games',
+          sourceId: 'src-steam',
+          sourceName: 'Steam News',
+          date: '2026-12-17',
+          url: 'https://store.steampowered.com/news/app/593110/view/678517573151623428',
+          en: {
+            title: 'Steam Winter Sale 2026 & Steam Awards Voting Now Live Through January 4',
+            summary: 'Valve kicked off the Steam Winter Sale 2026 (Dec 17 – Jan 4, 10 a.m. PT) featuring a dedicated 90%+ deep-discount section, Steam Replay 2026, and 2026 Steam Awards voting through Jan 2.',
+            bullets: [
+              'Deep-discount hub highlights PC titles discounted by 90% or more.',
+              'Voting for the 2026 Steam Awards stays open until January 2, 2027 (10 a.m. PT).',
+              'Personal Steam Replay 2026 year-in-review stats are also live on your profile.'
+            ]
+          },
+          ru: {
+            title: 'В Steam стартовала Зимняя распродажа 2026 и голосование Steam Awards (до 4 января)',
+            summary: 'Valve запустила главную зимнюю распродажу Steam (17 декабря – 4 января) со специальным разделом скидок от 90%, итогами года Steam Replay 2026 и голосованием Steam Awards до 2 января.',
+            bullets: [
+              'Отдельная витрина собирает ПК-игры со скидками 90% и выше.',
+              'Голосование за лучшие игры 2026 года открыто до 2 января 2027 года.',
+              'В профиле уже можно посмотреть персональную статистику Steam Replay 2026.'
+            ]
+          }
+        },
+        {
+          id: 'art-rps-roundup',
+          category: 'games',
+          sourceId: 'src-rps',
+          sourceName: 'Rock Paper Shotgun',
+          date: '2026-12-18',
+          url: 'https://www.rockpapershotgun.com/news',
+          en: {
+            title: 'Falling Frontier 200× Larger Maps Trailer, Dave the Diver Mod Support & Paradox GenAI Row',
+            summary: 'Hooded Horse dropped a new trailer for space RTS Falling Frontier (demo in the works), Dave the Diver confirmed official mod support for 2027, and Paradox faced pushback over pushing genAI internally.',
+            bullets: [
+              'Stutter Fox says Falling Frontier’s star maps are now 200× larger ahead of its upcoming Steam demo.',
+              'Dave the Diver gets official mod support in 2027 (while Like a Dragon & Godzilla DLCs delist this month).',
+              'Creative Assembly also showcased Eldar gameplay for Total War: Warhammer 40,000, and The Long Dark 2 revealed its deep new fire system.'
+            ]
+          },
+          ru: {
+            title: 'Трейлер Falling Frontier с картами в 200× больше, моды в Dave the Diver и скандал в Paradox',
+            summary: 'Hooded Horse показала новый трейлер космической RTS Falling Frontier (демо в работе), Dave the Diver получит официальную поддержку модов в 2027 году, а сотрудники Paradox раскритиковали обязательный курс на genAI.',
+            bullets: [
+              'Разработчики Stutter Fox увеличили звёздные карты Falling Frontier в 200 раз перед выходом демо в Steam.',
+              'Dave the Diver получит поддержку модов в 2027-м (но DLC Like a Dragon и Godzilla снимут с продажи в этом месяце).',
+              'Также вышли показ фракции Эльдар в Total War: Warhammer 40,000 и ролик системы огня в The Long Dark 2.'
+            ]
+          }
+        },
+        {
+          id: 'art-pcgamer-2026',
+          category: 'games',
+          sourceId: 'src-pcgamer',
+          sourceName: 'PC Gamer',
+          date: '2026-12-17',
+          url: 'https://ixbt.games/news/2026/12/17/nazvany-lucsie-pk-igry-2026-god-po-versii-pc-gamer-igroki-nedovolny-pobedoi-razrabotcika-aktivista.html',
+          en: {
+            title: 'PC Gamer Best PC Games of 2026: Slay the Spire 2, Dawn of War IV, Deadlock & Big Walk',
+            summary: 'PC Gamer published its 2026 PC awards: Big Walk took Game of the Year (sparking community debate), alongside wins for Slay the Spire 2, Warhammer 40,000: Dawn of War IV, Resident Evil Requiem, and Deadlock.',
+            bullets: [
+              'Best Early Access: Slay the Spire 2 · Best Ongoing: Deadlock · Best RTS: Warhammer 40,000: Dawn of War IV.',
+              'Best Horror: Resident Evil Requiem · Best Survival: Enshrouded · Best 4X: Endless Legend 2.',
+              'Best Action: Onimusha: Way of the Sword · Best Tactics: Star Wars: Zero Company.'
+            ]
+          },
+          ru: {
+            title: 'PC Gamer назвал лучшие ПК-игры 2026 года: Slay the Spire 2, Dawn of War IV, Deadlock и Big Walk',
+            summary: 'Журнал PC Gamer подвёл игровые итоги 2026 года на ПК: игрой года стала Big Walk (вызвав споры игроков), а жанровые награды забрали Slay the Spire 2, Dawn of War IV, Resident Evil Requiem и Deadlock.',
+            bullets: [
+              'Ранний доступ: Slay the Spire 2 · Развивающаяся игра: Deadlock · RTS: Warhammer 40,000: Dawn of War IV.',
+              'Хоррор: Resident Evil Requiem · Выживание: Enshrouded · 4X-стратегия: Endless Legend 2.',
+              'Экшен: Onimusha: Way of the Sword · Тактика: Star Wars: Zero Company.'
+            ]
+          }
+        },
+        {
+          id: 'art-vc-aggregators',
+          category: 'practice',
+          sourceId: 'src-vc',
+          sourceName: 'vc.ru / ИИ',
+          date: '2026-12-12',
+          url: 'https://vc.ru/ai/3232883-sravnenie-agregatorov-nejrosetej',
+          en: {
+            title: 'AI Model Aggregators in December 2026: Comparing 8 All-in-One Platforms (vc.ru)',
+            summary: 'Hands-on comparison of 8 multi-model aggregators combining ChatGPT, Claude, and Gemini for text with Kling, Veo, and Seedance for video plus Nano Banana and GPT Image in a single workspace.',
+            bullets: [
+              'Evaluates switching speed between text, video (Kling / Veo / Seedance), and image models.',
+              'Breaks down unified subscription economics versus paying for each lab separately.',
+              'Published in the vc.ru / AI community feed.'
+            ]
+          },
+          ru: {
+            title: 'Агрегаторы нейросетей в декабре 2026: сравнение 8 сервисов в одном кабинете',
+            summary: 'Практическое сравнение 8 мультимодельных агрегаторов, объединяющих ChatGPT, Claude и Gemini для текста, Kling, Veo и Seedance для видео, а также Nano Banana и GPT Image.',
+            bullets: [
+              'Разбирает удобство переключения между текстовыми, видео- (Kling, Veo, Seedance) и графическими моделями.',
+              'Сравнивает выгоду единого кабинета против отдельных подписок на каждую лабораторию.',
+              'Материал из ленты vc.ru / ИИ.'
+            ]
+          }
+        },
+        {
+          id: 'art-vc-11-tools',
+          category: 'practice',
+          sourceId: 'src-vc',
+          sourceName: 'vc.ru / ИИ',
+          date: '2026-12-09',
+          url: 'https://vc.ru/ai/3307692-novye-nevroseti-i-i-instrumenty',
+          en: {
+            title: '11 New AI Tools Worth Trying in December 2026: Antigravity /swarm, OpenShell & Genie 4 (vc.ru)',
+            summary: 'Roundup of December’s standout AI launches including ChatGPT Dots, Gemini 4 Live Translate (70+ languages), Google Antigravity /swarm preview, NVIDIA OpenShell sandbox, and Amazon Ergo.',
+            bullets: [
+              'Covers Gemini 4 Live Translate across Gemini app, Meet, Translate, and AI Studio.',
+              'Highlights agent sandboxes (NVIDIA OpenShell) and open-weight agent models (Amazon Ergo).',
+              'Includes Google Labs tools: Stitch Loop, Pomelli, and Mixboard.'
+            ]
+          },
+          ru: {
+            title: '11 новых нейросетей и ИИ-инструментов декабря 2026: Antigravity /swarm, OpenShell и Genie 4',
+            summary: 'Подборка заметных декабрьских релизов на vc.ru: ChatGPT Dots, синхронный перевод Gemini 4 Live Translate (70+ языков), превью /swarm в Google Antigravity, песочница NVIDIA OpenShell и Amazon Ergo.',
+            bullets: [
+              'Gemini 4 Live Translate переводит речь в реальном времени в приложении Gemini, Meet, Translate и AI Studio.',
+              'Отдельный фокус на агентской инфраструктуре: изолированная среда NVIDIA OpenShell и открытая модель Amazon Ergo.',
+              'Также в обзоре — инструменты Google Labs: Stitch Loop, Pomelli и Mixboard.'
+            ]
+          }
+        },
+        {
+          id: 'art-habr-agents-hype',
+          category: 'ai',
+          sourceId: 'src-habr',
+          sourceName: 'Habr (тег: ИИ и LLM)',
+          date: '2026-11-28',
+          url: 'https://habr.com/ru/articles/1113564/',
+          en: {
+            title: 'After the Hype: How AI Agents Are Handing Routine Engineering Over to Code (Habr)',
+            summary: 'Habr technical analysis of enterprise LLM, chatbot, and AI-agent pilots moving from hype into production engineering workflows, examining what survives real operational constraints.',
+            bullets: [
+              'Draws on survey data across 50 large organizations testing LLM and agent pilots.',
+              'Separates brittle demo agents from durable code-level automation patterns.',
+              'Tagged under Habr’s Artificial Intelligence & LLM hub.'
+            ]
+          },
+          ru: {
+            title: 'После хайпа: как ИИ-агенты забирают рутину в коде и что доходит до продакшна',
+            summary: 'Технический разбор на Хабре о переходе пилотов с LLM и ИИ-агентами от хайпа к реальной эксплуатации — какие сценарии приживаются в разработке, а где агенты упираются в ограничения.',
+            bullets: [
+              'Опирается на данные опроса 50 крупных организаций, запускавших пилоты с LLM и агентами.',
+              'Разделяет хрупкие демо-сценарии и устойчивую автоматизацию рутины в коде.',
+              'Статья из хаба «Искусственный интеллект / LLM» на Habr.'
+            ]
+          }
+        },
+        {
+          id: 'art-habr-free-agents',
+          category: 'skills',
+          sourceId: 'src-habr',
+          sourceName: 'Habr (тег: ИИ и LLM)',
+          date: '2026-09-25',
+          url: 'https://habr.com/ru/articles/1086812/',
+          en: {
+            title: 'Free AI Coding Agents & Models in 2026: Nemotron 3.5 Lightning, Muse Spark & MiMo-V2.5 (Habr)',
+            summary: 'Habr guide tracking free-tier coding models and agent setups in 2026, covering Nemotron 3.5 Lightning Free, Muse Spark 1.3 Contributor Free, MiMo-V2.5 Free, and Ling 3.0 Flash Fin Free.',
+            bullets: [
+              'Practical overview of zero-cost model endpoints for coding agents.',
+              'Compares latency and coding utility across open and free-tier models.',
+              'Tagged under Habr’s AI / LLM development hub.'
+            ]
+          },
+          ru: {
+            title: 'Бесплатные AI-агенты для программирования в 2026 году: подборка моделей и связок',
+            summary: 'Практический гид на Хабре по бесплатным моделям для кодинг-агентов в 2026 году: Nemotron 3.5 Lightning Free, Muse Spark 1.3 Contributor Free, MiMo-V2.5 Free и Ling 3.0 Flash Fin Free.',
+            bullets: [
+              'Подборка актуальных бесплатных эндпоинтов для ежедневной разработки с агентами.',
+              'Сравнение скорости и качества генерации кода среди бесплатных тиров.',
+              'Материал из хаба «Искусственный интеллект / LLM» на Habr.'
+            ]
+          }
+        }
+      ];
+
+      // ===== STATE =====
+      const STORAGE_KEY = 'pulseNewsAggregatorV1';
+      let state = {
+        view: 'feed',
+        category: 'all',
+        search: '',
+        sort: 'newest',
+        density: 'grid',
+        globalLang: 'en', // Western sources start in EN; click "Перевести" to flip to RU!
+        perArticleLang: {}, // { [id]: 'ru' | 'en' }
+        favorites: [],
+        plan: [], // [{ id, format, status, note }]
+        sources: DEFAULT_SOURCES.slice(),
+        customArticles: [],
+        theme: 'obsidian',
+        font: 'inter',
+        fontPct: 100,
+        grain: 25,
+        grainAnimated: true
+      };
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return;
+          const saved = JSON.parse(raw);
+          if (saved && typeof saved === 'object') {
+            state.globalLang = saved.globalLang === 'ru' ? 'ru' : 'en';
+            state.perArticleLang = saved.perArticleLang || {};
+            state.favorites = Array.isArray(saved.favorites) ? saved.favorites : [];
+            state.plan = Array.isArray(saved.plan) ? saved.plan : [];
+            if (Array.isArray(saved.sources) && saved.sources.length) {
+              const savedMap = new Map(saved.sources.map(s => [s.id, s]));
+              const merged = DEFAULT_SOURCES.map(d => savedMap.has(d.id) ? { ...d, enabled: savedMap.get(d.id).enabled } : { ...d });
+              saved.sources.forEach(s => { if (!merged.some(m => m.id === s.id)) merged.push(s); });
+              state.sources = merged;
+            }
+            state.customArticles = Array.isArray(saved.customArticles) ? saved.customArticles : [];
+            if (saved.theme) state.theme = saved.theme;
+            if (saved.font) state.font = saved.font;
+            if (typeof saved.fontPct === 'number' && saved.fontPct >= 80 && saved.fontPct <= 140) state.fontPct = saved.fontPct;
+            if (typeof saved.grain === 'number' && saved.grain >= 0 && saved.grain <= 100) state.grain = saved.grain;
+            if (typeof saved.grainAnimated === 'boolean') state.grainAnimated = saved.grainAnimated;
+            if (saved.density === 'compact' || saved.density === 'grid') state.density = saved.density;
+          }
+        } catch (e) {}
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({
+            globalLang: state.globalLang,
+            perArticleLang: state.perArticleLang,
+            favorites: state.favorites,
+            plan: state.plan,
+            sources: state.sources,
+            customArticles: state.customArticles,
+            theme: state.theme,
+            font: state.font,
+            fontPct: state.fontPct,
+            grain: state.grain,
+            grainAnimated: state.grainAnimated,
+            density: state.density
+          }));
+        } catch (e) {}
+      }
+
+      let getAllArticles = function() {
+        return [...state.customArticles, ...DEFAULT_ARTICLES];
+      }
+
+      function getArticleLang(id) {
+        return state.perArticleLang[id] || state.globalLang;
+      }
+
+      function getLocalized(article) {
+        const lang = getArticleLang(article.id);
+        return { lang, data: article[lang] || article.ru || article.en };
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      // ===== TOAST & CLIPBOARD =====
+      const toastEl = document.getElementById('toast');
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+      }
+
+      function copyToClipboard(text, successMsg) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => {
+            showToast(successMsg || 'Скопировано в буфер обмена');
+          }).catch(() => fallbackCopy(text, successMsg));
+        } else {
+          fallbackCopy(text, successMsg);
+        }
+      }
+
+      function fallbackCopy(text, successMsg) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast(successMsg || 'Скопировано в буфер обмена');
+        } catch (e) {
+          showToast('Не удалось скопировать автоматически');
+        }
+        document.body.removeChild(ta);
+      }
+
+      // ===== APPEARANCE & ANIMATED GRAIN =====
+      const canvas = document.getElementById('grain-canvas');
+      const ctx = canvas.getContext('2d');
+      const tileSize = 180;
+      const tile = document.createElement('canvas');
+      tile.width = tileSize;
+      tile.height = tileSize;
+      const tctx = tile.getContext('2d');
+      const imgData = tctx.createImageData(tileSize, tileSize);
+      let rafId = null;
+      let lastFrame = 0;
+
+      function resizeCanvas() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+        canvas.width = Math.max(1, Math.floor(window.innerWidth * dpr));
+        canvas.height = Math.max(1, Math.floor(window.innerHeight * dpr));
+      }
+
+      function parseRgbVar(name, fallback) {
+        const val = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+        const parts = val.split(',').map(n => Number(n.trim()));
+        return parts.length === 3 && parts.every(n => !Number.isNaN(n)) ? parts : fallback;
+      }
+
+      function renderGrainFrame() {
+        if (state.grain <= 0) {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          return;
+        }
+        const light = parseRgbVar('--grain-light', [220, 220, 220]);
+        const dark = parseRgbVar('--grain-dark', [20, 20, 20]);
+        const data = imgData.data;
+        const alphaMax = Math.round((state.grain / 100) * 54);
+        for (let i = 0; i < data.length; i += 4) {
+          const isLight = Math.random() > 0.5;
+          const c = isLight ? light : dark;
+          data[i] = c[0];
+          data[i + 1] = c[1];
+          data[i + 2] = c[2];
+          data[i + 3] = Math.round(Math.random() * alphaMax);
+        }
+        tctx.putImageData(imgData, 0, 0);
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        const pattern = ctx.createPattern(tile, 'repeat');
+        if (pattern) {
+          ctx.fillStyle = pattern;
+          ctx.fillRect(0, 0, canvas.width, canvas.height);
+        }
+      }
+
+      function grainLoop(ts) {
+        if (!state.grainAnimated || state.grain <= 0) {
+          rafId = null;
+          return;
+        }
+        if (ts - lastFrame >= 85) {
+          lastFrame = ts;
+          renderGrainFrame();
+        }
+        rafId = requestAnimationFrame(grainLoop);
+      }
+
+      function syncAppearance() {
+        document.documentElement.setAttribute('data-theme', state.theme);
+        document.documentElement.setAttribute('data-font', state.font);
+        document.documentElement.style.setProperty('--font-scale', String(state.fontPct / 100));
+
+        document.querySelectorAll('#theme-grid .theme-opt').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.themeVal === state.theme);
+        });
+        document.querySelectorAll('#font-grid .font-opt').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.fontVal === state.font);
+        });
+
+        document.getElementById('font-reset').textContent = state.fontPct + '%';
+        document.getElementById('grain-slider').value = String(state.grain);
+        document.getElementById('grain-val').textContent = state.grain + '%';
+        document.getElementById('grain-toggle').textContent = state.grainAnimated ? 'Живое: вкл' : 'Живое: пауза';
+
+        if (rafId !== null) {
+          cancelAnimationFrame(rafId);
+          rafId = null;
+        }
+        renderGrainFrame();
+        if (state.grainAnimated && state.grain > 0) {
+          lastFrame = 0;
+          rafId = requestAnimationFrame(grainLoop);
+        }
+      }
+
+      // ===== RENDERING =====
+      function renderArticleCard(article) {
+        const { lang, data } = getLocalized(article);
+        const isFav = state.favorites.includes(article.id);
+        const inPlan = state.plan.some(p => p.id === article.id);
+        const catLabel = CATEGORY_LABELS[article.category] || article.category;
+
+        return `
+          <article class="news-card" data-id="${escapeHtml(article.id)}">
+            <div class="card-meta">
+              <div class="meta-left">
+                <span class="cat-tag">${escapeHtml(catLabel)}</span>
+                <span class="source-tag">${escapeHtml(article.sourceName)}</span>
+                <span class="date-tag">${escapeHtml(article.date)}</span>
+              </div>
+              <button type="button" class="translate-btn ${lang === 'ru' ? 'is-ru' : ''}" data-action="translate" data-id="${escapeHtml(article.id)}">
+                ${lang === 'ru' ? 'RU ✓ · EN' : 'Перевести RU'}
+              </button>
+            </div>
+
+            <h3 class="card-title" data-action="open" data-id="${escapeHtml(article.id)}">${escapeHtml(data.title)}</h3>
+
+            <div class="action-bar">
+              <button type="button" class="act-btn ${isFav ? 'fav-active' : ''}" data-action="fav" data-id="${escapeHtml(article.id)}">
+                ${isFav ? '★ В избранном' : '☆ Избранное'}
+              </button>
+              <button type="button" class="act-btn ${inPlan ? 'plan-active' : ''}" data-action="plan" data-id="${escapeHtml(article.id)}">
+                ${inPlan ? '✓ В плане' : '📅 В план'}
+              </button>
+              <button type="button" class="act-btn" data-action="share" data-id="${escapeHtml(article.id)}">
+                ↗ Поделиться
+              </button>
+              <button type="button" class="act-btn study-btn" data-action="study" data-id="${escapeHtml(article.id)}">
+                ✦ Изучить
+              </button>
+            </div>
+
+            <p class="card-summary">${escapeHtml(data.summary)}</p>
+
+            <div class="card-footer">
+              <button type="button" class="read-more-btn" data-action="open" data-id="${escapeHtml(article.id)}">Читать полностью →</button>
+              <a class="ext-link" href="${escapeHtml(article.url)}" target="_blank" rel="noopener noreferrer" data-ext-copy="${escapeHtml(article.url)}">Первоисточник ↗</a>
+            </div>
+          </article>
+        `;
+      }
+
+      function getFilteredArticles() {
+        const enabledIds = new Set(state.sources.filter(s => s.enabled).map(s => s.id));
+        const q = state.search.trim().toLowerCase();
+
+        let list = getAllArticles().filter(a => {
+          if (a.sourceId && !enabledIds.has(a.sourceId) && state.sources.some(s => s.id === a.sourceId)) return false;
+          if (state.category !== 'all' && a.category !== state.category) return false;
+          if (q) {
+            const hay = [
+              a.sourceName,
+              CATEGORY_LABELS[a.category] || '',
+              a.en?.title || '', a.en?.summary || '',
+              a.ru?.title || '', a.ru?.summary || ''
+            ].join(' ').toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        if (state.sort === 'newest') {
+          list.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+        } else {
+          list.sort((a, b) => a.sourceName.localeCompare(b.sourceName));
+        }
+        return list;
+      }
+
+      function renderCounts() {
+        document.getElementById('count-feed').textContent = String(getFilteredArticles().length);
+        document.getElementById('count-fav').textContent = String(state.favorites.length);
+        document.getElementById('count-plan').textContent = String(state.plan.length);
+        document.getElementById('count-sources').textContent = String(state.sources.filter(s => s.enabled).length);
+
+        const globalBtn = document.getElementById('global-lang-btn');
+        globalBtn.textContent = state.globalLang === 'ru' ? '🌐 Язык ленты: RU ✓' : '🌐 Перевести всё на RU';
+      }
+
+      function renderFeed() {
+        const container = document.getElementById('feed-container');
+        container.classList.toggle('compact', state.density === 'compact');
+        const list = getFilteredArticles();
+        if (!list.length) {
+          container.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">Ничего не найдено по выбранным фильтрам или все источники в этой категории выключены.</div>`;
+          return;
+        }
+        container.innerHTML = list.map(renderArticleCard).join('');
+      }
+
+      function renderFavorites() {
+        const container = document.getElementById('favorites-container');
+        container.classList.toggle('compact', state.density === 'compact');
+        const all = getAllArticles();
+        const favs = state.favorites.map(id => all.find(a => a.id === id)).filter(Boolean);
+        if (!favs.length) {
+          container.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">Пока нет избранных новостей. Нажмите «☆ Избранное» под любым заголовком.</div>`;
+          return;
+        }
+        container.innerHTML = favs.map(renderArticleCard).join('');
+      }
+
+      function renderPlan() {
+        const container = document.getElementById('plan-container');
+        const all = getAllArticles();
+        if (!state.plan.length) {
+          container.innerHTML = `<div class="empty-state">Контент-план пуст. Нажмите «📅 В контент-план» на любой новости, чтобы добавить её в работу.</div>`;
+          return;
+        }
+        container.innerHTML = state.plan.map(item => {
+          const art = all.find(a => a.id === item.id);
+          if (!art) return '';
+          const { data } = getLocalized(art);
+          return `
+            <div class="plan-item" data-plan-id="${escapeHtml(item.id)}">
+              <div class="source-row" style="flex-wrap:wrap;">
+                <div>
+                  <span class="cat-tag">${escapeHtml(CATEGORY_LABELS[art.category] || art.category)}</span>
+                  <strong style="margin-left:8px; cursor:pointer;" data-action="open" data-id="${escapeHtml(art.id)}">${escapeHtml(data.title)}</strong>
+                </div>
+                <div class="inline-row">
+                  <button type="button" class="btn btn-sm" data-action="study" data-id="${escapeHtml(art.id)}">✦ На разбор</button>
+                  <button type="button" class="btn btn-sm" data-plan-remove="${escapeHtml(item.id)}">Удалить</button>
+                </div>
+              </div>
+              <div class="form-grid">
+                <select class="field-select" data-plan-field="format" data-plan-id="${escapeHtml(item.id)}">
+                  ${['Reels / Shorts', 'YouTube видео', 'Пост / Telegram', 'Урок / Курс'].map(opt => `<option value="${opt}" ${item.format === opt ? 'selected' : ''}>${opt}</option>`).join('')}
+                </select>
+                <select class="field-select" data-plan-field="status" data-plan-id="${escapeHtml(item.id)}">
+                  ${['Идея', 'Сценарий', 'В работе', 'Готово'].map(opt => `<option value="${opt}" ${item.status === opt ? 'selected' : ''}>${opt}</option>`).join('')}
+                </select>
+                <input type="text" class="field-input" data-plan-field="note" data-plan-id="${escapeHtml(item.id)}" value="${escapeHtml(item.note || '')}" placeholder="Хук / угол подачи / заметка...">
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      function renderSources() {
+        const container = document.getElementById('sources-container');
+        container.innerHTML = state.sources.map(src => `
+          <div class="source-item">
+            <div class="source-row">
+              <div>
+                <div style="font-weight:700;">${escapeHtml(src.name)}</div>
+                <div style="font-size:0.78rem; color:var(--mute); word-break:break-all;">${escapeHtml(src.url)}</div>
+              </div>
+              <label class="toggle-switch" title="Включить / выключить источник">
+                <input type="checkbox" data-source-toggle="${escapeHtml(src.id)}" ${src.enabled ? 'checked' : ''}>
+                <span class="toggle-track"></span>
+              </label>
+            </div>
+            <div class="source-row">
+              <span class="cat-tag">${escapeHtml(CATEGORY_LABELS[src.category] || src.category)}</span>
+              ${src.custom ? `<button type="button" class="btn btn-sm" data-source-remove="${escapeHtml(src.id)}">Удалить</button>` : `<span style="font-size:0.74rem; color:var(--mute);">${src.region === 'RU' ? 'RU Tech / Медиа' : 'Западное СМИ'}</span>`}
+            </div>
+          </div>
+        `).join('');
+      }
+
+      function renderAll() {
+        renderCounts();
+        renderFeed();
+        renderFavorites();
+        renderPlan();
+        renderSources();
+      }
+
+      // ===== ARTICLE READER MODAL =====
+      let currentReaderId = null;
+      function openReader(id) {
+        const art = getAllArticles().find(a => a.id === id);
+        if (!art) return;
+        currentReaderId = id;
+        const { lang, data } = getLocalized(art);
+        const isFav = state.favorites.includes(art.id);
+        const inPlan = state.plan.some(p => p.id === art.id);
+
+        document.getElementById('reader-meta').innerHTML = `
+          <span class="cat-tag">${escapeHtml(CATEGORY_LABELS[art.category] || art.category)}</span>
+          <span class="source-tag">${escapeHtml(art.sourceName)}</span>
+          <span class="date-tag">${escapeHtml(art.date)}</span>
+          <button type="button" class="translate-btn ${lang === 'ru' ? 'is-ru' : ''}" data-action="translate" data-id="${escapeHtml(art.id)}">
+            ${lang === 'ru' ? 'RU ✓ · Оригинал EN' : 'Перевести на RU'}
+          </button>
+        `;
+        document.getElementById('reader-title').textContent = data.title;
+        document.getElementById('reader-actions').innerHTML = `
+          <button type="button" class="act-btn ${isFav ? 'fav-active' : ''}" data-action="fav" data-id="${escapeHtml(art.id)}">
+            ${isFav ? '★ В избранном' : '☆ Избранное'}
+          </button>
+          <button type="button" class="act-btn ${inPlan ? 'plan-active' : ''}" data-action="plan" data-id="${escapeHtml(art.id)}">
+            ${inPlan ? '✓ В контент-плане' : '📅 В контент-план'}
+          </button>
+          <button type="button" class="act-btn" data-action="share" data-id="${escapeHtml(art.id)}">
+            ↗ Поделиться
+          </button>
+          <button type="button" class="act-btn study-btn" data-action="study" data-id="${escapeHtml(art.id)}">
+            ✦ Изучить (на разбор)
+          </button>
+        `;
+        const bulletsHtml = (data.bullets && data.bullets.length)
+          ? `<ul class="reader-bullets">${data.bullets.map(b => `<li>${escapeHtml(b)}</li>`).join('')}</ul>`
+          : '';
+        document.getElementById('reader-body').innerHTML = `<p>${escapeHtml(data.summary)}</p>${bulletsHtml}`;
+        document.getElementById('reader-ext-link').href = art.url;
+        document.getElementById('reader-copy-link').dataset.copyUrl = art.url;
+        document.getElementById('reader-modal').classList.add('open');
+      }
+
+      // ===== STUDY / BREAKDOWN MODAL =====
+      let currentStudyArt = null;
+      let currentStudyAngle = 'deep';
+
+      function buildStudyPrompt(art, angle) {
+        const title = (art.ru && art.ru.title) || art.en.title;
+        const summary = (art.ru && art.ru.summary) || art.en.summary;
+        const angleInstructions = {
+          deep: 'Сделай глубокий технический разбор: что именно вышло, как это работает под капотом, реальные плюсы/ограничения, сравнение с конкурентами и стоит ли тестировать на моём железе (RTX 5060 Ti 16 ГБ VRAM / 32 ГБ ОЗУ) или в облаке.',
+          reels: 'Разбери эту новость и предложи 2–3 сильные идеи + хук для короткого видео (Reels / Shorts) для аудитории креаторов и разработчиков: в чём главный инсайт и почему это важно прямо сейчас.',
+          practice: 'Покажи практический пошаговый план: как внедрить этот инструмент/модель/скилл в ежедневную работу, какие команды или настройки нужны и на какие подводные камни обратить внимание.'
+        };
+        return `Разбери для меня новость из агрегатора:\n\nЗаголовок: ${title}\nИсточник: ${art.sourceName} (${art.date})\nСсылка: ${art.url}\nКратко: ${summary}\n\nЗадача: ${angleInstructions[angle] || angleInstructions.deep}`;
+      }
+
+      function openStudyModal(id) {
+        const art = getAllArticles().find(a => a.id === id);
+        if (!art) return;
+        currentStudyArt = art;
+        document.getElementById('study-prompt-box').value = buildStudyPrompt(art, currentStudyAngle);
+        document.getElementById('study-modal').classList.add('open');
+      }
+
+      // ===== ACTIONS HANDLER =====
+      let handleArticleAction = function(action, id) {
+        const art = getAllArticles().find(a => a.id === id);
+        if (!art) return;
+
+        if (action === 'open') {
+          openReader(id);
+          return;
+        }
+        if (action === 'translate') {
+          const cur = getArticleLang(id);
+          state.perArticleLang[id] = cur === 'ru' ? 'en' : 'ru';
+          saveState();
+          renderAll();
+          if (currentReaderId === id && document.getElementById('reader-modal').classList.contains('open')) {
+            openReader(id);
+          }
+          showToast(state.perArticleLang[id] === 'ru' ? 'Переведено на русский' : 'Показан оригинал (EN)');
+          return;
+        }
+        if (action === 'fav') {
+          const idx = state.favorites.indexOf(id);
+          if (idx >= 0) {
+            state.favorites.splice(idx, 1);
+            showToast('Убрано из избранного');
+          } else {
+            state.favorites.unshift(id);
+            showToast('Добавлено в избранное ★');
+          }
+          saveState();
+          renderAll();
+          if (currentReaderId === id && document.getElementById('reader-modal').classList.contains('open')) {
+            openReader(id);
+          }
+          return;
+        }
+        if (action === 'plan') {
+          const idx = state.plan.findIndex(p => p.id === id);
+          if (idx >= 0) {
+            state.plan.splice(idx, 1);
+            showToast('Убрано из контент-плана');
+          } else {
+            state.plan.unshift({ id, format: 'Reels / Shorts', status: 'Идея', note: '' });
+            showToast('Добавлено в контент-план 📅');
+          }
+          saveState();
+          renderAll();
+          if (currentReaderId === id && document.getElementById('reader-modal').classList.contains('open')) {
+            openReader(id);
+          }
+          return;
+        }
+        if (action === 'share') {
+          const { data } = getLocalized(art);
+          const shareText = `${data.title}\n${art.url}`;
+          if (navigator.share) {
+            navigator.share({ title: data.title, url: art.url }).catch(() => {
+              copyToClipboard(shareText, 'Ссылка и заголовок скопированы ↗');
+            });
+          } else {
+            copyToClipboard(shareText, 'Ссылка и заголовок скопированы ↗');
+          }
+          return;
+        }
+        if (action === 'study') {
+          openStudyModal(id);
+        }
+      }
+
+      // ===== EVENT LISTENERS =====
+      document.addEventListener('click', (ev) => {
+        const actEl = ev.target.closest('[data-action]');
+        if (actEl) {
+          handleArticleAction(actEl.dataset.action, actEl.dataset.id);
+          return;
+        }
+
+        const extCopy = ev.target.closest('[data-ext-copy]');
+        if (extCopy) {
+          copyToClipboard(extCopy.dataset.extCopy, 'Ссылка скопирована: ' + extCopy.dataset.extCopy);
+          return;
+        }
+
+        const closeBtn = ev.target.closest('[data-close]');
+        if (closeBtn) {
+          document.getElementById(closeBtn.dataset.close).classList.remove('open');
+          return;
+        }
+
+        if (ev.target.classList.contains('modal-backdrop')) {
+          ev.target.classList.remove('open');
+          return;
+        }
+
+        const planRem = ev.target.closest('[data-plan-remove]');
+        if (planRem) {
+          state.plan = state.plan.filter(p => p.id !== planRem.dataset.planRemove);
+          saveState();
+          renderAll();
+          showToast('Удалено из контент-плана');
+          return;
+        }
+
+        const srcRem = ev.target.closest('[data-source-remove]');
+        if (srcRem) {
+          state.sources = state.sources.filter(s => s.id !== srcRem.dataset.sourceRemove);
+          saveState();
+          renderAll();
+          showToast('Источник удалён');
+        }
+      });
+
+      document.addEventListener('change', (ev) => {
+        const toggle = ev.target.closest('[data-source-toggle]');
+        if (toggle) {
+          const src = state.sources.find(s => s.id === toggle.dataset.sourceToggle);
+          if (src) {
+            src.enabled = toggle.checked;
+            saveState();
+            renderCounts();
+            renderFeed();
+          }
+          return;
+        }
+        const planField = ev.target.closest('[data-plan-field]');
+        if (planField) {
+          const item = state.plan.find(p => p.id === planField.dataset.planId);
+          if (item) {
+            item[planField.dataset.planField] = planField.value;
+            saveState();
+          }
+        }
+      });
+
+      document.addEventListener('input', (ev) => {
+        const planField = ev.target.closest('input[data-plan-field="note"]');
+        if (planField) {
+          const item = state.plan.find(p => p.id === planField.dataset.planId);
+          if (item) {
+            item.note = planField.value;
+            saveState();
+          }
+        }
+      });
+
+      // Nav tabs
+      document.querySelectorAll('.nav-tab').forEach(tab => {
+        tab.addEventListener('click', () => {
+          state.view = tab.dataset.view;
+          document.querySelectorAll('.nav-tab').forEach(t => t.classList.toggle('active', t === tab));
+          ['feed', 'favorites', 'plan', 'sources'].forEach(v => {
+            document.getElementById('view-' + v).classList.toggle('hidden', v !== state.view);
+          });
+        });
+      });
+
+      // Category pills
+      document.querySelectorAll('#category-pills .cat-pill').forEach(pill => {
+        pill.addEventListener('click', () => {
+          state.category = pill.dataset.cat;
+          document.querySelectorAll('#category-pills .cat-pill').forEach(p => p.classList.toggle('active', p === pill));
+          renderCounts();
+          renderFeed();
+        });
+      });
+
+      // Search & Sort & Density
+      document.getElementById('search-input').addEventListener('input', (e) => {
+        state.search = e.target.value;
+        renderCounts();
+        renderFeed();
+      });
+
+      document.getElementById('sort-select').addEventListener('change', (e) => {
+        state.sort = e.target.value;
+        renderFeed();
+      });
+
+      document.querySelectorAll('.density-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.density = btn.dataset.density;
+          document.querySelectorAll('.density-btn').forEach(b => b.classList.toggle('active', b === btn));
+          saveState();
+          renderFeed();
+          renderFavorites();
+        });
+      });
+
+      // Global translation toggle
+      document.getElementById('global-lang-btn').addEventListener('click', () => {
+        state.globalLang = state.globalLang === 'ru' ? 'en' : 'ru';
+        state.perArticleLang = {};
+        saveState();
+        renderAll();
+        showToast(state.globalLang === 'ru' ? 'Вся лента переведена на русский' : 'Вся лента на языке оригинала (EN)');
+      });
+
+      // Appearance modal controls
+      document.getElementById('open-appearance-btn').addEventListener('click', () => {
+        document.getElementById('appearance-modal').classList.add('open');
+      });
+
+      document.querySelectorAll('#theme-grid .theme-opt').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.theme = btn.dataset.themeVal;
+          saveState();
+          syncAppearance();
+        });
+      });
+
+      document.querySelectorAll('#font-grid .font-opt').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.font = btn.dataset.fontVal;
+          saveState();
+          syncAppearance();
+        });
+      });
+
+      document.getElementById('font-dec').addEventListener('click', () => {
+        state.fontPct = Math.max(80, state.fontPct - 5);
+        saveState();
+        syncAppearance();
+      });
+      document.getElementById('font-inc').addEventListener('click', () => {
+        state.fontPct = Math.min(140, state.fontPct + 5);
+        saveState();
+        syncAppearance();
+      });
+      document.getElementById('font-reset').addEventListener('click', () => {
+        state.fontPct = 100;
+        saveState();
+        syncAppearance();
+      });
+
+      document.getElementById('grain-slider').addEventListener('input', (e) => {
+        state.grain = Number(e.target.value);
+        saveState();
+        syncAppearance();
+      });
+
+      document.getElementById('grain-toggle').addEventListener('click', () => {
+        state.grainAnimated = !state.grainAnimated;
+        saveState();
+        syncAppearance();
+      });
+
+      // Reader copy URL
+      document.getElementById('reader-copy-link').addEventListener('click', (e) => {
+        const url = e.currentTarget.dataset.copyUrl;
+        if (url) copyToClipboard(url, 'Ссылка скопирована: ' + url);
+      });
+
+      // Study angles & copy
+      document.querySelectorAll('#study-angles .cat-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentStudyAngle = btn.dataset.angle;
+          document.querySelectorAll('#study-angles .cat-pill').forEach(b => b.classList.toggle('active', b === btn));
+          if (currentStudyArt) {
+            document.getElementById('study-prompt-box').value = buildStudyPrompt(currentStudyArt, currentStudyAngle);
+          }
+        });
+      });
+
+      document.getElementById('copy-study-btn').addEventListener('click', () => {
+        const txt = document.getElementById('study-prompt-box').value;
+        copyToClipboard(txt, 'Промпт скопирован — вставьте в чат для разбора ✦');
+      });
+
+      // Clear favorites
+      document.getElementById('clear-fav-btn').addEventListener('click', () => {
+        state.favorites = [];
+        saveState();
+        renderAll();
+        showToast('Избранное очищено');
+      });
+
+      // Export content plan to Markdown
+      document.getElementById('export-plan-btn').addEventListener('click', () => {
+        if (!state.plan.length) {
+          showToast('Контент-план пуст');
+          return;
+        }
+        const all = getAllArticles();
+        const lines = ['# Контент-план (PULSE)', ''];
+        state.plan.forEach((p, idx) => {
+          const art = all.find(a => a.id === p.id);
+          if (!art) return;
+          const { data } = getLocalized(art);
+          lines.push(`${idx + 1}. **[${p.status}] (${p.format})** — ${data.title}`);
+          lines.push(`   - Источник: ${art.sourceName} (${art.url})`);
+          if (p.note) lines.push(`   - Заметка: ${p.note}`);
+        });
+        copyToClipboard(lines.join('\n'), 'Контент-план скопирован в Markdown 📋');
+      });
+
+      // Add custom source (with optional live RSS fetch via public CORS-enabled JSON bridge)
+      document.getElementById('add-source-form').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const name = document.getElementById('src-name').value.trim();
+        const url = document.getElementById('src-url').value.trim();
+        const category = document.getElementById('src-cat').value;
+        if (!name || !url) return;
+
+        const id = 'src-custom-' + Date.now();
+        state.sources.unshift({ id, name, url, category, enabled: true, custom: true });
+        saveState();
+        renderAll();
+        document.getElementById('add-source-form').reset();
+        showToast(`Источник «${name}» добавлен`);
+
+        // Try fetching RSS items if it looks like an RSS/Atom feed (graceful fallback on failure)
+        if (/rss|feed|xml|atom/i.test(url)) {
+          try {
+            const resp = await fetch('https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(url));
+            if (resp.ok) {
+              const payload = await resp.json();
+              if (payload.status === 'ok' && Array.isArray(payload.items) && payload.items.length) {
+                const imported = payload.items.slice(0, 5).map((item, idx) => {
+                  const cleanDesc = (item.description || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 260);
+                  const dateStr = (item.pubDate || '').slice(0, 10) || '2026-12-19';
+                  return {
+                    id: 'art-rss-' + Date.now() + '-' + idx,
+                    category,
+                    sourceId: id,
+                    sourceName: name,
+                    date: dateStr,
+                    url: item.link || url,
+                    en: { title: item.title || 'Untitled', summary: cleanDesc || 'Свежая запись из RSS-ленты.', bullets: [] },
+                    ru: { title: item.title || 'Без названия', summary: cleanDesc || 'Свежая запись из RSS-ленты (откройте оригинал для полного текста).', bullets: [] }
+                  };
+                });
+                state.customArticles = [...imported, ...state.customArticles];
+                saveState();
+                renderAll();
+                showToast(`Загружено ${imported.length} новостей из RSS «${name}»`);
+              }
+            }
+          } catch (err) {
+            // Silent graceful fallback; source remains saved and user can add items manually
+          }
+        }
+      });
+
+      // Add custom manual article
+      document.getElementById('add-article-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const title = document.getElementById('art-title').value.trim();
+        const url = document.getElementById('art-url').value.trim();
+        const sourceName = document.getElementById('art-source').value.trim();
+        const category = document.getElementById('art-cat').value;
+        const summary = document.getElementById('art-summary').value.trim();
+        if (!title || !url || !sourceName || !summary) return;
+
+        const today = new Date().toISOString().slice(0, 10);
+        const newArt = {
+          id: 'art-custom-' + Date.now(),
+          category,
+          sourceId: null,
+          sourceName,
+          date: today,
+          url,
+          en: { title, summary, bullets: [] },
+          ru: { title, summary, bullets: [] }
+        };
+        state.customArticles.unshift(newArt);
+        saveState();
+        renderAll();
+        document.getElementById('add-article-form').reset();
+        showToast('Новость добавлена в ленту ✓');
+      });
+
+      // Keyboard Escape closes modals
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          document.querySelectorAll('.modal-backdrop.open').forEach(m => m.classList.remove('open'));
+        }
+      });
+
+      window.addEventListener('resize', () => {
+        resizeCanvas();
+        renderGrainFrame();
+      });
+
+      // ===== LIVE ./data/news.json LOADER (for GitHub Pages auto-updates) =====
+      let remoteArticles = [];
+      const origGetAllArticles = getAllArticles;
+      getAllArticles = function () {
+        const seen = new Set();
+        const combined = [...state.customArticles, ...remoteArticles, ...DEFAULT_ARTICLES];
+        return combined.filter(a => {
+          const key = a.url || a.id;
+          if (seen.has(key)) return false;
+          seen.add(key);
+          return true;
+        });
+      };
+
+      async function loadRemoteFeed() {
+        try {
+          const res = await fetch('./data/news.json?t=' + Math.floor(Date.now() / 60000));
+          if (!res.ok) return;
+          const payload = await res.json();
+          if (payload && Array.isArray(payload.articles) && payload.articles.length) {
+            remoteArticles = payload.articles;
+            if (Array.isArray(payload.sources)) {
+              payload.sources.forEach(rs => {
+                if (!state.sources.some(s => s.id === rs.id)) {
+                  state.sources.push({ ...rs, enabled: rs.enabled !== false });
+                }
+              });
+            }
+            renderAll();
+          }
+        } catch (e) {
+          // Local file:// preview or offline — fallback to embedded DEFAULT_ARTICLES
+        }
+      }
+
+      // On-demand free EN->RU translation fallback for newly fetched RSS articles without pre-translated RU text
+      async function translateOnDemand(art) {
+        if (!art || !art.en || !art.needsRuTranslate) return;
+        try {
+          showToast('Перевожу на русский...');
+          const qTitle = encodeURIComponent((art.en.title || '').slice(0, 400));
+          const qSum = encodeURIComponent((art.en.summary || '').slice(0, 450));
+          const [r1, r2] = await Promise.all([
+            fetch('https://api.mymemory.translated.net/get?q=' + qTitle + '&langpair=en|ru').then(r => r.json()).catch(() => null),
+            art.en.summary ? fetch('https://api.mymemory.translated.net/get?q=' + qSum + '&langpair=en|ru').then(r => r.json()).catch(() => null) : null
+          ]);
+          const tTitle = r1?.responseData?.translatedText;
+          const tSum = r2?.responseData?.translatedText;
+          if (tTitle) art.ru.title = tTitle;
+          if (tSum) art.ru.summary = tSum;
+          art.needsRuTranslate = false;
+          renderAll();
+          if (currentReaderId === art.id && document.getElementById('reader-modal').classList.contains('open')) {
+            openReader(art.id);
+          }
+          showToast('Переведено на русский ✓');
+        } catch (e) {
+          showToast('Не удалось перевести автоматически — показан оригинал');
+        }
+      }
+
+      // Hook translate button to call translateOnDemand when needed
+      const origHandleAction = handleArticleAction;
+      handleArticleAction = function (action, id) {
+        origHandleAction(action, id);
+        if (action === 'translate' && state.perArticleLang[id] === 'ru') {
+          const art = getAllArticles().find(a => a.id === id);
+          if (art && art.needsRuTranslate) translateOnDemand(art);
+        }
+      };
+
+      // ===== INIT =====
+      loadState();
+      resizeCanvas();
+      document.querySelectorAll('.density-btn').forEach(b => b.classList.toggle('active', b.dataset.density === state.density));
+      syncAppearance();
+      renderAll();
+      loadRemoteFeed();
+    })();
+  </script>
+</body>
+</html>

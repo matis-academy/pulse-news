@@ -1,0 +1,39 @@
+name: Update PULSE News Feed
+
+on:
+  schedule:
+    # Runs every 4 hours (UTC)
+    - cron: '0 */4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest RSS/Atom news
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/fetch_news.py
+
+      - name: Commit updated news.json if changed
+        run: |
+          git config user.name "pulse-news-bot"
+          git config user.email "pulse-news-bot@users.noreply.github.com"
+          git add data/news.json
+          if git diff --staged --quiet; then
+            echo "No news updates to commit."
+          else
+            git commit -m "chore: update news feed ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi
