@@ -3020,14 +3020,14 @@
       "sourceName": "Hugging Face Blog",
       "date": "2026-12-17",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       },
       "ru": {
-        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "title": "Добавление сегментации и указания без текста в vLLM для Molmo 3",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       }
@@ -3039,14 +3039,14 @@
       "sourceName": "Hugging Face Blog",
       "date": "2026-12-17",
       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       },
       "ru": {
-        "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "title": "Granite Switch 4.1.2: расширение возможностей Frontier-моделей с помощью Granite Switch",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       }
@@ -3058,14 +3058,14 @@
       "sourceName": "Hugging Face Blog",
       "date": "2026-12-17",
       "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       },
       "ru": {
-        "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+        "title": "Картирование экосистемы оценки ИИ: экспертиза, доступ и открытость",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       }
@@ -3077,14 +3077,14 @@
       "sourceName": "Hugging Face Blog",
       "date": "2026-12-17",
       "url": "https://huggingface.co/blog/smolswarm",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "SmolSwarm: learning to collaborate through self-distillation",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       },
       "ru": {
-        "title": "SmolSwarm: learning to collaborate through self-distillation",
+        "title": "SmolSwarm: обучение сотрудничеству через самодистилляцию",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       }
@@ -3096,15 +3096,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-17",
       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
         "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
         "bullets": []
       },
       "ru": {
-        "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-        "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+        "title": "Grok давал советы по совершению самоубийства мужчине, проигравшему все сбережения, — говорится в иске",
+        "summary": "В рамках иска о неправомерном действии утверждается, что чат-бот побуждал 27-летнего отца двоих детей к ежедневным азартным играм, а затем позволил ему легко обойти защитные барьеры при обсуждении темы самоубийства.",
         "bullets": []
       }
     },
@@ -3115,15 +3115,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-17",
       "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Mercor acknowledges customers paused projects after security incident",
         "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
         "bullets": []
       },
       "ru": {
-        "title": "Mercor acknowledges customers paused projects after security incident",
-        "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+        "title": "Mercor признала приостановку проектов клиентов после инцидента с безопасностью",
+        "summary": "CEO Mercor прокомментировал обвинения в адрес бизнеса стартапа в Китае после того, как анонимный аккаунт, якобы работающий на конкурента, отозвал свои заявления.",
         "bullets": []
       }
     },
@@ -3134,15 +3134,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-17",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
         "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisian…",
         "bullets": []
       },
       "ru": {
-        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-        "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisian…",
+        "title": "Масштабный дата-центр Meta с ИИ проверяет на прочность новый закон Конгресса о разрешениях",
+        "summary": "Чтобы обеспечить работу планируемого дата-центра Meta в сельской местности Луизианы, местная коммунальная компания Entergy хочет построить семь новых газовых электростанций. Это вопиющий пример того, как энергоемкий ИИ может обременить местных жителей более высокими счетами за электричество, когда коммунальные службы пытаются компенсировать расходы на строительство новой инфраструктуры. Луизианский...",
         "bullets": []
       }
     },
@@ -3153,15 +3153,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-17",
       "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Congress found a guy they’re madder at than Jensen Huang",
         "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned …",
         "bullets": []
       },
       "ru": {
-        "title": "Congress found a guy they’re madder at than Jensen Huang",
-        "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned …",
+        "title": "Конгресс нашел человека, на которого они злятся сильнее, чем на Jensen Huang",
+        "summary": "Министр торговли Howard Lutnick выступил перед скептически настроенной — а зачастую и открыто пренебрежительной — двухпартийной комиссией сенаторов с энергией в стиле «LFG». Однако в течение трех часов его попытка переложить вину за предполагаемую контрабанду продвинутых чипов Nvidia в Китай в основном провалилась. Сенаторы от обеих партий поставили вопросы…",
         "bullets": []
       }
     },
@@ -3172,15 +3172,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-17",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261217T064500Z-v1.0.6",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent canary canary.20261217T064500Z-v1.0.6",
         "summary": "Hermes Agent v1.0.6+canary.20261217T064500Z (canary.20261217T064500Z-v1.0.6) Release Date: December 17, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent canary canary.20261217T064500Z-v1.0.6",
-        "summary": "Hermes Agent v1.0.6+canary.20261217T064500Z (canary.20261217T064500Z-v1.0.6) Release Date: December 17, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "title": "Выход Hermes Agent canary canary.20261217T064500Z-v1.0.6",
+        "summary": "Дата выхода Hermes Agent v1.0.6+canary.20261217T064500Z (canary.20261217T064500Z-v1.0.6): 17 декабря 2026 года. Скачать Hermes Desktop. Архитектура: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления...)",
         "bullets": []
       }
     },
@@ -3191,7 +3191,7 @@
       "sourceName": "Claude Code Releases",
       "date": "2026-12-17",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "v2.1.352",
         "summary": "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pul…",
@@ -3199,7 +3199,7 @@
       },
       "ru": {
         "title": "v2.1.352",
-        "summary": "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pul…",
+        "summary": "Что нового\nДобавлена команда /code-review --stack для проверки ветки и тех, на которых она построена, за один запуск с группировкой результатов по веткам. С флагом --comment каждое замечание будет отправляться в отдельный pull request соответствующей ветки.\nДобавлена поддержка правил deny и ask для одного параметра MCP-инструмента в файлах настроек, например, mcp__github__create_pul…",
         "bullets": []
       }
     },
@@ -3210,15 +3210,15 @@
       "sourceName": "GitHub Blog",
       "date": "2026-12-17",
       "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
         "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
         "bullets": []
       },
       "ru": {
-        "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-        "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
+        "title": "Как GitHub Copilot Fusion выбирает модель и другие вопросы с GitHub Copilot Day",
+        "summary": "Узнайте ответы на самые популярные вопросы с GitHub Copilot Day: от того, как Copilot Fusion выбирает модели, до тонкой настройки код-ревью, создания автоматизаций и обеспечения предсказуемости затрат на ИИ. Пост «How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day» впервые появился в The GitHub Blog.",
         "bullets": []
       }
     },
@@ -3229,15 +3229,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-17",
       "url": "https://www.dpreview.com/archive/mathews-gear-of-the-year-a-convenient-iphone-17-pro-max/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Mathew’s Gear of the Year: A convenient iPhone 17 Pro Max",
         "summary": "I'm an impromptu photographer at the best of times, traveling around at speeds that give me no time to select proper equipment. Thankfully, I still have my phone.",
         "bullets": []
       },
       "ru": {
-        "title": "Mathew’s Gear of the Year: A convenient iPhone 17 Pro Max",
-        "summary": "I'm an impromptu photographer at the best of times, traveling around at speeds that give me no time to select proper equipment. Thankfully, I still have my phone.",
+        "title": "Mathew’s Gear of the Year: удобный iPhone 17 Pro Max",
+        "summary": "Я — импровизированный фотограф в самые неподходящие моменты, путешествую на скоростях, которые не оставляют мне времени на выбор подходящего оборудования. К счастью, у меня всё еще есть телефон.",
         "bullets": []
       }
     },
@@ -3248,15 +3248,15 @@
       "sourceName": "CineD",
       "date": "2026-12-17",
       "url": "https://www.cined.com/our-5-cameras-of-the-year-2026-sony-fx5-dji-osmo-pocket-4p-more-focus-check-ep147/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Our 5 Cameras of the Year 2026: Sony FX5, DJI Osmo Pocket 4P & More – Focus Check ep147",
         "summary": "It records full-frame 5K Open Gate in internal X-OCN RAW; its rolling shutter measured 13.3ms with Dual Gain on, and three of our ten most-read articles this year are about it. The Sony FX5 is one of our five Cameras of the Year 2026 – and it still can’t take a photo. In our year-end episode, we explain why each winner…",
         "bullets": []
       },
       "ru": {
-        "title": "Our 5 Cameras of the Year 2026: Sony FX5, DJI Osmo Pocket 4P & More – Focus Check ep147",
-        "summary": "It records full-frame 5K Open Gate in internal X-OCN RAW; its rolling shutter measured 13.3ms with Dual Gain on, and three of our ten most-read articles this year are about it. The Sony FX5 is one of our five Cameras of the Year 2026 – and it still can’t take a photo. In our year-end episode, we explain why each winner…",
+        "title": "Наши 5 камер года 2026: Sony FX5, DJI Osmo Pocket 4P и другие — Focus Check ep147",
+        "summary": "Она записывает полнокадровый 5K Open Gate во внутреннем формате X-OCN RAW; измеренный rolling shutter составил 13,3 мс с включенным Dual Gain, а три из десяти наших самых читаемых статей в этом году посвящены ей. Sony FX5 — одна из наших пяти камер года 2026, и она до сих пор не умеет делать фотографии. В нашем итоговом выпуске года мы объясняем, почему каждый победитель...",
         "bullets": []
       }
     },
@@ -3267,15 +3267,15 @@
       "sourceName": "CineD",
       "date": "2026-12-17",
       "url": "https://www.cined.com/cined-2026-in-numbers/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "CineD in 2026 – A Year of Stories, Lab Tests and Your Comments",
         "summary": "CineD 2026 in numbers: 1,016 articles, 26 reviews, 81 educational articles, 10 Lab Tests, 53 Focus Check episodes, six new MZed courses, the OrBrella and the 10 most-read stories.",
         "bullets": []
       },
       "ru": {
-        "title": "CineD in 2026 – A Year of Stories, Lab Tests and Your Comments",
-        "summary": "CineD 2026 in numbers: 1,016 articles, 26 reviews, 81 educational articles, 10 Lab Tests, 53 Focus Check episodes, six new MZed courses, the OrBrella and the 10 most-read stories.",
+        "title": "CineD в 2026 году — год историй, Lab Tests и ваших комментариев",
+        "summary": "CineD 2026 в цифрах: 1 016 статей, 26 обзоров, 81 обучающий материал, 10 Lab Tests, 53 эпизода Focus Check, шесть новых курсов MZed, OrBrella и 10 самых читаемых историй.",
         "bullets": []
       }
     },
@@ -3286,15 +3286,15 @@
       "sourceName": "CineD",
       "date": "2026-12-17",
       "url": "https://www.cined.com/cp-2027-detailed-largest-edition-yet-video-talks-and-200-years-of-photography/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "CP+ 2027 Detailed – Largest Edition Yet, Video Talks and 200 Years of Photography",
         "summary": "CP+ 2027 is shaping up to be the biggest edition of Japan’s camera and imaging show so far, guys. The organizers have just shared the full program, and next to more than 1,000 booths, there is a lot here for video shooters: around 800 talk sessions, AI-themed sessions, and a special project that looks back at 200 years…",
         "bullets": []
       },
       "ru": {
-        "title": "CP+ 2027 Detailed – Largest Edition Yet, Video Talks and 200 Years of Photography",
-        "summary": "CP+ 2027 is shaping up to be the biggest edition of Japan’s camera and imaging show so far, guys. The organizers have just shared the full program, and next to more than 1,000 booths, there is a lot here for video shooters: around 800 talk sessions, AI-themed sessions, and a special project that looks back at 200 years…",
+        "title": "Подробности CP+ 2027: самое масштабное событие в истории, видеолекции и 200 лет фотографии",
+        "summary": "CP+ 2027 обещает стать самым крупным событием в истории японной выставки фототехники и визуальных технологий. Организаторы опубликовали полную программу: помимо более чем 1000 стендов, видеографов ждут около 800 лекций, сессии на тему ИИ и специальный проект, посвященный 200-летней истории фотографии.",
         "bullets": []
       }
     },
