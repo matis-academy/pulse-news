@@ -1067,8 +1067,20 @@
     <section id="view-favorites" class="hidden">
       <div class="section-head">
         <h2>★ Избранные новости</h2>
-        <button type="button" class="btn btn-sm" id="clear-fav-btn">Очистить избранное</button>
+        <div class="inline-row">
+          <button type="button" class="btn btn-sm btn-primary" id="study-fav-btn">✦ Изучить избранное</button>
+          <button type="button" class="btn btn-sm" id="clear-fav-btn">Очистить избранное</button>
+        </div>
       </div>
+      <details class="section-panel" style="margin-bottom:16px;">
+        <summary style="cursor:pointer;">📲 Перенести избранное и план на другое устройство</summary>
+        <p style="font-size:0.84rem; color:var(--mute);">Скопируйте ссылку и откройте её на другом устройстве. В приложении на экране «Домой» вставьте ссылку в поле ниже. Записи добавятся к тем, что там уже есть.</p>
+        <div class="inline-row">
+          <button type="button" class="btn btn-sm" id="transfer-copy-btn">Скопировать ссылку</button>
+          <input type="text" class="field-input" id="transfer-input" style="flex:1 1 160px; min-width:0; width:auto;" aria-label="Ссылка переноса" placeholder="Вставьте ссылку переноса">
+          <button type="button" class="btn btn-sm" id="transfer-apply-btn">Добавить</button>
+        </div>
+      </details>
       <div id="favorites-container" class="feed-grid"></div>
     </section>
 
@@ -1217,8 +1229,8 @@
     <div class="modal-card narrow">
       <div class="modal-header">
         <div>
-          <h2 id="study-title" style="margin:0; font-size:1.15rem;">✦ Отправить Gemini на разбор</h2>
-          <p style="margin:4px 0 0; font-size:0.84rem; color:var(--mute);">Выберите фокус — промпт соберётся автоматически. Скопируйте и вставьте в чат.</p>
+          <h2 id="study-title" style="margin:0; font-size:1.15rem;">✦ Изучить новость</h2>
+          <p style="margin:4px 0 0; font-size:0.84rem; color:var(--mute);">Выберите фокус и откройте Claude: запрос уже будет в поле ввода. Он также скопируется, чтобы вставить в любой другой чат.</p>
         </div>
         <button type="button" class="modal-close" data-close="study-modal" aria-label="Закрыть">✕</button>
       </div>
@@ -1237,7 +1249,8 @@
       </div>
 
       <div class="inline-row" style="justify-content:flex-end;">
-        <button type="button" class="btn btn-primary" id="copy-study-btn">📋 Скопировать промпт для чата</button>
+        <button type="button" class="btn" id="copy-study-btn">📋 Скопировать запрос</button>
+        <button type="button" class="btn btn-primary" id="open-claude-btn">Открыть в Claude ↗</button>
       </div>
     </div>
   </div>
@@ -2372,13 +2385,20 @@
       let currentStudyAngle = 'deep';
 
       function buildStudyPrompt(art, angle) {
-        const title = (art.ru && art.ru.title) || art.en.title;
-        const summary = (art.ru && art.ru.summary) || art.en.summary;
+        const title = Array.isArray(art) ? '' : (art.ru && art.ru.title) || art.en.title;
+        const summary = Array.isArray(art) ? '' : (art.ru && art.ru.summary) || art.en.summary;
         const angleInstructions = {
           deep: 'Сделай глубокий технический разбор: что именно вышло, как это работает под капотом, реальные плюсы/ограничения, сравнение с конкурентами и стоит ли тестировать на моём железе (RTX 5060 Ti 16 ГБ VRAM / 32 ГБ ОЗУ) или в облаке.',
           reels: 'Разбери эту новость и предложи 2–3 сильные идеи + хук для короткого видео (Reels / Shorts) для аудитории креаторов и разработчиков: в чём главный инсайт и почему это важно прямо сейчас.',
           practice: 'Покажи практический пошаговый план: как внедрить этот инструмент/модель/скилл в ежедневную работу, какие команды или настройки нужны и на какие подводные камни обратить внимание.'
         };
+        if (Array.isArray(art)) {
+          const listText = art.map((a, i) => {
+            const d = a.needsRuTranslate ? a.en : (a.ru || a.en);
+            return `${i + 1}. ${d.title} (${a.sourceName}, ${a.date})\n${a.url}`;
+          }).join('\n');
+          return `Разбери для меня подборку новостей из избранного. Открой ссылки, объедини повторы, начни с самого важного для меня.\n\n${listText}\n\nЗадача для каждой важной новости: ${angleInstructions[angle] || angleInstructions.deep}`;
+        }
         return `Разбери для меня новость из агрегатора:\n\nЗаголовок: ${title}\nИсточник: ${art.sourceName} (${art.date})\nСсылка: ${art.url}\nКратко: ${summary}\n\nЗадача: ${angleInstructions[angle] || angleInstructions.deep}`;
       }
 
@@ -2386,6 +2406,7 @@
         const art = getAllArticles().find(a => a.id === id);
         if (!art) return;
         currentStudyArt = art;
+        document.getElementById('study-title').textContent = '✦ Изучить новость';
         document.getElementById('study-prompt-box').value = buildStudyPrompt(art, currentStudyAngle);
         document.getElementById('study-modal').classList.add('open');
       }
@@ -2584,7 +2605,7 @@
         state.perArticleLang = {};
         saveState();
         renderAll();
-        showToast(state.globalLang === 'ru' ? 'Вся лента переведена на русский' : 'Вся лента на языке оригинала (EN)');
+        showToast(state.globalLang === 'ru' ? getAllArticles().some(a => a.needsRuTranslate) ? 'Показаны готовые переводы. Остальное переводится кнопкой на карточке' : 'Вся лента переведена на русский' : 'Вся лента на языке оригинала (EN)');
       });
 
       // Appearance modal controls
@@ -2656,6 +2677,109 @@
       document.getElementById('copy-study-btn').addEventListener('click', () => {
         const txt = document.getElementById('study-prompt-box').value;
         copyToClipboard(txt, 'Промпт скопирован — вставьте в чат для разбора ✦');
+      });
+
+      document.getElementById('open-claude-btn').addEventListener('click', () => {
+        const txt = document.getElementById('study-prompt-box').value;
+        copyToClipboard(txt, 'Открываю Claude, запрос также скопирован');
+        window.open('https://claude.ai/new?q=' + encodeURIComponent(txt), '_blank', 'noopener');
+      });
+
+      // Study all favorites in one prompt
+      const STUDY_FAV_LIMIT = 15; // keeps the Claude link within a safe length
+      document.getElementById('study-fav-btn').addEventListener('click', () => {
+        const all = getAllArticles();
+        const favs = state.favorites.map(id => all.find(a => a.id === id)).filter(Boolean);
+        if (!favs.length) {
+          showToast('Сначала добавьте новости в избранное');
+          return;
+        }
+        currentStudyArt = favs.slice(0, STUDY_FAV_LIMIT);
+        document.getElementById('study-title').textContent = favs.length > STUDY_FAV_LIMIT
+          ? `✦ Изучить избранное: последние ${STUDY_FAV_LIMIT} из ${favs.length}`
+          : `✦ Изучить избранное (${favs.length})`;
+        document.getElementById('study-prompt-box').value = buildStudyPrompt(currentStudyArt, currentStudyAngle);
+        document.getElementById('study-modal').classList.add('open');
+      });
+
+      // Transfer favorites and plan: data travels in the link's #hash, which is never sent to a server
+      async function pipeBytes(bytes, transform) {
+        return new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(transform)).arrayBuffer());
+      }
+
+      async function buildTransferLink() {
+        saveState();
+        const json = JSON.stringify({ favorites: state.favorites, plan: state.plan, articles: state.savedArticles });
+        const packed = await pipeBytes(new TextEncoder().encode(json), new CompressionStream('gzip'));
+        let bin = '';
+        packed.forEach(b => { bin += String.fromCharCode(b); });
+        const code = btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+        return location.origin + location.pathname + '#import=' + code;
+      }
+
+      const isWebUrl = u => typeof u === 'string' && /^https?:\/\//i.test(u);
+      const str = v => (typeof v === 'string' ? v : '');
+      const cleanText = t => ({ title: str(t?.title), summary: str(t?.summary), bullets: Array.isArray(t?.bullets) ? t.bullets.map(str) : [] });
+
+      async function applyTransfer(text) {
+        const m = /#import=([\w-]+)/.exec(text || '');
+        if (!m) throw new Error('no code');
+        const bin = atob(m[1].replace(/-/g, '+').replace(/_/g, '/'));
+        const raw = await pipeBytes(Uint8Array.from(bin, c => c.charCodeAt(0)), new DecompressionStream('gzip'));
+        const data = JSON.parse(new TextDecoder().decode(raw));
+        const incoming = (Array.isArray(data.articles) ? data.articles : [])
+          .filter(a => a && typeof a.id === 'string' && isWebUrl(a.url))
+          .map(a => ({
+            id: a.id, category: str(a.category), sourceId: str(a.sourceId) || null, sourceName: str(a.sourceName),
+            date: str(a.date), url: a.url, needsRuTranslate: a.needsRuTranslate === true, en: cleanText(a.en), ru: cleanText(a.ru)
+          }));
+        const have = new Map(getAllArticles().map(a => [a.url, a.id]));
+        const idMap = new Map();
+        incoming.forEach(a => {
+          if (have.has(a.url)) { idMap.set(a.id, have.get(a.url)); return; }
+          have.set(a.url, a.id);
+          idMap.set(a.id, a.id);
+          state.savedArticles.push(a);
+        });
+        let added = 0;
+        (Array.isArray(data.favorites) ? data.favorites : []).forEach(id => {
+          const local = idMap.get(id);
+          if (local && !state.favorites.includes(local)) { state.favorites.push(local); added++; }
+        });
+        (Array.isArray(data.plan) ? data.plan : []).forEach(p => {
+          const local = p && idMap.get(p.id);
+          if (local && !state.plan.some(x => x.id === local)) {
+            state.plan.push({ id: local, format: str(p.format), status: str(p.status), note: str(p.note) });
+            added++;
+          }
+        });
+        saveState();
+        renderAll();
+        showToast(added ? `Добавлено записей: ${added}` : 'Всё из этой ссылки уже есть');
+      }
+
+      document.getElementById('transfer-copy-btn').addEventListener('click', async () => {
+        if (!state.favorites.length && !state.plan.length) {
+          showToast('Избранное и план пусты');
+          return;
+        }
+        try {
+          const link = await buildTransferLink();
+          const input = document.getElementById('transfer-input');
+          input.value = link; // stays visible in case the browser blocks copying
+          copyToClipboard(link, 'Ссылка переноса скопирована');
+        } catch (e) {
+          showToast('Не удалось создать ссылку в этом браузере');
+        }
+      });
+      document.getElementById('transfer-apply-btn').addEventListener('click', async () => {
+        const input = document.getElementById('transfer-input');
+        try {
+          await applyTransfer(input.value);
+          input.value = '';
+        } catch (e) {
+          showToast('Это не похоже на ссылку переноса');
+        }
       });
 
       // Clear favorites
@@ -2796,7 +2920,10 @@
             remoteArticles = payload.articles;
             if (Array.isArray(payload.sources)) {
               payload.sources.forEach(rs => {
-                if (!state.sources.some(s => s.id === rs.id)) {
+                const known = state.sources.find(s => s.id === rs.id);
+                if (known) {
+                  Object.assign(known, rs, { enabled: known.enabled });
+                } else {
                   state.sources.push({ ...rs, enabled: rs.enabled !== false });
                 }
               });
@@ -2819,8 +2946,10 @@
             fetch('https://api.mymemory.translated.net/get?q=' + qTitle + '&langpair=en|ru').then(r => r.json()).catch(() => null),
             art.en.summary ? fetch('https://api.mymemory.translated.net/get?q=' + qSum + '&langpair=en|ru').then(r => r.json()).catch(() => null) : null
           ]);
-          const tTitle = r1?.responseData?.translatedText;
-          const tSum = r2?.responseData?.translatedText;
+          const good = r => (r && Number(r.responseStatus) === 200 ? r.responseData?.translatedText : '');
+          const tTitle = good(r1);
+          const tSum = good(r2);
+          if (!tTitle) throw new Error('translation failed');
           if (tTitle) art.ru.title = tTitle;
           if (tSum) art.ru.summary = tSum;
           art.needsRuTranslate = false;
@@ -2850,7 +2979,16 @@
       document.querySelectorAll('.density-btn').forEach(b => b.classList.toggle('active', b.dataset.density === state.density));
       syncAppearance();
       renderAll();
-      loadRemoteFeed();
+      loadRemoteFeed().then(async () => {
+        if (!location.hash.startsWith('#import=')) return;
+        const link = location.hash;
+        history.replaceState(null, '', location.pathname + location.search);
+        try {
+          await applyTransfer(link);
+        } catch (e) {
+          showToast('Ссылка переноса повреждена');
+        }
+      });
     })();
   </script>
 </body>

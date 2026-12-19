@@ -155,9 +155,63 @@
   },
   {
     "id": "rss-vc-ai",
-    "name": "vc.ru / ИИ",
-    "url": "https://vc.ru/rss/ai",
+    "name": "vc.ru (тег: AI)",
+    "url": "https://vc.ru/rss/tag/ai",
     "category": "practice",
+    "lang": "ru",
+    "region": "RU",
+    "enabled": true
+  },
+  {
+    "id": "rss-vc-neuro",
+    "name": "vc.ru (тег: нейросети)",
+    "url": "https://vc.ru/rss/tag/%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D1%81%D0%B5%D1%82%D0%B8",
+    "category": "practice",
+    "lang": "ru",
+    "region": "RU",
+    "enabled": true
+  },
+  {
+    "id": "rss-habr-claude",
+    "name": "Habr (тег: Claude)",
+    "url": "https://habr.com/ru/rss/search/?q=%5Bclaude%5D&order_by=date&target_type=posts&hl=ru&fl=ru",
+    "category": "practice",
+    "lang": "ru",
+    "region": "RU",
+    "enabled": true
+  },
+  {
+    "id": "rss-habr-agents",
+    "name": "Habr (тег: ИИ-агенты)",
+    "url": "https://habr.com/ru/rss/search/?q=%5B%D0%B8%D0%B8-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%8B%5D&order_by=date&target_type=posts&hl=ru&fl=ru",
+    "category": "skills",
+    "lang": "ru",
+    "region": "RU",
+    "enabled": true
+  },
+  {
+    "id": "rss-habr-neuro",
+    "name": "Habr (тег: нейросети)",
+    "url": "https://habr.com/ru/rss/search/?q=%5B%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D1%81%D0%B5%D1%82%D0%B8%5D&order_by=date&target_type=posts&hl=ru&fl=ru",
+    "category": "ai",
+    "lang": "ru",
+    "region": "RU",
+    "enabled": true
+  },
+  {
+    "id": "rss-habr-davinci",
+    "name": "Habr (тег: DaVinci Resolve)",
+    "url": "https://habr.com/ru/rss/search/?q=%5Bdavinci%20resolve%5D&order_by=date&target_type=posts&hl=ru&fl=ru",
+    "category": "photo_video",
+    "lang": "ru",
+    "region": "RU",
+    "enabled": true
+  },
+  {
+    "id": "rss-habr-montage",
+    "name": "Habr (тег: видеомонтаж)",
+    "url": "https://habr.com/ru/rss/search/?q=%5B%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%5D&order_by=date&target_type=posts&hl=ru&fl=ru",
+    "category": "photo_video",
     "lang": "ru",
     "region": "RU",
     "enabled": true
