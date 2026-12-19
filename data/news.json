@@ -3609,7 +3609,7 @@
       "sourceName": "Claude Code Releases",
       "date": "2026-12-15",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "v2.1.348",
         "summary": "What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the link under it Added CLAUD…",
@@ -3617,7 +3617,7 @@
       },
       "ru": {
         "title": "v2.1.348",
-        "summary": "What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the link under it Added CLAUD…",
+        "summary": "Что нового\nДобавлены вложения в ввод UserPromptSubmit хуков: изображения и документы, отправленные вместе с промптом, с путем к каждому изображению.\nДобавлены клавиши для выделения текста и открытия ссылок в полноэкранном режиме: Shift+Left в пустом промпте показывает курсор для выделения, а Ctrl+] открывает ссылку под ним.\nДобавлен CLAUD…",
         "bullets": []
       }
     },
@@ -3628,15 +3628,15 @@
       "sourceName": "GitHub Blog",
       "date": "2026-12-15",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
         "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
         "bullets": []
       },
       "ru": {
-        "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-        "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+        "title": "Как GitHub Copilot Fusion может экономить энергию при выполнении задач кодинг-агентов",
+        "summary": "В новом анализе совместно с Microsoft AI for Good Lab было установлено, что GitHub Copilot Fusion расходует примерно на 41% меньше энергии на одну попытку, чем второй претендент в тесте Terminal-Bench 4.1. Материал How GitHub Copilot Fusion can save energy on coding agent tasks впервые появился в The GitHub Blog.",
         "bullets": []
       }
     },
@@ -3647,15 +3647,15 @@
       "sourceName": "Steam News",
       "date": "2026-12-15",
       "url": "https://store.steampowered.com/news/299505/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Team Fortress 2 Update Released",
         "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security and stability improvements Fixed Explosive Headshot working on invulnerable target (community fix from HyperionCoding) Fixed missing BLU team normal map for Mr. …",
         "bullets": []
       },
       "ru": {
-        "title": "Team Fortress 2 Update Released",
-        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security and stability improvements Fixed Explosive Headshot working on invulnerable target (community fix from HyperionCoding) Fixed missing BLU team normal map for Mr. …",
+        "title": "Вышло обновление Team Fortress 2",
+        "summary": "Вышло обновление Team Fortress 2. Оно применится автоматически при перезапуске игры. Основные изменения включают:\n\nУлучшения безопасности и стабильности\nИсправлен баг, из-за которого Explosive Headshot срабатывал на неуязвимых целях (комьюнити-фикс от HyperionCoding)\nИсправлено отсутствие обычной карты для команды BLU для Mr. …",
         "bullets": []
       }
     },
@@ -3666,15 +3666,15 @@
       "sourceName": "Cloudflare Blog",
       "date": "2026-12-14",
       "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
         "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
         "bullets": []
       },
       "ru": {
-        "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
-        "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+        "title": "Строительство новой эры: обновления Privacy Policy и Subscription Agreements компании Cloudflare",
+        "summary": "Атаки с использованием ИИ теперь совершаются за считанные минуты. Мы обновили наши соглашения, в том числе чтобы уточнить, как мы обеспечиваем защиту в реальном времени, сохраняя при этом обязательства по конфиденциальности наших клиентов.",
         "bullets": []
       }
     },
@@ -3685,15 +3685,15 @@
       "sourceName": "Cloudflare Blog",
       "date": "2026-12-14",
       "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Programmable Flow Protection is now generally available",
         "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
         "bullets": []
       },
       "ru": {
-        "title": "Programmable Flow Protection is now generally available",
-        "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
+        "title": "Programmable Flow Protection стал доступен в общем доступе",
+        "summary": "Programmable Flow Protection теперь доступен в общем доступе для Magic Transit. Это позволяет фильтровать пользовательский UDP-трафик с помощью C-программ, проверенных через pfp-verifier. Тестируйте логику локально, воспроизводите PCAP-файлы и безопасно развертывайте правила для игр, медиаконтента, QUIC и VPN.",
         "bullets": []
       }
     },
@@ -3704,7 +3704,7 @@
       "sourceName": "Claude Code Releases",
       "date": "2026-12-14",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "v2.1.347",
         "summary": "What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o to…",
@@ -3712,7 +3712,7 @@
       },
       "ru": {
         "title": "v2.1.347",
-        "summary": "What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o to…",
+        "summary": "Что нового\nДобавлен /eval-builder (бета-версия для платных планов Claude) для тестирования /code-review на ваших прошлых pull requests и проверки того, помогает ли изменение REVIEW.md. Добавлен промпт для разрешения действия, которое заблокировал auto mode; он отображается, когда Claude останавливается без него. Для команды в терминале нажмите ctrl+x y, чтобы всегда разрешать её, или ctrl+x o, чтобы…",
         "bullets": []
       }
     },
@@ -3723,15 +3723,15 @@
       "sourceName": "Cloudflare Blog",
       "date": "2026-12-11",
       "url": "https://blog.cloudflare.com/pq-your-domain/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
         "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
         "bullets": []
       },
       "ru": {
-        "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
-        "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+        "title": "До дедлайна: как Cloudflare обновляет криптографию ваших доменов",
+        "summary": "Недавно обнаруженные уязвимости в криптографии ускоряют срочный переход на постквантовую криптографию, а браузеры начнут отклонять ключи P-256 CA, начиная с марта 2027 года. Рассказываем, как Cloudflare защищает ваши домены сегодня и какие шаги вы можете предпринять для повышения безопасности.",
         "bullets": []
       }
     },
@@ -3742,15 +3742,15 @@
       "sourceName": "Cloudflare Blog",
       "date": "2026-12-11",
       "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
         "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
         "bullets": []
       },
       "ru": {
-        "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-        "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+        "title": "Open-source проект Infire: уроки создания inference-движка на Rust",
+        "summary": "Мы разработали Infire на языке Rust с использованием дезагрегированного prefill поверх RDMA для повышения эффективности GPU, достигнув скорости prefill до 44% выше, чем у SGLang на модели Kimi K2.7 Code. Теперь мы открываем исходный код проекта как эталонную реализацию и делимся полученным опытом.",
         "bullets": []
       }
     },
@@ -3761,7 +3761,7 @@
       "sourceName": "Claude Code Releases",
       "date": "2026-12-11",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "v2.1.346",
         "summary": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next Added OTEL_LOG_SYSTEM_PROMP…",
@@ -3769,7 +3769,7 @@
       },
       "ru": {
         "title": "v2.1.346",
-        "summary": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next Added OTEL_LOG_SYSTEM_PROMP…",
+        "summary": "Что нового\nДобавлена опция sandbox.allowNewRepositories для macOS: при её включении заблокированные командами приложения смогут клонировать или создавать git-репозитории внутри вашего проекта.\nДобано предупреждение при удалении плагина claude и использовании команды /plugin, если сохраненные опции или секреты плагина могли не быть удалены, с инструкциями по дальнейшим действиям.\nДобавлено OTEL_LOG_SYSTEM_PROMP…",
         "bullets": []
       }
     },
@@ -3780,15 +3780,15 @@
       "sourceName": "Steam News",
       "date": "2026-12-11",
       "url": "https://store.steampowered.com/news/298873/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Team Fortress 2 Update Released",
         "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security and stability improvements Updated the Celestial Aegis, Celestial Dial, and Celestial Gyre Unusual effects to fix position and jittering issues",
         "bullets": []
       },
       "ru": {
-        "title": "Team Fortress 2 Update Released",
-        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security and stability improvements Updated the Celestial Aegis, Celestial Dial, and Celestial Gyre Unusual effects to fix position and jittering issues",
+        "title": "Вышло обновление Team Fortress 2",
+        "summary": "Вышло обновление Team Fortress 2. Оно применится автоматически после перезапуска игры. Основные изменения включают:\n\nУлучшения безопасности и стабильности\nОбновлены Unusual-эффекты Celestial Aegis, Celestial Dial и Celestial Gyre для исправления проблем с позиционированием и дрожанием",
         "bullets": []
       }
     },
@@ -3799,15 +3799,15 @@
       "sourceName": "GitHub Blog",
       "date": "2026-12-10",
       "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Update on the May 2026 GitHub security incident",
         "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
         "bullets": []
       },
       "ru": {
-        "title": "Update on the May 2026 GitHub security incident",
-        "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+        "title": "Обновление информации об инциденте безопасности GitHub в мае 2026 года",
+        "summary": "Мы завершили проверку данного инцидента. В этом посте мы делимся основной причиной, последствиями и тем, что мы меняем. Пост Update on the May 2026 GitHub security incident впервые появился в The GitHub Blog.",
         "bullets": []
       }
     },
@@ -3818,15 +3818,15 @@
       "sourceName": "GitHub Blog",
       "date": "2026-12-10",
       "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "GitHub availability report: November 2026",
         "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
         "bullets": []
       },
       "ru": {
-        "title": "GitHub availability report: November 2026",
-        "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
+        "title": "Отчет о доступности GitHub: ноябрь 2026",
+        "summary": "В ноябре произошло пять инцидентов, которые привели к снижению производительности сервисов GitHub. Пост GitHub availability report: November 2026 впервые появился в The GitHub Blog.",
         "bullets": []
       }
     },
@@ -3837,15 +3837,15 @@
       "sourceName": "Steam News",
       "date": "2026-12-10",
       "url": "https://store.steampowered.com/news/298588/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Team Fortress 2 Update Released",
         "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed the Adjust Unusual slider also affecting the smoke effect for cosmetics Fixed Festivizer weapons appearing RED for BLU team in class select, player hud, and other a…",
         "bullets": []
       },
       "ru": {
-        "title": "Team Fortress 2 Update Released",
-        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed the Adjust Unusual slider also affecting the smoke effect for cosmetics Fixed Festivizer weapons appearing RED for BLU team in class select, player hud, and other a…",
+        "title": "Вышло обновление Team Fortress 2",
+        "summary": "Вышло обновление Team Fortress 2. Оно применится автоматически при перезапуске игры. Основные изменения включают: исправлено влияние ползунка Adjust Unusual на эффект дыма для косметических предметов; исправлено отображение оружия Festivizer красным цветом для команды BLU в выборе классов, интерфейсе игрока и других местах.",
         "bullets": []
       }
     },
@@ -3856,15 +3856,15 @@
       "sourceName": "GitHub Blog",
       "date": "2026-12-09",
       "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Creative coding from algoraves to quantum computing",
         "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
         "bullets": []
       },
       "ru": {
-        "title": "Creative coding from algoraves to quantum computing",
-        "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
+        "title": "Креативное программирование: от algoraves до квантовых вычислений",
+        "summary": "Мы пообщались с художником и разработчиком Char Stiles о том, что значит продолжать учиться, не ограничивая себя. Пост Creative coding from algoraves to quantum computing впервые появился в The GitHub Blog.",
         "bullets": []
       }
     },
@@ -3875,15 +3875,15 @@
       "sourceName": "GitHub Blog",
       "date": "2026-12-09",
       "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "12 years of the GitHub Security Bug Bounty program",
         "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog .",
         "bullets": []
       },
       "ru": {
-        "title": "12 years of the GitHub Security Bug Bounty program",
-        "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog .",
+        "title": "12 лет программы GitHub Security Bug Bounty",
+        "summary": "2026 год стал годом перемен для нашей программы bug bounty. От самой крупной награды в истории до реструктурированной программы, построенной вокруг исследователей, с которыми мы работаем чаще всего — вот обзор того, чего мы достигли вместе. Пост 12 years of the GitHub Security Bug Bounty program впервые появился в The GitHub Blog.",
         "bullets": []
       }
     },
