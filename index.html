@@ -2931,7 +2931,7 @@
       const origGetAllArticles = getAllArticles;
       getAllArticles = function () {
         const seen = new Set();
-        const combined = [...state.customArticles, ...state.savedArticles, ...remoteArticles, ...DEFAULT_ARTICLES]; // saved first: their ids must survive a feed update;
+        const combined = [...state.savedArticles, ...state.customArticles, ...remoteArticles, ...DEFAULT_ARTICLES]; // saved first: their ids must survive a feed update;
         return combined.filter(a => {
           const key = a.url || a.id;
           if (seen.has(key)) return false;
