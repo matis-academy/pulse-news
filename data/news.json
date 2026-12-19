@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:55:01Z",
+  "updated_at": "2026-12-19T20:11:25Z",
   "sources": [
     {
       "id": "rss-google-ai",
@@ -157,9 +157,63 @@
     },
     {
       "id": "rss-vc-ai",
-      "name": "vc.ru / ИИ",
-      "url": "https://vc.ru/rss/ai",
+      "name": "vc.ru (тег: AI)",
+      "url": "https://vc.ru/rss/tag/ai",
       "category": "practice",
+      "lang": "ru",
+      "region": "RU",
+      "enabled": true
+    },
+    {
+      "id": "rss-vc-neuro",
+      "name": "vc.ru (тег: нейросети)",
+      "url": "https://vc.ru/rss/tag/%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D1%81%D0%B5%D1%82%D0%B8",
+      "category": "practice",
+      "lang": "ru",
+      "region": "RU",
+      "enabled": true
+    },
+    {
+      "id": "rss-habr-claude",
+      "name": "Habr (тег: Claude)",
+      "url": "https://habr.com/ru/rss/search/?q=%5Bclaude%5D&order_by=date&target_type=posts&hl=ru&fl=ru",
+      "category": "practice",
+      "lang": "ru",
+      "region": "RU",
+      "enabled": true
+    },
+    {
+      "id": "rss-habr-agents",
+      "name": "Habr (тег: ИИ-агенты)",
+      "url": "https://habr.com/ru/rss/search/?q=%5B%D0%B8%D0%B8-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%8B%5D&order_by=date&target_type=posts&hl=ru&fl=ru",
+      "category": "skills",
+      "lang": "ru",
+      "region": "RU",
+      "enabled": true
+    },
+    {
+      "id": "rss-habr-neuro",
+      "name": "Habr (тег: нейросети)",
+      "url": "https://habr.com/ru/rss/search/?q=%5B%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D1%81%D0%B5%D1%82%D0%B8%5D&order_by=date&target_type=posts&hl=ru&fl=ru",
+      "category": "ai",
+      "lang": "ru",
+      "region": "RU",
+      "enabled": true
+    },
+    {
+      "id": "rss-habr-davinci",
+      "name": "Habr (тег: DaVinci Resolve)",
+      "url": "https://habr.com/ru/rss/search/?q=%5Bdavinci%20resolve%5D&order_by=date&target_type=posts&hl=ru&fl=ru",
+      "category": "photo_video",
+      "lang": "ru",
+      "region": "RU",
+      "enabled": true
+    },
+    {
+      "id": "rss-habr-montage",
+      "name": "Habr (тег: видеомонтаж)",
+      "url": "https://habr.com/ru/rss/search/?q=%5B%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%5D&order_by=date&target_type=posts&hl=ru&fl=ru",
+      "category": "photo_video",
       "lang": "ru",
       "region": "RU",
       "enabled": true
@@ -980,6 +1034,405 @@
       "ru": {
         "title": "DAVM: разворачиваем готовую среду для аналитики данных и собираем первый дашборд",
         "summary": "В аналитических проектах обработка, хранение и визуализация данных часто выполняются разными инструментами. Например, Python и JupyterLab используют для подготовки датасетов, PostgreSQL — для хранения, Apache Superset — для построения дашбордов, Prefect — для оркестрации задач. Их можно развернуть и настроить самостоят…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a064e7997338",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-19",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+        "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+        "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-54b5c10cc3f7",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-19",
+      "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
+        "summary": "\"Being beautiful should be the least interesting thing about this new species.\"",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
+        "summary": "\"Being beautiful should be the least interesting thing about this new species.\"",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d4c4dd2b634a",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-19",
+      "url": "https://vc.ru/id5238714/3335742-ii-kod-na-abap-i-fayly-pravil?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "ИИ-код на ABAP проходит тесты, но прячет баги: что дают файлы правил",
+        "summary": "Участник SAP Community serhatmercan (ранг Discoverer) проверил, помогают ли правила разработки ABAP ИИ-ассистентам писать код лучше. Это авторский блог участника в разделе Technology Blog Posts by Members, а не официальный материал SAP. Все материалы эксперимента автор выложил в открытый репозиторий ABAPGuide.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "ИИ-код на ABAP проходит тесты, но прячет баги: что дают файлы правил",
+        "summary": "Участник SAP Community serhatmercan (ранг Discoverer) проверил, помогают ли правила разработки ABAP ИИ-ассистентам писать код лучше. Это авторский блог участника в разделе Technology Blog Posts by Members, а не официальный материал SAP. Все материалы эксперимента автор выложил в открытый репозиторий ABAPGuide.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-b3ac8bcd5c29",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-19",
+      "url": "https://vc.ru/id5238714/3335731-kak-fayly-pravil-pomogayut-snizit-bagi-ii-v-abap?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Участник SAP Community измерил, как файлы правил снижают скрытые баги ИИ в ABAP",
+        "summary": "Разработчик под ником serhatmercan в блоге SAP Community прогнал 6 задач по ABAP в Claude Code (включая BAPI-обёртку, HTML-почту и объект блокировки) в трёх режимах: без правил, со 153 правилами ABAPGuide (~54 800 токенов) и с кратким файлом AGENTS.md (~4 600 токенов).",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Участник SAP Community измерил, как файлы правил снижают скрытые баги ИИ в ABAP",
+        "summary": "Разработчик под ником serhatmercan в блоге SAP Community прогнал 6 задач по ABAP в Claude Code (включая BAPI-обёртку, HTML-почту и объект блокировки) в трёх режимах: без правил, со 153 правилами ABAPGuide (~54 800 токенов) и с кратким файлом AGENTS.md (~4 600 токенов).",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-ece01f2176b1",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-19",
+      "url": "https://vc.ru/id5238714/3335683-platforma-business-gears-erp-ot-lab-sp-s-ai-agentami?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "ERP-платформа Business Gears ERP от «Лаб СП» с AI-агентами вошла в реестр отечественного ПО",
+        "summary": "Российская платформа Business Gears ERP от компании «Лаб СП» включена в реестр отечественного ПО Минцифры. Решение объединяет продажи, закупки, логистику, производство, финансы и управление персоналом и ориентировано на предприятия, планирующие поэтапный переход с зарубежных ERP-систем.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "ERP-платформа Business Gears ERP от «Лаб СП» с AI-агентами вошла в реестр отечественного ПО",
+        "summary": "Российская платформа Business Gears ERP от компании «Лаб СП» включена в реестр отечественного ПО Минцифры. Решение объединяет продажи, закупки, логистику, производство, финансы и управление персоналом и ориентировано на предприятия, планирующие поэтапный переход с зарубежных ERP-систем.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-aab5e1203d7f",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-19",
+      "url": "https://vc.ru/id5238714/3335657-kyndryl-i-sap-autonomous-enterprise-testirovanie-ii-agentov-v-erp?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Kyndryl подключилась к SAP Autonomous Enterprise для тестирования ИИ-агентов в ERP",
+        "summary": "Kyndryl объявила о раннем внедрении возможностей SAP Autonomous Enterprise в рамках стратегического альянса с SAP. Компания оценивает встроенные в приложения ИИ-ассистенты и автономных агентов на реальных корпоративных процессах, чтобы измерить бизнес-эффект и перенести опыт на проекты клиентов.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Kyndryl подключилась к SAP Autonomous Enterprise для тестирования ИИ-агентов в ERP",
+        "summary": "Kyndryl объявила о раннем внедрении возможностей SAP Autonomous Enterprise в рамках стратегического альянса с SAP. Компания оценивает встроенные в приложения ИИ-ассистенты и автономных агентов на реальных корпоративных процессах, чтобы измерить бизнес-эффект и перенести опыт на проекты клиентов.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-43c2ef40d539",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-19",
+      "url": "https://vc.ru/ai/3335415-student-stanford-vosstanovlenie-dokumentov-epshteyna-ii?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Студент Стэнфорда за несколько часов восстановил с помощью ИИ часть документов из дела Эпштейна",
+        "summary": "20-летний студент Стэнфорда Тейс Симониан за несколько часов частично восстановил измельчённые в шредере документы из дела Джеффри Эпштейна. По просьбе журналиста CBS News он обработал с помощью ИИ 109 страниц со сканами тысяч бумажных обрезков. Среди собранных фрагментов оказались чеки, рукописные записки и списки сот…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Студент Стэнфорда за несколько часов восстановил с помощью ИИ часть документов из дела Эпштейна",
+        "summary": "20-летний студент Стэнфорда Тейс Симониан за несколько часов частично восстановил измельчённые в шредере документы из дела Джеффри Эпштейна. По просьбе журналиста CBS News он обработал с помощью ИИ 109 страниц со сканами тысяч бумажных обрезков. Среди собранных фрагментов оказались чеки, рукописные записки и списки сот…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-ca186653f332",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-19",
+      "url": "https://vc.ru/id16565/3334436-podkast-rick-rubin-i-dwarkesh-patel-o-agi?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Что посмотреть на выходных: Rick Rubin и Dwarkesh Patel про AGI",
+        "summary": "Продолжаю рубрику: раз в неделю советую одно видео, которое показалось мне самым интересным, и объясняю почему. В прошлый раз был Аркадий Волож, сегодня подкаст Rick Rubin с Dwarkesh Patel.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Что посмотреть на выходных: Rick Rubin и Dwarkesh Patel про AGI",
+        "summary": "Продолжаю рубрику: раз в неделю советую одно видео, которое показалось мне самым интересным, и объясняю почему. В прошлый раз был Аркадий Волож, сегодня подкаст Rick Rubin с Dwarkesh Patel.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-9d565da3b2bf",
+      "category": "practice",
+      "sourceId": "rss-vc-neuro",
+      "sourceName": "vc.ru (тег: нейросети)",
+      "date": "2026-12-19",
+      "url": "https://vc.ru/ai/3336325-openai-gpt-6-3-astra-na-fone-sporov-o-pauze-v-ii?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Гонка не тормозит: OpenAI выпустила GPT-6.3 Astra, пока отрасль просит поставить разработки на паузу",
+        "summary": "Новая модель GPT-6.3 Astra вышла в разгар споров о паузе в разработке ИИ. Кто прав: гонка или осторожность?",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Гонка не тормозит: OpenAI выпустила GPT-6.3 Astra, пока отрасль просит поставить разработки на паузу",
+        "summary": "Новая модель GPT-6.3 Astra вышла в разгар споров о паузе в разработке ИИ. Кто прав: гонка или осторожность?",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-73836ac8c40d",
+      "category": "practice",
+      "sourceId": "rss-vc-neuro",
+      "sourceName": "vc.ru (тег: нейросети)",
+      "date": "2026-12-19",
+      "url": "https://vc.ru/ai/3335213-seedance-2-6-ot-bytedance-novshestva-i-zapusk-iz-rossii?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Seedance 2.6 от ByteDance: что поменялось против 2.5 и как запустить её из России",
+        "summary": "Seedance 2.6 вышла 18 декабря, а уже 19-го я нашёл её в студии Cyber AI на cyhub.ai, она есть и в боте. По сути это отшлифованная 2.5: ролик всё так же до 30 секунд, зато ByteDance обещает чистые драки без каши, точное следование промпту и 4K прямо из модели.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Seedance 2.6 от ByteDance: что поменялось против 2.5 и как запустить её из России",
+        "summary": "Seedance 2.6 вышла 18 декабря, а уже 19-го я нашёл её в студии Cyber AI на cyhub.ai, она есть и в боте. По сути это отшлифованная 2.5: ролик всё так же до 30 секунд, зато ByteDance обещает чистые драки без каши, точное следование промпту и 4K прямо из модели.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-4c9bb3d1bf35",
+      "category": "practice",
+      "sourceId": "rss-vc-neuro",
+      "sourceName": "vc.ru (тег: нейросети)",
+      "date": "2026-12-19",
+      "url": "https://vc.ru/id1456499/3335197-ai-backstage-proby-i-oshibki-poka-ne-poluchil-nuzhnye-rakursy?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Ai Backstage пробы и ошибки - пока не получил нужные ракурсы",
+        "summary": "Всегда ни с первого раза",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Ai Backstage пробы и ошибки - пока не получил нужные ракурсы",
+        "summary": "Всегда ни с первого раза",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-ebcdb17a04e0",
+      "category": "practice",
+      "sourceId": "rss-habr-claude",
+      "sourceName": "Habr (тег: Claude)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122454/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122454",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Почему бенчмарки LLM обманчивы, но смотреть в них всё равно надо",
+        "summary": "Одни чуть ли не молятся на бенчмарки, другие считают их чуть ли не бесполезными. Лично я в них регулярно заглядываю. И регулярно пользуюсь моделями, которые по тому же рейтингу Artificial Analysis уступают тем, что у меня и так есть под рукой. Вот, например, Gemini 4 Neon в рейтинге выше Gemini 4 Carbon. Я плотно сижу …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Почему бенчмарки LLM обманчивы, но смотреть в них всё равно надо",
+        "summary": "Одни чуть ли не молятся на бенчмарки, другие считают их чуть ли не бесполезными. Лично я в них регулярно заглядываю. И регулярно пользуюсь моделями, которые по тому же рейтингу Artificial Analysis уступают тем, что у меня и так есть под рукой. Вот, например, Gemini 4 Neon в рейтинге выше Gemini 4 Carbon. Я плотно сижу …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-45cb6f7f2e2f",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122478/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122478",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Пара миллионов токенов в обмен на отозванный EV-сертификат: разбираем адварь с помощью ИИ-агента",
+        "summary": "Однажды в поисковой выдаче Яндекса я наткнулся на страницу, которая внешне полностью копировала официальный сайт Zoom. Подобные лендинги часто распространяют рекламное ПО (adware) — бандлеры, которые вместе с нужной программой тихо устанавливают браузеры (всем нам известные), расширения и игровые клиенты. Ссылку на сам…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Пара миллионов токенов в обмен на отозванный EV-сертификат: разбираем адварь с помощью ИИ-агента",
+        "summary": "Однажды в поисковой выдаче Яндекса я наткнулся на страницу, которая внешне полностью копировала официальный сайт Zoom. Подобные лендинги часто распространяют рекламное ПО (adware) — бандлеры, которые вместе с нужной программой тихо устанавливают браузеры (всем нам известные), расширения и игровые клиенты. Ссылку на сам…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-50460df8846b",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122474/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122474",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Торрент-стриминг в 64 МиБ памяти: планировщик по дедлайнам, жёсткий лимит кэша и симулятор роя на Rust",
+        "summary": "Дома я смотрю фильмы на ТВ-приставке через Lampa и внешний плеер, в том числе тяжёлые 4K-раздачи. Торрент в HTTP-поток для плеера превращал TorrServer, и меня не устраивало, сколько памяти и процессора он занимает на приставке. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Торрент-стриминг в 64 МиБ памяти: планировщик по дедлайнам, жёсткий лимит кэша и симулятор роя на Rust",
+        "summary": "Дома я смотрю фильмы на ТВ-приставке через Lampa и внешний плеер, в том числе тяжёлые 4K-раздачи. Торрент в HTTP-поток для плеера превращал TorrServer, и меня не устраивало, сколько памяти и процессора он занимает на приставке. Читать далее",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d359372c89c1",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122452/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122452",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Доска задач вместо файлов памяти: как не терять контекст при работе с недорогими LLM‑агентами",
+        "summary": "Делюсь опытом перехода от чата GPT к работе с агентом в проекте. О проблемах и решениях. Использую плагины VS Code и недорогие модели, поэтому правило простое: одна задача = одна сессия . Но новая сессия ничего не знает о предыдущей!? Рассказываю о том что пробовал сам, про сохранение контекста в файлах проекта и в iss…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Доска задач вместо файлов памяти: как не терять контекст при работе с недорогими LLM‑агентами",
+        "summary": "Делюсь опытом перехода от чата GPT к работе с агентом в проекте. О проблемах и решениях. Использую плагины VS Code и недорогие модели, поэтому правило простое: одна задача = одна сессия . Но новая сессия ничего не знает о предыдущей!? Рассказываю о том что пробовал сам, про сохранение контекста в файлах проекта и в iss…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-e511d08a5376",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122432/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122432",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "AI‑разработка. Пробуем повысить скорость и снизить когнитивную нагрузку на разработчика",
+        "summary": "Hi! Нейросети научились писать код быстрее, чем мы успеваем его осмысливать. Spec‑Driven Development отчасти решает эту проблему, но что делать, когда уже сами спецификации становятся источником когнитивной нагрузки? Можно ли сократить время исследования проекта агентами, сохранить контекст между моделями и при этом не…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "AI‑разработка. Пробуем повысить скорость и снизить когнитивную нагрузку на разработчика",
+        "summary": "Hi! Нейросети научились писать код быстрее, чем мы успеваем его осмысливать. Spec‑Driven Development отчасти решает эту проблему, но что делать, когда уже сами спецификации становятся источником когнитивной нагрузки? Можно ли сократить время исследования проекта агентами, сохранить контекст между моделями и при этом не…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-91cdddaa8264",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122166/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122166",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Зачем второй инженер, если агенты уже пишут и код, и тесты?",
+        "summary": "Раньше, пока мы писали код, сама среда заставляла остановиться и спросить: а правильное ли решение я вообще реализую? Теперь агент может написать код и тесты раньше, чем вы успеете задать этот вопрос. Предлагаю на примере одной задачи разобраться, как ваш коллега может вернуть эту полезную паузу, когда достаточно свери…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Зачем второй инженер, если агенты уже пишут и код, и тесты?",
+        "summary": "Раньше, пока мы писали код, сама среда заставляла остановиться и спросить: а правильное ли решение я вообще реализую? Теперь агент может написать код и тесты раньше, чем вы успеете задать этот вопрос. Предлагаю на примере одной задачи разобраться, как ваш коллега может вернуть эту полезную паузу, когда достаточно свери…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-1509b99e49e9",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/companies/otus/articles/1116068/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116068",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "[Перевод] Как внедрить ИИ-агентов в инфраструктуру и не сломать продакшен",
+        "summary": "Как доверить ИИ-агентам работу с инфраструктурой и при этом сохранить контроль над продакшеном? Команде инфраструктурных инженеров удалось автоматизировать обработку почти половины заявок, переложив контроль за действиями агентов на общую платформу. В статье разбираем её архитектуру и 11 защитных механизмов, которые ср…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "[Перевод] Как внедрить ИИ-агентов в инфраструктуру и не сломать продакшен",
+        "summary": "Как доверить ИИ-агентам работу с инфраструктурой и при этом сохранить контроль над продакшеном? Команде инфраструктурных инженеров удалось автоматизировать обработку почти половины заявок, переложив контроль за действиями агентов на общую платформу. В статье разбираем её архитектуру и 11 защитных механизмов, которые ср…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-6d478f2bd5d0",
+      "category": "ai",
+      "sourceId": "rss-habr-neuro",
+      "sourceName": "Habr (тег: нейросети)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122458/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122458",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "[Перевод] Редакторы задолбались: манифест против ИИ в научных публикациях",
+        "summary": "Перевод редакционной статьи журнала Learning, Media and Technology, где описываются проблемы, с которыми сталкивается гуманитарный журнал, заваленный \"научными\" ИИ-рукописями, и разные проблемы, вызванные массовым использованием генеративного ИИ для научной работы. Авторы: Ben Williamson, Felicitas Macgilchrist, John P…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "[Перевод] Редакторы задолбались: манифест против ИИ в научных публикациях",
+        "summary": "Перевод редакционной статьи журнала Learning, Media and Technology, где описываются проблемы, с которыми сталкивается гуманитарный журнал, заваленный \"научными\" ИИ-рукописями, и разные проблемы, вызванные массовым использованием генеративного ИИ для научной работы. Авторы: Ben Williamson, Felicitas Macgilchrist, John P…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-4e0f97b7590e",
+      "category": "ai",
+      "sourceId": "rss-habr-neuro",
+      "sourceName": "Habr (тег: нейросети)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122426/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122426",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "65M параметров и 26 tok/s на голой ESP32-S3 (8 МБ Flash, 2 МБ PSRAM)",
+        "summary": "Недавно по техно-новостям разошлась история про проект esp32-ai ( slvDev ), где на микроконтроллере ESP32-S3 (16 МБ Flash, 8 МБ PSRAM) удалось запустить офлайн-LLM на 28.9M параметров со скоростью ~9.5 tok/s . У меня на столе лежала младшая плата — ESP32-S3-N8R2 , у которой вдвое меньше Flash (8 МБ) и вчетверо меньше P…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "65M параметров и 26 tok/s на голой ESP32-S3 (8 МБ Flash, 2 МБ PSRAM)",
+        "summary": "Недавно по техно-новостям разошлась история про проект esp32-ai ( slvDev ), где на микроконтроллере ESP32-S3 (16 МБ Flash, 8 МБ PSRAM) удалось запустить офлайн-LLM на 28.9M параметров со скоростью ~9.5 tok/s . У меня на столе лежала младшая плата — ESP32-S3-N8R2 , у которой вдвое меньше Flash (8 МБ) и вчетверо меньше P…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-eb13a3edbe5d",
+      "category": "ai",
+      "sourceId": "rss-habr-neuro",
+      "sourceName": "Habr (тег: нейросети)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122320/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122320",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "«Подтвердите, что вам есть 18». А теперь сделайте это для 100+ млн аккаунтов",
+        "summary": "Помните, я рассказывал на Хабре , как обанкротилась Character.AI — и вместе с нейросетями на торги выставили переписки миллионов людей с виртуальными психологами, любовниками и друзьями? Продажу разрешили. Цена выросла до $32 млн — вместе с историей разговоров. Вот только как отделить детские переписки от взрослых, до …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "«Подтвердите, что вам есть 18». А теперь сделайте это для 100+ млн аккаунтов",
+        "summary": "Помните, я рассказывал на Хабре , как обанкротилась Character.AI — и вместе с нейросетями на торги выставили переписки миллионов людей с виртуальными психологами, любовниками и друзьями? Продажу разрешили. Цена выросла до $32 млн — вместе с историей разговоров. Вот только как отделить детские переписки от взрослых, до …",
         "bullets": []
       }
     },
@@ -2010,6 +2463,367 @@
       }
     },
     {
+      "id": "rss-d48274df919e",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-18",
+      "url": "https://vc.ru/id16565/3334118-rabota-cheloveka-v-epokhu-ai-vvod-mfa-kodov?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Кажется, единственная работа, которая осталась человеку, - вводить MFA-коды для агентов",
+        "summary": "P.S. Будем откровенны - эта задача у меня тоже уже автоматизирована",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Кажется, единственная работа, которая осталась человеку, - вводить MFA-коды для агентов",
+        "summary": "P.S. Будем откровенны - эта задача у меня тоже уже автоматизирована",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-29de0ad2fc15",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-18",
+      "url": "https://vc.ru/id16565/3334101-gpt-6-3-astra-risuyet-monu-lizu-v-paint?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Если вас еще не впечатлили GPT-6.3 Astra и computer use, посмотрите, как модель рисует Мону Лизу в Paint",
+        "summary": "Josh Bickett дал GPT-6.3 Astra мышку и JS Paint (браузерный клон того самого MS Paint из Windows) и попросил нарисовать Мону Лизу. Модель сама выбирает цвета из палитры, кисти и рисует мазок за мазком, как человек.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Если вас еще не впечатлили GPT-6.3 Astra и computer use, посмотрите, как модель рисует Мону Лизу в Paint",
+        "summary": "Josh Bickett дал GPT-6.3 Astra мышку и JS Paint (браузерный клон того самого MS Paint из Windows) и попросил нарисовать Мону Лизу. Модель сама выбирает цвета из палитры, кисти и рисует мазок за мазком, как человек.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-3273289bbb46",
+      "category": "practice",
+      "sourceId": "rss-vc-neuro",
+      "sourceName": "vc.ru (тег: нейросети)",
+      "date": "2026-12-18",
+      "url": "https://vc.ru/ai/3333664-magi-2-ot-sand-ai-v-rossii?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "MAGI-2 в России: полминуты Full HD со звуком за 218 ₽ и где её запускать",
+        "summary": "Когда я первый раз запускал MAGI-2 от Sand AI, думал, что за полминуты Full HD со звуком с меня спишут как за Seedance 2.5, больше трёх тысяч. На cyhub.ai списали 218 ₽. Десять секунд там стоят 73 ₽, а другие агрегаторы просят за них от 118 до 300 ₽.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "MAGI-2 в России: полминуты Full HD со звуком за 218 ₽ и где её запускать",
+        "summary": "Когда я первый раз запускал MAGI-2 от Sand AI, думал, что за полминуты Full HD со звуком с меня спишут как за Seedance 2.5, больше трёх тысяч. На cyhub.ai списали 218 ₽. Десять секунд там стоят 73 ₽, а другие агрегаторы просят за них от 118 до 300 ₽.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-f2a21226173b",
+      "category": "practice",
+      "sourceId": "rss-vc-neuro",
+      "sourceName": "vc.ru (тег: нейросети)",
+      "date": "2026-12-18",
+      "url": "https://vc.ru/ai/3333663-happywan-v-rossii-preimushchestva-i-tseny?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "HappyWan (Wan 4) в России: где он есть и почему выходит втрое дешевле Seedance 2.5",
+        "summary": "HappyWan, которого в новостях зовут Wan 4, Alibaba выпустила 7 декабря, а в России он уже работает на cyhub.ai, где я его с тех пор и гоняю. Десять секунд в 720p там стоят 143 ₽. Seedance 2.5 на том же сайте за такой же ролик просит 451 ₽, то есть втрое больше.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "HappyWan (Wan 4) в России: где он есть и почему выходит втрое дешевле Seedance 2.5",
+        "summary": "HappyWan, которого в новостях зовут Wan 4, Alibaba выпустила 7 декабря, а в России он уже работает на cyhub.ai, где я его с тех пор и гоняю. Десять секунд в 720p там стоят 143 ₽. Seedance 2.5 на том же сайте за такой же ролик просит 451 ₽, то есть втрое больше.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-165fe78a58eb",
+      "category": "practice",
+      "sourceId": "rss-vc-neuro",
+      "sourceName": "vc.ru (тег: нейросети)",
+      "date": "2026-12-18",
+      "url": "https://vc.ru/id1456499/3333937-ai-spec-video-rolik-na-malinu-v-shokolade-frambini?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Ai spec видео-ролик на малину в шоколаде Frambini",
+        "summary": "С целью показать возможности Ai",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Ai spec видео-ролик на малину в шоколаде Frambini",
+        "summary": "С целью показать возможности Ai",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-269164b4d4cf",
+      "category": "practice",
+      "sourceId": "rss-vc-neuro",
+      "sourceName": "vc.ru (тег: нейросети)",
+      "date": "2026-12-18",
+      "url": "https://vc.ru/id6217896/3324071-kak-sozdat-zvukorezhisjora-na-neirosetjah?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Из часа записи — 37 минут чистого звука: как я собрал себе звукорежиссёра на нейросетях",
+        "summary": "Озвучка аудиокниг выглядит как идеальная подработка для домоседов: микрофон, тихая комната и голос. На деле две трети времени уходит не на чтение, а на отслушивание или редактирование записи. Рассказываю, как устроена эта работа изнутри и как я за три месяца собрал себе цифрового звукорежиссёра.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Из часа записи — 37 минут чистого звука: как я собрал себе звукорежиссёра на нейросетях",
+        "summary": "Озвучка аудиокниг выглядит как идеальная подработка для домоседов: микрофон, тихая комната и голос. На деле две трети времени уходит не на чтение, а на отслушивание или редактирование записи. Рассказываю, как устроена эта работа изнутри и как я за три месяца собрал себе цифрового звукорежиссёра.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-b67ea5d13f23",
+      "category": "practice",
+      "sourceId": "rss-vc-neuro",
+      "sourceName": "vc.ru (тег: нейросети)",
+      "date": "2026-12-18",
+      "url": "https://vc.ru/ai/3331957-ii-i-biurokratiia-glavnie-sobytia-nedeli-dlia-biznesa?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "ИИ ускоряет хакеров, агенты строят бюрократию: 5 новостей недели для бизнеса",
+        "summary": "Эта неделя показала, что ИИ умеет экономить время, заставляет агентов плодить согласования и заставляет бизнес внимательнее смотреть на счета за токены. Пять событий, которые стоит знать руководителям и главное — что с ними делать.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "ИИ ускоряет хакеров, агенты строят бюрократию: 5 новостей недели для бизнеса",
+        "summary": "Эта неделя показала, что ИИ умеет экономить время, заставляет агентов плодить согласования и заставляет бизнес внимательнее смотреть на счета за токены. Пять событий, которые стоит знать руководителям и главное — что с ними делать.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-5816a6216c86",
+      "category": "practice",
+      "sourceId": "rss-habr-claude",
+      "sourceName": "Habr (тег: Claude)",
+      "date": "2026-12-18",
+      "url": "https://habr.com/ru/companies/hexlet/articles/1121876/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121876",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "[Перевод] Как разрабатывать приложения с Claude Code: 10 советов",
+        "summary": "Разрабатывая браузерную 3D-игру про сноубординг, Claude Code добавил автопилот и возможность тестировать игру без отрисовки кадров. За десять секунд агент провёл 36 тестовых заездов и выяснил, что за двух персонажей можно победить, просто зажав одну клавишу. Другой баг, из-за которого игрок терял уже заработанные очки,…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "[Перевод] Как разрабатывать приложения с Claude Code: 10 советов",
+        "summary": "Разрабатывая браузерную 3D-игру про сноубординг, Claude Code добавил автопилот и возможность тестировать игру без отрисовки кадров. За десять секунд агент провёл 36 тестовых заездов и выяснил, что за двух персонажей можно победить, просто зажав одну клавишу. Другой баг, из-за которого игрок терял уже заработанные очки,…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-90f83e9d2255",
+      "category": "practice",
+      "sourceId": "rss-habr-claude",
+      "sourceName": "Habr (тег: Claude)",
+      "date": "2026-12-18",
+      "url": "https://habr.com/ru/articles/1121874/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121874",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Как взвесить главу Anthropic по видео",
+        "summary": "Три года назад я смотрел почти все интервью с главным по Anthropic — и мне хорошо запомнился его образ. Потом многие выступления я уже не смотрел , а слушал , и образ исчез из головы, но вот недавно увидел как он выглядит сейчас. А он — ощутимо изменился! Но как? Мы живем почти в сингулярности, поэтому стало интересно …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Как взвесить главу Anthropic по видео",
+        "summary": "Три года назад я смотрел почти все интервью с главным по Anthropic — и мне хорошо запомнился его образ. Потом многие выступления я уже не смотрел , а слушал , и образ исчез из головы, но вот недавно увидел как он выглядит сейчас. А он — ощутимо изменился! Но как? Мы живем почти в сингулярности, поэтому стало интересно …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-cbd0d21328f4",
+      "category": "practice",
+      "sourceId": "rss-habr-claude",
+      "sourceName": "Habr (тег: Claude)",
+      "date": "2026-12-18",
+      "url": "https://habr.com/ru/companies/syntx_ai/articles/1121662/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121662",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "ChatGPT и Claude не забывают данные, даже когда соглашаются: что показал бенчмарк MemCtrl",
+        "summary": "Если попросить чат‑бота забыть ваш адрес или телефон, он вежливо согласится и скажет, что обновил память. Но верить этому рано: в новом чате те же данные легко всплывают снова. Вот самый наглядный пример из исследования MemCtrl. ChatGPT подтвердил, что забыл личные данные, а потом в новом чате вписал их в анкету: 16 по…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "ChatGPT и Claude не забывают данные, даже когда соглашаются: что показал бенчмарк MemCtrl",
+        "summary": "Если попросить чат‑бота забыть ваш адрес или телефон, он вежливо согласится и скажет, что обновил память. Но верить этому рано: в новом чате те же данные легко всплывают снова. Вот самый наглядный пример из исследования MemCtrl. ChatGPT подтвердил, что забыл личные данные, а потом в новом чате вписал их в анкету: 16 по…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-30f05caf41d0",
+      "category": "practice",
+      "sourceId": "rss-habr-claude",
+      "sourceName": "Habr (тег: Claude)",
+      "date": "2026-12-18",
+      "url": "https://habr.com/ru/articles/1121768/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121768",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Anthropic выделила $100 млн на проверку десятков тысяч биологических открытий ИИ",
+        "summary": "Компания Anthropic сообщила , что ИИ‑агенты Claude всего за два месяца совершили десятки тысяч потенциальных открытий в области биологии. Теперь компания передает сотни таких находок сторонним учёным, предоставляя им финансирование в размере до $100 млн для проверки результатов в лабораторных условиях. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Anthropic выделила $100 млн на проверку десятков тысяч биологических открытий ИИ",
+        "summary": "Компания Anthropic сообщила , что ИИ‑агенты Claude всего за два месяца совершили десятки тысяч потенциальных открытий в области биологии. Теперь компания передает сотни таких находок сторонним учёным, предоставляя им финансирование в размере до $100 млн для проверки результатов в лабораторных условиях. Читать далее",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a8d9d012c7c3",
+      "category": "practice",
+      "sourceId": "rss-habr-claude",
+      "sourceName": "Habr (тег: Claude)",
+      "date": "2026-12-18",
+      "url": "https://habr.com/ru/companies/ru_mts/articles/1113986/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113986",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Агента нанять нельзя сэкономить",
+        "summary": "В ноябре я заплатил ИИ-агенту 16 рублей за день работы. За эти деньги он сопоставил 208 обложек статей корпоративного блога с полутора тысячами моих картинок-заготовок, а напоследок написал утилиту, которая теперь самостоятельно делает ту же работу раз в месяц без единого токена. Если бы агент продолжал смотреть каждую…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Агента нанять нельзя сэкономить",
+        "summary": "В ноябре я заплатил ИИ-агенту 16 рублей за день работы. За эти деньги он сопоставил 208 обложек статей корпоративного блога с полутора тысячами моих картинок-заготовок, а напоследок написал утилиту, которая теперь самостоятельно делает ту же работу раз в месяц без единого токена. Если бы агент продолжал смотреть каждую…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-5cd8e665bf10",
+      "category": "practice",
+      "sourceId": "rss-habr-claude",
+      "sourceName": "Habr (тег: Claude)",
+      "date": "2026-12-18",
+      "url": "https://habr.com/ru/articles/1121714/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121714",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Промпт вместо профессии? Эффективность программистов в вайбкодинге",
+        "summary": "На примере небольшого, но полноценного веб-сервиса попробую честно ответить на вопрос: нужны ли в вайбкодинге программистское образование и опыт, или хватит толкового человека с хорошей ИИ-моделью? Есть ли у профессионала хоть какое-то преимущество? Я собрал сервис вишлистов исключительно вайбкодингом: не выбирал стек,…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Промпт вместо профессии? Эффективность программистов в вайбкодинге",
+        "summary": "На примере небольшого, но полноценного веб-сервиса попробую честно ответить на вопрос: нужны ли в вайбкодинге программистское образование и опыт, или хватит толкового человека с хорошей ИИ-моделью? Есть ли у профессионала хоть какое-то преимущество? Я собрал сервис вишлистов исключительно вайбкодингом: не выбирал стек,…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-b352c064ac83",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-18",
+      "url": "https://habr.com/ru/companies/bothub/articles/1122206/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122206",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Google выпустила Gemini Helium",
+        "summary": "Google представила Gemini Helium. Новая, быстрая и относительно дешевая модель для повседневной работы с большим количеством запросов. Лучше всего походит для разработки, автоматизации процессов и многошаговых задач. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Google выпустила Gemini Helium",
+        "summary": "Google представила Gemini Helium. Новая, быстрая и относительно дешевая модель для повседневной работы с большим количеством запросов. Лучше всего походит для разработки, автоматизации процессов и многошаговых задач. Читать далее",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-772304b6e87a",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-18",
+      "url": "https://habr.com/ru/articles/1122090/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122090",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "День первый с Gemini Decision 2: память ИИ-агентов для 5 IDE быстрее в 1.77x, 0/40 -> 40/40 и отказ от реранкера",
+        "summary": "Перевёл CrossMem v1.12.20 и AntiGravity Features v5.8.11 (общая локальная память в SQLite для AntiGravity, Codex, Claude Code, OpenCode и Kiro) на Gemini Decision 2 в день релиза. Внутри: живой A/B-стенд на 106 карточках (665 мс, 1.77x быстрее, 0 выходных токенов), разбор слепого теста 0/40 -> 40/40, Smart /compact (9/…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "День первый с Gemini Decision 2: память ИИ-агентов для 5 IDE быстрее в 1.77x, 0/40 -> 40/40 и отказ от реранкера",
+        "summary": "Перевёл CrossMem v1.12.20 и AntiGravity Features v5.8.11 (общая локальная память в SQLite для AntiGravity, Codex, Claude Code, OpenCode и Kiro) на Gemini Decision 2 в день релиза. Внутри: живой A/B-стенд на 106 карточках (665 мс, 1.77x быстрее, 0 выходных токенов), разбор слепого теста 0/40 -> 40/40, Smart /compact (9/…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-148b513d668a",
+      "category": "ai",
+      "sourceId": "rss-habr-neuro",
+      "sourceName": "Habr (тег: нейросети)",
+      "date": "2026-12-18",
+      "url": "https://habr.com/ru/articles/1121674/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121674",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Обучаем с нуля русскоязычную T2I модель генерации изображений 0.4B (Sana-DiT + DC-AE) без предобученных весов — Часть 1",
+        "summary": "Создание моделей генерации изображений \"Text-to-Image\" зачастую ассоциируется с крупными моделями уровня FLUX или Stable Diffusion на миллиарды параметров, где обучение с нуля может длиться месяцами на огромных датасетах и вычислительных кластерах из сотен H100. Но для небольших узкоспециализированных генераторов изобр…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Обучаем с нуля русскоязычную T2I модель генерации изображений 0.4B (Sana-DiT + DC-AE) без предобученных весов — Часть 1",
+        "summary": "Создание моделей генерации изображений \"Text-to-Image\" зачастую ассоциируется с крупными моделями уровня FLUX или Stable Diffusion на миллиарды параметров, где обучение с нуля может длиться месяцами на огромных датасетах и вычислительных кластерах из сотен H100. Но для небольших узкоспециализированных генераторов изобр…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-e907381ed2a4",
+      "category": "ai",
+      "sourceId": "rss-habr-neuro",
+      "sourceName": "Habr (тег: нейросети)",
+      "date": "2026-12-18",
+      "url": "https://habr.com/ru/articles/1122162/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122162",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Исследователи представили нейросеть, которая «застряла в прошлом»: её обучили на данных до конца 1999 года",
+        "summary": "Исследователи General Reasoning выпустили Relic‑Y2K-20B‑Chat — языковую модель на 20 млрд параметров с границей знаний до 31 декабря 1999 года. Модель отвечает так, будто XXI век ещё не наступил, а информацию ищет в интернете до 2000 года. Веса модели открыты. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Исследователи представили нейросеть, которая «застряла в прошлом»: её обучили на данных до конца 1999 года",
+        "summary": "Исследователи General Reasoning выпустили Relic‑Y2K-20B‑Chat — языковую модель на 20 млрд параметров с границей знаний до 31 декабря 1999 года. Модель отвечает так, будто XXI век ещё не наступил, а информацию ищет в интернете до 2000 года. Веса модели открыты. Читать далее",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-b08b45c920f1",
+      "category": "ai",
+      "sourceId": "rss-habr-neuro",
+      "sourceName": "Habr (тег: нейросети)",
+      "date": "2026-12-18",
+      "url": "https://habr.com/ru/companies/naumen/articles/1122128/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122128",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Как сохранить контекст при работе с ИИ",
+        "summary": "Вы уже несколько часов работаете с нейросетью над одной задачей. Обсуждаете варианты, уточняете требования, вносите правки. И вдруг ИИ снова предлагает то, от чего вы отказались еще в начале разговора. Приходится напоминать о договоренностях, а начинать новый чат не хочется — ведь тогда нужно объяснять все заново. Вмес…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Как сохранить контекст при работе с ИИ",
+        "summary": "Вы уже несколько часов работаете с нейросетью над одной задачей. Обсуждаете варианты, уточняете требования, вносите правки. И вдруг ИИ снова предлагает то, от чего вы отказались еще в начале разговора. Приходится напоминать о договоренностях, а начинать новый чат не хочется — ведь тогда нужно объяснять все заново. Вмес…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-0afba3ca47e2",
+      "category": "ai",
+      "sourceId": "rss-habr-neuro",
+      "sourceName": "Habr (тег: нейросети)",
+      "date": "2026-12-18",
+      "url": "https://habr.com/ru/companies/speshu_ai/articles/1121994/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121994",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Seedance 2.6 против Kling 4.5 и HappyWan. Как на самом деле снимали рекламное демо ByteDance",
+        "summary": "На съёмках короткометражки «Этот момент» режиссёр Сюй Хунъюй смог примерно через две минуты увидеть, как в отснятой сцене будут выглядеть эффекты. В кадре играли живые актёры, а для работы с изображением команда использовала новую видеомодель ByteDance — Seedance 2.6. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Seedance 2.6 против Kling 4.5 и HappyWan. Как на самом деле снимали рекламное демо ByteDance",
+        "summary": "На съёмках короткометражки «Этот момент» режиссёр Сюй Хунъюй смог примерно через две минуты увидеть, как в отснятой сцене будут выглядеть эффекты. В кадре играли живые актёры, а для работы с изображением команда использовала новую видеомодель ByteDance — Seedance 2.6. Читать далее",
+        "bullets": []
+      }
+    },
+    {
       "id": "rss-68b223ca4c39",
       "category": "ai",
       "sourceId": "rss-google-ai",
@@ -2367,6 +3181,25 @@
       "ru": {
         "title": "CP+ 2027 Detailed – Largest Edition Yet, Video Talks and 200 Years of Photography",
         "summary": "CP+ 2027 is shaping up to be the biggest edition of Japan’s camera and imaging show so far, guys. The organizers have just shared the full program, and next to more than 1,000 booths, there is a lot here for video shooters: around 800 talk sessions, AI-themed sessions, and a special project that looks back at 200 years…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-6726b354cb81",
+      "category": "practice",
+      "sourceId": "rss-habr-claude",
+      "sourceName": "Habr (тег: Claude)",
+      "date": "2026-12-17",
+      "url": "https://habr.com/ru/companies/otus/articles/1121576/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121576",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "В Anthropic считают, что технологическая сингулярность уже началась",
+        "summary": "В Anthropic считают, что технологическая сингулярность наступила ещё летом 2026 года. По словам сооснователя компании Джека Кларка, темпы научных открытий с помощью ИИ вскоре могут стать настолько высокими, что человек перестанет успевать их осмысливать. Впрочем, далеко не все исследователи разделяют эту оценку. Разбир…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "В Anthropic считают, что технологическая сингулярность уже началась",
+        "summary": "В Anthropic считают, что технологическая сингулярность наступила ещё летом 2026 года. По словам сооснователя компании Джека Кларка, темпы научных открытий с помощью ИИ вскоре могут стать настолько высокими, что человек перестанет успевать их осмысливать. Впрочем, далеко не все исследователи разделяют эту оценку. Разбир…",
         "bullets": []
       }
     },
@@ -2998,6 +3831,44 @@
       }
     },
     {
+      "id": "rss-029bd0e12423",
+      "category": "photo_video",
+      "sourceId": "rss-habr-davinci",
+      "sourceName": "Habr (тег: DaVinci Resolve)",
+      "date": "2026-12-04",
+      "url": "https://habr.com/ru/articles/1115348/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115348",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Выпуск обновления DaVinci Resolve 21.2.1",
+        "summary": "В начале декабря 2026 года разработчики из Blackmagic представили выпуск DaVinci Resolve 21.2.1. Инструмент объединяет редактирование, цветокоррекцию, визуальные эффекты, анимацию и постобработку. В этой версии проекта добавлены новые функции, в том числе инструменты на основе ИИ для улучшения различных этапов постпрод…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Выпуск обновления DaVinci Resolve 21.2.1",
+        "summary": "В начале декабря 2026 года разработчики из Blackmagic представили выпуск DaVinci Resolve 21.2.1. Инструмент объединяет редактирование, цветокоррекцию, визуальные эффекты, анимацию и постобработку. В этой версии проекта добавлены новые функции, в том числе инструменты на основе ИИ для улучшения различных этапов постпрод…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-82577658c817",
+      "category": "photo_video",
+      "sourceId": "rss-habr-montage",
+      "sourceName": "Habr (тег: видеомонтаж)",
+      "date": "2026-11-30",
+      "url": "https://habr.com/ru/articles/1114054/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114054",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Premiere Pro, DaVinci Resolve или CapCut: какую программу изучать в 2027 году?",
+        "summary": "Вы хотите научиться монтировать видео, открываете каталог курсов и сталкиваетесь с разбросом цен. За обучение DaVinci Resolve просят около 41 тысячи рублей, за Premiere Pro – 54 тысячи, а комплексная программа с несколькими редакторами стоит больше 150 тысяч. При этом у DaVinci есть бесплатная версия, в которой можно в…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Premiere Pro, DaVinci Resolve или CapCut: какую программу изучать в 2027 году?",
+        "summary": "Вы хотите научиться монтировать видео, открываете каталог курсов и сталкиваетесь с разбросом цен. За обучение DaVinci Resolve просят около 41 тысячи рублей, за Premiere Pro – 54 тысячи, а комплексная программа с несколькими редакторами стоит больше 150 тысяч. При этом у DaVinci есть бесплатная версия, в которой можно в…",
+        "bullets": []
+      }
+    },
+    {
       "id": "rss-db9b5e148411",
       "category": "games",
       "sourceId": "rss-steam",
@@ -3032,6 +3903,272 @@
       "ru": {
         "title": "Team Fortress 2 Update Released",
         "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: For mod developers: Updated Rubikon",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-702aa47766cd",
+      "category": "photo_video",
+      "sourceId": "rss-habr-davinci",
+      "sourceName": "Habr (тег: DaVinci Resolve)",
+      "date": "2026-10-31",
+      "url": "https://habr.com/ru/articles/1101648/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1101648",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Выпуск обновления DaVinci Resolve 21.1.2",
+        "summary": "В конце октября 2026 года разработчики из Blackmagic представили выпуск DaVinci Resolve 21.1.2. Инструмент объединяет редактирование, цветокоррекцию, визуальные эффекты, анимацию и постобработку. В этой версии проекта добавлены новые функции, в том числе инструменты на основе ИИ для улучшения различных этапов постпрода…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Выпуск обновления DaVinci Resolve 21.1.2",
+        "summary": "В конце октября 2026 года разработчики из Blackmagic представили выпуск DaVinci Resolve 21.1.2. Инструмент объединяет редактирование, цветокоррекцию, визуальные эффекты, анимацию и постобработку. В этой версии проекта добавлены новые функции, в том числе инструменты на основе ИИ для улучшения различных этапов постпрода…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-88ddac84248e",
+      "category": "photo_video",
+      "sourceId": "rss-habr-davinci",
+      "sourceName": "Habr (тег: DaVinci Resolve)",
+      "date": "2026-10-20",
+      "url": "https://habr.com/ru/articles/1096142/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1096142",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "DaVinci Resolve 2026: монтаж, цвет, экспорт — полный практикум",
+        "summary": "DaVinci Resolve скачивают как программу для видеомонтажа. Но открыв её первый раз, видишь не одну монтажную панель, а шесть рабочих областей. Каждая решает свой этап постпроизводства: организация материалов, монтаж, цветокоррекция, визуальные эффекты, звук и выпуск финального файла. Это не случайность. Решения, приняты…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "DaVinci Resolve 2026: монтаж, цвет, экспорт — полный практикум",
+        "summary": "DaVinci Resolve скачивают как программу для видеомонтажа. Но открыв её первый раз, видишь не одну монтажную панель, а шесть рабочих областей. Каждая решает свой этап постпроизводства: организация материалов, монтаж, цветокоррекция, визуальные эффекты, звук и выпуск финального файла. Это не случайность. Решения, приняты…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-48ffc0126ecc",
+      "category": "photo_video",
+      "sourceId": "rss-habr-montage",
+      "sourceName": "Habr (тег: видеомонтаж)",
+      "date": "2026-10-12",
+      "url": "https://habr.com/ru/articles/1093430/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1093430",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "V‑GEN: автономный генератор теленовостей и видеосюжетов на Google Gemini и FFmpeg",
+        "summary": "V-GEN — локальный сервис с веб-интерфейсом, который собирает новостные ролики сам «под ключ»: от живого поиска инфоповодов до готового Full HD файла с русским именем для эфирного плейлиста. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "V‑GEN: автономный генератор теленовостей и видеосюжетов на Google Gemini и FFmpeg",
+        "summary": "V-GEN — локальный сервис с веб-интерфейсом, который собирает новостные ролики сам «под ключ»: от живого поиска инфоповодов до готового Full HD файла с русским именем для эфирного плейлиста. Читать далее",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-ba7094b3de92",
+      "category": "photo_video",
+      "sourceId": "rss-habr-montage",
+      "sourceName": "Habr (тег: видеомонтаж)",
+      "date": "2026-10-09",
+      "url": "https://habr.com/ru/articles/1092332/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1092332",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Вайбкодим плагины для open‑source видеоредактора",
+        "summary": "В этой статье будет инструкция, как создавать плагины для open-source видеоредактора Wunjo Make самостоятельно или через Claude Code, Codex, Cursor. Для этого в репозитории я добавил код сборщика и умения для облачных языковых моделей. Плагины могут работать с локальными нейронными сетями или через API, а также управля…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Вайбкодим плагины для open‑source видеоредактора",
+        "summary": "В этой статье будет инструкция, как создавать плагины для open-source видеоредактора Wunjo Make самостоятельно или через Claude Code, Codex, Cursor. Для этого в репозитории я добавил код сборщика и умения для облачных языковых моделей. Плагины могут работать с локальными нейронными сетями или через API, а также управля…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-c84bdb316aee",
+      "category": "photo_video",
+      "sourceId": "rss-habr-montage",
+      "sourceName": "Habr (тег: видеомонтаж)",
+      "date": "2026-09-29",
+      "url": "https://habr.com/ru/articles/1087942/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1087942",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Синхронизация камер по звуку без хлопушки: что я понял, пока делал плагин для Premiere Pro с нейросетью",
+        "summary": "Я монтажер, не программист. За месяц вместе с нейросетью сделал плагин для Premiere Pro: он синхронизирует камеры с рекордером по звуку, режет паузы и дубли и собирает секвенцию. Историю я уже рассказывал на vc.ru, а здесь будут внутренности: как найти сдвиг между файлами, почему одного порога корреляции мало, как отли…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Синхронизация камер по звуку без хлопушки: что я понял, пока делал плагин для Premiere Pro с нейросетью",
+        "summary": "Я монтажер, не программист. За месяц вместе с нейросетью сделал плагин для Premiere Pro: он синхронизирует камеры с рекордером по звуку, режет паузы и дубли и собирает секвенцию. Историю я уже рассказывал на vc.ru, а здесь будут внутренности: как найти сдвиг между файлами, почему одного порога корреляции мало, как отли…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-58d3d83c9301",
+      "category": "photo_video",
+      "sourceId": "rss-habr-montage",
+      "sourceName": "Habr (тег: видеомонтаж)",
+      "date": "2026-09-23",
+      "url": "https://habr.com/ru/articles/1085540/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1085540",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Приложение Adobe Premiere вышло на Android, но предъявляет высокие требования к объёму оперативной памяти",
+        "summary": "Adobe выпустила бесплатное приложение для видеомонтажа Adobe Premiere для мобильной операционной системы Android. Эта версия сервиса предлагает множество возможностей, включая создание звука студийного качества при помощи функции Enhance Audio. Также доступны многодорожечная шкала времени для наложения видео и музыки, …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Приложение Adobe Premiere вышло на Android, но предъявляет высокие требования к объёму оперативной памяти",
+        "summary": "Adobe выпустила бесплатное приложение для видеомонтажа Adobe Premiere для мобильной операционной системы Android. Эта версия сервиса предлагает множество возможностей, включая создание звука студийного качества при помощи функции Enhance Audio. Также доступны многодорожечная шкала времени для наложения видео и музыки, …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-b8e171fe1fd1",
+      "category": "photo_video",
+      "sourceId": "rss-habr-davinci",
+      "sourceName": "Habr (тег: DaVinci Resolve)",
+      "date": "2026-09-17",
+      "url": "https://habr.com/ru/articles/1083120/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1083120",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Обучение DaVinci Resolve 2026: топ-5 курсов монтажа и цветокоррекции",
+        "summary": "Курсы DaVinci Resolve в 2026 году перестали быть нишевой историей для колористов. Программа бесплатна в базовой версии, работает на Windows, macOS и Linux, а за последний год получила столько ИИ-инструментов, что монтажеры на Adobe Premiere начали смотреть в ее сторону всерьез. В статье разберем 5 программ с Хабр Курсо…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Обучение DaVinci Resolve 2026: топ-5 курсов монтажа и цветокоррекции",
+        "summary": "Курсы DaVinci Resolve в 2026 году перестали быть нишевой историей для колористов. Программа бесплатна в базовой версии, работает на Windows, macOS и Linux, а за последний год получила столько ИИ-инструментов, что монтажеры на Adobe Premiere начали смотреть в ее сторону всерьез. В статье разберем 5 программ с Хабр Курсо…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-6156d01f8283",
+      "category": "photo_video",
+      "sourceId": "rss-habr-montage",
+      "sourceName": "Habr (тег: видеомонтаж)",
+      "date": "2026-09-15",
+      "url": "https://habr.com/ru/articles/1082354/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1082354",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Gen‑A получила «Оскар» для стартапов",
+        "summary": "Российская AI-медиаплатформа Gen-A стала победителем национальной « Стартех.Премии » в номинации « Лучший стартап с применением ИИ для бизнеса ». Команда российских программистов создала единую ИИ-платформу для комплексной обработки фото, видео и аудио для массового рынка и бизнеса и с начала 2026 года уже привлекла бо…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Gen‑A получила «Оскар» для стартапов",
+        "summary": "Российская AI-медиаплатформа Gen-A стала победителем национальной « Стартех.Премии » в номинации « Лучший стартап с применением ИИ для бизнеса ». Команда российских программистов создала единую ИИ-платформу для комплексной обработки фото, видео и аудио для массового рынка и бизнеса и с начала 2026 года уже привлекла бо…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-109df48245ea",
+      "category": "photo_video",
+      "sourceId": "rss-habr-davinci",
+      "sourceName": "Habr (тег: DaVinci Resolve)",
+      "date": "2026-09-09",
+      "url": "https://habr.com/ru/articles/1079988/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1079988",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Выпуск обновления DaVinci Resolve 21.1",
+        "summary": "8 сентября 2026 года разработчики из Blackmagic представили выпуск DaVinci Resolve 21.1. Инструмент объединяет редактирование, цветокоррекцию, визуальные эффекты, анимацию и постобработку. В этой версии проекта добавлены новые функции, в том числе инструменты на основе ИИ для улучшения различных этапов постпродакшна. В…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Выпуск обновления DaVinci Resolve 21.1",
+        "summary": "8 сентября 2026 года разработчики из Blackmagic представили выпуск DaVinci Resolve 21.1. Инструмент объединяет редактирование, цветокоррекцию, визуальные эффекты, анимацию и постобработку. В этой версии проекта добавлены новые функции, в том числе инструменты на основе ИИ для улучшения различных этапов постпродакшна. В…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-5d0cc6e9d055",
+      "category": "photo_video",
+      "sourceId": "rss-habr-davinci",
+      "sourceName": "Habr (тег: DaVinci Resolve)",
+      "date": "2026-07-28",
+      "url": "https://habr.com/ru/companies/ruvds/articles/1062500/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1062500",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Почему выбрать денойзер сложнее, чем написать свой",
+        "summary": "Устранение шума на видео с плёнки — тема объёмная, и эта индустрия меня не на шутку увлекла. Немногим раньше я даже обучил свой собственный компактный « устранитель шума Archivist » для плёнки, не найдя существующих альтернатив. Но такой путь самурая оказался жесток — 2 месяца потраченного времени и сотни сожжённых час…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Почему выбрать денойзер сложнее, чем написать свой",
+        "summary": "Устранение шума на видео с плёнки — тема объёмная, и эта индустрия меня не на шутку увлекла. Немногим раньше я даже обучил свой собственный компактный « устранитель шума Archivist » для плёнки, не найдя существующих альтернатив. Но такой путь самурая оказался жесток — 2 месяца потраченного времени и сотни сожжённых час…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-900bc473764b",
+      "category": "photo_video",
+      "sourceId": "rss-habr-montage",
+      "sourceName": "Habr (тег: видеомонтаж)",
+      "date": "2026-07-14",
+      "url": "https://habr.com/ru/articles/1058966/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1058966",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Kadr: видеоредактор, в котором Claude Code монтирует рядом с тобой",
+        "summary": "Kadr: видеоредактор, в котором Claude Code монтирует рядом с тобой Я задался вопросом: как должен выглядеть видеоредактор, если проектировать его в эпоху ИИ-агентов — не «редактор плюс кнопка с нейросетью», а инструмент, где агент работает на том же таймлайне, теми же операциями, что и человек? Ответа не нашлось, и я н…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Kadr: видеоредактор, в котором Claude Code монтирует рядом с тобой",
+        "summary": "Kadr: видеоредактор, в котором Claude Code монтирует рядом с тобой Я задался вопросом: как должен выглядеть видеоредактор, если проектировать его в эпоху ИИ-агентов — не «редактор плюс кнопка с нейросетью», а инструмент, где агент работает на том же таймлайне, теми же операциями, что и человек? Ответа не нашлось, и я н…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-e9a3385fe19d",
+      "category": "photo_video",
+      "sourceId": "rss-habr-montage",
+      "sourceName": "Habr (тег: видеомонтаж)",
+      "date": "2026-07-12",
+      "url": "https://habr.com/ru/articles/1058352/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1058352",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Поймал себя на мысли за чтением книги, что с появлением мощных моделей для вайбкодинга, я практически перестал общаться...",
+        "summary": "Поймал себя на мысли за чтением книги, что с появлением мощных моделей для вайбкодинга, я практически перестал общаться с пользователем, а постоянно создаю новые продукты и функционал. А это ведь путь в никуда. Я перестал собирать обратную связь, даже от самого себя. Например, я уже давно не пользуюсь Wunjo ( GitHub ре…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Поймал себя на мысли за чтением книги, что с появлением мощных моделей для вайбкодинга, я практически перестал общаться...",
+        "summary": "Поймал себя на мысли за чтением книги, что с появлением мощных моделей для вайбкодинга, я практически перестал общаться с пользователем, а постоянно создаю новые продукты и функционал. А это ведь путь в никуда. Я перестал собирать обратную связь, даже от самого себя. Например, я уже давно не пользуюсь Wunjo ( GitHub ре…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-907d0e43d439",
+      "category": "photo_video",
+      "sourceId": "rss-habr-davinci",
+      "sourceName": "Habr (тег: DaVinci Resolve)",
+      "date": "2026-04-15",
+      "url": "https://habr.com/ru/articles/1023142/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1023142",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Релиз DaVinci Resolve 21.0",
+        "summary": "13 апреля 2026 года разработчики из Blackmagic представили выпуск DaVinci Resolve 21.0. Инструмент объединяет редактирование, цветокоррекцию, визуальные эффекты, анимацию и постобработку. В этой версии проекта добавлены новые функции, в том числе инструменты на основе искусственного интеллекта (ИИ) для улучшения различ…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Релиз DaVinci Resolve 21.0",
+        "summary": "13 апреля 2026 года разработчики из Blackmagic представили выпуск DaVinci Resolve 21.0. Инструмент объединяет редактирование, цветокоррекцию, визуальные эффекты, анимацию и постобработку. В этой версии проекта добавлены новые функции, в том числе инструменты на основе искусственного интеллекта (ИИ) для улучшения различ…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-cba1409ee87b",
+      "category": "photo_video",
+      "sourceId": "rss-habr-davinci",
+      "sourceName": "Habr (тег: DaVinci Resolve)",
+      "date": "2026-02-14",
+      "url": "https://habr.com/ru/articles/996380/?utm_source=habrahabr&utm_medium=rss&utm_campaign=996380",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Выпуск обновления DaVinci Resolve 20.3.2",
+        "summary": "Разработчики из Blackmagic представили выпуск DaVinci Resolve 20.3.2. Инструмент объединяет редактирование, цветокоррекцию, визуальные эффекты, анимацию и постобработку. В этой версии проекта добавлены новые функции, в том числе инструменты на основе искусственного интеллекта (ИИ) для улучшения различных этапов постпро…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Выпуск обновления DaVinci Resolve 20.3.2",
+        "summary": "Разработчики из Blackmagic представили выпуск DaVinci Resolve 20.3.2. Инструмент объединяет редактирование, цветокоррекцию, визуальные эффекты, анимацию и постобработку. В этой версии проекта добавлены новые функции, в том числе инструменты на основе искусственного интеллекта (ИИ) для улучшения различных этапов постпро…",
         "bullets": []
       }
     }
