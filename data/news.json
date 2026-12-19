@@ -3894,15 +3894,15 @@
       "sourceName": "Steam News",
       "date": "2026-12-09",
       "url": "https://store.steampowered.com/news/298269/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Team Fortress 2 Update Released",
         "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed PDA and Sapper Festivizer models not drawing in the loadout screen (community fix from Piogre) Fixed not being able to throw a Festivized Flying Guillotine Fixed mi…",
         "bullets": []
       },
       "ru": {
-        "title": "Team Fortress 2 Update Released",
-        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed PDA and Sapper Festivizer models not drawing in the loadout screen (community fix from Piogre) Fixed not being able to throw a Festivized Flying Guillotine Fixed mi…",
+        "title": "Вышло обновление Team Fortress 2",
+        "summary": "Вышло обновление Team Fortress 2. Оно применится автоматически при перезапуске игры. Основные изменения включают: исправлено отображение моделей PDA и Sapper Festivizer в экране выбора снаряжения (сообщество, фикс от Piogre); исправлена невозможность бросать Festivized Flying Guillotine; исправлено...",
         "bullets": []
       }
     },
@@ -3913,15 +3913,15 @@
       "sourceName": "Steam News",
       "date": "2026-12-08",
       "url": "https://store.steampowered.com/news/298076/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Team Fortress 2 Update Released",
         "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security fixes for Mann vs. Machine",
         "bullets": []
       },
       "ru": {
-        "title": "Team Fortress 2 Update Released",
-        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security fixes for Mann vs. Machine",
+        "title": "Вышло обновление Team Fortress 2",
+        "summary": "Вышло обновление Team Fortress 2. Оно применится автоматически при перезапуске игры. Основные изменения включают: исправления безопасности для Mann vs. Machine",
         "bullets": []
       }
     },
@@ -3932,15 +3932,15 @@
       "sourceName": "Steam News",
       "date": "2026-12-08",
       "url": "https://store.steampowered.com/news/297840/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Team Fortress 2 Update Released",
         "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Happy Smissmas 2026! All players who play TF2 during the event will receive a Stuffed Stocking as a gift! Stockings contain goodies for good little Mercenaries. Featuring…",
         "bullets": []
       },
       "ru": {
-        "title": "Team Fortress 2 Update Released",
-        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Happy Smissmas 2026! All players who play TF2 during the event will receive a Stuffed Stocking as a gift! Stockings contain goodies for good little Mercenaries. Featuring…",
+        "title": "Вышло обновление Team Fortress 2",
+        "summary": "Вышло обновление Team Fortress 2. Оно применится автоматически при перезапуске игры. Основные изменения включают: Happy Smissmas 2026! Все игроки, которые будут играть в TF2 во время события, получат Stuffed Stocking в качестве подарка! В носках лежат приятные бонусы для послушных Mercenaries. В программе…",
         "bullets": []
       }
     },
@@ -3989,15 +3989,15 @@
       "sourceName": "Steam News",
       "date": "2026-11-25",
       "url": "https://store.steampowered.com/news/295560/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Team Fortress 2 Update Released",
         "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed clients not respawning when killed",
         "bullets": []
       },
       "ru": {
-        "title": "Team Fortress 2 Update Released",
-        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed clients not respawning when killed",
+        "title": "Вышло обновление Team Fortress 2",
+        "summary": "Вышло обновление Team Fortress 2. Оно применится автоматически при перезапуске игры. Основные изменения включают: исправлена ошибка, из-за которой клиенты не возрождались после смерти",
         "bullets": []
       }
     },
@@ -4008,15 +4008,15 @@
       "sourceName": "Steam News",
       "date": "2026-11-25",
       "url": "https://store.steampowered.com/news/295555/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Team Fortress 2 Update Released",
         "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: For mod developers: Updated Rubikon",
         "bullets": []
       },
       "ru": {
-        "title": "Team Fortress 2 Update Released",
-        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: For mod developers: Updated Rubikon",
+        "title": "Вышло обновление Team Fortress 2",
+        "summary": "Вышло обновление Team Fortress 2. Оно применится автоматически при перезапуске игры. Основные изменения: Для разработчиков модов: Обновлен Rubikon",
         "bullets": []
       }
     },
