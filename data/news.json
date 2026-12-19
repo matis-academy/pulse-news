@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:20:00Z",
+  "updated_at": "2026-12-19T19:51:31Z",
   "sources": [
     {
       "id": "rss-google-ai",
@@ -165,5 +165,2286 @@
       "enabled": true
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "id": "rss-62ac0a4ffafc",
+      "category": "practice",
+      "sourceId": "rss-verge-ai",
+      "sourceName": "The Verge AI",
+      "date": "2026-12-19",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "The year AI got better, and the backlash got worse",
+        "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "The year AI got better, and the backlash got worse",
+        "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-628588c4c4ef",
+      "category": "practice",
+      "sourceId": "rss-verge-ai",
+      "sourceName": "The Verge AI",
+      "date": "2026-12-19",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Our favorite Installer things of 2026",
+        "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching G…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Our favorite Installer things of 2026",
+        "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching G…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-915bda3b2b27",
+      "category": "skills",
+      "sourceId": "rss-hermes",
+      "sourceName": "NousResearch / Hermes Agent",
+      "date": "2026-12-19",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261219T064340Z-v1.0.7",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Hermes Agent canary canary.20261219T064340Z-v1.0.7",
+        "summary": "Hermes Agent v1.0.7+canary.20261219T064340Z (canary.20261219T064340Z-v1.0.7) Release Date: December 19, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Hermes Agent canary canary.20261219T064340Z-v1.0.7",
+        "summary": "Hermes Agent v1.0.7+canary.20261219T064340Z (canary.20261219T064340Z-v1.0.7) Release Date: December 19, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-5d3536447bb4",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-19",
+      "url": "https://petapixel.com/2026/12/19/we-retested-the-fujifilm-x-t6-autofocus-performance-with-boost-mode-on-and-off/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "We Retested the Fujifilm X-T6 Autofocus Performance with Boost Mode On and Off",
+        "summary": "This one is going to require some context. Recently, we took a solid first look at the Fujifilm X-T6, and I found its autofocus performance noticeably improved over previous Fujifilm bodies. Judging focusing effectiveness comes down to evaluating multiple tests and trying the camera in different scenarios, but hard-won…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "We Retested the Fujifilm X-T6 Autofocus Performance with Boost Mode On and Off",
+        "summary": "This one is going to require some context. Recently, we took a solid first look at the Fujifilm X-T6, and I found its autofocus performance noticeably improved over previous Fujifilm bodies. Judging focusing effectiveness comes down to evaluating multiple tests and trying the camera in different scenarios, but hard-won…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-84f8b1648055",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-19",
+      "url": "https://petapixel.com/2026/12/19/a-three-year-journey-to-digitize-a-19th-century-astrophotography-glass-plate-collection/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "The Three-Year Journey to Digitize a 19th-Century Astrophotography Glass Plate Collection",
+        "summary": "Anaelle Nadia Roc, a second-year PhD student in the department of astronomy at Columbia University in New York City, has spent the past three years helping to digitize the astrophotography collection of Lewis Morris Rutherfurd (1816–1892), a lawyer-turned-astronomer. [ Read More ]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "The Three-Year Journey to Digitize a 19th-Century Astrophotography Glass Plate Collection",
+        "summary": "Anaelle Nadia Roc, a second-year PhD student in the department of astronomy at Columbia University in New York City, has spent the past three years helping to digitize the astrophotography collection of Lewis Morris Rutherfurd (1816–1892), a lawyer-turned-astronomer. [ Read More ]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-426f11749839",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-19",
+      "url": "https://petapixel.com/2026/12/19/photographer-spends-five-years-with-the-disappearing-fisherman-of-sicily/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Photographer Spends Five Years With The ‘Disappearing’ Fisherman of Sicily",
+        "summary": "A photographer spent more than five years documenting fishermen in Sicily, Italy, whose traditional way of life is at risk of disappearing. [ Read More ]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Photographer Spends Five Years With The ‘Disappearing’ Fisherman of Sicily",
+        "summary": "A photographer spent more than five years documenting fishermen in Sicily, Italy, whose traditional way of life is at risk of disappearing. [ Read More ]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-2e4c3ffd0863",
+      "category": "photo_video",
+      "sourceId": "rss-dpreview",
+      "sourceName": "DPReview",
+      "date": "2026-12-19",
+      "url": "https://www.dpreview.com/opinion/abbys-photo-of-the-year-the-shot-that-showed-me-what-i-want-to-make/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Abby’s 2026 Photo of the Year: The shot that showed me what I want to make",
+        "summary": "A quiet, unremarkable scene in my neighborhood captured what I've been trying to say about my work all year.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Abby’s 2026 Photo of the Year: The shot that showed me what I want to make",
+        "summary": "A quiet, unremarkable scene in my neighborhood captured what I've been trying to say about my work all year.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-9b4ad711d51d",
+      "category": "photo_video",
+      "sourceId": "rss-dpreview",
+      "sourceName": "DPReview",
+      "date": "2026-12-19",
+      "url": "https://www.dpreview.com/opinion/revisiting-the-ricoh-gr-iiix-made-me-even-more-excited-for-the-gr-ivx/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Revisiting the Ricoh GR IIIx made me even more excited for the GR IVx",
+        "summary": "It turns out that you miss even little improvements when they're gone.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Revisiting the Ricoh GR IIIx made me even more excited for the GR IVx",
+        "summary": "It turns out that you miss even little improvements when they're gone.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-7f2204f9f233",
+      "category": "photo_video",
+      "sourceId": "rss-dpreview",
+      "sourceName": "DPReview",
+      "date": "2026-12-19",
+      "url": "https://www.dpreview.com/news/acr-gets-film-processing-tools-better-reflection-removal-improved-masks-and-more/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "ACR gets film processing tools, better reflection removal, improved masks and more",
+        "summary": "Adobe has quietly put out what looks like a big update to Camera Raw",
+        "bullets": []
+      },
+      "ru": {
+        "title": "ACR gets film processing tools, better reflection removal, improved masks and more",
+        "summary": "Adobe has quietly put out what looks like a big update to Camera Raw",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-85435ae015a6",
+      "category": "photo_video",
+      "sourceId": "rss-dpreview",
+      "sourceName": "DPReview",
+      "date": "2026-12-19",
+      "url": "https://www.dpreview.com/news/peak-design-wants-your-opinions-on-dual-camera-straps/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Peak Design wants your opinions on dual camera straps",
+        "summary": "The company is gathering \"hot takes\" from people who use two cameras at once.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Peak Design wants your opinions on dual camera straps",
+        "summary": "The company is gathering \"hot takes\" from people who use two cameras at once.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-14b563075598",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-19",
+      "url": "https://www.newsshooter.com/2026/12/18/save-1000-usd-on-the-apple-16-macbook-pro-m5-max-space-black/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Save $1,000 USD on the Apple 16″ MacBook Pro (M5 Max, Space Black)",
+        "summary": "You can save $1,000 USD on the Apple 16″ MacBook Pro (M5 Max, Space Black) and purchase it for $6,999 USD. It features 128GB Unified RAM, a 4TB SSD, a 40-Core GPU, and a 16-Core Neural Engine. Key features The Apple 16″ MacBook Pro delivers advanced single- and multithreaded CPU performance and faster unified memory. .…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Save $1,000 USD on the Apple 16″ MacBook Pro (M5 Max, Space Black)",
+        "summary": "You can save $1,000 USD on the Apple 16″ MacBook Pro (M5 Max, Space Black) and purchase it for $6,999 USD. It features 128GB Unified RAM, a 4TB SSD, a 40-Core GPU, and a 16-Core Neural Engine. Key features The Apple 16″ MacBook Pro delivers advanced single- and multithreaded CPU performance and faster unified memory. .…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-25bf1af97584",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-19",
+      "url": "https://www.newsshooter.com/2026/12/18/beeble-agent/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Beeble Agent",
+        "summary": "Beeble Agent is being touted as a new AI-native production environment that lets users execute complex VFX, editing, and compositing workflows through simple prompts. It combines AI VFX models with native editing, compositing, and 3D tools, and it integrates with established production pipelines, including Nuke, DaVinc…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Beeble Agent",
+        "summary": "Beeble Agent is being touted as a new AI-native production environment that lets users execute complex VFX, editing, and compositing workflows through simple prompts. It combines AI VFX models with native editing, compositing, and 3D tools, and it integrates with established production pipelines, including Nuke, DaVinc…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-612ff3846fd3",
+      "category": "games",
+      "sourceId": "rss-rps",
+      "sourceName": "Rock Paper Shotgun",
+      "date": "2026-12-19",
+      "url": "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years",
+        "summary": "I'm going to share a take with you all, and you need to be normal about it, alright? Okay, thank you. I think that outside of the PS2, the greatest era of graphics belongs to the Nintendo 3DS. This is obviously a flattening statement that presupposes all 3DS games look the same, so I should clarify that I do mean this …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years",
+        "summary": "I'm going to share a take with you all, and you need to be normal about it, alright? Okay, thank you. I think that outside of the PS2, the greatest era of graphics belongs to the Nintendo 3DS. This is obviously a flattening statement that presupposes all 3DS games look the same, so I should clarify that I do mean this …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-85038490b6cf",
+      "category": "games",
+      "sourceId": "rss-rps",
+      "sourceName": "Rock Paper Shotgun",
+      "date": "2026-12-19",
+      "url": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities",
+        "summary": "As a child myself and a friend were treated to a trip to Legoland by my parents. I got my drivers licence, I waited as my friend and dad went on a rollercoaster (I chickened out), and I went… on a log flume. As all log flumes start, it was a peaceful experience that slowly brought us towards the big drop. By the time I…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities",
+        "summary": "As a child myself and a friend were treated to a trip to Legoland by my parents. I got my drivers licence, I waited as my friend and dad went on a rollercoaster (I chickened out), and I went… on a log flume. As all log flumes start, it was a peaceful experience that slowly brought us towards the big drop. By the time I…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-4f878bef0afa",
+      "category": "games",
+      "sourceId": "rss-rps",
+      "sourceName": "Rock Paper Shotgun",
+      "date": "2026-12-19",
+      "url": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still",
+        "summary": "Last month, Valve shared that they were cancelling the upcoming February edition of their now fairly regular Steam Next Fest. At one point in time the event was quite a useful way of getting demos in front of more eyeballs, but in recent years (as in the years where genAI has become an increasingly difficult to ignore …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still",
+        "summary": "Last month, Valve shared that they were cancelling the upcoming February edition of their now fairly regular Steam Next Fest. At one point in time the event was quite a useful way of getting demos in front of more eyeballs, but in recent years (as in the years where genAI has become an increasingly difficult to ignore …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-fc2d8778fc50",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-19",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
+        "summary": "Like a Thanksgiving meal, the sides are the best part.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
+        "summary": "Like a Thanksgiving meal, the sides are the best part.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-550157192a70",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-19",
+      "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
+        "summary": "A tale of two Dwangos.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
+        "summary": "A tale of two Dwangos.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-251a5b3ef2cd",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-19",
+      "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
+        "summary": "Get clapped, Clocky.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
+        "summary": "Get clapped, Clocky.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-f353499503cd",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-19",
+      "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
+        "summary": "60 Famas Per Second.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
+        "summary": "60 Famas Per Second.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-fde51920024d",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-19",
+      "url": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
+        "summary": "Indie RPGs have to work so much harder to get a nod, and this year some all-timers got snubbed.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
+        "summary": "Indie RPGs have to work so much harder to get a nod, and this year some all-timers got snubbed.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-90802779ab93",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-19",
+      "url": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "My Christmas list of dream MMOs that'll probably never happen",
+        "summary": "On the first day of Christmas, my true love game to me.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "My Christmas list of dream MMOs that'll probably never happen",
+        "summary": "On the first day of Christmas, my true love game to me.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d442bf39ee21",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-19",
+      "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
+        "summary": "\"We have something in mind in particular.\"",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
+        "summary": "\"We have something in mind in particular.\"",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-b3186f578a06",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-19",
+      "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
+        "summary": "Redbeet Interactive invites players to explore The Deep early next year.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
+        "summary": "Redbeet Interactive invites players to explore The Deep early next year.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-0a4e4fa15f86",
+      "category": "games",
+      "sourceId": "rss-eurogamer",
+      "sourceName": "Eurogamer",
+      "date": "2026-12-19",
+      "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
+        "summary": "The ground-up remake of BioShock has passed 1 million wishlists, less than a week after it was revealed at The Game Awards . Read more",
+        "bullets": []
+      },
+      "ru": {
+        "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
+        "summary": "The ground-up remake of BioShock has passed 1 million wishlists, less than a week after it was revealed at The Game Awards . Read more",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-04cbf0f571eb",
+      "category": "games",
+      "sourceId": "rss-eurogamer",
+      "sourceName": "Eurogamer",
+      "date": "2026-12-19",
+      "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
+        "summary": "Call of Duty: Modern Warfare 4 is free to play from now until 21st December. Read more",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
+        "summary": "Call of Duty: Modern Warfare 4 is free to play from now until 21st December. Read more",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-cc1fb3f0f996",
+      "category": "games",
+      "sourceId": "rss-eurogamer",
+      "sourceName": "Eurogamer",
+      "date": "2026-12-19",
+      "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
+        "summary": "Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance. Read more",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
+        "summary": "Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance. Read more",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-9cc9a4bad473",
+      "category": "games",
+      "sourceId": "rss-eurogamer",
+      "sourceName": "Eurogamer",
+      "date": "2026-12-19",
+      "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "An Outlast movie is once again in the works",
+        "summary": "An Outlast movie is in the works with JT Petty, who wrote the games, writing the script. Read more",
+        "bullets": []
+      },
+      "ru": {
+        "title": "An Outlast movie is once again in the works",
+        "summary": "An Outlast movie is in the works with JT Petty, who wrote the games, writing the script. Read more",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-934736b26d99",
+      "category": "games",
+      "sourceId": "rss-eurogamer",
+      "sourceName": "Eurogamer",
+      "date": "2026-12-19",
+      "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
+        "summary": "RGG Studio head Masayoshi Yokoyama has said he won't change the Like a Dragon series to cater to its growing number of female fans, and that it would be \"fine\" if they all left. Read more",
+        "bullets": []
+      },
+      "ru": {
+        "title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
+        "summary": "RGG Studio head Masayoshi Yokoyama has said he won't change the Like a Dragon series to cater to its growing number of female fans, and that it would be \"fine\" if they all left. Read more",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-3944662c9509",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122478/?utm_campaign=1122478&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Пара миллионов токенов в обмен на отозванный EV-сертификат: разбираем адварь с помощью ИИ-агента",
+        "summary": "Однажды в поисковой выдаче Яндекса я наткнулся на страницу, которая внешне полностью копировала официальный сайт Zoom. Подобные лендинги часто распространяют рекламное ПО (adware) — бандлеры, которые вместе с нужной программой тихо устанавливают браузеры (всем нам известные), расширения и игровые клиенты. Ссылку на сам…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Пара миллионов токенов в обмен на отозванный EV-сертификат: разбираем адварь с помощью ИИ-агента",
+        "summary": "Однажды в поисковой выдаче Яндекса я наткнулся на страницу, которая внешне полностью копировала официальный сайт Zoom. Подобные лендинги часто распространяют рекламное ПО (adware) — бандлеры, которые вместе с нужной программой тихо устанавливают браузеры (всем нам известные), расширения и игровые клиенты. Ссылку на сам…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-aa986b4f75c6",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122472/?utm_campaign=1122472&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Решение сложных задач доступными локальными моделями (возможно?)",
+        "summary": "AI для многих из нас стал повседневным инструментом, важным помощником, который всегда под рукой. Он упрощает жизнь и в чём-то даже даёт нам тот самый «режим Бога». Мы можем делать многое значительно быстрее и браться за задачи, на которые раньше просто не хватало времени. Но что, если однажды доступа к топовым моделям…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Решение сложных задач доступными локальными моделями (возможно?)",
+        "summary": "AI для многих из нас стал повседневным инструментом, важным помощником, который всегда под рукой. Он упрощает жизнь и в чём-то даже даёт нам тот самый «режим Бога». Мы можем делать многое значительно быстрее и браться за задачи, на которые раньше просто не хватало времени. Но что, если однажды доступа к топовым моделям…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-24f442b312c0",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122464/?utm_campaign=1122464&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "mitnc — лицензия против Anthropic&Co",
+        "summary": "Сегодня 19 декабря 2026, несколько часов назад была опубликована лицензия. Я сам ходил с подобными мыслями ещё несколько месяцев. Обсуждал тогда с коллегами, проблему open source и т.н. \"ai\" - бума кодогенерации. Того самого open source в который сам, как и многие другие вкладывал время и душу годами. И вот лидеры аэай…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "mitnc — лицензия против Anthropic&Co",
+        "summary": "Сегодня 19 декабря 2026, несколько часов назад была опубликована лицензия. Я сам ходил с подобными мыслями ещё несколько месяцев. Обсуждал тогда с коллегами, проблему open source и т.н. \"ai\" - бума кодогенерации. Того самого open source в который сам, как и многие другие вкладывал время и душу годами. И вот лидеры аэай…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-3267d149cc25",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1114766/?utm_campaign=1114766&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Справка llama.cpp: параметры сэмплирования (sampling params)",
+        "summary": "Внимание: это не мануал и не подробное руководство по всем возможностям и способам работы с llama.cpp. Здесь в краткой форме описаны основные команды и параметры этого дистрибутива: как они работают, для чего нужны, возможные значения и примеры использования. Данная справка не претендует на абсолютную полноту и самую т…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Справка llama.cpp: параметры сэмплирования (sampling params)",
+        "summary": "Внимание: это не мануал и не подробное руководство по всем возможностям и способам работы с llama.cpp. Здесь в краткой форме описаны основные команды и параметры этого дистрибутива: как они работают, для чего нужны, возможные значения и примеры использования. Данная справка не претендует на абсолютную полноту и самую т…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-e0ddf25fc4b2",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122458/?utm_campaign=1122458&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "[Перевод] Редакторы задолбались: манифест против ИИ в научных публикациях",
+        "summary": "Перевод редакционной статьи журнала Learning, Media and Technology, где описываются проблемы, с которыми сталкивается гуманитарный журнал, заваленный \"научными\" ИИ-рукописями, и разные проблемы, вызванные массовым использованием генеративного ИИ для научной работы. Авторы: Ben Williamson, Felicitas Macgilchrist, John P…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "[Перевод] Редакторы задолбались: манифест против ИИ в научных публикациях",
+        "summary": "Перевод редакционной статьи журнала Learning, Media and Technology, где описываются проблемы, с которыми сталкивается гуманитарный журнал, заваленный \"научными\" ИИ-рукописями, и разные проблемы, вызванные массовым использованием генеративного ИИ для научной работы. Авторы: Ben Williamson, Felicitas Macgilchrist, John P…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-f0a0a10bbf34",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122434/?utm_campaign=1122434&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Как проверить, поможет ли GPT-6.3 Astra найти момент ошибки по звуку",
+        "summary": "В записи экрана из баг-репорта слышен сигнал ошибки, но форма выглядит как обычно. Предлагаю проверить, поможет ли звуковая дорожка точнее определить, когда произошёл сбой. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Как проверить, поможет ли GPT-6.3 Astra найти момент ошибки по звуку",
+        "summary": "В записи экрана из баг-репорта слышен сигнал ошибки, но форма выглядит как обычно. Предлагаю проверить, поможет ли звуковая дорожка точнее определить, когда произошёл сбой. Читать далее",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-3009c41020b9",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122454/?utm_campaign=1122454&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Почему бенчмарки LLM обманчивы, но смотреть в них всё равно надо",
+        "summary": "Одни чуть ли не молятся на бенчмарки, другие считают их чуть ли не бесполезными. Лично я в них регулярно заглядываю. И регулярно пользуюсь моделями, которые по тому же рейтингу Artificial Analysis уступают тем, что у меня и так есть под рукой. Вот, например, Gemini 4 Neon в рейтинге выше Gemini 4 Carbon. Я плотно сижу …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Почему бенчмарки LLM обманчивы, но смотреть в них всё равно надо",
+        "summary": "Одни чуть ли не молятся на бенчмарки, другие считают их чуть ли не бесполезными. Лично я в них регулярно заглядываю. И регулярно пользуюсь моделями, которые по тому же рейтингу Artificial Analysis уступают тем, что у меня и так есть под рукой. Вот, например, Gemini 4 Neon в рейтинге выше Gemini 4 Carbon. Я плотно сижу …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-ae52c73fe72a",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122414/?utm_campaign=1122414&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Как мне сорвало башню от вайбкодинга",
+        "summary": "Последние 2 месяца уходящего 2026 года мне пришлось провести в командировках между Москвой и Мумбаем. Проект по поставке программного обеспечения для математического моделирования включает в себя обучение и ряд курсов – в очередной раз примерил на себе костюм лектора. Перелеты по 18 часов минимум, городской шум и индий…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Как мне сорвало башню от вайбкодинга",
+        "summary": "Последние 2 месяца уходящего 2026 года мне пришлось провести в командировках между Москвой и Мумбаем. Проект по поставке программного обеспечения для математического моделирования включает в себя обучение и ряд курсов – в очередной раз примерил на себе костюм лектора. Перелеты по 18 часов минимум, городской шум и индий…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-ddab26a0661d",
+      "category": "practice",
+      "sourceId": "rss-habr-ml",
+      "sourceName": "Habr (тег: ML)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122430/?utm_campaign=1122430&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Локальный ИИ-сервер на V100. Собирание шишек",
+        "summary": "История сборки домашнего ИИ-сервера на Tesla V100 и кросс-плате SXM2 с NVLink на четыре карты. В ходе поэтапной сборки и использования пришлось столкнуться с множеством проблем, здесь я расскажу о самых \"железных\" из них. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Локальный ИИ-сервер на V100. Собирание шишек",
+        "summary": "История сборки домашнего ИИ-сервера на Tesla V100 и кросс-плате SXM2 с NVLink на четыре карты. В ходе поэтапной сборки и использования пришлось столкнуться с множеством проблем, здесь я расскажу о самых \"железных\" из них. Читать далее",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-5e8be1649e5c",
+      "category": "practice",
+      "sourceId": "rss-habr-ml",
+      "sourceName": "Habr (тег: ML)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122426/?utm_campaign=1122426&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "65M параметров и 26 tok/s на голой ESP32-S3 (8 МБ Flash, 2 МБ PSRAM)",
+        "summary": "Недавно по техно-новостям разошлась история про проект esp32-ai ( slvDev ), где на микроконтроллере ESP32-S3 (16 МБ Flash, 8 МБ PSRAM) удалось запустить офлайн-LLM на 28.9M параметров со скоростью ~9.5 tok/s . У меня на столе лежала младшая плата — ESP32-S3-N8R2 , у которой вдвое меньше Flash (8 МБ) и вчетверо меньше P…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "65M параметров и 26 tok/s на голой ESP32-S3 (8 МБ Flash, 2 МБ PSRAM)",
+        "summary": "Недавно по техно-новостям разошлась история про проект esp32-ai ( slvDev ), где на микроконтроллере ESP32-S3 (16 МБ Flash, 8 МБ PSRAM) удалось запустить офлайн-LLM на 28.9M параметров со скоростью ~9.5 tok/s . У меня на столе лежала младшая плата — ESP32-S3-N8R2 , у которой вдвое меньше Flash (8 МБ) и вчетверо меньше P…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d474d0fc1731",
+      "category": "practice",
+      "sourceId": "rss-habr-ml",
+      "sourceName": "Habr (тег: ML)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122424/?utm_campaign=1122424&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Python обучает, Rust решает: ML-сервис без Python в рантайме",
+        "summary": "Не так давно в одном телеграм-канале увидел дискуссию: можно ли использовать Rust в ML? Я был в недоумении — в машинном обучении почти всегда используют Python. Звучало как смелый эксперимент, и я решил проверить сам. Я создал небольшой антифрод-сервис. Антифрод — это сервис, который банки используют, чтобы контролиров…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Python обучает, Rust решает: ML-сервис без Python в рантайме",
+        "summary": "Не так давно в одном телеграм-канале увидел дискуссию: можно ли использовать Rust в ML? Я был в недоумении — в машинном обучении почти всегда используют Python. Звучало как смелый эксперимент, и я решил проверить сам. Я создал небольшой антифрод-сервис. Антифрод — это сервис, который банки используют, чтобы контролиров…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-2727404284c7",
+      "category": "practice",
+      "sourceId": "rss-habr-ml",
+      "sourceName": "Habr (тег: ML)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122358/?utm_campaign=1122358&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Kora v2: как я научил русскоязычную модель ловить RVC и flow-matching дипфейки в условиях плохой связи",
+        "summary": "Подробный разбор апгрейда русскоязычного детектора голосовых дипфейков Kora v2: как я пересобрал датасет под RVC и zero-shot клоны голоса, перевёл симуляцию телефонных и мессенджерных помех в динамический режим на лету и дообучил модель на базе WavLM без потери базовых навыков первой версии. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Kora v2: как я научил русскоязычную модель ловить RVC и flow-matching дипфейки в условиях плохой связи",
+        "summary": "Подробный разбор апгрейда русскоязычного детектора голосовых дипфейков Kora v2: как я пересобрал датасет под RVC и zero-shot клоны голоса, перевёл симуляцию телефонных и мессенджерных помех в динамический режим на лету и дообучил модель на базе WavLM без потери базовых навыков первой версии. Читать далее",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-dac68f31b65b",
+      "category": "practice",
+      "sourceId": "rss-habr-ml",
+      "sourceName": "Habr (тег: ML)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122336/?utm_campaign=1122336&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Plasm с Qwen4 на Radeon 8060S. 95 токенов в секунду? Можно. А зачем?",
+        "summary": "14 декабря 2026 года в Plasm добавили поддержку Strix Halo . У меня как раз такой процессор. Разработчики называют его саморазвивающимся движком инференса. По их задумке, прямо во время работы Plasm анализирует нагрузку, пишет и проверяет новые варианты кода. Если какой-то из них работает быстрее, движок переключается …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Plasm с Qwen4 на Radeon 8060S. 95 токенов в секунду? Можно. А зачем?",
+        "summary": "14 декабря 2026 года в Plasm добавили поддержку Strix Halo . У меня как раз такой процессор. Разработчики называют его саморазвивающимся движком инференса. По их задумке, прямо во время работы Plasm анализирует нагрузку, пишет и проверяет новые варианты кода. Если какой-то из них работает быстрее, движок переключается …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-5150b76f5f5c",
+      "category": "practice",
+      "sourceId": "rss-habr-ml",
+      "sourceName": "Habr (тег: ML)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122296/?utm_campaign=1122296&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Зачем трансформеру первый токен, если ему всё равно, что там написано?",
+        "summary": "Я обнаружил, что трансформер в процессе обучения способен самостоятельно организовать внутри себя своеобразный переключатель, используя для этого первый токен последовательности. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Зачем трансформеру первый токен, если ему всё равно, что там написано?",
+        "summary": "Я обнаружил, что трансформер в процессе обучения способен самостоятельно организовать внутри себя своеобразный переключатель, используя для этого первый токен последовательности. Читать далее",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-258171670936",
+      "category": "practice",
+      "sourceId": "rss-habr-ml",
+      "sourceName": "Habr (тег: ML)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/companies/selectel/articles/1118962/?utm_campaign=1118962&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "DAVM: разворачиваем готовую среду для аналитики данных и собираем первый дашборд",
+        "summary": "В аналитических проектах обработка, хранение и визуализация данных часто выполняются разными инструментами. Например, Python и JupyterLab используют для подготовки датасетов, PostgreSQL — для хранения, Apache Superset — для построения дашбордов, Prefect — для оркестрации задач. Их можно развернуть и настроить самостоят…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "DAVM: разворачиваем готовую среду для аналитики данных и собираем первый дашборд",
+        "summary": "В аналитических проектах обработка, хранение и визуализация данных часто выполняются разными инструментами. Например, Python и JupyterLab используют для подготовки датасетов, PostgreSQL — для хранения, Apache Superset — для построения дашбордов, Prefect — для оркестрации задач. Их можно развернуть и настроить самостоят…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-2311d667b147",
+      "category": "ai",
+      "sourceId": "rss-google-ai",
+      "sourceName": "Google AI Blog",
+      "date": "2026-12-18",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-7937d54a3be5",
+      "category": "ai",
+      "sourceId": "rss-openai",
+      "sourceName": "OpenAI News",
+      "date": "2026-12-18",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d7e1ba763c15",
+      "category": "ai",
+      "sourceId": "rss-openai",
+      "sourceName": "OpenAI News",
+      "date": "2026-12-18",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "How we built Intelligent UI in ChatGPT",
+        "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "How we built Intelligent UI in ChatGPT",
+        "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-3aeade938fba",
+      "category": "ai",
+      "sourceId": "rss-openai",
+      "sourceName": "OpenAI News",
+      "date": "2026-12-18",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Introducing GPT-Live-1.2 with full-duplex video",
+        "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Introducing GPT-Live-1.2 with full-duplex video",
+        "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-82e2ef08ecd1",
+      "category": "ai",
+      "sourceId": "rss-openai",
+      "sourceName": "OpenAI News",
+      "date": "2026-12-18",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d0c14dbf5a76",
+      "category": "ai",
+      "sourceId": "rss-openai",
+      "sourceName": "OpenAI News",
+      "date": "2026-12-18",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+        "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+        "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-73dd2a7b8870",
+      "category": "ai",
+      "sourceId": "rss-openai",
+      "sourceName": "OpenAI News",
+      "date": "2026-12-18",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Market beyond your means",
+        "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Market beyond your means",
+        "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d89c0cd582d7",
+      "category": "ai",
+      "sourceId": "rss-openai",
+      "sourceName": "OpenAI News",
+      "date": "2026-12-18",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "From better models to faster inference with Etched",
+        "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "From better models to faster inference with Etched",
+        "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-e86c773126ef",
+      "category": "ai",
+      "sourceId": "rss-hf",
+      "sourceName": "Hugging Face Blog",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "summary": "Открыть материал на Hugging Face Blog",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "summary": "Открыть материал на Hugging Face Blog",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-2bce7c1a0227",
+      "category": "ai",
+      "sourceId": "rss-hf",
+      "sourceName": "Hugging Face Blog",
+      "date": "2026-12-18",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "summary": "Открыть материал на Hugging Face Blog",
+        "bullets": []
+      },
+      "ru": {
+        "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "summary": "Открыть материал на Hugging Face Blog",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-2cdcfbd5f187",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-18",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-0c9d9d2aa4c8",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-18",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d62a01499d2c",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-18",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-2eef5e54d0f9",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-18",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "OpenAI adds live video chat to ChatGPT",
+        "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "OpenAI adds live video chat to ChatGPT",
+        "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-1fd9096066a5",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-18",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Thinking Machines launches its real-time AI model in limited preview",
+        "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Thinking Machines launches its real-time AI model in limited preview",
+        "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-7496165dde4f",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-18",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+        "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+        "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-e6d959b1ae83",
+      "category": "practice",
+      "sourceId": "rss-verge-ai",
+      "sourceName": "The Verge AI",
+      "date": "2026-12-18",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Of course AI can’t make GTA VI",
+        "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Of course AI can’t make GTA VI",
+        "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-2fe628f83eba",
+      "category": "practice",
+      "sourceId": "rss-verge-ai",
+      "sourceName": "The Verge AI",
+      "date": "2026-12-18",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "ChatGPT’s Skydive voice control is now on Windows",
+        "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pr…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "ChatGPT’s Skydive voice control is now on Windows",
+        "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pr…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d2f963af8d6b",
+      "category": "practice",
+      "sourceId": "rss-verge-ai",
+      "sourceName": "The Verge AI",
+      "date": "2026-12-18",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals s…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals s…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-2d01740fb775",
+      "category": "practice",
+      "sourceId": "rss-verge-ai",
+      "sourceName": "The Verge AI",
+      "date": "2026-12-18",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+        "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the A…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+        "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the A…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-00bed7d324c7",
+      "category": "skills",
+      "sourceId": "rss-cloudflare",
+      "sourceName": "Cloudflare Blog",
+      "date": "2026-12-18",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Observing BGP during an RPKI outage",
+        "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Observing BGP during an RPKI outage",
+        "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-24b2e1bcb8ab",
+      "category": "skills",
+      "sourceId": "rss-hermes",
+      "sourceName": "NousResearch / Hermes Agent",
+      "date": "2026-12-18",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Hermes Agent v1.0.7",
+        "summary": "Hermes Agent v1.0.7 Release Date: December 17, 2026 Patch release. This tag rolls up the 148 PRs merged since v1.0.6 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this wi…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Hermes Agent v1.0.7",
+        "summary": "Hermes Agent v1.0.7 Release Date: December 17, 2026 Patch release. This tag rolls up the 148 PRs merged since v1.0.6 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this wi…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-070be183d79a",
+      "category": "skills",
+      "sourceId": "rss-hermes",
+      "sourceName": "NousResearch / Hermes Agent",
+      "date": "2026-12-18",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.0.7",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "rc.1-v1.0.7",
+        "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797571051,\"commit\":\"36…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "rc.1-v1.0.7",
+        "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797571051,\"commit\":\"36…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-924a364f2f46",
+      "category": "skills",
+      "sourceId": "rss-hermes",
+      "sourceName": "NousResearch / Hermes Agent",
+      "date": "2026-12-18",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261218T072406Z-v1.0.7",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "canary.20261218T072406Z-v1.0.7",
+        "summary": "{\"commit\":\"5b65d74cc6a5ae49e7a063126c0c5c793f9a845b\",\"kind\":\"canary\",…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "canary.20261218T072406Z-v1.0.7",
+        "summary": "{\"commit\":\"5b65d74cc6a5ae49e7a063126c0c5c793f9a845b\",\"kind\":\"canary\",…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a5d20ed69eb7",
+      "category": "skills",
+      "sourceId": "rss-hermes",
+      "sourceName": "NousResearch / Hermes Agent",
+      "date": "2026-12-18",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261218T064609Z-v1.0.6",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Hermes Agent canary canary.20261218T064609Z-v1.0.6",
+        "summary": "Hermes Agent v1.0.6+canary.20261218T064609Z (canary.20261218T064609Z-v1.0.6) Release Date: December 18, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Hermes Agent canary canary.20261218T064609Z-v1.0.6",
+        "summary": "Hermes Agent v1.0.6+canary.20261218T064609Z (canary.20261218T064609Z-v1.0.6) Release Date: December 18, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-673d1ec28202",
+      "category": "practice",
+      "sourceId": "rss-claude-code",
+      "sourceName": "Claude Code Releases",
+      "date": "2026-12-18",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "v2.1.353",
+        "summary": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen trans…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "v2.1.353",
+        "summary": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen trans…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d5a31a414001",
+      "category": "github",
+      "sourceId": "rss-github-blog",
+      "sourceName": "GitHub Blog",
+      "date": "2026-12-18",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Adding custom CodeQL queries to Code Scanning",
+        "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Adding custom CodeQL queries to Code Scanning",
+        "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d9c603859b1e",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-18",
+      "url": "https://petapixel.com/2026/12/18/webb-offers-a-possible-first-look-at-the-universes-oldest-most-massive-stars/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Webb Offers a Possible First Look at the Universe’s Oldest, Most Massive Stars",
+        "summary": "NASA's James Webb Space Telescope (JWST) has delivered what scientists believe is the first look at some of the oldest stars in the universe. [ Read More ]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Webb Offers a Possible First Look at the Universe’s Oldest, Most Massive Stars",
+        "summary": "NASA's James Webb Space Telescope (JWST) has delivered what scientists believe is the first look at some of the oldest stars in the universe. [ Read More ]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-b9f3fee77c0d",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-18",
+      "url": "https://petapixel.com/2026/12/18/smallrig-says-its-new-2-in-1-camera-strap-holds-198-pounds/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "SmallRig Says Its New 2-in-1 Camera Strap Holds 198 Pounds",
+        "summary": "SmallRig has introduced a $40 2-in-1 Camera Quick Release Shoulder Strap that converts between shoulder and wrist carry and offers one-handed length adjustment. [ Read More ]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "SmallRig Says Its New 2-in-1 Camera Strap Holds 198 Pounds",
+        "summary": "SmallRig has introduced a $40 2-in-1 Camera Quick Release Shoulder Strap that converts between shoulder and wrist carry and offers one-handed length adjustment. [ Read More ]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-45e29aa50a3f",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-18",
+      "url": "https://petapixel.com/2026/12/18/a-student-engineer-designed-a-matching-grip-for-nikons-beloved-f3-film-camera/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "A Student Engineer Designed a Matching Grip for Nikon’s Beloved F3 Film Camera",
+        "summary": "U.N Corporation is releasing a dedicated aluminum grip for the classic Nikon F3, adding a more substantial handhold while preserving the camera's original design. [ Read More ]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "A Student Engineer Designed a Matching Grip for Nikon’s Beloved F3 Film Camera",
+        "summary": "U.N Corporation is releasing a dedicated aluminum grip for the classic Nikon F3, adding a more substantial handhold while preserving the camera's original design. [ Read More ]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-62dfd52bd126",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-18",
+      "url": "https://petapixel.com/2026/12/18/if-you-havent-tried-ilford-hp5-plus-you-should-its-as-simple-as-that/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "If You Haven’t Tried Ilford HP5 Plus, You Should: It’s as Simple as That",
+        "summary": "We get asked a lot by curious photographers for our opinion on which black-and-white film they should try. Invariably, we ask, \"Have you shot Ilford HP5 Plus?\" If their answer is \"no,\" then we hand them a box of this film and tell them they have to shoot a roll of it. Any discussion on Ilford HP5 Plus starts as simply …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "If You Haven’t Tried Ilford HP5 Plus, You Should: It’s as Simple as That",
+        "summary": "We get asked a lot by curious photographers for our opinion on which black-and-white film they should try. Invariably, we ask, \"Have you shot Ilford HP5 Plus?\" If their answer is \"no,\" then we hand them a box of this film and tell them they have to shoot a roll of it. Any discussion on Ilford HP5 Plus starts as simply …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-c458dfc0a398",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-18",
+      "url": "https://petapixel.com/2026/12/18/25-last-minute-photography-gifts-for-every-budget/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "25 Last-Minute Photography Gifts for Every Budget",
+        "summary": "Still shopping for a photographer? B&H has a wide range of photography gifts on sale — from useful accessories under $100 to cameras, lenses, and bigger upgrades for the photographer who has been especially good this year. [ Read More ]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "25 Last-Minute Photography Gifts for Every Budget",
+        "summary": "Still shopping for a photographer? B&H has a wide range of photography gifts on sale — from useful accessories under $100 to cameras, lenses, and bigger upgrades for the photographer who has been especially good this year. [ Read More ]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-24c83f57c04a",
+      "category": "photo_video",
+      "sourceId": "rss-dpreview",
+      "sourceName": "DPReview",
+      "date": "2026-12-18",
+      "url": "https://www.dpreview.com/news/polaroid-opens-its-first-camera-factory-and-its-in-poland/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Polaroid to start building the Polaroid Go in its own Polish factory in January 2027",
+        "summary": "The Bydgoszcz plant will be small, but Polaroid says it will test new ways of building cameras and share what it learns with its contract factories.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Polaroid to start building the Polaroid Go in its own Polish factory in January 2027",
+        "summary": "The Bydgoszcz plant will be small, but Polaroid says it will test new ways of building cameras and share what it learns with its contract factories.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-c5acbeb10bfd",
+      "category": "photo_video",
+      "sourceId": "rss-dpreview",
+      "sourceName": "DPReview",
+      "date": "2026-12-18",
+      "url": "https://www.dpreview.com/news/saint-laurent-wraps-a-polaroid-sx-70-in-suede-for-a-luxury-collaboration/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Saint Laurent and Polaroid quietly released a $1000 Polaroid SX-70",
+        "summary": "The French fashion house has released two suede versions of the iconic folding instant camera, in beige and khaki.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Saint Laurent and Polaroid quietly released a $1000 Polaroid SX-70",
+        "summary": "The French fashion house has released two suede versions of the iconic folding instant camera, in beige and khaki.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-942ed2fd8b66",
+      "category": "photo_video",
+      "sourceId": "rss-dpreview",
+      "sourceName": "DPReview",
+      "date": "2026-12-18",
+      "url": "https://www.dpreview.com/reviews/camp-snap-110d-review-a-retro-styled-point-and-shoot-thats-all-about-the-experience/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Camp Snap 110D review: A retro-styled point-and-shoot that’s all about the experience",
+        "summary": "This $75 screen-free digital camera isn't about image quality, but it brought some fun back to my photography.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Camp Snap 110D review: A retro-styled point-and-shoot that’s all about the experience",
+        "summary": "This $75 screen-free digital camera isn't about image quality, but it brought some fun back to my photography.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-5136fce3abb0",
+      "category": "photo_video",
+      "sourceId": "rss-cined",
+      "sourceName": "CineD",
+      "date": "2026-12-18",
+      "url": "https://www.cined.com/from-course-to-daily-practice-philip-blooms-filmmaking-masterclass-app-launches/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "From Course to Daily Practice: Philip Bloom’s Filmmaking Masterclass App Launches",
+        "summary": "Philip Bloom’s MZed course “Filmmaking for Photographers” is now an app. Philip Bloom’s Filmmaking Masterclass cuts the course into 54 short lessons and puts them into a personal daily plan, with shooting exercises and an AI coach that gives feedback on the footage you upload. The app runs on phone and web, and it star…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "From Course to Daily Practice: Philip Bloom’s Filmmaking Masterclass App Launches",
+        "summary": "Philip Bloom’s MZed course “Filmmaking for Photographers” is now an app. Philip Bloom’s Filmmaking Masterclass cuts the course into 54 short lessons and puts them into a personal daily plan, with shooting exercises and an AI coach that gives feedback on the footage you upload. The app runs on phone and web, and it star…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-c9e18f71a550",
+      "category": "photo_video",
+      "sourceId": "rss-cined",
+      "sourceName": "CineD",
+      "date": "2026-12-18",
+      "url": "https://www.cined.com/voigtlander-septon-40mm-f2-for-leica-m-announced-23-2mm-short-120g/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Voigtländer SEPTON 40mm F2 for Leica M Announced – 23.2mm Short, 120g",
+        "summary": "Cosina adds a Leica M-mount version of the Voigtländer SEPTON 40mm F2 Aspherical: 23.2mm long, 120g, 39mm filters, coming January 2027.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Voigtländer SEPTON 40mm F2 for Leica M Announced – 23.2mm Short, 120g",
+        "summary": "Cosina adds a Leica M-mount version of the Voigtländer SEPTON 40mm F2 Aspherical: 23.2mm long, 120g, 39mm filters, coming January 2027.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-1a59f0e2dafc",
+      "category": "photo_video",
+      "sourceId": "rss-cined",
+      "sourceName": "CineD",
+      "date": "2026-12-18",
+      "url": "https://www.cined.com/google-flow-agent-makes-60-second-multi-shot-videos-lyria-4-adds-song-editing/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Google Flow Agent Makes 60-Second Multi-Shot Videos, Lyria 4 Adds Song Editing",
+        "summary": "Google has rebuilt the agent inside Google Flow, and it now plans, generates, scores and edits multi-shot videos up to 60 seconds in a single chat thread. On the same day, Google DeepMind introduced Lyria 4, a music model that drafts a full song plan before it plays a note and then lets you rewrite single sections or s…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Google Flow Agent Makes 60-Second Multi-Shot Videos, Lyria 4 Adds Song Editing",
+        "summary": "Google has rebuilt the agent inside Google Flow, and it now plans, generates, scores and edits multi-shot videos up to 60 seconds in a single chat thread. On the same day, Google DeepMind introduced Lyria 4, a music model that drafts a full song plan before it plays a note and then lets you rewrite single sections or s…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-7e2b9d9c9696",
+      "category": "photo_video",
+      "sourceId": "rss-cined",
+      "sourceName": "CineD",
+      "date": "2026-12-18",
+      "url": "https://www.cined.com/lumatouch-afterparty-released-platform-prep-app-turns-one-edit-into-versions-for-youtube-instagram-tiktok-and-more/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "LumaTouch AfterParty Released – Platform Prep App Turns One Edit into Versions for YouTube, Instagram, TikTok and More",
+        "summary": "LumaTouch, the company behind LumaFusion, has released AfterParty, its first new app in about a decade. It does not edit your film. Instead, it takes the finished edit and builds a tailored version for each social platform, with reframing, captions, thumbnails, end screens, titles and descriptions in one project. For a…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "LumaTouch AfterParty Released – Platform Prep App Turns One Edit into Versions for YouTube, Instagram, TikTok and More",
+        "summary": "LumaTouch, the company behind LumaFusion, has released AfterParty, its first new app in about a decade. It does not edit your film. Instead, it takes the finished edit and builds a tailored version for each social platform, with reframing, captions, thumbnails, end screens, titles and descriptions in one project. For a…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-bb7e0d98f692",
+      "category": "photo_video",
+      "sourceId": "rss-cined",
+      "sourceName": "CineD",
+      "date": "2026-12-18",
+      "url": "https://www.cined.com/nix-ronin-4d-base-plate-tof-sensors-forward-mic-mounts/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "NIX Ronin 4D Base Plate – Clear ToF Sensors and Forward Mic Mounts",
+        "summary": "NIX Ronin 4D base plate: German-made 7075 aluminum plate with clear ToF sensors, Manfrotto dovetail and forward mic mounts.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "NIX Ronin 4D Base Plate – Clear ToF Sensors and Forward Mic Mounts",
+        "summary": "NIX Ronin 4D base plate: German-made 7075 aluminum plate with clear ToF sensors, Manfrotto dovetail and forward mic mounts.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-b1b0d6f18dba",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-18",
+      "url": "https://www.newsshooter.com/2026/12/18/knuckle-puck-ergonomic-camera-handle/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Knuckle Puck Ergonomic Camera Handle",
+        "summary": "The Knuckle Puck Ergonomic Camera Handle is now available at B&H. It was created by Los Angeles-based Local 600 camera operator Danny Brown, and the grip mounts onto the rear of a top handle, cheese plate, or camera cage. It provides camera operators with a solid point of contact when guiding an Easyrig, gimbal, or ...…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Knuckle Puck Ergonomic Camera Handle",
+        "summary": "The Knuckle Puck Ergonomic Camera Handle is now available at B&H. It was created by Los Angeles-based Local 600 camera operator Danny Brown, and the grip mounts onto the rear of a top handle, cheese plate, or camera cage. It provides camera operators with a solid point of contact when guiding an Easyrig, gimbal, or ...…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-3ddba1a45f69",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-18",
+      "url": "https://www.newsshooter.com/2026/12/18/stc-laser-shielding-sony-aps-c-v-2/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "STC Laser Shielding Sony APS-C V.2",
+        "summary": "The STC Laser Shielding Sony APS-C V.2 is a useful accessory if you are filming concerts, events, etc. where there are lasers being used. Direct or even reflected high-powered laser beams can permanently destroy a digital camera sensor in an instant as they burn out pixels, sever horizontal/vertical readout lines, or e…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "STC Laser Shielding Sony APS-C V.2",
+        "summary": "The STC Laser Shielding Sony APS-C V.2 is a useful accessory if you are filming concerts, events, etc. where there are lasers being used. Direct or even reflected high-powered laser beams can permanently destroy a digital camera sensor in an instant as they burn out pixels, sever horizontal/vertical readout lines, or e…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d260c4a872fc",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-18",
+      "url": "https://www.newsshooter.com/2026/12/18/fxlion-bp-7s500-26v-489wh-high-power-v-mount-battery/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "FXLion BP-7S500 26V / 489Wh high-power V-Mount battery",
+        "summary": "The FXLion BP-7S500 26V / 489Wh high-power V-Mount battery has a 500W output, so it can be used to run high-power-draw devices, including lights, such as the Nanlite Evoke 150C. We first saw this battery at NAB 2026 in Las Vegas earlier in the year. Key features The battery is IP54 weather-sealed, and it features ... R…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "FXLion BP-7S500 26V / 489Wh high-power V-Mount battery",
+        "summary": "The FXLion BP-7S500 26V / 489Wh high-power V-Mount battery has a 500W output, so it can be used to run high-power-draw devices, including lights, such as the Nanlite Evoke 150C. We first saw this battery at NAB 2026 in Las Vegas earlier in the year. Key features The battery is IP54 weather-sealed, and it features ... R…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-4df428f45221",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-18",
+      "url": "https://www.newsshooter.com/2026/12/18/tilta-hydra-x-dan-ming-speed-pan-system-cine-rigging-kit/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Tilta Hydra x Dan Ming Speed Pan System Cine Rigging Kit",
+        "summary": "Tilta has introduced the new Hydra x Dan Ming Speed Pan System Cine Rigging Kit, which is an expansion kit designed to bring greater flexibility and stability to professional vehicle-mounted camera rigs, and it allows you to use small-to-medium-sized digital cinema cameras. This kit is an upgrade for the Hydra x Dan Mi…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Tilta Hydra x Dan Ming Speed Pan System Cine Rigging Kit",
+        "summary": "Tilta has introduced the new Hydra x Dan Ming Speed Pan System Cine Rigging Kit, which is an expansion kit designed to bring greater flexibility and stability to professional vehicle-mounted camera rigs, and it allows you to use small-to-medium-sized digital cinema cameras. This kit is an upgrade for the Hydra x Dan Mi…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-95b741beb67d",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-18",
+      "url": "https://www.newsshooter.com/2026/12/18/denoise-deblur-and-upscale-footage-to-4k-with-aiarty-christmas-deal/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Denoise, Deblur, and Upscale Footage to 4K with Aiarty (Christmas Deal)",
+        "summary": "Sponsored Article Documentary and news crews often have to work with the light and time they have. A dimly lit interview might come back with noisy shadows, a handheld shot might be slightly out of focus, and an archive clip might be the only HD shot on a 4K timeline. Those differences become more apparent ... Read mor…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Denoise, Deblur, and Upscale Footage to 4K with Aiarty (Christmas Deal)",
+        "summary": "Sponsored Article Documentary and news crews often have to work with the light and time they have. A dimly lit interview might come back with noisy shadows, a handheld shot might be slightly out of focus, and an archive clip might be the only HD shot on a 4K timeline. Those differences become more apparent ... Read mor…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-15efd4bb6855",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-18",
+      "url": "https://www.newsshooter.com/2026/12/17/seagate-12tb-expansion-desktop-usb-3-0-external-hard-drive-on-sale-for-319-99-usd/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Seagate 12TB Expansion Desktop USB 3.0 External Hard Drive on sale for $319.99 USD",
+        "summary": "The Seagate 12TB Expansion Desktop USB 3.0 External Hard Drive is on sale for $319.99 USD, which is a discount of $80 USD. Key features The 12TB Expansion Desktop USB 3.0 External Hard Drive is preformatted exFAT, meaning it is compatible with Windows and Mac right out of the box. This hard drive provides a ... Read mo…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Seagate 12TB Expansion Desktop USB 3.0 External Hard Drive on sale for $319.99 USD",
+        "summary": "The Seagate 12TB Expansion Desktop USB 3.0 External Hard Drive is on sale for $319.99 USD, which is a discount of $80 USD. Key features The 12TB Expansion Desktop USB 3.0 External Hard Drive is preformatted exFAT, meaning it is compatible with Windows and Mac right out of the box. This hard drive provides a ... Read mo…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-f58dbc461136",
+      "category": "games",
+      "sourceId": "rss-rps",
+      "sourceName": "Rock Paper Shotgun",
+      "date": "2026-12-18",
+      "url": "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst",
+        "summary": "Original Myst co-creator Rand Miller is retiring from Cyan Worlds, 40 years after the company's founding, and around 25 years after The Sims finally broke Myst's record as the best-selling PC game ever. His last day will be 1st January 2027, with Hannah Gamiel succeeding him as chief executive officer, and Eric A. Ande…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst",
+        "summary": "Original Myst co-creator Rand Miller is retiring from Cyan Worlds, 40 years after the company's founding, and around 25 years after The Sims finally broke Myst's record as the best-selling PC game ever. His last day will be 1st January 2027, with Hannah Gamiel succeeding him as chief executive officer, and Eric A. Ande…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-b30139eae7e7",
+      "category": "games",
+      "sourceId": "rss-rps",
+      "sourceName": "Rock Paper Shotgun",
+      "date": "2026-12-18",
+      "url": "https://www.rockpapershotgun.com/hooded-horse-release-new-trailer-for-long-awaited-space-rts-falling-frontier-with-the-devs-now-working-on-a-demo-after-a-very-productive-2026",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Hooded Horse release new trailer for long-awaited space RTS Falling Frontier, with the devs now working on a demo after a \"huge and productive\" 2026",
+        "summary": "Of all the many strategy games massing in the gravity well of publishers Hooded Horse, Falling Frontier is the most alluring… and the most frustrating, because it's been six years since Australian developer Stutter Fox announced it, and we still don't have a firm release date. It's an interplanetary RTS with a tactical…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Hooded Horse release new trailer for long-awaited space RTS Falling Frontier, with the devs now working on a demo after a \"huge and productive\" 2026",
+        "summary": "Of all the many strategy games massing in the gravity well of publishers Hooded Horse, Falling Frontier is the most alluring… and the most frustrating, because it's been six years since Australian developer Stutter Fox announced it, and we still don't have a firm release date. It's an interplanetary RTS with a tactical…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-4c0f9a28648f",
+      "category": "games",
+      "sourceId": "rss-rps",
+      "sourceName": "Rock Paper Shotgun",
+      "date": "2026-12-18",
+      "url": "https://www.rockpapershotgun.com/bond-romp-007-first-light-is-getting-a-sequel-with-io-promising-a-creative-approach-and-yet-more-gadgets-but-presumably-no-robert-pattinson",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Bond romp 007 First Light is getting a sequel, with IO promising a \"creative approach\" and yet more gadgets but presumably no Robert Pattinson",
+        "summary": "007 First Light and Hitman creators IO Interactive are making another James Bond game. 007 Second Light, I guess? Gosh, I hope I'm the only news writer to have made that crack. The new game will \"expand on everything players loved about Bond’s first adventure,\" according to a press release I've just retrieved from one …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Bond romp 007 First Light is getting a sequel, with IO promising a \"creative approach\" and yet more gadgets but presumably no Robert Pattinson",
+        "summary": "007 First Light and Hitman creators IO Interactive are making another James Bond game. 007 Second Light, I guess? Gosh, I hope I'm the only news writer to have made that crack. The new game will \"expand on everything players loved about Bond’s first adventure,\" according to a press release I've just retrieved from one …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-600588e57139",
+      "category": "games",
+      "sourceId": "rss-rps",
+      "sourceName": "Rock Paper Shotgun",
+      "date": "2026-12-18",
+      "url": "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Every female Like A Dragon player ditching the series would be fine as long as plenty of blokes stick around, RGG studio head says for reasons I can't fathom",
+        "summary": "'That's no way he's actually said that, right? It has to be a mistranslation.' That's been my immediate reaction to a couple of things that Masayoshi Yokoyama, head of Like A Dragon makers RGG Studio, is reported to have said this year. Sayings such as how he didn't intend the studio's recent casting choices to \"take t…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Every female Like A Dragon player ditching the series would be fine as long as plenty of blokes stick around, RGG studio head says for reasons I can't fathom",
+        "summary": "'That's no way he's actually said that, right? It has to be a mistranslation.' That's been my immediate reaction to a couple of things that Masayoshi Yokoyama, head of Like A Dragon makers RGG Studio, is reported to have said this year. Sayings such as how he didn't intend the studio's recent casting choices to \"take t…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-28f2c2b1e822",
+      "category": "games",
+      "sourceId": "rss-rps",
+      "sourceName": "Rock Paper Shotgun",
+      "date": "2026-12-18",
+      "url": "https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "PS1 classic RPG Alundra finally hits PC as a cynical cash-in mired in accusations of generative AI use and creative theft",
+        "summary": "Venerable PS1 RPG Alundra, one of my own childhood favourites, is being re-released on Steam with some updated graphics and controls. Except... Except that the people behind the PC remaster aren't original creators Matrix Corporation, and don't seem to have been in touch with publishers Sony. The project's screens are …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "PS1 classic RPG Alundra finally hits PC as a cynical cash-in mired in accusations of generative AI use and creative theft",
+        "summary": "Venerable PS1 RPG Alundra, one of my own childhood favourites, is being re-released on Steam with some updated graphics and controls. Except... Except that the people behind the PC remaster aren't original creators Matrix Corporation, and don't seem to have been in touch with publishers Sony. The project's screens are …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-79824bef8ce4",
+      "category": "games",
+      "sourceId": "rss-eurogamer",
+      "sourceName": "Eurogamer",
+      "date": "2026-12-18",
+      "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
+        "summary": "Original BioShock co-creator and Judas director Ken Levine has chimed in on the AI debate, explaining that the tech can be useful for bypassing the \"incredibly tedious\" parts of game development, though he seems less enthusiastic about using AI for anything creative. Read more",
+        "bullets": []
+      },
+      "ru": {
+        "title": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
+        "summary": "Original BioShock co-creator and Judas director Ken Levine has chimed in on the AI debate, explaining that the tech can be useful for bypassing the \"incredibly tedious\" parts of game development, though he seems less enthusiastic about using AI for anything creative. Read more",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-72633335aa92",
+      "category": "games",
+      "sourceId": "rss-eurogamer",
+      "sourceName": "Eurogamer",
+      "date": "2026-12-18",
+      "url": "https://www.eurogamer.net/vampire-survivors-party-game-free",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
+        "summary": "Vampire Survivors and Vampire Crawlers developer poncle has rounded out its trilogy of vampire-less vampire games with a seemingly delightful Christmas treat: Vampire Party. Read more",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
+        "summary": "Vampire Survivors and Vampire Crawlers developer poncle has rounded out its trilogy of vampire-less vampire games with a seemingly delightful Christmas treat: Vampire Party. Read more",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-71f050ad0881",
+      "category": "games",
+      "sourceId": "rss-eurogamer",
+      "sourceName": "Eurogamer",
+      "date": "2026-12-18",
+      "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
+        "summary": "Memory prices are so uncertain and the PS5 is doing so well, Sony doesn't really feel the need to rush into the next generation of PlayStation consoles. Read more",
+        "bullets": []
+      },
+      "ru": {
+        "title": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
+        "summary": "Memory prices are so uncertain and the PS5 is doing so well, Sony doesn't really feel the need to rush into the next generation of PlayStation consoles. Read more",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-68b223ca4c39",
+      "category": "ai",
+      "sourceId": "rss-google-ai",
+      "sourceName": "Google AI Blog",
+      "date": "2026-12-17",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Introducing EmbeddingGemma for Biomedicine",
+        "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Introducing EmbeddingGemma for Biomedicine",
+        "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-839530fbda48",
+      "category": "ai",
+      "sourceId": "rss-google-ai",
+      "sourceName": "Google AI Blog",
+      "date": "2026-12-17",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+        "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+        "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-9536f9f14d79",
+      "category": "ai",
+      "sourceId": "rss-google-ai",
+      "sourceName": "Google AI Blog",
+      "date": "2026-12-17",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "What artists taught us about creative tools in 2026",
+        "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "What artists taught us about creative tools in 2026",
+        "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-7379159793ef",
+      "category": "ai",
+      "sourceId": "rss-openai",
+      "sourceName": "OpenAI News",
+      "date": "2026-12-17",
+      "url": "https://openai.com/index/global-post-election-report",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Global post-election report",
+        "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Global post-election report",
+        "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-826ff95d406e",
+      "category": "ai",
+      "sourceId": "rss-hf",
+      "sourceName": "Hugging Face Blog",
+      "date": "2026-12-17",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "summary": "Открыть материал на Hugging Face Blog",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "summary": "Открыть материал на Hugging Face Blog",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-f4110be563fa",
+      "category": "ai",
+      "sourceId": "rss-hf",
+      "sourceName": "Hugging Face Blog",
+      "date": "2026-12-17",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "summary": "Открыть материал на Hugging Face Blog",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "summary": "Открыть материал на Hugging Face Blog",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-2521eacaea28",
+      "category": "ai",
+      "sourceId": "rss-hf",
+      "sourceName": "Hugging Face Blog",
+      "date": "2026-12-17",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+        "summary": "Открыть материал на Hugging Face Blog",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+        "summary": "Открыть материал на Hugging Face Blog",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-824bc9422260",
+      "category": "ai",
+      "sourceId": "rss-hf",
+      "sourceName": "Hugging Face Blog",
+      "date": "2026-12-17",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "SmolSwarm: learning to collaborate through self-distillation",
+        "summary": "Открыть материал на Hugging Face Blog",
+        "bullets": []
+      },
+      "ru": {
+        "title": "SmolSwarm: learning to collaborate through self-distillation",
+        "summary": "Открыть материал на Hugging Face Blog",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-7557cda06207",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-17",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+        "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+        "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-6ee19beacb8e",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-17",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Mercor acknowledges customers paused projects after security incident",
+        "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Mercor acknowledges customers paused projects after security incident",
+        "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-51ece29d8d93",
+      "category": "practice",
+      "sourceId": "rss-verge-ai",
+      "sourceName": "The Verge AI",
+      "date": "2026-12-17",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+        "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisian…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+        "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisian…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-cdc41b42f54c",
+      "category": "practice",
+      "sourceId": "rss-verge-ai",
+      "sourceName": "The Verge AI",
+      "date": "2026-12-17",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Congress found a guy they’re madder at than Jensen Huang",
+        "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Congress found a guy they’re madder at than Jensen Huang",
+        "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-3eacd2e47746",
+      "category": "skills",
+      "sourceId": "rss-hermes",
+      "sourceName": "NousResearch / Hermes Agent",
+      "date": "2026-12-17",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261217T064500Z-v1.0.6",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Hermes Agent canary canary.20261217T064500Z-v1.0.6",
+        "summary": "Hermes Agent v1.0.6+canary.20261217T064500Z (canary.20261217T064500Z-v1.0.6) Release Date: December 17, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Hermes Agent canary canary.20261217T064500Z-v1.0.6",
+        "summary": "Hermes Agent v1.0.6+canary.20261217T064500Z (canary.20261217T064500Z-v1.0.6) Release Date: December 17, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-320a6dba163a",
+      "category": "practice",
+      "sourceId": "rss-claude-code",
+      "sourceName": "Claude Code Releases",
+      "date": "2026-12-17",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "v2.1.352",
+        "summary": "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pul…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "v2.1.352",
+        "summary": "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pul…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-60eecbf2d5b0",
+      "category": "github",
+      "sourceId": "rss-github-blog",
+      "sourceName": "GitHub Blog",
+      "date": "2026-12-17",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+        "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
+        "bullets": []
+      },
+      "ru": {
+        "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+        "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a24aba7f26df",
+      "category": "photo_video",
+      "sourceId": "rss-dpreview",
+      "sourceName": "DPReview",
+      "date": "2026-12-17",
+      "url": "https://www.dpreview.com/archive/mathews-gear-of-the-year-a-convenient-iphone-17-pro-max/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Mathew’s Gear of the Year: A convenient iPhone 17 Pro Max",
+        "summary": "I'm an impromptu photographer at the best of times, traveling around at speeds that give me no time to select proper equipment. Thankfully, I still have my phone.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Mathew’s Gear of the Year: A convenient iPhone 17 Pro Max",
+        "summary": "I'm an impromptu photographer at the best of times, traveling around at speeds that give me no time to select proper equipment. Thankfully, I still have my phone.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-0287a02e4c61",
+      "category": "photo_video",
+      "sourceId": "rss-cined",
+      "sourceName": "CineD",
+      "date": "2026-12-17",
+      "url": "https://www.cined.com/our-5-cameras-of-the-year-2026-sony-fx5-dji-osmo-pocket-4p-more-focus-check-ep147/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Our 5 Cameras of the Year 2026: Sony FX5, DJI Osmo Pocket 4P & More – Focus Check ep147",
+        "summary": "It records full-frame 5K Open Gate in internal X-OCN RAW; its rolling shutter measured 13.3ms with Dual Gain on, and three of our ten most-read articles this year are about it. The Sony FX5 is one of our five Cameras of the Year 2026 – and it still can’t take a photo. In our year-end episode, we explain why each winner…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Our 5 Cameras of the Year 2026: Sony FX5, DJI Osmo Pocket 4P & More – Focus Check ep147",
+        "summary": "It records full-frame 5K Open Gate in internal X-OCN RAW; its rolling shutter measured 13.3ms with Dual Gain on, and three of our ten most-read articles this year are about it. The Sony FX5 is one of our five Cameras of the Year 2026 – and it still can’t take a photo. In our year-end episode, we explain why each winner…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-986eadc9a3d9",
+      "category": "photo_video",
+      "sourceId": "rss-cined",
+      "sourceName": "CineD",
+      "date": "2026-12-17",
+      "url": "https://www.cined.com/cined-2026-in-numbers/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "CineD in 2026 – A Year of Stories, Lab Tests and Your Comments",
+        "summary": "CineD 2026 in numbers: 1,016 articles, 26 reviews, 81 educational articles, 10 Lab Tests, 53 Focus Check episodes, six new MZed courses, the OrBrella and the 10 most-read stories.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "CineD in 2026 – A Year of Stories, Lab Tests and Your Comments",
+        "summary": "CineD 2026 in numbers: 1,016 articles, 26 reviews, 81 educational articles, 10 Lab Tests, 53 Focus Check episodes, six new MZed courses, the OrBrella and the 10 most-read stories.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-6925202d6c6a",
+      "category": "photo_video",
+      "sourceId": "rss-cined",
+      "sourceName": "CineD",
+      "date": "2026-12-17",
+      "url": "https://www.cined.com/cp-2027-detailed-largest-edition-yet-video-talks-and-200-years-of-photography/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "CP+ 2027 Detailed – Largest Edition Yet, Video Talks and 200 Years of Photography",
+        "summary": "CP+ 2027 is shaping up to be the biggest edition of Japan’s camera and imaging show so far, guys. The organizers have just shared the full program, and next to more than 1,000 booths, there is a lot here for video shooters: around 800 talk sessions, AI-themed sessions, and a special project that looks back at 200 years…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "CP+ 2027 Detailed – Largest Edition Yet, Video Talks and 200 Years of Photography",
+        "summary": "CP+ 2027 is shaping up to be the biggest edition of Japan’s camera and imaging show so far, guys. The organizers have just shared the full program, and next to more than 1,000 booths, there is a lot here for video shooters: around 800 talk sessions, AI-themed sessions, and a special project that looks back at 200 years…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-49d14c1f92e5",
+      "category": "ai",
+      "sourceId": "rss-google-ai",
+      "sourceName": "Google AI Blog",
+      "date": "2026-12-16",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-19e31c1d63ba",
+      "category": "ai",
+      "sourceId": "rss-hf",
+      "sourceName": "Hugging Face Blog",
+      "date": "2026-12-16",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Hugging Face Memo Series",
+        "summary": "Открыть материал на Hugging Face Blog",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Hugging Face Memo Series",
+        "summary": "Открыть материал на Hugging Face Blog",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-f258e33b5eb5",
+      "category": "ai",
+      "sourceId": "rss-hf",
+      "sourceName": "Hugging Face Blog",
+      "date": "2026-12-16",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+        "summary": "Открыть материал на Hugging Face Blog",
+        "bullets": []
+      },
+      "ru": {
+        "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+        "summary": "Открыть материал на Hugging Face Blog",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-df3fca8138de",
+      "category": "skills",
+      "sourceId": "rss-cloudflare",
+      "sourceName": "Cloudflare Blog",
+      "date": "2026-12-16",
+      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "A year in milliseconds: 2026 Radar Year in Review",
+        "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "A year in milliseconds: 2026 Radar Year in Review",
+        "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+        "bullets": []
+      }
+    }
+  ]
 }
