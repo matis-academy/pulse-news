@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:11:25Z",
+  "updated_at": "2026-12-19T22:01:12Z",
   "sources": [
     {
       "id": "rss-google-ai",
@@ -220,6 +220,25 @@
     }
   ],
   "articles": [
+    {
+      "id": "rss-99f8a9bc9614",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-20",
+      "url": "https://vc.ru/id16565/3336691-gpt-6-3-astra-bryzgi-iz-unitaza?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "GPT-6.3 Astra взялась за главную инженерную проблему человечества - \"поцелуй Посейдона\"",
+        "summary": "Это когда в туалете брызги из унитаза прилетают туда, куда не надо. Автор ролика попросил Astra разобраться: модель построила 6 существующих форм унитаза, придумала 48 новых и прогнала 888 симуляций жидкости.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "GPT-6.3 Astra взялась за главную инженерную проблему человечества - \"поцелуй Посейдона\"",
+        "summary": "Это когда в туалете брызги из унитаза прилетают туда, куда не надо. Автор ролика попросил Astra разобраться: модель построила 6 существующих форм унитаза, придумала 48 новых и прогнала 888 симуляций жидкости.",
+        "bullets": []
+      }
+    },
     {
       "id": "rss-62ac0a4ffafc",
       "category": "practice",
@@ -1433,6 +1452,101 @@
       "ru": {
         "title": "«Подтвердите, что вам есть 18». А теперь сделайте это для 100+ млн аккаунтов",
         "summary": "Помните, я рассказывал на Хабре , как обанкротилась Character.AI — и вместе с нейросетями на торги выставили переписки миллионов людей с виртуальными психологами, любовниками и друзьями? Продажу разрешили. Цена выросла до $32 млн — вместе с историей разговоров. Вот только как отделить детские переписки от взрослых, до …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-ec58ed4a7e9c",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-19",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+        "bullets": []
+      },
+      "ru": {
+        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-e2d7da28cd25",
+      "category": "games",
+      "sourceId": "rss-rps",
+      "sourceName": "Rock Paper Shotgun",
+      "date": "2026-12-19",
+      "url": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
+        "summary": "Money, unfortunately, is life. Without it, you can't have a life, but with it, it controls your life! You already hate capitalism though I'm sure, so I don't need to explain this to you. In Coinflict, by contrast, however, money is quite literally your life, as in this roguelite RPG, every coin you have represents your…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
+        "summary": "Money, unfortunately, is life. Without it, you can't have a life, but with it, it controls your life! You already hate capitalism though I'm sure, so I don't need to explain this to you. In Coinflict, by contrast, however, money is quite literally your life, as in this roguelite RPG, every coin you have represents your…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-37578aa8f304",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122508/?utm_campaign=1122508&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Ruach Studio 2.2.0 и YuE2-RS-FTW-4.6B v2 — углубление модели и новый декодер",
+        "summary": "Ruach Studio 2.2.0 вышла 14 декабря, и модель по умолчанию в ней теперь наша YuE2-RS-FTW-4.6B v2: открытая YuE2-3B от m-a-p, выращенная в глубину с 28 до 38 слоёв в каждой из двух башен и дообученная дома на трёх RTX 3090. Рядом с ней новый путь декодирования, 256-канальная цепочка U1 → D256: на 73 песнях она оставляет…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Ruach Studio 2.2.0 и YuE2-RS-FTW-4.6B v2 — углубление модели и новый декодер",
+        "summary": "Ruach Studio 2.2.0 вышла 14 декабря, и модель по умолчанию в ней теперь наша YuE2-RS-FTW-4.6B v2: открытая YuE2-3B от m-a-p, выращенная в глубину с 28 до 38 слоёв в каждой из двух башен и дообученная дома на трёх RTX 3090. Рядом с ней новый путь декодирования, 256-канальная цепочка U1 → D256: на 73 песнях она оставляет…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-91f13ab19f20",
+      "category": "practice",
+      "sourceId": "rss-habr-ml",
+      "sourceName": "Habr (тег: ML)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122494/?utm_campaign=1122494&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Почему в real‑time face swap лицо «плавает» и как я это чинил",
+        "summary": "Я сделал бесплатную программу для Windows, которая в реальном времени меняет лицо на веб‑камере и отдаёт картинку в OBS Virtual Camera. Дальше её можно выбрать как обычную камеру в OBS, Discord, Telegram или Zoom. Сама замена лица — давно решённая задача. Готовых программ много: Deep‑Live‑Cam, FaceFusion, DeepFaceLive,…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Почему в real‑time face swap лицо «плавает» и как я это чинил",
+        "summary": "Я сделал бесплатную программу для Windows, которая в реальном времени меняет лицо на веб‑камере и отдаёт картинку в OBS Virtual Camera. Дальше её можно выбрать как обычную камеру в OBS, Discord, Telegram или Zoom. Сама замена лица — давно решённая задача. Готовых программ много: Deep‑Live‑Cam, FaceFusion, DeepFaceLive,…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-50b1488d940a",
+      "category": "ai",
+      "sourceId": "rss-habr-neuro",
+      "sourceName": "Habr (тег: нейросети)",
+      "date": "2026-12-19",
+      "url": "https://habr.com/ru/articles/1122508/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122508",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Ruach Studio 2.2.0 и YuE2-RS-FTW-4.6B v2 — углубление модели и новый декодер",
+        "summary": "Ruach Studio 2.2.0 вышла 14 декабря, и модель по умолчанию в ней теперь наша YuE2-RS-FTW-4.6B v2: открытая YuE2-3B от m-a-p, выращенная в глубину с 28 до 38 слоёв в каждой из двух башен и дообученная дома на трёх RTX 3090. Рядом с ней новый путь декодирования, 256-канальная цепочка U1 → D256: на 73 песнях она оставляет…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Ruach Studio 2.2.0 и YuE2-RS-FTW-4.6B v2 — углубление модели и новый декодер",
+        "summary": "Ruach Studio 2.2.0 вышла 14 декабря, и модель по умолчанию в ней теперь наша YuE2-RS-FTW-4.6B v2: открытая YuE2-3B от m-a-p, выращенная в глубину с 28 до 38 слоёв в каждой из двух башен и дообученная дома на трёх RTX 3090. Рядом с ней новый путь декодирования, 256-канальная цепочка U1 → D256: на 73 песнях она оставляет…",
         "bullets": []
       }
     },
