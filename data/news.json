@@ -1462,15 +1462,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-19",
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
         "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
         "bullets": []
       },
       "ru": {
-        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-        "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+        "title": "FAA whistleblower: внедрение ИИ оставляет авиадиспетчеров «запутанными и разочарованными»",
+        "summary": "Авиадиспетчер Federal Aviation Administration заявил, что «поспешная интеграция» ИИ-инструмента под названием SMART система оставила его коллег «запутанными и разочарованными».",
         "bullets": []
       }
     },
@@ -1481,15 +1481,15 @@
       "sourceName": "Rock Paper Shotgun",
       "date": "2026-12-19",
       "url": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
         "summary": "Money, unfortunately, is life. Without it, you can't have a life, but with it, it controls your life! You already hate capitalism though I'm sure, so I don't need to explain this to you. In Coinflict, by contrast, however, money is quite literally your life, as in this roguelite RPG, every coin you have represents your…",
         "bullets": []
       },
       "ru": {
-        "title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
-        "summary": "Money, unfortunately, is life. Without it, you can't have a life, but with it, it controls your life! You already hate capitalism though I'm sure, so I don't need to explain this to you. In Coinflict, by contrast, however, money is quite literally your life, as in this roguelite RPG, every coin you have represents your…",
+        "title": "В Coinflict ваша жизнь — это буквально ваши деньги: соревновательная roguelite RPG с элементами Pokemon о ставке всего на содержимое кошелька",
+        "summary": "Деньги, к сожалению, — это жизнь. Без них жизни нет, но с ними они управляют вашей жизнью! Вы наверняка уже ненавидите капитализм, так что мне не нужно объяснять вам это. Однако в Coinflict деньги — это буквально ваша жизнь: в этой roguelite RPG каждая ваша монета представляет собой вашу…",
         "bullets": []
       }
     },
@@ -1557,15 +1557,15 @@
       "sourceName": "Google AI Blog",
       "date": "2026-12-18",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
         "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
         "bullets": []
       },
       "ru": {
-        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+        "title": "Итоги 2026 года в Google: прорывные исследования для эпохи агентных систем",
+        "summary": "Вспомните год достижений в Google, которые изменили способы работы, творчества и решения задач.",
         "bullets": []
       }
     },
@@ -1576,15 +1576,15 @@
       "sourceName": "OpenAI News",
       "date": "2026-12-18",
       "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
         "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
         "bullets": []
       },
       "ru": {
-        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "title": "В курсе событий: измерение человеческого контроля над исследованиями ИИ с участием агентов",
+        "summary": "OpenAI измеряет уровень человеческого контроля в исследованиях ИИ, отслеживая решения, которые принимает Codex при планировании экспериментов, и то, как часто исследователи могут их идентифицировать.",
         "bullets": []
       }
     },
@@ -1595,15 +1595,15 @@
       "sourceName": "OpenAI News",
       "date": "2026-12-18",
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "How we built Intelligent UI in ChatGPT",
         "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
         "bullets": []
       },
       "ru": {
-        "title": "How we built Intelligent UI in ChatGPT",
-        "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+        "title": "Как мы создали Intelligent UI в ChatGPT",
+        "summary": "Узнайте, как OpenAI разработала Intelligent UI в ChatGPT, используя новый формат ответов, серверный компилятор, клиентский runtime и нативные рендереры платформы.",
         "bullets": []
       }
     },
@@ -1614,15 +1614,15 @@
       "sourceName": "OpenAI News",
       "date": "2026-12-18",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Introducing GPT-Live-1.2 with full-duplex video",
         "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
         "bullets": []
       },
       "ru": {
-        "title": "Introducing GPT-Live-1.2 with full-duplex video",
-        "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+        "title": "Представляем GPT-Live-1.2 с поддержкой full-duplex видео",
+        "summary": "GPT-Live-1.2 добавляет возможность full-duplex видео в ChatGPT и OpenAI API. Модель может видеть то, что вы транслируете, одновременно слушая и отвечая вам в режиме реального времени.",
         "bullets": []
       }
     },
@@ -1633,15 +1633,15 @@
       "sourceName": "OpenAI News",
       "date": "2026-12-18",
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
         "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
         "bullets": []
       },
       "ru": {
-        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-        "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+        "title": "Как небольшая финансовая фирма использует ChatGPT, Codex и dots",
+        "summary": "Abundance Wealth Counselors использует ИИ для автоматизации документооборота, создания собственных инструментов и выявления проблем до того, как они станут критическими.",
         "bullets": []
       }
     },
@@ -1652,15 +1652,15 @@
       "sourceName": "OpenAI News",
       "date": "2026-12-18",
       "url": "https://openai.com/business/customer-stories/qodo",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
         "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
         "bullets": []
       },
       "ru": {
-        "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-        "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+        "title": "Qodo проверяет код в 1,5 раза быстрее и на 50% меньше токенов",
+        "summary": "GPT-5.6 ускоряет проверку и сокращает использование токенов по сравнению с GPT-5.5, в то время как GPT-6 увеличивает долю исправляемых пользователями багов на 20%.",
         "bullets": []
       }
     },
@@ -1671,15 +1671,15 @@
       "sourceName": "OpenAI News",
       "date": "2026-12-18",
       "url": "https://openai.com/index/market-beyond-your-means",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Market beyond your means",
         "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
         "bullets": []
       },
       "ru": {
-        "title": "Market beyond your means",
-        "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+        "title": "Маркетинг за пределами ваших возможностей",
+        "summary": "Используйте ChatGPT for Marketing, чтобы превращать исследования клиентов в брифы для кампаний, письма в стиле бренда, рекламу и видео с помощью нового Marketing plugin.",
         "bullets": []
       }
     },
@@ -1690,15 +1690,15 @@
       "sourceName": "OpenAI News",
       "date": "2026-12-18",
       "url": "https://openai.com/index/faster-inference-with-etched",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "From better models to faster inference with Etched",
         "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
         "bullets": []
       },
       "ru": {
-        "title": "From better models to faster inference with Etched",
-        "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+        "title": "От более совершенных моделей к ускорению инференса с Etched",
+        "summary": "Модели OpenAI ускорили инференс на чипах Etched. За 28 часов они создали и оптимизировали ядро Kimi-K3, чтобы достичь 97% от его расчетного предела производительности.",
         "bullets": []
       }
     },
@@ -1709,14 +1709,14 @@
       "sourceName": "Hugging Face Blog",
       "date": "2026-12-18",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       },
       "ru": {
-        "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "title": "Arabic ASR с NVIDIA Nemotron 3.5 Transcribe: почему важен язык промпта",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       }
@@ -1728,14 +1728,14 @@
       "sourceName": "Hugging Face Blog",
       "date": "2026-12-18",
       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       },
       "ru": {
-        "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "title": "Лучшие адаптеры для Qwen4: единый LoRA-адаптер для эффективного агентного программирования на любом уровне рассуждений",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       }
@@ -1747,15 +1747,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-18",
       "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
         "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
         "bullets": []
       },
       "ru": {
-        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-        "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+        "title": "Звезда a16z Martin Casado о том, почему нам не стоит бояться апокалипсиса в сфере безопасности ИИ",
+        "summary": "Звездный инвестор в сфере ИИ из Andreessen Horowitz Martin Casado говорит, что из всех вещей, которые его беспокоят в ИИ (а у него есть свой список), кибербезопасность его не пугает.",
         "bullets": []
       }
     },
@@ -1766,15 +1766,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-18",
       "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
         "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
         "bullets": []
       },
       "ru": {
-        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-        "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+        "title": "EFF призывает Google разрешить всем отключать ИИ в Search и запускает расширение для удаления ИИ",
+        "summary": "Группа по защите цифровых прав также представила бесплатное расширение для браузера, которое удаляет созданные ИИ сводки из Google и Bing.",
         "bullets": []
       }
     },
@@ -1785,15 +1785,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-18",
       "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
         "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
         "bullets": []
       },
       "ru": {
-        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-        "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+        "title": "Anthropic хочет замедлить развитие ИИ, а Wall Street делает ставку на ускорение",
+        "summary": "Wall Street прогнозирует для Anthropic выручку в триллионы долларов, в то время как компания, исследователи безопасности и законодатели призывают ограничить темпы разработки все более мощных моделей ИИ.",
         "bullets": []
       }
     },
