@@ -1945,6 +1945,7 @@
         plan: [], // [{ id, format, status, note }]
         sources: DEFAULT_SOURCES.slice(),
         customArticles: [],
+        savedArticles: [], // copies of favorite/planned items, kept after they leave news.json
         theme: 'obsidian',
         font: 'inter',
         fontPct: 100,
@@ -1969,6 +1970,7 @@
               state.sources = merged;
             }
             state.customArticles = Array.isArray(saved.customArticles) ? saved.customArticles : [];
+            state.savedArticles = Array.isArray(saved.savedArticles) ? saved.savedArticles : [];
             if (saved.theme) state.theme = saved.theme;
             if (saved.font) state.font = saved.font;
             if (typeof saved.fontPct === 'number' && saved.fontPct >= 80 && saved.fontPct <= 140) state.fontPct = saved.fontPct;
@@ -1981,6 +1983,8 @@
 
       function saveState() {
         try {
+          const keepIds = new Set([...state.favorites, ...state.plan.map(p => p.id)]);
+          state.savedArticles = getAllArticles().filter(a => keepIds.has(a.id));
           localStorage.setItem(STORAGE_KEY, JSON.stringify({
             globalLang: state.globalLang,
             perArticleLang: state.perArticleLang,
@@ -1988,6 +1992,7 @@
             plan: state.plan,
             sources: state.sources,
             customArticles: state.customArticles,
+            savedArticles: state.savedArticles,
             theme: state.theme,
             font: state.font,
             fontPct: state.fontPct,
@@ -2773,7 +2778,7 @@
       const origGetAllArticles = getAllArticles;
       getAllArticles = function () {
         const seen = new Set();
-        const combined = [...state.customArticles, ...remoteArticles, ...DEFAULT_ARTICLES];
+        const combined = [...state.customArticles, ...remoteArticles, ...DEFAULT_ARTICLES, ...state.savedArticles];
         return combined.filter(a => {
           const key = a.url || a.id;
           if (seen.has(key)) return false;

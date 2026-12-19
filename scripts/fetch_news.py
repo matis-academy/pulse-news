@@ -23,7 +23,7 @@ NEWS_PATH = ROOT / "data" / "news.json"
 
 USER_AGENT = "Mozilla/5.0 (compatible; PulseNewsAggregator/1.0; +https://github.com/)"
 MAX_PER_FEED = 8
-MAX_TOTAL_ARTICLES = 120
+MAX_TOTAL_ARTICLES = 300
 
 
 def strip_html(raw: str) -> str:
@@ -193,6 +193,9 @@ def main() -> None:
             fetched.extend(items)
         except Exception as exc:
             print(f"[WARN] {src['name']} ({src['url']}): {exc}")
+
+    if not fetched:
+        raise SystemExit("No feed returned any items: news.json left unchanged")
 
     # Merge preserving already-translated Russian text for existing URLs
     merged_by_url = dict(existing)
