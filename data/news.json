@@ -1804,15 +1804,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-18",
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "OpenAI adds live video chat to ChatGPT",
         "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
         "bullets": []
       },
       "ru": {
-        "title": "OpenAI adds live video chat to ChatGPT",
-        "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+        "title": "OpenAI добавляет функцию видеочата в ChatGPT",
+        "summary": "Это означает, что пользователи смогут показывать ChatGPT то, что происходит вокруг них через камеру телефона, чтобы получать ответы на основе увиденного.",
         "bullets": []
       }
     },
@@ -1823,15 +1823,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-18",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Thinking Machines launches its real-time AI model in limited preview",
         "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
         "bullets": []
       },
       "ru": {
-        "title": "Thinking Machines launches its real-time AI model in limited preview",
-        "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+        "title": "Thinking Machines запускает ограниченный превью-доступ к своей модели ИИ в реальном времени",
+        "summary": "После непростого года Murati и Thinking Machines одержали небольшую, но реальную победу — выпустили модель ИИ в реальном времени, о которой они заявляли ранее.",
         "bullets": []
       }
     },
@@ -1842,15 +1842,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-18",
       "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
         "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
         "bullets": []
       },
       "ru": {
-        "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-        "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+        "title": "Амбиции Индии в сфере deep tech сталкиваются с готовностью венчурных капиталистов к рискам",
+        "summary": "Трудности Copperhead с привлечением инвестиций происходят на фоне того, как количество индийских deep tech стартапов, получивших свои первые инвестиции, сократилось на 53% в 2026 году.",
         "bullets": []
       }
     },
@@ -1861,15 +1861,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-18",
       "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Of course AI can’t make GTA VI",
         "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
         "bullets": []
       },
       "ru": {
-        "title": "Of course AI can’t make GTA VI",
-        "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+        "title": "Конечно, ИИ не может создать GTA VI",
+        "summary": "Самое масштабное и влиятельное культурное событие этого года примечательно прежде всего тем, что его создали люди. Grand Theft Auto VI, получившая самый масштабный запуск среди всех видеоигр в истории США, является огромным техническим достижением, но также полна тщательно проработанных деталей, которые делают её [...]",
         "bullets": []
       }
     },
@@ -1880,15 +1880,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-18",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "ChatGPT’s Skydive voice control is now on Windows",
         "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pr…",
         "bullets": []
       },
       "ru": {
-        "title": "ChatGPT’s Skydive voice control is now on Windows",
-        "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pr…",
+        "title": "Голосовое управление Skydive от ChatGPT теперь доступно на Windows",
+        "summary": "На этой неделе OpenAI запустила режим голосового управления Skydive для компьютеров на macOS, а сегодня компания объявила о его появлении в десктопном приложении ChatGPT для Windows. OpenAI также временно открывает доступ к Skydive для более доступных тарифных планов ChatGPT; изначально функция была запущена для Pr…",
         "bullets": []
       }
     },
@@ -1899,15 +1899,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-18",
       "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
         "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals s…",
         "bullets": []
       },
       "ru": {
-        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-        "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals s…",
+        "title": "FTC и DOJ заявили, что reverse acquihires должны проходить антимонопольную проверку",
+        "summary": "Сделки, в которых одна компания приобретает у другой как таланты, так и технологии, стали обычным явлением для технологических гигантов, поглощающих стартапы, особенно в эпоху ИИ. Теперь Federal Trade Commission (FTC) и Department of Justice (DOJ) выпустили программное заявление о таких «reverse acquihires», в котором говорится, что эти сделки...",
         "bullets": []
       }
     },
@@ -1918,15 +1918,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-18",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
         "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the A…",
         "bullets": []
       },
       "ru": {
-        "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-        "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the A…",
+        "title": "Anthropic приглашает ученых протестировать тысячи биологических «открытий» Claude",
+        "summary": "Anthropic заявляет, что его ИИ-агенты Claude сгенерировали «десятки тысяч» потенциальных открытий в области биологии. Теперь компании нужны ученые-люди, чтобы помочь проверить «гипотезы» Claude в реальном мире, и она предлагает гранты в размере до $100 миллионов для поощрения этой деятельности. В опубликованном в четверг посте в блоге...",
         "bullets": []
       }
     },
@@ -1937,15 +1937,15 @@
       "sourceName": "Cloudflare Blog",
       "date": "2026-12-18",
       "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Observing BGP during an RPKI outage",
         "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
         "bullets": []
       },
       "ru": {
-        "title": "Observing BGP during an RPKI outage",
-        "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+        "title": "Наблюдение за BGP во время сбоя RPKI",
+        "summary": "18 ноября 2026 года RIPE NCC опубликовал обновленный сертификат RPKI Trust Anchor, который вызвал сбой RPKI в некоторых сетях. Здесь мы рассматриваем, как этот сбой RPKI повлиял на BGP, и предлагаем меры по предотвращению подобных ситуаций в будущем.",
         "bullets": []
       }
     },
@@ -1956,7 +1956,7 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-18",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent v1.0.7",
         "summary": "Hermes Agent v1.0.7 Release Date: December 17, 2026 Patch release. This tag rolls up the 148 PRs merged since v1.0.6 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this wi…",
@@ -1964,7 +1964,7 @@
       },
       "ru": {
         "title": "Hermes Agent v1.0.7",
-        "summary": "Hermes Agent v1.0.7 Release Date: December 17, 2026 Patch release. This tag rolls up the 148 PRs merged since v1.0.6 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this wi…",
+        "summary": "Дата выхода Hermes Agent v1.0.7: 17 декабря 2026 года. Это патч-релиз, объединяющий 148 PR, объединенных с версии v1.0.6, в стабильный релиз для всех каналов: десктопных приложений (macOS .dmg/.zip, установщики для Windows, Linux AppImages), приложения в Microsoft Store, CLI, Docker и Hermes Cloud. Полные структурированные заметки для этого...",
         "bullets": []
       }
     },
@@ -1975,7 +1975,7 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-18",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.0.7",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "rc.1-v1.0.7",
         "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797571051,\"commit\":\"36…",
@@ -1994,7 +1994,7 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-18",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261218T072406Z-v1.0.7",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "canary.20261218T072406Z-v1.0.7",
         "summary": "{\"commit\":\"5b65d74cc6a5ae49e7a063126c0c5c793f9a845b\",\"kind\":\"canary\",…",
@@ -2002,7 +2002,7 @@
       },
       "ru": {
         "title": "canary.20261218T072406Z-v1.0.7",
-        "summary": "{\"commit\":\"5b65d74cc6a5ae49e7a063126c0c5c793f9a845b\",\"kind\":\"canary\",…",
+        "summary": "{\"commit\":\"5b65d74cc6a5ae49e7a063126c0c5c793f9a845b\",\"kind\":\"canary\",…}",
         "bullets": []
       }
     },
@@ -2013,15 +2013,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-18",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261218T064609Z-v1.0.6",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent canary canary.20261218T064609Z-v1.0.6",
         "summary": "Hermes Agent v1.0.6+canary.20261218T064609Z (canary.20261218T064609Z-v1.0.6) Release Date: December 18, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent canary canary.20261218T064609Z-v1.0.6",
-        "summary": "Hermes Agent v1.0.6+canary.20261218T064609Z (canary.20261218T064609Z-v1.0.6) Release Date: December 18, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "title": "Выход Hermes Agent canary canary.20261218T064609Z-v1.0.6",
+        "summary": "Дата выхода Hermes Agent v1.0.6+canary.20261218T064609Z (canary.20261218T064609Z-v1.0.6): 18 декабря 2026 года. Скачать Hermes Desktop. Архитектура: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления...)",
         "bullets": []
       }
     },
@@ -2032,7 +2032,7 @@
       "sourceName": "Claude Code Releases",
       "date": "2026-12-18",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "v2.1.353",
         "summary": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen trans…",
@@ -2040,7 +2040,7 @@
       },
       "ru": {
         "title": "v2.1.353",
-        "summary": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen trans…",
+        "summary": "Что нового: Skills из MCP-серверов теперь доступны всем пользователям; добавлен параметр --output-format json для claude -p, позволяющий получать ответы предыдущих ходов при начале нового шага в фоновом режиме; добавлена комбинация ctrl+x d для отклонения заблокированного сайта или команды и перехода к следующему промпту; добавлены миниатюры изображений в полноэкранный режим...",
         "bullets": []
       }
     },
@@ -2051,15 +2051,15 @@
       "sourceName": "GitHub Blog",
       "date": "2026-12-18",
       "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Adding custom CodeQL queries to Code Scanning",
         "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
         "bullets": []
       },
       "ru": {
-        "title": "Adding custom CodeQL queries to Code Scanning",
-        "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+        "title": "Добавление пользовательских запросов CodeQL в Code Scanning",
+        "summary": "Узнайте, как настроить параметры в расширенной конфигурации и добавить собственные запросы CodeQL. Пост Adding custom CodeQL queries to Code Scanning впервые появился в The GitHub Blog.",
         "bullets": []
       }
     },
@@ -2070,15 +2070,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-18",
       "url": "https://petapixel.com/2026/12/18/webb-offers-a-possible-first-look-at-the-universes-oldest-most-massive-stars/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Webb Offers a Possible First Look at the Universe’s Oldest, Most Massive Stars",
         "summary": "NASA's James Webb Space Telescope (JWST) has delivered what scientists believe is the first look at some of the oldest stars in the universe. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Webb Offers a Possible First Look at the Universe’s Oldest, Most Massive Stars",
-        "summary": "NASA's James Webb Space Telescope (JWST) has delivered what scientists believe is the first look at some of the oldest stars in the universe. [ Read More ]",
+        "title": "Webb дает возможность впервые увидеть самые старые и массивные звезды во Вселенной",
+        "summary": "Космический телескоп James Webb (JWST) агентства NASA предоставил данные, которые ученые считают первым снимком одних из самых старых звезд во Вселенной.",
         "bullets": []
       }
     },
