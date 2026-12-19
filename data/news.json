@@ -531,15 +531,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-19",
       "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
         "summary": "Like a Thanksgiving meal, the sides are the best part.",
         "bullets": []
       },
       "ru": {
-        "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
-        "summary": "Like a Thanksgiving meal, the sides are the best part.",
+        "title": "The Witcher 4 по-прежнему делает ставку на крутые побочные квесты: «Это то, что людям действительно нравится в наших играх»",
+        "summary": "Как праздничный ужин, побочные задания — это лучшая часть.",
         "bullets": []
       }
     },
@@ -550,15 +550,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-19",
       "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
         "summary": "A tale of two Dwangos.",
         "bullets": []
       },
       "ru": {
-        "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
-        "summary": "A tale of two Dwangos.",
+        "title": "Как один из первых интернет-игровых сервисов в мире стал владельцем одного из самых известных разработчиков Японии",
+        "summary": "История двух Dwangos",
         "bullets": []
       }
     },
@@ -569,15 +569,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-19",
       "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
         "summary": "Get clapped, Clocky.",
         "bullets": []
       },
       "ru": {
-        "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
-        "summary": "Get clapped, Clocky.",
+        "title": "Лучшая игра года для меня — это сюрреалистичный хоррор-пазл, наполненный клоунами, мюзиклами и персонажами, визуально похожими на тех из Animal Crossing",
+        "summary": "Получай, Clocky.",
         "bullets": []
       }
     },
@@ -588,14 +588,14 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-19",
       "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
         "summary": "60 Famas Per Second.",
         "bullets": []
       },
       "ru": {
-        "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
+        "title": "Metal Gear Solid 1 получила поддержку 60 fps благодаря фанатам, установившим новый рекорд модинга",
         "summary": "60 Famas Per Second.",
         "bullets": []
       }
@@ -607,15 +607,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-19",
       "url": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
         "summary": "Indie RPGs have to work so much harder to get a nod, and this year some all-timers got snubbed.",
         "bullets": []
       },
       "ru": {
-        "title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
-        "summary": "Indie RPGs have to work so much harder to get a nod, and this year some all-timers got snubbed.",
+        "title": "Конечно, The Blood of Dawnwalker получила награду Best RPG на The Game Awards — это ожидаемый выбор",
+        "summary": "Инди-RPG приходится прикладывать гораздо больше усилий, чтобы получить признание, и в этом году некоторые бессмертные хиты были проигнорированы.",
         "bullets": []
       }
     },
@@ -626,15 +626,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-19",
       "url": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "My Christmas list of dream MMOs that'll probably never happen",
         "summary": "On the first day of Christmas, my true love game to me.",
         "bullets": []
       },
       "ru": {
-        "title": "My Christmas list of dream MMOs that'll probably never happen",
-        "summary": "On the first day of Christmas, my true love game to me.",
+        "title": "Мой рождественский список MMO мечты, которые, скорее всего, никогда не появятся",
+        "summary": "В первый день Рождества моя истинная любовь подарила мне игру.",
         "bullets": []
       }
     },
@@ -645,15 +645,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-19",
       "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
         "summary": "\"We have something in mind in particular.\"",
         "bullets": []
       },
       "ru": {
-        "title": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
-        "summary": "\"We have something in mind in particular.\"",
+        "title": "Game director Doom считает, что в текущей философии дизайна серии всё ещё есть потенциал: «Там определенно есть еще одна, скорее всего, две или шесть»",
+        "summary": "«У нас есть на примете нечто конкретное»",
         "bullets": []
       }
     },
@@ -664,15 +664,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-19",
       "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
         "summary": "Redbeet Interactive invites players to explore The Deep early next year.",
         "bullets": []
       },
       "ru": {
-        "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
-        "summary": "Redbeet Interactive invites players to explore The Deep early next year.",
+        "title": "Спустя четыре года после выхода из раннего доступа популярный симулятор выживания Raft получит первое дополнение",
+        "summary": "Redbeet Interactive приглашает игроков исследовать The Deep в начале следующего года.",
         "bullets": []
       }
     },
@@ -683,15 +683,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-19",
       "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
         "summary": "The ground-up remake of BioShock has passed 1 million wishlists, less than a week after it was revealed at The Game Awards . Read more",
         "bullets": []
       },
       "ru": {
-        "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
-        "summary": "The ground-up remake of BioShock has passed 1 million wishlists, less than a week after it was revealed at The Game Awards . Read more",
+        "title": "Remake BioShock преодолел отметку в 1 миллион желаний менее чем через неделю после анонса на The Game Awards",
+        "summary": "Ремейк BioShock, создаваемый с нуля, набрал более 1 миллиона желаний менее чем через неделю после презентации на The Game Awards. Подробнее",
         "bullets": []
       }
     },
@@ -702,15 +702,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-19",
       "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
         "summary": "Call of Duty: Modern Warfare 4 is free to play from now until 21st December. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
-        "summary": "Call of Duty: Modern Warfare 4 is free to play from now until 21st December. Read more",
+        "title": "Call of Duty: Modern Warfare 4 будет бесплатной в эти выходные, включая полный режим DMZ",
+        "summary": "Call of Duty: Modern Warfare 4 будет доступна бесплатно до 21 декабря. Подробнее",
         "bullets": []
       }
     },
@@ -721,15 +721,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-19",
       "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
         "summary": "Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
-        "summary": "Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance. Read more",
+        "title": "У Halo наконец-то появится фильм, а продюсеры Fallout создают сериал по Warcraft в рамках расширения сделки Xbox со Skydance",
+        "summary": "Halo получит свой первый полнометражный фильм, а Warcraft станет сериалом в рамках расширенного партнерства между Xbox и Skydance. Подробнее",
         "bullets": []
       }
     },
@@ -740,15 +740,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-19",
       "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "An Outlast movie is once again in the works",
         "summary": "An Outlast movie is in the works with JT Petty, who wrote the games, writing the script. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "An Outlast movie is once again in the works",
-        "summary": "An Outlast movie is in the works with JT Petty, who wrote the games, writing the script. Read more",
+        "title": "Над фильмом по Outlast снова работают",
+        "summary": "Сценарий к фильму по Outlast пишет JT Petty, автор оригинальных игр. Подробнее",
         "bullets": []
       }
     },
@@ -759,15 +759,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-19",
       "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
         "summary": "RGG Studio head Masayoshi Yokoyama has said he won't change the Like a Dragon series to cater to its growing number of female fans, and that it would be \"fine\" if they all left. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
-        "summary": "RGG Studio head Masayoshi Yokoyama has said he won't change the Like a Dragon series to cater to its growing number of female fans, and that it would be \"fine\" if they all left. Read more",
+        "title": "Босс RGG Studio заявил, что будет «нормально», если растущая женская аудитория Like a Dragon исчезнет",
+        "summary": "Глава RGG Studio Masayoshi Yokoyama заявил, что не будет менять серию Like a Dragon ради растущего числа поклонниц, и что будет «нормально», если они все уйдут. Подробнее",
         "bullets": []
       }
     },
@@ -1063,15 +1063,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-19",
       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
         "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
         "bullets": []
       },
       "ru": {
-        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-        "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+        "title": "Ограничивает ли Anthropic исследования ИИ ради безопасности или чтобы «подрезать крылья» конкурентам?",
+        "summary": "Anthropic заявила: «Мы ожидаем, что такой подход будет непопулярным».",
         "bullets": []
       }
     },
@@ -1082,15 +1082,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-19",
       "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
         "summary": "\"Being beautiful should be the least interesting thing about this new species.\"",
         "bullets": []
       },
       "ru": {
-        "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
-        "summary": "\"Being beautiful should be the least interesting thing about this new species.\"",
+        "title": "Guild Wars 3 раскрывает финальную играбельную расу: светящиеся эльфы с «печальной» историей, которая закончилась «задолго до эпохи Guild Wars 1 и 2»",
+        "summary": "«То, что они красивы, должно быть наименее интересным в этом новом виде».",
         "bullets": []
       }
     },
