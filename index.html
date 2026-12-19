@@ -2955,6 +2955,7 @@
                 a.needsRuTranslate = false;
               }
             });
+            if (state.savedArticles.length) saveState();
             if (Array.isArray(payload.sources)) {
               payload.sources.forEach(rs => {
                 const known = state.sources.find(s => s.id === rs.id);
