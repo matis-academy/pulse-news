@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:03:34Z",
+  "updated_at": "2026-12-20T23:33:08Z",
   "sources": [
     {
       "id": "rss-google-ai",
@@ -1433,6 +1433,139 @@
       "ru": {
         "title": "Пять багов в функции, которая переводит ошибки нейросетей на человеческий",
         "summary": "Сервис, который ходит в чужие нейросети, получает чужие ошибки. Одна модель отвечает JSON с кодом, другая присылает абзац от юристов, третья молчит полторы минуты и возвращает Internal Error. Показывать это человеку нельзя, и где-то в проекте появляется функция humanizeError() : на входе строка от провайдера, на выходе…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a7de0e012d46",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-20",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "‘Dune’ director says ‘there’s no AI in the film’",
+        "summary": "\"If it replaces human creativity, then there's a problem.\"",
+        "bullets": []
+      },
+      "ru": {
+        "title": "‘Dune’ director says ‘there’s no AI in the film’",
+        "summary": "\"If it replaces human creativity, then there's a problem.\"",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-b58f6db9e047",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-20",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "US Senate passes new chip export controls",
+        "summary": "The House could take up the bill on Monday.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "US Senate passes new chip export controls",
+        "summary": "The House could take up the bill on Monday.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-eef52b593500",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-20",
+      "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'",
+        "summary": "The Path's a little more crowded than it was before.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'",
+        "summary": "The Path's a little more crowded than it was before.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-fb91cfb68c75",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-20",
+      "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
+        "summary": "\"It's a great example of the saying, 'a rising tide lifts all boats.'\"",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
+        "summary": "\"It's a great example of the saying, 'a rising tide lifts all boats.'\"",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-71315230efb6",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-20",
+      "url": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
+        "summary": "Grand Theft Articuno.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
+        "summary": "Grand Theft Articuno.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-6de6f7de03b3",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-20",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
+        "summary": "What could it mean?",
+        "bullets": []
+      },
+      "ru": {
+        "title": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
+        "summary": "What could it mean?",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-103d3d14c626",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-20",
+      "url": "https://habr.com/ru/articles/1122670/?utm_campaign=1122670&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "От Agile до ИИ. Сколько профессий теперь входит в зарплату разработчика?",
+        "summary": "Лет десять назад, когда в Сбере при участии McKinsey начиналась Agile-трансформация, мало кто, думаю, предполагал, что спустя несколько лет трайбы, скрам-мастера и владельцы продуктов станут привычным явлением в российском корпоративном IT. И вот спустя десять лет у меня некоторое дежавю. Gartner публикует своё видение…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "От Agile до ИИ. Сколько профессий теперь входит в зарплату разработчика?",
+        "summary": "Лет десять назад, когда в Сбере при участии McKinsey начиналась Agile-трансформация, мало кто, думаю, предполагал, что спустя несколько лет трайбы, скрам-мастера и владельцы продуктов станут привычным явлением в российском корпоративном IT. И вот спустя десять лет у меня некоторое дежавю. Gartner публикует своё видение…",
         "bullets": []
       }
     },
