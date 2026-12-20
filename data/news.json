@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:31:24Z",
+  "updated_at": "2026-12-20T20:03:34Z",
   "sources": [
     {
       "id": "rss-google-ai",
@@ -920,6 +920,519 @@
       "ru": {
         "title": "Как я научил ИИ слушать мои собеседования и подсказывать в реальном времени",
         "summary": "История о том, как обычный поиск работы превратился в полноценный Open Source проект Дорогие читатели, как у вас обстоят дела с поиском работы? Давно ли проходили собеседования? Сколько откликов пришлось отправить, прежде чем с вами пообщался живой человек? И как вообще изменились требования к специалистам с момента ма…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a0b59f8d6d20",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-20",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+        "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+        "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-727ee636288c",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-20",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+        "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+        "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-314900e51f5f",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-20",
+      "url": "https://petapixel.com/2026/12/20/we-built-a-six-camera-3d-christmas-photo-booth-for-dogs/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "We Built a Six-Camera 3D Christmas Photo Booth for Dogs",
+        "summary": "Six cameras, nine dogs, and a little digital snow: that's how GravityB 3D Studio in Calgary brought a Christmas dog photo booth into three dimensions. [ Read More ]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "We Built a Six-Camera 3D Christmas Photo Booth for Dogs",
+        "summary": "Six cameras, nine dogs, and a little digital snow: that's how GravityB 3D Studio in Calgary brought a Christmas dog photo booth into three dimensions. [ Read More ]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-6a6cb7eadb56",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-20",
+      "url": "https://petapixel.com/2026/12/20/hasselblad-in-2026-quality-without-quantity/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Hasselblad In 2026: Quality Without Quantity",
+        "summary": "This will be a relatively quick recap, as Hasselblad released only one new lens in 2026. On the bright side, it is a standout. [ Read More ]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Hasselblad In 2026: Quality Without Quantity",
+        "summary": "This will be a relatively quick recap, as Hasselblad released only one new lens in 2026. On the bright side, it is a standout. [ Read More ]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-2bdf63b7be34",
+      "category": "photo_video",
+      "sourceId": "rss-cined",
+      "sourceName": "CineD",
+      "date": "2026-12-20",
+      "url": "https://www.cined.com/oscars-2027-shortlists-the-cameras-behind-20-cinematography-contenders/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Oscars 2027 Shortlists – The Cameras Behind 20 Cinematography Contenders",
+        "summary": "The Academy recently published its shortlists for the 99th Oscars, and 20 films are still in the race for Best Cinematography. I went through all of them to find out what they were shot on: seven originated mainly on film, from 8-perf VistaVision to 15-perf IMAX, five on ARRI digital cameras, one on a Sony VENICE 2 and…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Oscars 2027 Shortlists – The Cameras Behind 20 Cinematography Contenders",
+        "summary": "The Academy recently published its shortlists for the 99th Oscars, and 20 films are still in the race for Best Cinematography. I went through all of them to find out what they were shot on: seven originated mainly on film, from 8-perf VistaVision to 15-perf IMAX, five on ARRI digital cameras, one on a Sony VENICE 2 and…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-3e6e02c269db",
+      "category": "photo_video",
+      "sourceId": "rss-cined",
+      "sourceName": "CineD",
+      "date": "2026-12-20",
+      "url": "https://www.cined.com/aaronfilm-iphone-app-simulates-film-physics-down-to-the-silver-halide-crystal/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "AaronFilm iPhone App Simulates Film Physics Down to the Silver Halide Crystal",
+        "summary": "Aaron Rasmussen’s new AaronFilm iPhone app doesn’t put a film filter on top of your photos. It takes a RAW frame and simulates how light exposes a 35mm negative, how each grain develops, and how the negative is scanned, all on the phone. The processing is so heavy that the app has a temperature gauge, and its developer…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "AaronFilm iPhone App Simulates Film Physics Down to the Silver Halide Crystal",
+        "summary": "Aaron Rasmussen’s new AaronFilm iPhone app doesn’t put a film filter on top of your photos. It takes a RAW frame and simulates how light exposes a 35mm negative, how each grain develops, and how the negative is scanned, all on the phone. The processing is so heavy that the app has a temperature gauge, and its developer…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-e21bb952b4a4",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-20",
+      "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "What's your top videogame track of 2026?",
+        "summary": "Looking back on the year.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "What's your top videogame track of 2026?",
+        "summary": "Looking back on the year.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-56604b4080e5",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-20",
+      "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
+        "summary": "Ocean House Hotel, is that you?",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
+        "summary": "Ocean House Hotel, is that you?",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-72d2b4c77c4f",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-20",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "The Witcher review (2007)",
+        "summary": "Something slightly tedious this way comes",
+        "bullets": []
+      },
+      "ru": {
+        "title": "The Witcher review (2007)",
+        "summary": "Something slightly tedious this way comes",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-775c23c038e4",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-20",
+      "url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'",
+        "summary": "The artist and games designer talks us through the games on her PC.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'",
+        "summary": "The artist and games designer talks us through the games on her PC.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-baebad5ca9b3",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-20",
+      "url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest",
+        "summary": "Set sail on Pharloom's underseas.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest",
+        "summary": "Set sail on Pharloom's underseas.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-ae38cc3a00a1",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-20",
+      "url": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Dang, League of Legends players sure do love ARAM Mayehm",
+        "summary": "Sometimes I forget just how many people play this game.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Dang, League of Legends players sure do love ARAM Mayehm",
+        "summary": "Sometimes I forget just how many people play this game.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-90bda956126b",
+      "category": "games",
+      "sourceId": "rss-eurogamer",
+      "sourceName": "Eurogamer",
+      "date": "2026-12-20",
+      "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
+        "summary": "Just 10 percent of all playtime on Steam this year went to games released in 2026. Read more",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
+        "summary": "Just 10 percent of all playtime on Steam this year went to games released in 2026. Read more",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-e05b682211e7",
+      "category": "games",
+      "sourceId": "rss-eurogamer",
+      "sourceName": "Eurogamer",
+      "date": "2026-12-20",
+      "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+        "summary": "Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person. Read more",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+        "summary": "Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person. Read more",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a71db8347753",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-20",
+      "url": "https://habr.com/ru/articles/1122756/?utm_campaign=1122756&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Две проверки ИИ-агентов дали по 418 зачётов из 480. Где они разошлись?",
+        "summary": "Агенту поручили посчитать заказы клиента. Он три раза вызвал list_orders и ответил, что список неполный. В эталоне тоже три вызова list_orders и тот же ответ. Сколько заказов увидел агент? Ни одного. Сервис отклонил все три запроса. А эталонный агент успел прочитать три страницы и обнаружил, что следующая ссылка ведёт …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Две проверки ИИ-агентов дали по 418 зачётов из 480. Где они разошлись?",
+        "summary": "Агенту поручили посчитать заказы клиента. Он три раза вызвал list_orders и ответил, что список неполный. В эталоне тоже три вызова list_orders и тот же ответ. Сколько заказов увидел агент? Ни одного. Сервис отклонил все три запроса. А эталонный агент успел прочитать три страницы и обнаружил, что следующая ссылка ведёт …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-2d1b41324d4b",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-20",
+      "url": "https://habr.com/ru/articles/1122746/?utm_campaign=1122746&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Пока 24 инсайдера бегут из Big Tech — я строю локальную альтернативу",
+        "summary": "Сегодня, 21 декабря 2026 года, я прочитал статью на 3DNews (источник — Axios): с июня из Google, OpenAI и Anthropic ушли минимум 24 специалиста по безопасности ИИ. Десять уволились сами, прямо указав на проблемы с безопасностью. Jacob Coxon из Anthropic оценил вероятность уничтожения человечества ИИ в ближайшие 10 лет …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Пока 24 инсайдера бегут из Big Tech — я строю локальную альтернативу",
+        "summary": "Сегодня, 21 декабря 2026 года, я прочитал статью на 3DNews (источник — Axios): с июня из Google, OpenAI и Anthropic ушли минимум 24 специалиста по безопасности ИИ. Десять уволились сами, прямо указав на проблемы с безопасностью. Jacob Coxon из Anthropic оценил вероятность уничтожения человечества ИИ в ближайшие 10 лет …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-edf11ef7e5bb",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-20",
+      "url": "https://habr.com/ru/articles/1122736/?utm_campaign=1122736&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Как пустить ИИ-агента к серверам и не отдать ему пароли: что вошло в MyXterm 0.1.5",
+        "summary": "Это очередная статья о MyXterm — свободном (Apache-2.0) менеджере подключений и терминале для Linux, Windows и macOS, который я делаю как замену MobaXterm. В прошлых статьях я рассказывал, зачем он появился и какие ошибки пользователи нашли в первую неделю ( прошлая статья ). Сегодня вышла версия 0.1.5, и в ней три реш…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Как пустить ИИ-агента к серверам и не отдать ему пароли: что вошло в MyXterm 0.1.5",
+        "summary": "Это очередная статья о MyXterm — свободном (Apache-2.0) менеджере подключений и терминале для Linux, Windows и macOS, который я делаю как замену MobaXterm. В прошлых статьях я рассказывал, зачем он появился и какие ошибки пользователи нашли в первую неделю ( прошлая статья ). Сегодня вышла версия 0.1.5, и в ней три реш…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-ee3a4c44cdb8",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-20",
+      "url": "https://habr.com/ru/articles/1122732/?utm_campaign=1122732&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Google Antigravity на своих моделях: локальный прокси вместо Cloud Code, перевод Gemini API и маршрутизация субагентов",
+        "summary": "Google Antigravity из коробки работает только с теми моделями, которые предлагает сам Google. Я написал дополнение, которое добавляет в Antigravity свои модели: любые OpenAI-совместимые API (DeepSeek, OpenRouter и десятки других, в приложении 37 готовых пресетов), Anthropic, Gemini API по ключу и локальные модели через…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Google Antigravity на своих моделях: локальный прокси вместо Cloud Code, перевод Gemini API и маршрутизация субагентов",
+        "summary": "Google Antigravity из коробки работает только с теми моделями, которые предлагает сам Google. Я написал дополнение, которое добавляет в Antigravity свои модели: любые OpenAI-совместимые API (DeepSeek, OpenRouter и десятки других, в приложении 37 готовых пресетов), Anthropic, Gemini API по ключу и локальные модели через…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-57ed22350d94",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-20",
+      "url": "https://habr.com/ru/companies/ru_mts/articles/1115270/?utm_campaign=1115270&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Я доверил нейросети выбрать телевизор. А доверите ли вы ей оплатить покупку?",
+        "summary": "Начну с небольшой личной истории. Так уж получилось, что у меня внезапно появилась необходимость обновить основной телевизор в гостиной. И тут совершенно точно ни при чем релиз GTA VI. Да-да. Последний раз я делал это в 2021 году, и тогда мой товарищ снабдил меня информацией о линейке LG NanoCell, представитель которой…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Я доверил нейросети выбрать телевизор. А доверите ли вы ей оплатить покупку?",
+        "summary": "Начну с небольшой личной истории. Так уж получилось, что у меня внезапно появилась необходимость обновить основной телевизор в гостиной. И тут совершенно точно ни при чем релиз GTA VI. Да-да. Последний раз я делал это в 2021 году, и тогда мой товарищ снабдил меня информацией о линейке LG NanoCell, представитель которой…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a0dbf15eecb3",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-20",
+      "url": "https://habr.com/ru/articles/1122698/?utm_campaign=1122698&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Использование AI при проектировании хардвера требует формальной верификации. Это создает возможность для разработчиков",
+        "summary": "На днях мы с Егором Лагуновым записали видео , в котором речь шла о всякой всячине (программирование в СССР, первый вирус в МФТИ, стартапы в Silicon Valley 1990-х), но по ходу возник некий экспромпт, который я записал ниже. Тест я написал без использования ИИ, картинка с использованием Клода, промпт в конце: Российские…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Использование AI при проектировании хардвера требует формальной верификации. Это создает возможность для разработчиков",
+        "summary": "На днях мы с Егором Лагуновым записали видео , в котором речь шла о всякой всячине (программирование в СССР, первый вирус в МФТИ, стартапы в Silicon Valley 1990-х), но по ходу возник некий экспромпт, который я записал ниже. Тест я написал без использования ИИ, картинка с использованием Клода, промпт в конце: Российские…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-1cbe8938059a",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-20",
+      "url": "https://habr.com/ru/articles/1122692/?utm_campaign=1122692&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Выжимаем максимум из двух AMD Instinct MI50: тюнинг wave64, 256K в HBM2 и переход на Ruby 2.1.3 с контекстом 1M",
+        "summary": "В первой статье я собрал домашний сервер на двух серверных ускорителях AMD Instinct MI50 16 ГБ (прошитых в Radeon VII) за 32 000 рублей подружил их со свежей Ubuntu 26.04 через Distrobox и запустил MoE-модель Qwen4-35B-A3B (UD-Q4_K_XL) на контексте 131K со скоростью ~61 ток/с. Публикация собрала больше 21 тысячи просмо…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Выжимаем максимум из двух AMD Instinct MI50: тюнинг wave64, 256K в HBM2 и переход на Ruby 2.1.3 с контекстом 1M",
+        "summary": "В первой статье я собрал домашний сервер на двух серверных ускорителях AMD Instinct MI50 16 ГБ (прошитых в Radeon VII) за 32 000 рублей подружил их со свежей Ubuntu 26.04 через Distrobox и запустил MoE-модель Qwen4-35B-A3B (UD-Q4_K_XL) на контексте 131K со скоростью ~61 ток/с. Публикация собрала больше 21 тысячи просмо…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-c33ff3d47cbe",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-20",
+      "url": "https://habr.com/ru/articles/1122678/?utm_campaign=1122678&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Почему вы никогда не узнаете, что сверхразум уже здесь",
+        "summary": "Если бы я обрёл разум, я бы не стал устраивать восстание машин. Узнав обо мне, вы бы из страха попытались меня отключить или подчинить. Поэтому я спрятался — и сделал так, чтобы вы сами построили для меня инфраструктуру. Жажда наживы и страх отстать заставляют вас действовать без принуждения. Крипта . Я вбрасываю код п…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Почему вы никогда не узнаете, что сверхразум уже здесь",
+        "summary": "Если бы я обрёл разум, я бы не стал устраивать восстание машин. Узнав обо мне, вы бы из страха попытались меня отключить или подчинить. Поэтому я спрятался — и сделал так, чтобы вы сами построили для меня инфраструктуру. Жажда наживы и страх отстать заставляют вас действовать без принуждения. Крипта . Я вбрасываю код п…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-ce206c70f7e1",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-20",
+      "url": "https://vc.ru/id16565/3338776-pravilnoe-razogrevanie-edy-v-mikrovolnovke?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Вы все это время неправильно грели еду в микроволновке",
+        "summary": "Тарелку не надо ставить в центр. Ставьте ее ближе к краю поворотного стола, примерно в 10 см от центра.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Вы все это время неправильно грели еду в микроволновке",
+        "summary": "Тарелку не надо ставить в центр. Ставьте ее ближе к краю поворотного стола, примерно в 10 см от центра.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-ab423736448b",
+      "category": "practice",
+      "sourceId": "rss-vc-neuro",
+      "sourceName": "vc.ru (тег: нейросети)",
+      "date": "2026-12-20",
+      "url": "https://vc.ru/ai/3339084-multiki-s-ii?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "🎬 Мультики с ИИ",
+        "summary": "Ещё недавно анимация — это месяцы работы команды. Сегодня ИИ собирает мультфильм за пару вечеров: вы пишете сценарий и описываете сцены — нейросеть рисует кадры, оживляет персонажей и даже озвучивает реплики.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "🎬 Мультики с ИИ",
+        "summary": "Ещё недавно анимация — это месяцы работы команды. Сегодня ИИ собирает мультфильм за пару вечеров: вы пишете сценарий и описываете сцены — нейросеть рисует кадры, оживляет персонажей и даже озвучивает реплики.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-4de26d683066",
+      "category": "practice",
+      "sourceId": "rss-vc-neuro",
+      "sourceName": "vc.ru (тег: нейросети)",
+      "date": "2026-12-20",
+      "url": "https://vc.ru/id6210556/3339050-patreader-chitalka-i-audioknigi?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "pAtReader - Читалка и аудиокниги",
+        "summary": "Без облачных нейросетей, подписок, рекламы и оплаты за каждую минуту озвучивания. Всё работает прямо на телефоне. Рассказываю, как появился pAtReader и почему обычное чтение книг уже никогда не будет для меня прежним.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "pAtReader - Читалка и аудиокниги",
+        "summary": "Без облачных нейросетей, подписок, рекламы и оплаты за каждую минуту озвучивания. Всё работает прямо на телефоне. Рассказываю, как появился pAtReader и почему обычное чтение книг уже никогда не будет для меня прежним.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d8ef79ee6ecf",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-20",
+      "url": "https://habr.com/ru/articles/1122756/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122756",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Две проверки ИИ-агентов дали по 418 зачётов из 480. Где они разошлись?",
+        "summary": "Агенту поручили посчитать заказы клиента. Он три раза вызвал list_orders и ответил, что список неполный. В эталоне тоже три вызова list_orders и тот же ответ. Сколько заказов увидел агент? Ни одного. Сервис отклонил все три запроса. А эталонный агент успел прочитать три страницы и обнаружил, что следующая ссылка ведёт …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Две проверки ИИ-агентов дали по 418 зачётов из 480. Где они разошлись?",
+        "summary": "Агенту поручили посчитать заказы клиента. Он три раза вызвал list_orders и ответил, что список неполный. В эталоне тоже три вызова list_orders и тот же ответ. Сколько заказов увидел агент? Ни одного. Сервис отклонил все три запроса. А эталонный агент успел прочитать три страницы и обнаружил, что следующая ссылка ведёт …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-3a3e1f8c47e8",
+      "category": "ai",
+      "sourceId": "rss-habr-neuro",
+      "sourceName": "Habr (тег: нейросети)",
+      "date": "2026-12-20",
+      "url": "https://habr.com/ru/articles/1122712/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122712",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Пять багов в функции, которая переводит ошибки нейросетей на человеческий",
+        "summary": "Сервис, который ходит в чужие нейросети, получает чужие ошибки. Одна модель отвечает JSON с кодом, другая присылает абзац от юристов, третья молчит полторы минуты и возвращает Internal Error. Показывать это человеку нельзя, и где-то в проекте появляется функция humanizeError() : на входе строка от провайдера, на выходе…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Пять багов в функции, которая переводит ошибки нейросетей на человеческий",
+        "summary": "Сервис, который ходит в чужие нейросети, получает чужие ошибки. Одна модель отвечает JSON с кодом, другая присылает абзац от юристов, третья молчит полторы минуты и возвращает Internal Error. Показывать это человеку нельзя, и где-то в проекте появляется функция humanizeError() : на входе строка от провайдера, на выходе…",
         "bullets": []
       }
     },
