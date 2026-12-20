@@ -930,15 +930,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-20",
       "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
         "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
         "bullets": []
       },
       "ru": {
-        "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-        "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+        "title": "Timothée Chalamet завершил выступление на SNL призывом установить ограничения для ИИ",
+        "summary": "Timothée Chalamet завершил свой четвертый раз в роли ведущего «Saturday Night Live» с использованием нецензурного слова и призывом к индустрии ИИ.",
         "bullets": []
       }
     },
@@ -949,15 +949,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-20",
       "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
         "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
         "bullets": []
       },
       "ru": {
-        "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-        "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+        "title": "Martin Casado из a16z добился такого успеха в сфере ИИ, что строит собственный Westworld",
+        "summary": "Martin Casado настолько погрузился в ИИ, что создает персистентный мир по мотивам Westworld, а также передал управление своим домом Grokbot, позволив ему построить дом в стиле «Weird Science».",
         "bullets": []
       }
     },
@@ -968,15 +968,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-20",
       "url": "https://petapixel.com/2026/12/20/we-built-a-six-camera-3d-christmas-photo-booth-for-dogs/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "We Built a Six-Camera 3D Christmas Photo Booth for Dogs",
         "summary": "Six cameras, nine dogs, and a little digital snow: that's how GravityB 3D Studio in Calgary brought a Christmas dog photo booth into three dimensions. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "We Built a Six-Camera 3D Christmas Photo Booth for Dogs",
-        "summary": "Six cameras, nine dogs, and a little digital snow: that's how GravityB 3D Studio in Calgary brought a Christmas dog photo booth into three dimensions. [ Read More ]",
+        "title": "Мы создали 3D-фотозону для собак с шестью камерами",
+        "summary": "Шесть камер, девять собак и немного цифрового снега: именно так GravityB 3D Studio в Calgary превратила рождественскую фотозону для собак в трехмерное пространство.",
         "bullets": []
       }
     },
@@ -987,15 +987,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-20",
       "url": "https://petapixel.com/2026/12/20/hasselblad-in-2026-quality-without-quantity/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hasselblad In 2026: Quality Without Quantity",
         "summary": "This will be a relatively quick recap, as Hasselblad released only one new lens in 2026. On the bright side, it is a standout. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Hasselblad In 2026: Quality Without Quantity",
-        "summary": "This will be a relatively quick recap, as Hasselblad released only one new lens in 2026. On the bright side, it is a standout. [ Read More ]",
+        "title": "Hasselblad в 2026 году: качество без количества",
+        "summary": "Это будет довольно краткий обзор, так как в 2026 году Hasselblad выпустила только один новый объектив. Но с другой стороны, он действительно впечатляет.",
         "bullets": []
       }
     },
@@ -1006,15 +1006,15 @@
       "sourceName": "CineD",
       "date": "2026-12-20",
       "url": "https://www.cined.com/oscars-2027-shortlists-the-cameras-behind-20-cinematography-contenders/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Oscars 2027 Shortlists – The Cameras Behind 20 Cinematography Contenders",
         "summary": "The Academy recently published its shortlists for the 99th Oscars, and 20 films are still in the race for Best Cinematography. I went through all of them to find out what they were shot on: seven originated mainly on film, from 8-perf VistaVision to 15-perf IMAX, five on ARRI digital cameras, one on a Sony VENICE 2 and…",
         "bullets": []
       },
       "ru": {
-        "title": "Oscars 2027 Shortlists – The Cameras Behind 20 Cinematography Contenders",
-        "summary": "The Academy recently published its shortlists for the 99th Oscars, and 20 films are still in the race for Best Cinematography. I went through all of them to find out what they were shot on: seven originated mainly on film, from 8-perf VistaVision to 15-perf IMAX, five on ARRI digital cameras, one on a Sony VENICE 2 and…",
+        "title": "Shortlists Oscars 2027: камеры в 20 претендентах на лучшую операторскую работу",
+        "summary": "Академия недавно опубликовала шорт-листы для 99-й премии Oscar, и 20 фильмов все еще борются за награду Best Cinematography. Я изучил их все, чтобы выяснить, на что они были сняты: семь фильмов сняты преимущественно на пленку — от 8-perf VistaVision до 15-perf IMAX, пять — на цифровых камерах ARRI, один — на Sony VENICE 2 и…",
         "bullets": []
       }
     },
@@ -1025,15 +1025,15 @@
       "sourceName": "CineD",
       "date": "2026-12-20",
       "url": "https://www.cined.com/aaronfilm-iphone-app-simulates-film-physics-down-to-the-silver-halide-crystal/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "AaronFilm iPhone App Simulates Film Physics Down to the Silver Halide Crystal",
         "summary": "Aaron Rasmussen’s new AaronFilm iPhone app doesn’t put a film filter on top of your photos. It takes a RAW frame and simulates how light exposes a 35mm negative, how each grain develops, and how the negative is scanned, all on the phone. The processing is so heavy that the app has a temperature gauge, and its developer…",
         "bullets": []
       },
       "ru": {
-        "title": "AaronFilm iPhone App Simulates Film Physics Down to the Silver Halide Crystal",
-        "summary": "Aaron Rasmussen’s new AaronFilm iPhone app doesn’t put a film filter on top of your photos. It takes a RAW frame and simulates how light exposes a 35mm negative, how each grain develops, and how the negative is scanned, all on the phone. The processing is so heavy that the app has a temperature gauge, and its developer…",
+        "title": "Приложение AaronFilm для iPhone имитирует физику пленки на уровне кристаллов галогенида серебра",
+        "summary": "Новое приложение AaronFilm от Aaron Rasmussen не просто накладывает фильтр на ваши фотографии. Оно берет RAW-кадр и имитирует на телефоне процесс экспозиции света на 35-мм негативе, развитие каждого зерна и сканирование негатива. Процесс обработки настолько ресурсоемкий, что в приложении есть индикатор температуры, а его разработчик...",
         "bullets": []
       }
     },
@@ -1044,15 +1044,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-20",
       "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "What's your top videogame track of 2026?",
         "summary": "Looking back on the year.",
         "bullets": []
       },
       "ru": {
-        "title": "What's your top videogame track of 2026?",
-        "summary": "Looking back on the year.",
+        "title": "Какой ваш любимый трек из видеоигр 2026 года?",
+        "summary": "Вспоминаем события года.",
         "bullets": []
       }
     },
@@ -1063,15 +1063,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-20",
       "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
         "summary": "Ocean House Hotel, is that you?",
         "bullets": []
       },
       "ru": {
-        "title": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
-        "summary": "Ocean House Hotel, is that you?",
+        "title": "Nighthawks — это RPG про вампиров, которая понимает ценность одного по-настоящему запоминающегося квеста",
+        "summary": "Ocean House Hotel, это ты?",
         "bullets": []
       }
     },
@@ -1082,15 +1082,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-20",
       "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The Witcher review (2007)",
         "summary": "Something slightly tedious this way comes",
         "bullets": []
       },
       "ru": {
-        "title": "The Witcher review (2007)",
-        "summary": "Something slightly tedious this way comes",
+        "title": "Обзор The Witcher (2007)",
+        "summary": "Что-то слегка утомительное в этом направлении",
         "bullets": []
       }
     },
@@ -1101,15 +1101,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-20",
       "url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'",
         "summary": "The artist and games designer talks us through the games on her PC.",
         "bullets": []
       },
       "ru": {
-        "title": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'",
-        "summary": "The artist and games designer talks us through the games on her PC.",
+        "title": "Wren Brier из Witch Beam рассказала о дизайне душераздирающего уровня с парнем в Unpacking: «Он не должен был быть таким придурком, но это потребовал геймдизайн»",
+        "summary": "Художница и геймдизайнер рассказывает о играх на своем ПК.",
         "bullets": []
       }
     },
@@ -1120,15 +1120,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-20",
       "url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest",
         "summary": "Set sail on Pharloom's underseas.",
         "bullets": []
       },
       "ru": {
-        "title": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest",
-        "summary": "Set sail on Pharloom's underseas.",
+        "title": "Sea of Sorrow в Silksong — не просто лучшее DLC от Team Cherry, а самое простое",
+        "summary": "Отправляйтесь в подводные глубины Pharloom.",
         "bullets": []
       }
     },
@@ -1139,15 +1139,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-20",
       "url": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Dang, League of Legends players sure do love ARAM Mayehm",
         "summary": "Sometimes I forget just how many people play this game.",
         "bullets": []
       },
       "ru": {
-        "title": "Dang, League of Legends players sure do love ARAM Mayehm",
-        "summary": "Sometimes I forget just how many people play this game.",
+        "title": "Ого, игроки League of Legends действительно обожают ARAM Mayhem",
+        "summary": "Иногда я забываю, сколько людей играет в эту игру.",
         "bullets": []
       }
     },
@@ -1158,15 +1158,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-20",
       "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
         "summary": "Just 10 percent of all playtime on Steam this year went to games released in 2026. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
-        "summary": "Just 10 percent of all playtime on Steam this year went to games released in 2026. Read more",
+        "title": "Лишь 10% игрового времени в Steam в 2026 году пришлось на новинки, так как игроки предпочитают старые игры",
+        "summary": "Всего 10% от общего времени игры в Steam в этом году было посвящено играм, вышедшим в 2026 году. Подробнее",
         "bullets": []
       }
     },
@@ -1177,15 +1177,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-20",
       "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
         "summary": "Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
-        "summary": "Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person. Read more",
+        "title": "Разработчик Megabonk Vedinad всё это время был YouTuber Dani и создал виральный хит, чтобы доказать, что может сделать это без своей аудитории",
+        "summary": "Разработчик Megabonk Vedinad подтвердил, что он — YouTuber и инди-разработчик Dani, после того как фанаты месяцами гадали, являются ли они одним и тем же человеком. Подробнее",
         "bullets": []
       }
     },
