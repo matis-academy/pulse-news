@@ -379,15 +379,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-20",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
         "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to …",
         "bullets": []
       },
       "ru": {
-        "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-        "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to …",
+        "title": "OpenAI заявляет о решении очередной престижной задачи тысячелетия в математике",
+        "summary": "OpenAI сообщает, что решила одну из самых сложных нерешенных задач математики, преодолев вызов, который десятилетиями не поддавался лучшим математикам мира. В случае подтверждения это станет очередным достижением в растущей серии прорывных успехов ИИ, которые стремительно изменили область и заставили математиков столкнуться с...",
         "bullets": []
       }
     },
@@ -398,7 +398,7 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-20",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent v1.0.8",
         "summary": "Hermes Agent v1.0.8 Release Date: December 19, 2026 This patch rolls up 416 PRs merged since v1.0.7 for the CLI, desktop apps, Microsoft Store, Docker and Hermes Cloud. Full curated notes follow in v1.1.0. Desktop downloads Platform Installer macOS · Apple Silicon Download Windows · Universal Download Windows · x64 Dow…",
@@ -406,7 +406,7 @@
       },
       "ru": {
         "title": "Hermes Agent v1.0.8",
-        "summary": "Hermes Agent v1.0.8 Release Date: December 19, 2026 This patch rolls up 416 PRs merged since v1.0.7 for the CLI, desktop apps, Microsoft Store, Docker and Hermes Cloud. Full curated notes follow in v1.1.0. Desktop downloads Platform Installer macOS · Apple Silicon Download Windows · Universal Download Windows · x64 Dow…",
+        "summary": "Дата выхода Hermes Agent v1.0.8: 19 декабря 2026 года. Этот патч объединяет 416 PR, объединенных с версии v1.0.7 для CLI, десктопных приложений, Microsoft Store, Docker и Hermes Cloud. Полные структурированные заметки будут представлены в версии v1.1.0. Загрузки для десктопа: Platform Installer, macOS · Apple Silicon, Windows · Universal, Windows · x64",
         "bullets": []
       }
     },
@@ -417,7 +417,7 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-20",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.0.8",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "rc.1-v1.0.8",
         "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797748906,\"commit\":\"a6…",
@@ -425,7 +425,7 @@
       },
       "ru": {
         "title": "rc.1-v1.0.8",
-        "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797748906,\"commit\":\"a6…",
+        "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797748906,\"commit\":\"a6…}",
         "bullets": []
       }
     },
@@ -436,15 +436,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-20",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261220T080916Z-v1.0.8",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent canary canary.20261220T080916Z-v1.0.8",
         "summary": "Hermes Agent v1.0.8+canary.20261220T080916Z (canary.20261220T080916Z-v1.0.8) Release Date: December 20, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent canary canary.20261220T080916Z-v1.0.8",
-        "summary": "Hermes Agent v1.0.8+canary.20261220T080916Z (canary.20261220T080916Z-v1.0.8) Release Date: December 20, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "title": "Выход Hermes Agent canary canary.20261220T080916Z-v1.0.8",
+        "summary": "Дата выхода Hermes Agent v1.0.8+canary.20261220T080916Z (canary.20261220T080916Z-v1.0.8): 20 декабря 2026 года. Скачать для Hermes Desktop. Архитектура: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления).",
         "bullets": []
       }
     },
@@ -455,15 +455,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-20",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261220T064359Z-v1.0.7",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent canary canary.20261220T064359Z-v1.0.7",
         "summary": "Hermes Agent v1.0.7+canary.20261220T064359Z (canary.20261220T064359Z-v1.0.7) Release Date: December 20, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent canary canary.20261220T064359Z-v1.0.7",
-        "summary": "Hermes Agent v1.0.7+canary.20261220T064359Z (canary.20261220T064359Z-v1.0.7) Release Date: December 20, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "title": "Выход Hermes Agent canary canary.20261220T064359Z-v1.0.7",
+        "summary": "Дата выхода Hermes Agent v1.0.7+canary.20261220T064359Z (canary.20261220T064359Z-v1.0.7): 20 декабря 2026 года. Скачать для Hermes Desktop: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления).",
         "bullets": []
       }
     },
@@ -474,15 +474,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-20",
       "url": "https://petapixel.com/2026/12/20/chandra-x-ray-telescope-finds-a-cosmic-christmas-tree-and-rudolph-in-space/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Chandra X-ray Telescope Finds a Cosmic Christmas Tree and Rudolph in Space",
         "summary": "NASA's flagship X-ray observatory, Chandra, has found some Christmas spirit out there in space. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Chandra X-ray Telescope Finds a Cosmic Christmas Tree and Rudolph in Space",
-        "summary": "NASA's flagship X-ray observatory, Chandra, has found some Christmas spirit out there in space. [ Read More ]",
+        "title": "Телескоп Chandra обнаружил в космосе космическую елку и Рудольфа",
+        "summary": "Флагманская рентгеновская обсерватория NASA, Chandra, обнаружила в космосе немного рождественского духа.",
         "bullets": []
       }
     },
@@ -493,15 +493,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-20",
       "url": "https://www.dpreview.com/opinion/my-photo-of-the-year-richard-butler/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "My photo of the year: Richard Butler",
         "summary": "I thought I was going to struggle this year. I couldn’t readily recall a “yeah, got it” moment from the photography I’ve done over the past 12 months. But then I looked back at some of what I’d captured, and realized there had been lots of them. No one, big, “Wow, nailed it,” necessarily, but […]",
         "bullets": []
       },
       "ru": {
-        "title": "My photo of the year: Richard Butler",
-        "summary": "I thought I was going to struggle this year. I couldn’t readily recall a “yeah, got it” moment from the photography I’ve done over the past 12 months. But then I looked back at some of what I’d captured, and realized there had been lots of them. No one, big, “Wow, nailed it,” necessarily, but […]",
+        "title": "Мое фото года: Richard Butler",
+        "summary": "Я думал, что в этом году мне будет трудно. Я не мог сразу вспомнить момент «да, это оно» среди фотографий, которые я сделал за последние 12 месяцев. Но потом я пересмотрел некоторые свои кадры и понял, что таких моментов было много. Никаких масштабных «вау, получилось идеально», но [...]",
         "bullets": []
       }
     },
@@ -512,15 +512,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-20",
       "url": "https://www.dpreview.com/samples/hasselblads-65mm-f1-7-medium-format-lens-is-beautiful-with-a-quirk/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hasselblad’s 65mm F1.7 medium format lens is beautiful… with a quirk",
         "summary": "The bokeh is beautiful, as long as you're a fan of octagons.",
         "bullets": []
       },
       "ru": {
-        "title": "Hasselblad’s 65mm F1.7 medium format lens is beautiful… with a quirk",
-        "summary": "The bokeh is beautiful, as long as you're a fan of octagons.",
+        "title": "Среднеформатный объектив Hasselblad 65mm F1.7 прекрасен… но с нюансом",
+        "summary": "Боке выглядит великолепно, если вы поклонник восьмиугольников.",
         "bullets": []
       }
     },
@@ -531,15 +531,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-20",
       "url": "https://www.newsshooter.com/2026/12/19/emul8-v4-film-emulation-plugin-for-davinci-resolve-final-cut-pro/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "EMUL8 V4 film emulation plugin for DaVinci Resolve & Final Cut Pro",
         "summary": "CINEM8’s EMUL8 V4 is a film emulation plugin for DaVinci Resolve and Final Cut Pro. The latest version has been rebuilt from the ground up as native OFX plugins (replacing earlier DCTL/PowerGrade setups) to deliver faster rendering and compatibility with both the free and studio versions of DaVinci Resolve. It is being…",
         "bullets": []
       },
       "ru": {
-        "title": "EMUL8 V4 film emulation plugin for DaVinci Resolve & Final Cut Pro",
-        "summary": "CINEM8’s EMUL8 V4 is a film emulation plugin for DaVinci Resolve and Final Cut Pro. The latest version has been rebuilt from the ground up as native OFX plugins (replacing earlier DCTL/PowerGrade setups) to deliver faster rendering and compatibility with both the free and studio versions of DaVinci Resolve. It is being…",
+        "title": "Плагин EMUL8 V4 для эмуляции пленки в DaVinci Resolve и Final Cut Pro",
+        "summary": "EMUL8 V4 от CINEM8 — это плагин для эмуляции пленки в DaVinci Resolve и Final Cut Pro. Последняя версия была полностью переписана как нативные OFX-плагины (заменив предыдущие конфигурации DCTL/PowerGrade) для обеспечения более быстрой рендеринга и совместимости с бесплатной и Studio-версиями DaVinci Resolve. Он...",
         "bullets": []
       }
     },
@@ -550,15 +550,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-20",
       "url": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious",
         "summary": "Why make one Renegade successor when you can make two?",
         "bullets": []
       },
       "ru": {
-        "title": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious",
-        "summary": "Why make one Renegade successor when you can make two?",
+        "title": "Создатели Command & Conquer: Renegade X выпустили бесплатное продолжение в духе Tiberian Sun, и оно выглядит невероятно амбициозно",
+        "summary": "Зачем делать одного наследника Renegade, когда можно сделать сразу двух?",
         "bullets": []
       }
     },
@@ -569,15 +569,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-20",
       "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
         "summary": "DaniDev is vedinad.",
         "bullets": []
       },
       "ru": {
-        "title": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
-        "summary": "DaniDev is vedinad.",
+        "title": "Секретный создатель Megabonk оказался YouTuber DaniDev, который сделал action-roguelike, чтобы доказать, что его игры непопулярны не из-за него",
+        "summary": "DaniDev — вединад.",
         "bullets": []
       }
     },
@@ -588,15 +588,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-20",
       "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
         "summary": "Stratagem bouncing and hellpod steering will be fixed in February next year.",
         "bullets": []
       },
       "ru": {
-        "title": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
-        "summary": "Stratagem bouncing and hellpod steering will be fixed in February next year.",
+        "title": "Arrowhead Games наконец исправляет две самые раздражающие проблемы Helldivers 2: «эти системы начали рушиться под собственным весом»",
+        "summary": "Проблемы с отскоком Stratagem и управлением hellpod будут исправлены в феврале следующего года.",
         "bullets": []
       }
     },
@@ -607,15 +607,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-20",
       "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
         "summary": "Epic Games CEO Tim Sweeney has said Kotaku is giving game developers advice on AI that will \"lead to their ruin\", after a former Epic executive dismissed critics of the company's chief creative officer as \"the low IQ crowd\". Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
-        "summary": "Epic Games CEO Tim Sweeney has said Kotaku is giving game developers advice on AI that will \"lead to their ruin\", after a former Epic executive dismissed critics of the company's chief creative officer as \"the low IQ crowd\". Read more",
+        "title": "Tim Sweeney заявил, что советы Kotaku по использованию ИИ приведут разработчиков к «краху», после того как бывший топ-менеджер Epic назвал критиков главного креативного директора компании «толпой с низким IQ»",
+        "summary": "CEO Epic Games Tim Sweeney заявил, что Kotaku дает разработчикам игр советы по ИИ, которые «приведут к их краху», после того как бывший руководитель Epic назвал критиков главного креативного директора компании «толпой с низким IQ»",
         "bullets": []
       }
     },
@@ -626,15 +626,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-20",
       "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
         "summary": "Queen's Domain, the retro-fantasy action RPG from two-person indie studio Freshly Baked Games, has sold 500,000 copies less than two months after launch. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
-        "summary": "Queen's Domain, the retro-fantasy action RPG from two-person indie studio Freshly Baked Games, has sold 500,000 copies less than two months after launch. Read more",
+        "title": "Инди-хит Queen's Domain от команды из двух человек продался тиражом в 500 000 копий менее чем за два месяца",
+        "summary": "Queen's Domain, ретро-фэнтезийная action RPG от двухместной инди-студии Freshly Baked Games, продала 500 000 копий менее чем за два месяца после релиза. Подробнее",
         "bullets": []
       }
     },
@@ -645,15 +645,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-20",
       "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
         "summary": "RGG Studio head Masayoshi Yokoyama has apologised to fans who were upset by his recent comments about Like a Dragon's female players, while reaffirming that the series will keep targeting \"grown men\". Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
-        "summary": "RGG Studio head Masayoshi Yokoyama has apologised to fans who were upset by his recent comments about Like a Dragon's female players, while reaffirming that the series will keep targeting \"grown men\". Read more",
+        "title": "Босс Like a Dragon извинился перед фанатами за свои слова, но серия продолжит делать игры для «взрослых мужчин»",
+        "summary": "Глава RGG Studio Masayoshi Yokoyama извинился перед фанатами, разгневанными его недавними комментариями о женщинах-игроках Like a Dragon, одновременно подтвердив, что серия по-прежнему будет ориентирована на «взрослых мужчин»",
         "bullets": []
       }
     },
