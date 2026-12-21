@@ -797,15 +797,15 @@
       "sourceName": "GitHub Blog",
       "date": "2026-12-21",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "These are the Copilot skills GitHub employees use every day",
         "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
         "bullets": []
       },
       "ru": {
-        "title": "These are the Copilot skills GitHub employees use every day",
-        "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+        "title": "Навыки Copilot, которые сотрудники GitHub используют каждый день",
+        "summary": "Пятеро сотрудников GitHub делятся тем, как они работают, что автоматизируют и как вы можете развить собственные навыки. Пост These are the Copilot skills GitHub employees use every day впервые появился в The GitHub Blog.",
         "bullets": []
       }
     },
@@ -816,15 +816,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-21",
       "url": "https://petapixel.com/2026/12/21/sony-withdraws-proposal-to-acquire-tamron-report/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Sony Withdraws Proposal to Acquire Tamron: Report",
         "summary": "It appears that Sony is no longer interested in acquiring major lens maker Tamron. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Sony Withdraws Proposal to Acquire Tamron: Report",
-        "summary": "It appears that Sony is no longer interested in acquiring major lens maker Tamron. [ Read More ]",
+        "title": "Sony отказалась от предложения о покупке Tamron, сообщает Reuters",
+        "summary": "Похоже, Sony больше не заинтересована в приобретении крупного производителя объективов Tamron.",
         "bullets": []
       }
     },
@@ -835,15 +835,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-21",
       "url": "https://petapixel.com/2026/12/21/brightin-stars-satin-gold-filter-promises-warm-and-fuzzy-photos/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Brightin Star’s Satin Gold Filter Promises Warm and Fuzzy Photos",
         "summary": "Brightin Star has introduced a new 1/4 Satin Gold Diffusion Filter designed to soften highlights, lower contrast, and add subtle golden warmth to photos and video. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Brightin Star’s Satin Gold Filter Promises Warm and Fuzzy Photos",
-        "summary": "Brightin Star has introduced a new 1/4 Satin Gold Diffusion Filter designed to soften highlights, lower contrast, and add subtle golden warmth to photos and video. [ Read More ]",
+        "title": "Фильтр Satin Gold от Brightin Star обещает теплые и мягкие снимки",
+        "summary": "Brightin Star представила новый диффузионный фильтр 1/4 Satin Gold, предназначенный для смягчения бликов, снижения контраста и придания фотографиям и видео едва уловимого золотистого тепла.",
         "bullets": []
       }
     },
@@ -854,15 +854,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-21",
       "url": "https://petapixel.com/2026/12/21/excire-foto-2027-adds-video-indexing-and-search-for-hybrid-creators/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Excire Foto 2027 Adds Video Indexing and Search for Hybrid Creators",
         "summary": "Excire Foto 2027, a photo management tool for macOS and Windows that launched earlier this year, has received a major boost thanks to new video indexing and search tools. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Excire Foto 2027 Adds Video Indexing and Search for Hybrid Creators",
-        "summary": "Excire Foto 2027, a photo management tool for macOS and Windows that launched earlier this year, has received a major boost thanks to new video indexing and search tools. [ Read More ]",
+        "title": "Excire Foto 2027 добавляет индексацию и поиск видео для гибридных авторов",
+        "summary": "Excire Foto 2027, инструмент для управления фотографиями на macOS и Windows, вышедший в начале этого года, получил значительное обновление благодаря новым инструментам индексации и поиска видео.",
         "bullets": []
       }
     },
@@ -873,15 +873,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-21",
       "url": "https://petapixel.com/2026/12/21/chainsmokers-singer-hit-in-the-head-by-unauthorized-drone-during-concert/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Chainsmokers Singer Hit in the Head by ‘Unauthorized’ Drone During Concert",
         "summary": "The Chainsmokers singer Andrew \"Drew\" Taggart was hit on the head after an unauthorized drone flew onto the stage during a concert this weekend. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Chainsmokers Singer Hit in the Head by ‘Unauthorized’ Drone During Concert",
-        "summary": "The Chainsmokers singer Andrew \"Drew\" Taggart was hit on the head after an unauthorized drone flew onto the stage during a concert this weekend. [ Read More ]",
+        "title": "Вокалиста Chainsmokers ударил по голове «несанкционированный» дрон во время концерта",
+        "summary": "Вокалиста Chainsmokers Andrew \"Drew\" Taggart ударило по голове несанкционированный дрон, вылетевший на сцену во время концерта в эти выходные.",
         "bullets": []
       }
     },
@@ -892,15 +892,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-21",
       "url": "https://petapixel.com/2026/12/21/camera-traps-capture-first-known-white-giant-panda-to-survive-into-adulthood/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Camera Traps Capture First Known White Giant Panda to Survive Into Adulthood",
         "summary": "Camera traps have revealed that a rare white giant panda has survived into adulthood, making it the first of its kind ever recorded to do so. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Camera Traps Capture First Known White Giant Panda to Survive Into Adulthood",
-        "summary": "Camera traps have revealed that a rare white giant panda has survived into adulthood, making it the first of its kind ever recorded to do so. [ Read More ]",
+        "title": "Камеры наблюдения зафиксировали первую известную белую гигантскую панду, доживающую до взрослого возраста",
+        "summary": "Камеры наблюдения показали, что редкая белая гигантская панда дожила до взрослого возраста, став первой особью своего вида, зафиксированной в таком состоянии.",
         "bullets": []
       }
     },
@@ -911,15 +911,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-21",
       "url": "https://petapixel.com/2026/12/21/dubai-threatens-40000-fines-for-wedding-photographers-who-dont-have-a-permit/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Dubai Threatens $40,000 Fines for Wedding Photographers Who Don’t Have a Permit",
         "summary": "Photographers and videographers working at public weddings and social events in Dubai will soon be required to obtain a permit. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Dubai Threatens $40,000 Fines for Wedding Photographers Who Don’t Have a Permit",
-        "summary": "Photographers and videographers working at public weddings and social events in Dubai will soon be required to obtain a permit. [ Read More ]",
+        "title": "В Дубае грозят штрафы до $40 000 свадебным фотографам без разрешения",
+        "summary": "Фотографы и видеографы, работающие на публичных свадьбах и социальных мероприятиях в Dubai, вскоре будут обязаны получать специальное разрешение.",
         "bullets": []
       }
     },
@@ -930,15 +930,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-21",
       "url": "https://petapixel.com/2026/12/21/photographer-sebastian-dsouza-whose-images-helped-convict-2008-mumbai-terrorist-dies/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Photographer Sebastian D’Souza Whose Images Helped Convict 2008 Mumbai Terrorist Dies",
         "summary": "Sebastian D’Souza, the photojournalist whose images helped identify the gunman behind the 2008 Mumbai terror attacks in India, has died. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Photographer Sebastian D’Souza Whose Images Helped Convict 2008 Mumbai Terrorist Dies",
-        "summary": "Sebastian D’Souza, the photojournalist whose images helped identify the gunman behind the 2008 Mumbai terror attacks in India, has died. [ Read More ]",
+        "title": "Скончался фотограф Sebastian D’Souza, чьи снимки помогли установить личность террориста теракта в Мумбаи в 2008 году",
+        "summary": "Скончался фотожурналист Sebastian D’Souza, чьи фотографии помогли установить личность стрелка теракта в Мумбаи в Индии в 2008 году.",
         "bullets": []
       }
     },
@@ -949,15 +949,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-21",
       "url": "https://petapixel.com/2026/12/21/adobe-camera-raw-19-1-arrives-with-analog-film-conversion-and-simulated-lighting-masks/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Adobe Camera Raw 19.1 Arrives With Analog Film Conversion and Simulated Lighting Masks",
         "summary": "Adobe has released Camera Raw (ACR) 19.1, adding tools for converting scanned film negatives, shaping light with new masking options, and reducing reflections in eyeglasses. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Adobe Camera Raw 19.1 Arrives With Analog Film Conversion and Simulated Lighting Masks",
-        "summary": "Adobe has released Camera Raw (ACR) 19.1, adding tools for converting scanned film negatives, shaping light with new masking options, and reducing reflections in eyeglasses. [ Read More ]",
+        "title": "Adobe Camera Raw 19.1 получила конвертацию в аналоговую пленку и маски имитации освещения",
+        "summary": "Adobe выпустила Camera Raw (ACR) 19.1, добавив инструменты для конвертации отсканированных негативов, управления светом с помощью новых опций маскирования и уменьшения бликов на очках.",
         "bullets": []
       }
     },
@@ -968,15 +968,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-21",
       "url": "https://www.dpreview.com/news/fujifilms-instax-square-2-bts-edition-is-an-all-black-camera-built-around-the-bi/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "BTS fans get a blacked-out Instax Square 2 and Big Dipper-themed film in Fujifilm’s latest collab",
         "summary": "Fujifilm designed the special-edition camera with K-pop group BTS, featuring a motif that represents each of the band's seven members.",
         "bullets": []
       },
       "ru": {
-        "title": "BTS fans get a blacked-out Instax Square 2 and Big Dipper-themed film in Fujifilm’s latest collab",
-        "summary": "Fujifilm designed the special-edition camera with K-pop group BTS, featuring a motif that represents each of the band's seven members.",
+        "title": "Фанатам BTS предложат черную Instax Square 2 и пленку с тематикой Большой Медведицы в новой коллаборации Fujifilm",
+        "summary": "Fujifilm разработала специальную версию камеры совместно с K-pop группой BTS, в дизайне которой использован мотив, представляющий каждого из семи участников группы.",
         "bullets": []
       }
     },
@@ -987,15 +987,15 @@
       "sourceName": "CineD",
       "date": "2026-12-21",
       "url": "https://www.cined.com/rigbox-web-app-launched-wiring-plans-that-check-every-connection/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Rigbox Web App Launched – Wiring Plans That Check Every Connection",
         "summary": "There is quite a bit to work out before a multicamera shoot, particularly when cameras, monitors, switchers, and audio equipment from different manufacturers are involved. Rigbox, a new web app for camera crews, livestream teams, and AV technicians, checks equipment connections as you draw your wiring plan, then genera…",
         "bullets": []
       },
       "ru": {
-        "title": "Rigbox Web App Launched – Wiring Plans That Check Every Connection",
-        "summary": "There is quite a bit to work out before a multicamera shoot, particularly when cameras, monitors, switchers, and audio equipment from different manufacturers are involved. Rigbox, a new web app for camera crews, livestream teams, and AV technicians, checks equipment connections as you draw your wiring plan, then genera…",
+        "title": "Запущен веб-приложение Rigbox — схемы кабельных соединений с проверкой каждой связи",
+        "summary": "Подготовка к многокамерной съемке требует решения множества задач, особенно когда задействовано оборудование от разных производителей: камеры, мониторы, свитчеры и аудиосистемы. Rigbox — новое веб-приложение для операторских команд, специалистов по стримингу и AV-техников — проверяет соединения оборудования в процессе создания схемы кабельных соединений, а затем генерирует...",
         "bullets": []
       }
     },
@@ -1006,15 +1006,15 @@
       "sourceName": "CineD",
       "date": "2026-12-21",
       "url": "https://www.cined.com/nikon-patent-four-layer-stacked-sensor-150fps-focus-regions/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Nikon Patent Shows Four-Layer Stacked Sensor With 150fps Focus Regions",
         "summary": "Nikon has been granted a US patent for an image sensor built from four stacked layers that does part of the camera’s thinking on the chip itself. While the live view runs at 30fps, small focus regions are read out at 150fps, and the sensor can set exposure time and gain for each pixel. I went through the patent text to…",
         "bullets": []
       },
       "ru": {
-        "title": "Nikon Patent Shows Four-Layer Stacked Sensor With 150fps Focus Regions",
-        "summary": "Nikon has been granted a US patent for an image sensor built from four stacked layers that does part of the camera’s thinking on the chip itself. While the live view runs at 30fps, small focus regions are read out at 150fps, and the sensor can set exposure time and gain for each pixel. I went through the patent text to…",
+        "title": "Nikon запатентовала четырехслойный стековый сенсор с зонами фокусировки 150 fps",
+        "summary": "Nikon получила американский патент на матрицу изображения, состоящую из четырех слоев, которая выполняет часть вычислений камеры непосредственно на чипе. В то время как режим Live View работает с частотой 30 fps, небольшие зоны фокусировки считываются со скоростью 150 fps, а сенсор может устанавливать время экспозиции и усиление для каждого пикселя. Я изучил текст патента, чтобы...",
         "bullets": []
       }
     },
@@ -1025,15 +1025,15 @@
       "sourceName": "CineD",
       "date": "2026-12-21",
       "url": "https://www.cined.com/nanlite-mr-1-introduced-rear-camera-selfie-light-with-wide-angle-mirror/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "NANLITE mr-1 Introduced – Rear-Camera Selfie Light With Wide-Angle Mirror",
         "summary": "NANLITE has just introduced the mr-1, a tiny magnetic LED light for smartphones with a clever twist: a built-in wide-angle mirror that lets you frame yourself while shooting with the phone’s rear camera. It offers three color temperatures, CRI 96 and TLCI 98, draws its power from the phone via USB-C and supports pass-t…",
         "bullets": []
       },
       "ru": {
-        "title": "NANLITE mr-1 Introduced – Rear-Camera Selfie Light With Wide-Angle Mirror",
-        "summary": "NANLITE has just introduced the mr-1, a tiny magnetic LED light for smartphones with a clever twist: a built-in wide-angle mirror that lets you frame yourself while shooting with the phone’s rear camera. It offers three color temperatures, CRI 96 and TLCI 98, draws its power from the phone via USB-C and supports pass-t…",
+        "title": "Представлен NANLITE mr-1 — свет для селфи с задней камеры с широкоугольным зеркалом",
+        "summary": "NANLITE представила mr-1 — крошечный магнитный светодиодный светильник для смартфонов с интересной особенностью: встроенным широкоугольным зеркалом, которое позволяет видеть себя в кадре при съемке на основную камеру телефона. Устройство предлагает три цветовые температуры, показатели CRI 96 и TLCI 98, питается от смартфона через USB-C и поддерживает pass-t…",
         "bullets": []
       }
     },
@@ -1044,15 +1044,15 @@
       "sourceName": "CineD",
       "date": "2026-12-21",
       "url": "https://www.cined.com/lomography-joseph-petzval-35-t-1-7-cine-lens-announced-pl-mount-seven-swirl-levels-focus-coupled-bokeh-control/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Lomography Joseph Petzval 35 T/1.7 Cine Lens Announced – PL Mount, Seven Swirl Levels, Focus-Coupled Bokeh Control",
         "summary": "Lomography has just taken its Petzval look to the professional set. The Lomography Petzval cine lens, officially the Joseph Petzval 35 T/1.7 Bokeh Control Cine Lens, is a PL-mount prime with a dedicated ring that dials the famous swirl through seven levels without shifting focus, even in the middle of a take. There is …",
         "bullets": []
       },
       "ru": {
-        "title": "Lomography Joseph Petzval 35 T/1.7 Cine Lens Announced – PL Mount, Seven Swirl Levels, Focus-Coupled Bokeh Control",
-        "summary": "Lomography has just taken its Petzval look to the professional set. The Lomography Petzval cine lens, officially the Joseph Petzval 35 T/1.7 Bokeh Control Cine Lens, is a PL-mount prime with a dedicated ring that dials the famous swirl through seven levels without shifting focus, even in the middle of a take. There is …",
+        "title": "Анонсирован кинообъектив Lomography Joseph Petzval 35 T/1.7 с креплением PL, семью уровнями вихревого эффекта и управлением боке",
+        "summary": "Lomography вывела свою эстетику Petzval на профессиональную площадку. Кинообъектив Lomography Petzval, официально называемый Joseph Petzval 35 T/1.7 Bokeh Control Cine Lens, представляет собой фикс-объектив с креплением PL и специальным кольцом. Оно позволяет регулировать знаменитый вихревой эффект на семи уровнях без смещения фокуса даже в процессе съемки.",
         "bullets": []
       }
     },
@@ -1063,15 +1063,15 @@
       "sourceName": "CineD",
       "date": "2026-12-21",
       "url": "https://www.cined.com/frame-io-upload-links-introduced-freelancers-and-clients-send-files-without-an-account/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Frame.io Upload Links Introduced – Freelancers and Clients Send Files Without an Account",
         "summary": "Frame.io has just added Upload Links, a way to collect footage, audio and documents from people who are not on your account. You create a link from a folder, send it out, and whatever the other side uploads lands right in that folder, with the folder structure intact. No login, no new account, only an email check. Here…",
         "bullets": []
       },
       "ru": {
-        "title": "Frame.io Upload Links Introduced – Freelancers and Clients Send Files Without an Account",
-        "summary": "Frame.io has just added Upload Links, a way to collect footage, audio and documents from people who are not on your account. You create a link from a folder, send it out, and whatever the other side uploads lands right in that folder, with the folder structure intact. No login, no new account, only an email check. Here…",
+        "title": "Frame.io запустил Upload Links — фрилансеры и клиенты смогут отправлять файлы без регистрации",
+        "summary": "Frame.io добавил функцию Upload Links, которая позволяет собирать видеоматериалы, аудио и документы от пользователей, не имеющих доступа к вашему аккаунту. Вы создаете ссылку на папку и отправляете её: всё, что загрузит получатель, окажется в этой папке с сохранением структуры. Регистрация и логин не требуются — только проверка по электронной почте. Подробнее…",
         "bullets": []
       }
     },
