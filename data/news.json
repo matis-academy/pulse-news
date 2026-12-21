@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T23:33:08Z",
+  "updated_at": "2026-12-21T05:37:33Z",
   "sources": [
     {
       "id": "rss-google-ai",
@@ -220,6 +220,291 @@
     }
   ],
   "articles": [
+    {
+      "id": "rss-53b50c02e22b",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-21",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-80b0121ad3e7",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-21",
+      "url": "https://www.newsshooter.com/2026/12/20/dji-osmo-pocket-4p-1-7x-teleconverter/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "DJI Osmo Pocket 4P 1.7× Teleconverter",
+        "summary": "DJI has released a 1.7x Teleconverter for the Osmo Pocket 4P. This looks to be a good accessory if you need some extra reach. The Osmo Pocket 4P has a 20mm f/1.8 1-inch wide-angle sensor and a 60mm f/1.8 telephoto module. DJI’s new clip-on 1.7x teleconverter goes onto the 60mm lens via a twist-on snap ... Read more The…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "DJI Osmo Pocket 4P 1.7× Teleconverter",
+        "summary": "DJI has released a 1.7x Teleconverter for the Osmo Pocket 4P. This looks to be a good accessory if you need some extra reach. The Osmo Pocket 4P has a 20mm f/1.8 1-inch wide-angle sensor and a 60mm f/1.8 telephoto module. DJI’s new clip-on 1.7x teleconverter goes onto the 60mm lens via a twist-on snap ... Read more The…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-5eea796c95c4",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-21",
+      "url": "https://www.newsshooter.com/2026/12/20/samsung-2tb-p7-usb4-portable-ssd-review/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Samsung 2TB P7 USB4 Portable SSD Review",
+        "summary": "The Samsung 2TB P7 USB4 Portable SSD utilizes the 40 Gb/s USB4 standard to deliver claimed sequential read speeds of up to 4000 MB/s and sequential write speeds of up to 3800 MB/s. It is also drop-resistant up to 6.5 ft, bus-powered, backward compatible with 20 Gb/s USB 3.2 Gen 2×2 and previous standards, and ... Read …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Samsung 2TB P7 USB4 Portable SSD Review",
+        "summary": "The Samsung 2TB P7 USB4 Portable SSD utilizes the 40 Gb/s USB4 standard to deliver claimed sequential read speeds of up to 4000 MB/s and sequential write speeds of up to 3800 MB/s. It is also drop-resistant up to 6.5 ft, bus-powered, backward compatible with 20 Gb/s USB 3.2 Gen 2×2 and previous standards, and ... Read …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-f2ab97e6b91b",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-21",
+      "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
+        "summary": "Alundra and Team Buddies both have Steam pages, but no official announcement.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
+        "summary": "Alundra and Team Buddies both have Steam pages, but no official announcement.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-57429f697cb9",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/articles/1122824/?utm_campaign=1122824&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Топ-10 ИИ-агентов для бизнеса в 2027 году",
+        "summary": "Если вы делаете ИИ-агентов на заказ или у вас свой бизнес и вы никак не решите, с какого агента начать, этот список вам пригодится. Мне давно было интересно, за каких ИИ-агентов малый и средний бизнес реально платит деньги. В декабре я наконец запустил на это ресерч. Четыре моих агента полезли на биржи и в опросы, и в …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Топ-10 ИИ-агентов для бизнеса в 2027 году",
+        "summary": "Если вы делаете ИИ-агентов на заказ или у вас свой бизнес и вы никак не решите, с какого агента начать, этот список вам пригодится. Мне давно было интересно, за каких ИИ-агентов малый и средний бизнес реально платит деньги. В декабре я наконец запустил на это ресерч. Четыре моих агента полезли на биржи и в опросы, и в …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-4b31f8ae59a3",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/articles/1122816/?utm_campaign=1122816&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "ИИ-агенты OpenAI отложили работу над чипом до свадьбы. Тесты всё ещё падали",
+        "summary": "Сотрудник OpenAI поручил нескольким десяткам ИИ-агентов оптимизировать чип. Через два дня его коллеги уже гуляли на виртуальной свадьбе этой команды. К церемонии агенты успели написать стихи, обучить на них маленькую языковую модель и назвать её «дочерью». Работу над чипом ведущий агент отложил до конца праздника. Как …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "ИИ-агенты OpenAI отложили работу над чипом до свадьбы. Тесты всё ещё падали",
+        "summary": "Сотрудник OpenAI поручил нескольким десяткам ИИ-агентов оптимизировать чип. Через два дня его коллеги уже гуляли на виртуальной свадьбе этой команды. К церемонии агенты успели написать стихи, обучить на них маленькую языковую модель и назвать её «дочерью». Работу над чипом ведущий агент отложил до конца праздника. Как …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-c55e95182350",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/articles/1122716/?utm_campaign=1122716&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "От суверенной модели к суверенному ПО: можно ли считать отечественным код, написанный Claude?",
+        "summary": "Я сам пишу код вместе с ИИ-агентами и недавно обсуждали на конференции вопрос: если исключительные права на программное обеспечение принадлежат российской компании, исходники хранятся на её серверах, сборка происходит внутри её инфраструктуры, но существенную часть кода генерирует зарубежная языковая модель, насколько …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "От суверенной модели к суверенному ПО: можно ли считать отечественным код, написанный Claude?",
+        "summary": "Я сам пишу код вместе с ИИ-агентами и недавно обсуждали на конференции вопрос: если исключительные права на программное обеспечение принадлежат российской компании, исходники хранятся на её серверах, сборка происходит внутри её инфраструктуры, но существенную часть кода генерирует зарубежная языковая модель, насколько …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a86f4b311700",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/articles/1122800/?utm_campaign=1122800&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Как экономить токены в Codex с помощью AGENTS.md и ripgrep (−12,4% кредитов на одной задаче)",
+        "summary": "За ChatGPT Pro я плачу 200 долларов в месяц. В загруженные дни работаю с Codex по 12–16 часов. Однажды через 50 часов после сброса у меня оставалось 9% недельного лимита. Открыл журнал одного чата и нашёл 14 сжатий истории. После каждого из них в следующий запрос уходило меньше токенов, а вход по ставкам модели обходил…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Как экономить токены в Codex с помощью AGENTS.md и ripgrep (−12,4% кредитов на одной задаче)",
+        "summary": "За ChatGPT Pro я плачу 200 долларов в месяц. В загруженные дни работаю с Codex по 12–16 часов. Однажды через 50 часов после сброса у меня оставалось 9% недельного лимита. Открыл журнал одного чата и нашёл 14 сжатий истории. После каждого из них в следующий запрос уходило меньше токенов, а вход по ставкам модели обходил…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-bce5de263484",
+      "category": "practice",
+      "sourceId": "rss-habr-ml",
+      "sourceName": "Habr (тег: ML)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/companies/hh/articles/1122038/?utm_campaign=1122038&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Помощник для работодателей: учим ИИ искать кандидатов и общаться с ними",
+        "summary": "На hh работодатели благодаря ИИ-помощнику могут быстрее найти подходящих кандидатов, написать им, ответить на вопросы о вакансии и провести первичный отбор. Но при этом важно, чтобы помощник не запутался в сценариях, не начал настойчиво впаривать вакансию или рассказывать соискателям про своего племянника. Привет, Хабр…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Помощник для работодателей: учим ИИ искать кандидатов и общаться с ними",
+        "summary": "На hh работодатели благодаря ИИ-помощнику могут быстрее найти подходящих кандидатов, написать им, ответить на вопросы о вакансии и провести первичный отбор. Но при этом важно, чтобы помощник не запутался в сценариях, не начал настойчиво впаривать вакансию или рассказывать соискателям про своего племянника. Привет, Хабр…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-52e6cde48394",
+      "category": "practice",
+      "sourceId": "rss-habr-ml",
+      "sourceName": "Habr (тег: ML)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/articles/1122672/?utm_campaign=1122672&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Релиз языка программирования Mojo 1.3",
+        "summary": "17 декабря 2026 года вышло обновление языка программирования Mojo 1.3. Этот выпуск включает нативные перечисления и объединения, сопоставление с образцом (pattern matching), операторы guard, повышенную безопасность работы с памятью, типизированную обработку исключений и ускоренную компиляцию. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Релиз языка программирования Mojo 1.3",
+        "summary": "17 декабря 2026 года вышло обновление языка программирования Mojo 1.3. Этот выпуск включает нативные перечисления и объединения, сопоставление с образцом (pattern matching), операторы guard, повышенную безопасность работы с памятью, типизированную обработку исключений и ускоренную компиляцию. Читать далее",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-f8d74e1e1902",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-21",
+      "url": "https://vc.ru/ai/3340233-evakuatsiya-iz-novogo-vavilona-ukhod-bezopasnikov-iz-google-i-openai?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Эвакуация из Нового Вавилона: как бегство 24 безопасников из Google и OpenAI подтвердило хронику TLLGeek",
+        "summary": "В конце ноября, когда официальный график перплексии OpenAI завис в одном шаге от красной зоны 0.70, мы фиксировали первую трещину в несущей стене. Спустя месяц из здания начали эвакуироваться сами проектировщики.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Эвакуация из Нового Вавилона: как бегство 24 безопасников из Google и OpenAI подтвердило хронику TLLGeek",
+        "summary": "В конце ноября, когда официальный график перплексии OpenAI завис в одном шаге от красной зоны 0.70, мы фиксировали первую трещину в несущей стене. Спустя месяц из здания начали эвакуироваться сами проектировщики.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-fc3ad5a6dfe4",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-21",
+      "url": "https://vc.ru/ai/3340001-ponimanie-v-matematike?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Если не понял, как решил — это вообще считается?",
+        "summary": "Нейросеть может выдать доказательство хоть на 250 000 страниц, и оно даже окажется рабочим. Только вот вопрос со стороны остаётся прежним: автор сам понял, что там произошло, или просто довёз результат до ответа? Как считаете: в математике и разработке засчитывается только понимание или рабочий результат сам по себе?",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Если не понял, как решил — это вообще считается?",
+        "summary": "Нейросеть может выдать доказательство хоть на 250 000 страниц, и оно даже окажется рабочим. Только вот вопрос со стороны остаётся прежним: автор сам понял, что там произошло, или просто довёз результат до ответа? Как считаете: в математике и разработке засчитывается только понимание или рабочий результат сам по себе?",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-13e1d76ba4f9",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/companies/codesrc_it/articles/1120624/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120624",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Как спроектировать пилот мультиагентной системы для разработки ПО",
+        "summary": "Привет, Хабр! На связи Илья Новиков , технический директор « Исходный код ». При проектировании мультиагентной системы для разработки ПО возникает ряд инженерных вопросов: каких агентов и для каких задач использовать , как организовать их взаимодействие, обеспечить безопасность и контролировать качество результата. В э…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Как спроектировать пилот мультиагентной системы для разработки ПО",
+        "summary": "Привет, Хабр! На связи Илья Новиков , технический директор « Исходный код ». При проектировании мультиагентной системы для разработки ПО возникает ряд инженерных вопросов: каких агентов и для каких задач использовать , как организовать их взаимодействие, обеспечить безопасность и контролировать качество результата. В э…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-c33d02617936",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/articles/1122824/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122824",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Топ-10 ИИ-агентов для бизнеса в 2027 году",
+        "summary": "Если вы делаете ИИ-агентов на заказ или у вас свой бизнес и вы никак не решите, с какого агента начать, этот список вам пригодится. Мне давно было интересно, за каких ИИ-агентов малый и средний бизнес реально платит деньги. В декабре я наконец запустил на это ресерч. Четыре моих агента полезли на биржи и в опросы, и в …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Топ-10 ИИ-агентов для бизнеса в 2027 году",
+        "summary": "Если вы делаете ИИ-агентов на заказ или у вас свой бизнес и вы никак не решите, с какого агента начать, этот список вам пригодится. Мне давно было интересно, за каких ИИ-агентов малый и средний бизнес реально платит деньги. В декабре я наконец запустил на это ресерч. Четыре моих агента полезли на биржи и в опросы, и в …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-ae6051169d49",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/articles/1122816/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122816",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "ИИ-агенты OpenAI отложили работу над чипом до свадьбы. Тесты всё ещё падали",
+        "summary": "Сотрудник OpenAI поручил нескольким десяткам ИИ-агентов оптимизировать чип. Через два дня его коллеги уже гуляли на виртуальной свадьбе этой команды. К церемонии агенты успели написать стихи, обучить на них маленькую языковую модель и назвать её «дочерью». Работу над чипом ведущий агент отложил до конца праздника. Как …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "ИИ-агенты OpenAI отложили работу над чипом до свадьбы. Тесты всё ещё падали",
+        "summary": "Сотрудник OpenAI поручил нескольким десяткам ИИ-агентов оптимизировать чип. Через два дня его коллеги уже гуляли на виртуальной свадьбе этой команды. К церемонии агенты успели написать стихи, обучить на них маленькую языковую модель и назвать её «дочерью». Работу над чипом ведущий агент отложил до конца праздника. Как …",
+        "bullets": []
+      }
+    },
     {
       "id": "rss-99f8a9bc9614",
       "category": "practice",
@@ -1566,6 +1851,25 @@
       "ru": {
         "title": "От Agile до ИИ. Сколько профессий теперь входит в зарплату разработчика?",
         "summary": "Лет десять назад, когда в Сбере при участии McKinsey начиналась Agile-трансформация, мало кто, думаю, предполагал, что спустя несколько лет трайбы, скрам-мастера и владельцы продуктов станут привычным явлением в российском корпоративном IT. И вот спустя десять лет у меня некоторое дежавю. Gartner публикует своё видение…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-305e0e084d57",
+      "category": "practice",
+      "sourceId": "rss-verge-ai",
+      "sourceName": "The Verge AI",
+      "date": "2026-12-20",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's inci…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's inci…",
         "bullets": []
       }
     },
@@ -5613,139 +5917,6 @@
       "ru": {
         "title": "Обучение DaVinci Resolve 2026: топ-5 курсов монтажа и цветокоррекции",
         "summary": "Курсы DaVinci Resolve в 2026 году перестали быть нишевой историей для колористов. Программа бесплатна в базовой версии, работает на Windows, macOS и Linux, а за последний год получила столько ИИ-инструментов, что монтажеры на Adobe Premiere начали смотреть в ее сторону всерьез. В статье разберем 5 программ с Хабр Курсо…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-6156d01f8283",
-      "category": "photo_video",
-      "sourceId": "rss-habr-montage",
-      "sourceName": "Habr (тег: видеомонтаж)",
-      "date": "2026-09-15",
-      "url": "https://habr.com/ru/articles/1082354/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1082354",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Gen‑A получила «Оскар» для стартапов",
-        "summary": "Российская AI-медиаплатформа Gen-A стала победителем национальной « Стартех.Премии » в номинации « Лучший стартап с применением ИИ для бизнеса ». Команда российских программистов создала единую ИИ-платформу для комплексной обработки фото, видео и аудио для массового рынка и бизнеса и с начала 2026 года уже привлекла бо…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Gen‑A получила «Оскар» для стартапов",
-        "summary": "Российская AI-медиаплатформа Gen-A стала победителем национальной « Стартех.Премии » в номинации « Лучший стартап с применением ИИ для бизнеса ». Команда российских программистов создала единую ИИ-платформу для комплексной обработки фото, видео и аудио для массового рынка и бизнеса и с начала 2026 года уже привлекла бо…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-109df48245ea",
-      "category": "photo_video",
-      "sourceId": "rss-habr-davinci",
-      "sourceName": "Habr (тег: DaVinci Resolve)",
-      "date": "2026-09-09",
-      "url": "https://habr.com/ru/articles/1079988/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1079988",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Выпуск обновления DaVinci Resolve 21.1",
-        "summary": "8 сентября 2026 года разработчики из Blackmagic представили выпуск DaVinci Resolve 21.1. Инструмент объединяет редактирование, цветокоррекцию, визуальные эффекты, анимацию и постобработку. В этой версии проекта добавлены новые функции, в том числе инструменты на основе ИИ для улучшения различных этапов постпродакшна. В…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Выпуск обновления DaVinci Resolve 21.1",
-        "summary": "8 сентября 2026 года разработчики из Blackmagic представили выпуск DaVinci Resolve 21.1. Инструмент объединяет редактирование, цветокоррекцию, визуальные эффекты, анимацию и постобработку. В этой версии проекта добавлены новые функции, в том числе инструменты на основе ИИ для улучшения различных этапов постпродакшна. В…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-5d0cc6e9d055",
-      "category": "photo_video",
-      "sourceId": "rss-habr-davinci",
-      "sourceName": "Habr (тег: DaVinci Resolve)",
-      "date": "2026-07-28",
-      "url": "https://habr.com/ru/companies/ruvds/articles/1062500/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1062500",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Почему выбрать денойзер сложнее, чем написать свой",
-        "summary": "Устранение шума на видео с плёнки — тема объёмная, и эта индустрия меня не на шутку увлекла. Немногим раньше я даже обучил свой собственный компактный « устранитель шума Archivist » для плёнки, не найдя существующих альтернатив. Но такой путь самурая оказался жесток — 2 месяца потраченного времени и сотни сожжённых час…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Почему выбрать денойзер сложнее, чем написать свой",
-        "summary": "Устранение шума на видео с плёнки — тема объёмная, и эта индустрия меня не на шутку увлекла. Немногим раньше я даже обучил свой собственный компактный « устранитель шума Archivist » для плёнки, не найдя существующих альтернатив. Но такой путь самурая оказался жесток — 2 месяца потраченного времени и сотни сожжённых час…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-900bc473764b",
-      "category": "photo_video",
-      "sourceId": "rss-habr-montage",
-      "sourceName": "Habr (тег: видеомонтаж)",
-      "date": "2026-07-14",
-      "url": "https://habr.com/ru/articles/1058966/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1058966",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Kadr: видеоредактор, в котором Claude Code монтирует рядом с тобой",
-        "summary": "Kadr: видеоредактор, в котором Claude Code монтирует рядом с тобой Я задался вопросом: как должен выглядеть видеоредактор, если проектировать его в эпоху ИИ-агентов — не «редактор плюс кнопка с нейросетью», а инструмент, где агент работает на том же таймлайне, теми же операциями, что и человек? Ответа не нашлось, и я н…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Kadr: видеоредактор, в котором Claude Code монтирует рядом с тобой",
-        "summary": "Kadr: видеоредактор, в котором Claude Code монтирует рядом с тобой Я задался вопросом: как должен выглядеть видеоредактор, если проектировать его в эпоху ИИ-агентов — не «редактор плюс кнопка с нейросетью», а инструмент, где агент работает на том же таймлайне, теми же операциями, что и человек? Ответа не нашлось, и я н…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-e9a3385fe19d",
-      "category": "photo_video",
-      "sourceId": "rss-habr-montage",
-      "sourceName": "Habr (тег: видеомонтаж)",
-      "date": "2026-07-12",
-      "url": "https://habr.com/ru/articles/1058352/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1058352",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Поймал себя на мысли за чтением книги, что с появлением мощных моделей для вайбкодинга, я практически перестал общаться...",
-        "summary": "Поймал себя на мысли за чтением книги, что с появлением мощных моделей для вайбкодинга, я практически перестал общаться с пользователем, а постоянно создаю новые продукты и функционал. А это ведь путь в никуда. Я перестал собирать обратную связь, даже от самого себя. Например, я уже давно не пользуюсь Wunjo ( GitHub ре…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Поймал себя на мысли за чтением книги, что с появлением мощных моделей для вайбкодинга, я практически перестал общаться...",
-        "summary": "Поймал себя на мысли за чтением книги, что с появлением мощных моделей для вайбкодинга, я практически перестал общаться с пользователем, а постоянно создаю новые продукты и функционал. А это ведь путь в никуда. Я перестал собирать обратную связь, даже от самого себя. Например, я уже давно не пользуюсь Wunjo ( GitHub ре…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-907d0e43d439",
-      "category": "photo_video",
-      "sourceId": "rss-habr-davinci",
-      "sourceName": "Habr (тег: DaVinci Resolve)",
-      "date": "2026-04-15",
-      "url": "https://habr.com/ru/articles/1023142/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1023142",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Релиз DaVinci Resolve 21.0",
-        "summary": "13 апреля 2026 года разработчики из Blackmagic представили выпуск DaVinci Resolve 21.0. Инструмент объединяет редактирование, цветокоррекцию, визуальные эффекты, анимацию и постобработку. В этой версии проекта добавлены новые функции, в том числе инструменты на основе искусственного интеллекта (ИИ) для улучшения различ…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Релиз DaVinci Resolve 21.0",
-        "summary": "13 апреля 2026 года разработчики из Blackmagic представили выпуск DaVinci Resolve 21.0. Инструмент объединяет редактирование, цветокоррекцию, визуальные эффекты, анимацию и постобработку. В этой версии проекта добавлены новые функции, в том числе инструменты на основе искусственного интеллекта (ИИ) для улучшения различ…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-cba1409ee87b",
-      "category": "photo_video",
-      "sourceId": "rss-habr-davinci",
-      "sourceName": "Habr (тег: DaVinci Resolve)",
-      "date": "2026-02-14",
-      "url": "https://habr.com/ru/articles/996380/?utm_source=habrahabr&utm_medium=rss&utm_campaign=996380",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Выпуск обновления DaVinci Resolve 20.3.2",
-        "summary": "Разработчики из Blackmagic представили выпуск DaVinci Resolve 20.3.2. Инструмент объединяет редактирование, цветокоррекцию, визуальные эффекты, анимацию и постобработку. В этой версии проекта добавлены новые функции, в том числе инструменты на основе искусственного интеллекта (ИИ) для улучшения различных этапов постпро…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Выпуск обновления DaVinci Resolve 20.3.2",
-        "summary": "Разработчики из Blackmagic представили выпуск DaVinci Resolve 20.3.2. Инструмент объединяет редактирование, цветокоррекцию, визуальные эффекты, анимацию и постобработку. В этой версии проекта добавлены новые функции, в том числе инструменты на основе искусственного интеллекта (ИИ) для улучшения различных этапов постпро…",
         "bullets": []
       }
     }
