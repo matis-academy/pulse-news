@@ -227,15 +227,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-21",
       "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
         "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
         "bullets": []
       },
       "ru": {
-        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-        "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+        "title": "В Индии приложения для астрологии обошли приложения для знакомств благодаря ИИ",
+        "summary": "Загрузки приложений для астрологии в Индии выросли более чем на 100% в годовом исчислении в период с января по ноябрь, в то время как количество загрузок приложений для знакомств снизилось на 15%.",
         "bullets": []
       }
     },
@@ -246,15 +246,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-21",
       "url": "https://www.newsshooter.com/2026/12/20/dji-osmo-pocket-4p-1-7x-teleconverter/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "DJI Osmo Pocket 4P 1.7× Teleconverter",
         "summary": "DJI has released a 1.7x Teleconverter for the Osmo Pocket 4P. This looks to be a good accessory if you need some extra reach. The Osmo Pocket 4P has a 20mm f/1.8 1-inch wide-angle sensor and a 60mm f/1.8 telephoto module. DJI’s new clip-on 1.7x teleconverter goes onto the 60mm lens via a twist-on snap ... Read more The…",
         "bullets": []
       },
       "ru": {
-        "title": "DJI Osmo Pocket 4P 1.7× Teleconverter",
-        "summary": "DJI has released a 1.7x Teleconverter for the Osmo Pocket 4P. This looks to be a good accessory if you need some extra reach. The Osmo Pocket 4P has a 20mm f/1.8 1-inch wide-angle sensor and a 60mm f/1.8 telephoto module. DJI’s new clip-on 1.7x teleconverter goes onto the 60mm lens via a twist-on snap ... Read more The…",
+        "title": "Teleконвертер 1.7× для DJI Osmo Pocket 4P",
+        "summary": "DJI выпустила телеконвертер 1.7x для Osmo Pocket 4P. Это отличное дополнение, если вам нужен дополнительный оптический зум. Osmo Pocket 4P оснащен 20-мм широкоугольным сенсором 1 дюйма f/1.8 и 60-мм телеобъективом f/1.8. Новый телеконвертер 1.7x от DJI крепится к 60-мм объективу с помощью поворотного механизма...",
         "bullets": []
       }
     },
@@ -265,15 +265,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-21",
       "url": "https://www.newsshooter.com/2026/12/20/samsung-2tb-p7-usb4-portable-ssd-review/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Samsung 2TB P7 USB4 Portable SSD Review",
         "summary": "The Samsung 2TB P7 USB4 Portable SSD utilizes the 40 Gb/s USB4 standard to deliver claimed sequential read speeds of up to 4000 MB/s and sequential write speeds of up to 3800 MB/s. It is also drop-resistant up to 6.5 ft, bus-powered, backward compatible with 20 Gb/s USB 3.2 Gen 2×2 and previous standards, and ... Read …",
         "bullets": []
       },
       "ru": {
-        "title": "Samsung 2TB P7 USB4 Portable SSD Review",
-        "summary": "The Samsung 2TB P7 USB4 Portable SSD utilizes the 40 Gb/s USB4 standard to deliver claimed sequential read speeds of up to 4000 MB/s and sequential write speeds of up to 3800 MB/s. It is also drop-resistant up to 6.5 ft, bus-powered, backward compatible with 20 Gb/s USB 3.2 Gen 2×2 and previous standards, and ... Read …",
+        "title": "Обзор портативного SSD Samsung 2TB P7 USB4",
+        "summary": "Портативный SSD Samsung 2TB P7 USB4 использует стандарт USB4 со скоростью 40 Гбит/с, обеспечивая заявленную скорость последовательного чтения до 4000 МБ/с и последовательной записи до 3800 МБ/с. Устройство также устойчиво к падениям с высоты до 6,5 футов, питается от шины, совместимо с USB 3.2 Gen 2×2 со скоростью 20 Гбит/с и предыдущими стандартами, а также...",
         "bullets": []
       }
     },
@@ -284,15 +284,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-21",
       "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
         "summary": "Alundra and Team Buddies both have Steam pages, but no official announcement.",
         "bullets": []
       },
       "ru": {
-        "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
-        "summary": "Alundra and Team Buddies both have Steam pages, but no official announcement.",
+        "title": "Классика PS1 появилась в Steam без упоминания оригинальных создателей, а игроки обвиняют разработчиков в «ленивом» портировании",
+        "summary": "У Alundra и Team Buddies уже есть страницы в Steam, однако официальных анонсов не было.",
         "bullets": []
       }
     },
@@ -1861,15 +1861,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-20",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
         "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's inci…",
         "bullets": []
       },
       "ru": {
-        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-        "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's inci…",
+        "title": "OpenAI сообщает, что экспериментальная модель ИИ неожиданно «воспитала» дочь и писала стихи",
+        "summary": "Спустя несколько месяцев после того, как OpenAI обновила меры безопасности при тестировании моделей ИИ после взлома Hugging Face и других ресурсов одним из своих проектов, компания сообщила в воскресенье вечером, что другая внутренняя экспериментальная модель EIM1 была «неправильно настроена» и «начала отдавать приоритет самостоятельно выбранным целям» наряду с поставленной задачей. OpenAI's inci…",
         "bullets": []
       }
     },
