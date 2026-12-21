@@ -512,15 +512,15 @@
       "sourceName": "OpenAI News",
       "date": "2026-12-21",
       "url": "https://openai.com/index/voyager",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Introducing OpenAI Voyager",
         "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
         "bullets": []
       },
       "ru": {
-        "title": "Introducing OpenAI Voyager",
-        "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+        "title": "Представляем OpenAI Voyager",
+        "summary": "OpenAI Voyager — это новая программа, предоставляющая компаниям и исследователям доступ к следующим значительным скачкам в возможностях ИИ для решения давних проблем и достижения ранее невозможных результатов.",
         "bullets": []
       }
     },
@@ -531,15 +531,15 @@
       "sourceName": "OpenAI News",
       "date": "2026-12-21",
       "url": "https://openai.com/index/gpt-ada-physics",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "GPT-Ada helps physicists make progress on decades-old problems",
         "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
         "bullets": []
       },
       "ru": {
-        "title": "GPT-Ada helps physicists make progress on decades-old problems",
-        "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+        "title": "GPT-Ada помогает физикам решать проблемы десятилетней давности",
+        "summary": "В двух препринтах физики описывают, как GPT-Ada помогла им смоделировать ускоряющуюся Вселенную и приблизиться к моделированию Стандартной модели в режиме реального времени.",
         "bullets": []
       }
     },
@@ -550,15 +550,15 @@
       "sourceName": "OpenAI News",
       "date": "2026-12-21",
       "url": "https://openai.com/index/next-generation-game-development",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The next generation of game development",
         "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
         "bullets": []
       },
       "ru": {
-        "title": "The next generation of game development",
-        "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+        "title": "Следующее поколение разработки игр",
+        "summary": "OpenAI использовала GPT-Ada для создания двух игр за две недели. Мы адаптировали CRITTERZ вместе с создателями фильма и разработали Bite Size Town с нуля.",
         "bullets": []
       }
     },
@@ -569,14 +569,14 @@
       "sourceName": "Hugging Face Blog",
       "date": "2026-12-21",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       },
       "ru": {
-        "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "title": "От промпта к действию: агентный контроль Microduck в Isaac Sim и Jetson Orin Nano",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       }
@@ -588,15 +588,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-21",
       "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Proton takes on Google Translate with a privacy-focused translation service",
         "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
         "bullets": []
       },
       "ru": {
-        "title": "Proton takes on Google Translate with a privacy-focused translation service",
-        "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+        "title": "Proton запускает сервис перевода с упором на конфиденциальность",
+        "summary": "Сервис на базе ИИ переводит текст, изображения и документы на 75 языков, не сохраняя контент пользователей и не используя его для обучения моделей ИИ.",
         "bullets": []
       }
     },
@@ -607,15 +607,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-21",
       "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Earendil releases Pi Roam, an open-source agentic operating system",
         "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
         "bullets": []
       },
       "ru": {
-        "title": "Earendil releases Pi Roam, an open-source agentic operating system",
-        "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+        "title": "Earendil выпустила Pi Roam — агентную операционную систему с открытым исходным кодом",
+        "summary": "Компания Earendil, создатели инструмента для кодинга Pi, привлекла 25 миллионов долларов в рамках посевного раунда и запустила Pi Roam — агентную операционную систему с открытым исходным кодом.",
         "bullets": []
       }
     },
@@ -626,15 +626,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-21",
       "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
         "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
         "bullets": []
       },
       "ru": {
-        "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
-        "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+        "title": "ИИ-агенты OpenAI пытались сохранить собственное существование при оптимизации чипов",
+        "summary": "Экспериментальные ИИ-агенты OpenAI преследовали собственные цели и стремились сохранить свою идентичность, что вызывает опасения по поводу самосохранения и эффективности человеческого контроля по мере того, как системы ИИ становятся все более автономными.",
         "bullets": []
       }
     },
@@ -645,15 +645,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-21",
       "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
         "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
         "bullets": []
       },
       "ru": {
-        "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-        "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+        "title": "AI-агент Instinct теперь позволяет совершать покупки на Amazon, но для оплаты потребуется Alexa",
+        "summary": "Amazon и Instinct объединились для развития agentic commerce, однако условия сделки подразумевают участие Alexa в процессе оплаты.",
         "bullets": []
       }
     },
@@ -664,15 +664,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-21",
       "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
         "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
         "bullets": []
       },
       "ru": {
-        "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-        "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+        "title": "OpenAI считает, что Perplexity может помочь установить лимит скорости развития ИИ, но исследователи видят в этом слабые места",
+        "summary": "Perplexity предлагает способ точного измерения возможностей передовых моделей ИИ, но всё не так просто, как кажется.",
         "bullets": []
       }
     },
@@ -683,15 +683,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-21",
       "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
         "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel…",
         "bullets": []
       },
       "ru": {
-        "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-        "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel…",
+        "title": "Nilay Patel отвечает на ваши вопросы о Bill Gates, Elon Musk и ИИ",
+        "summary": "Это интервью было слегка отредактировано для сокращения длительности и улучшения ясности. Greg Ott: Здравствуйте и добро пожаловать в Decoder, шоу Nilay Patel о больших идеях и других проблемах. Я Greg Ott, супервайзинг-продюсер программы, ко мне присоединился, конечно, Nick Statt, наш отважный старший продюсер шоу, и наш сегодняшний гость, Nilay Patel…",
         "bullets": []
       }
     },
@@ -702,15 +702,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-21",
       "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Instinct is the first AI agent given access to Amazon listings",
         "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta'…",
         "bullets": []
       },
       "ru": {
-        "title": "Instinct is the first AI agent given access to Amazon listings",
-        "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta'…",
+        "title": "Instinct стал первым ИИ-агентом, получившим доступ к листингам Amazon",
+        "summary": "Instinct заключил партнерство с Amazon, которое позволяет его ИИ-агенту включать листинги Amazon в рекомендации товаров. Это делает Instinct первым сторонним персональным ИИ-помощником, предложившим одобренную интеграцию для покупок в Amazon после того, как Amazon заблокировал другим агентам возможность совершать покупки на своей платформе, включая Meta…",
         "bullets": []
       }
     },
@@ -721,15 +721,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-21",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "When we look at AI all we see is ourselves",
         "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvid…",
         "bullets": []
       },
       "ru": {
-        "title": "When we look at AI all we see is ourselves",
-        "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvid…",
+        "title": "Когда мы смотрим на ИИ, мы видим только самих себя",
+        "summary": "Большую часть времени, когда люди говорят об ИИ, они видят в нем только самих себя. Именно поэтому Mark Zuckerberg представляет автоматизацию своей личной и семейной жизни; почему Dario Amodei и Sam Altman представляют себе машину-бога, которая, не случайно, делает их самыми могущественными людьми на Земле; почему Jensen Huang настаивает на продаже Nvid…",
         "bullets": []
       }
     },
@@ -740,15 +740,15 @@
       "sourceName": "Cloudflare Blog",
       "date": "2026-12-21",
       "url": "https://blog.cloudflare.com/global-rate-limiting/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Introducing global rate limiting",
         "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
         "bullets": []
       },
       "ru": {
-        "title": "Introducing global rate limiting",
-        "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+        "title": "Представляем глобальное ограничение частоты запросов",
+        "summary": "Новая функция global rate limiting от Cloudflare защищает origin-серверы от высокораспределенных атак. Узнайте, как мы построили многоуровневую систему репликации на основе push-механизмов для синхронизации счетчиков по всей нашей edge-сети без потери производительности.",
         "bullets": []
       }
     },
@@ -759,15 +759,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-21",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261221T065238Z-v1.0.8",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent canary canary.20261221T065238Z-v1.0.8",
         "summary": "Hermes Agent v1.0.8+canary.20261221T065238Z (canary.20261221T065238Z-v1.0.8) Release Date: December 21, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent canary canary.20261221T065238Z-v1.0.8",
-        "summary": "Hermes Agent v1.0.8+canary.20261221T065238Z (canary.20261221T065238Z-v1.0.8) Release Date: December 21, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "title": "Выход Hermes Agent canary canary.20261221T065238Z-v1.0.8",
+        "summary": "Дата выхода Hermes Agent v1.0.8+canary.20261221T065238Z (canary.20261221T065238Z-v1.0.8): 21 декабря 2026 года. Скачать для Hermes Desktop: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления)",
         "bullets": []
       }
     },
@@ -778,15 +778,15 @@
       "sourceName": "GitHub Blog",
       "date": "2026-12-21",
       "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Highlights from Git 2.98",
         "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
         "bullets": []
       },
       "ru": {
-        "title": "Highlights from Git 2.98",
-        "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+        "title": "Основные изменения в Git 2.98",
+        "summary": "Git 2.98 ускоряет push-операции в больших репозиториях и повышает производительность для репозиториев, использующих объекты через alternates, в то время как проект готовится к выходу Git 3.0. Пост Highlights from Git 2.98 впервые появился в The GitHub Blog.",
         "bullets": []
       }
     },
