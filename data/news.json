@@ -2640,7 +2640,7 @@
       "sourceName": "Claude Code Releases",
       "date": "2026-12-21",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "v2.1.354",
         "summary": "What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 ( claude-sonnet-5-6 ), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok Changed Opus 5.5 and Sonnet 5.5 picks saved…",
@@ -2648,7 +2648,7 @@
       },
       "ru": {
         "title": "v2.1.354",
-        "summary": "What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 ( claude-sonnet-5-6 ), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok Changed Opus 5.5 and Sonnet 5.5 picks saved…",
+        "summary": "Что нового\nДобавлен Claude Opus 5.6 (claude-opus-5-6), теперь модель Opus по умолчанию на большинстве планов и у провайдеров — 1 млн контекста, $4/$20 за Mtok\nДобавлен Claude Sonnet 5.6 (claude-sonnet-5-6), теперь модель Sonnet по умолчанию на большинстве планов и у провайдеров — 1 млн контекста, $2/$10 за Mtok\nИзменены сохраненные настройки Opus 5.5 и Sonnet 5.5...",
         "bullets": []
       }
     },
@@ -2659,15 +2659,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-21",
       "url": "https://petapixel.com/2026/12/21/the-new-york-times-lifts-its-photoshop-ban/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The New York Times Lifts Its Photoshop Ban",
         "summary": "Last week, Adobe added a way for Photoshop and Lightroom users to disable all editing tools that rely on generative AI. Following the update, The New York Times told its contributors they can now use the latest version of Photoshop for their work. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "The New York Times Lifts Its Photoshop Ban",
-        "summary": "Last week, Adobe added a way for Photoshop and Lightroom users to disable all editing tools that rely on generative AI. Following the update, The New York Times told its contributors they can now use the latest version of Photoshop for their work. [ Read More ]",
+        "title": "The New York Times сняла запрет на использование Photoshop",
+        "summary": "На прошлой неделе Adobe добавила возможность для пользователей Photoshop и Lightroom отключать все инструменты редактирования, основанные на генеративном ИИ. После этого обновления The New York Times сообщила своим авторам, что они теперь могут использовать последнюю версию Photoshop для своей работы.",
         "bullets": []
       }
     },
@@ -2678,15 +2678,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-21",
       "url": "https://petapixel.com/2026/12/21/canons-rf-600mm-f-11-and-800mm-f-11-lenses-arent-discontinued-in-the-us/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Canon’s RF 600mm f/11 and 800mm f/11 Lenses Aren’t Discontinued in the US",
         "summary": "Amid reports that the Canon RF 600mm f/11 IS STM and RF 800mm f/11 IS STM super-telephoto lenses have been discontinued, Canon U.S.A. says the lenses remain active products. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Canon’s RF 600mm f/11 and 800mm f/11 Lenses Aren’t Discontinued in the US",
-        "summary": "Amid reports that the Canon RF 600mm f/11 IS STM and RF 800mm f/11 IS STM super-telephoto lenses have been discontinued, Canon U.S.A. says the lenses remain active products. [ Read More ]",
+        "title": "Объективы Canon RF 600mm f/11 и 800mm f/11 L не сняты с производства в США",
+        "summary": "Несмотря на сообщения о том, что супертелеобъективы Canon RF 600mm f/11 IS STM и RF 800mm f/11 IS STM сняты с производства, компания Canon U.S.A. заявляет, что они остаются активными продуктами.",
         "bullets": []
       }
     },
@@ -2697,15 +2697,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-21",
       "url": "https://petapixel.com/2026/12/21/saint-laurent-is-charging-1000-for-suede-wrapped-vintage-polaroid-sx-70-cameras/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Saint Laurent Is Charging $1,000 for Suede-Wrapped Vintage Polaroid SX-70 Cameras",
         "summary": "French fashion house Yves Saint Laurent has launched fancy, expensive suede-covered versions of the legendary Polaroid SX-70 folding instant film camera. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Saint Laurent Is Charging $1,000 for Suede-Wrapped Vintage Polaroid SX-70 Cameras",
-        "summary": "French fashion house Yves Saint Laurent has launched fancy, expensive suede-covered versions of the legendary Polaroid SX-70 folding instant film camera. [ Read More ]",
+        "title": "Saint Laurent продает винтажные камеры Polaroid SX-70 в чехлах из замши за $1000",
+        "summary": "Французский модный дом Yves Saint Laurent выпустил роскошные и дорогие версии легендарной складной камеры для мгновенной печати Polaroid SX-70, обтянутые замшей.",
         "bullets": []
       }
     },
@@ -2716,15 +2716,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-21",
       "url": "https://www.dpreview.com/news/sony-withdraws-its-offer-to-acquire-tamron/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Sony withdraws its offer to acquire Tamron",
         "summary": "The move ends a proposed deal that would have given Sony full control of a lens maker it has held a minority stake in for years.",
         "bullets": []
       },
       "ru": {
-        "title": "Sony withdraws its offer to acquire Tamron",
-        "summary": "The move ends a proposed deal that would have given Sony full control of a lens maker it has held a minority stake in for years.",
+        "title": "Sony отказывается от предложения о покупке Tamron",
+        "summary": "Этот шаг сводит на нет сделку, в рамках которой Sony планировала получить полный контроль над производителем объективов, в котором она владела миноритарным пакетом акций на протяжении многих лет.",
         "bullets": []
       }
     },
@@ -2735,15 +2735,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-21",
       "url": "https://www.dpreview.com/news/adobe-photoshop-2027-new-york-times-policy-reversal-generative-ai/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The New York Times is letting photographers use Photoshop again, thanks to its AI switch",
         "summary": "Adobe recently released a setting that completely turns off Generative AI in Photoshop and Lightroom.",
         "bullets": []
       },
       "ru": {
-        "title": "The New York Times is letting photographers use Photoshop again, thanks to its AI switch",
-        "summary": "Adobe recently released a setting that completely turns off Generative AI in Photoshop and Lightroom.",
+        "title": "The New York Times снова разрешает фотографам использовать Photoshop благодаря переключателю ИИ",
+        "summary": "Adobe недавно выпустила настройку, которая полностью отключает Generative AI в Photoshop и Lightroom.",
         "bullets": []
       }
     },
@@ -2754,7 +2754,7 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-21",
       "url": "https://www.newsshooter.com/2026/12/21/osmo-film-set-mcp/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Osmo Film Set MCP",
         "summary": "Will Hoppin has built Osmo Film Set MCP (Model Context Protocol); it’s open-source software that lets AI agents run a film set. It currently works with ARRI, RED, and Sony. Above, you can see Claude controlling an ARRI AMIRA. Osmo Film Set MCP creates a common shape for each kind of device (camera, light, later ... Rea…",
@@ -2762,7 +2762,7 @@
       },
       "ru": {
         "title": "Osmo Film Set MCP",
-        "summary": "Will Hoppin has built Osmo Film Set MCP (Model Context Protocol); it’s open-source software that lets AI agents run a film set. It currently works with ARRI, RED, and Sony. Above, you can see Claude controlling an ARRI AMIRA. Osmo Film Set MCP creates a common shape for each kind of device (camera, light, later ... Rea…",
+        "summary": "Will Hoppin разработал Osmo Film Set MCP (Model Context Protocol) — программное обеспечение с открытым исходным кодом, которое позволяет ИИ-агентам управлять съемочной площадкой. На данный момент оно работает с оборудованием ARRI, RED и Sony. Выше можно увидеть, как Claude управляет камерой ARRI AMIRA. Osmo Film Set MCP создает единый стандарт для каждого типа устройства (камеры, осветительные приборы, в дальнейшем ... Rea…)",
         "bullets": []
       }
     },
@@ -2773,15 +2773,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-21",
       "url": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The Half-Life 3 subreddit has gone feral",
         "summary": "After The Game Awards once again failed to deliver Half-Life news, r/HalfLife3 is speaking in tongues.",
         "bullets": []
       },
       "ru": {
-        "title": "The Half-Life 3 subreddit has gone feral",
-        "summary": "After The Game Awards once again failed to deliver Half-Life news, r/HalfLife3 is speaking in tongues.",
+        "title": "Сабреддит Half-Life 3 сошел с ума",
+        "summary": "После того как The Game Awards снова не принесли новостей о Half-Life, пользователи r/HalfLife3 начали говорить на разных языках.",
         "bullets": []
       }
     },
@@ -2792,15 +2792,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-21",
       "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
         "summary": "Josh Deane said earlier this month that the frustration of Destiny fans was \"justified,\" but he's ending the year on a more positive note.",
         "bullets": []
       },
       "ru": {
-        "title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
-        "summary": "Josh Deane said earlier this month that the frustration of Destiny fans was \"justified,\" but he's ending the year on a more positive note.",
+        "title": "«В следующем году начнется путь к воплощению будущего Destiny в реальности», — говорит глава продукта Bungie, и он весьма оптимистичен по поводу Marathon тоже",
+        "summary": "Josh Deane заявил в начале этого месяца, что разочарование фанатов Destiny «оправдано», но он завершает год на более позитивной ноте.",
         "bullets": []
       }
     },
@@ -2811,15 +2811,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-21",
       "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
         "summary": "The judge on the case dismissed the complaint entirely, although he gave the plaintiffs 45 days to amend and refile.",
         "bullets": []
       },
       "ru": {
-        "title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
-        "summary": "The judge on the case dismissed the complaint entirely, although he gave the plaintiffs 45 days to amend and refile.",
+        "title": "Sony выиграла суд против иска о возврате тарифов из-за роста цен на PlayStation",
+        "summary": "Судья полностью отклонил иск, однако предоставил истцам 45 дней на внесение изменений и повторную подачу.",
         "bullets": []
       }
     },
@@ -2830,15 +2830,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-21",
       "url": "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The Destiny 2 mobile game that was nominated at The Game Awards last year is being shut down next year",
         "summary": "Despite a strong start, NetEase is pulling the plug on Destiny: Rising.",
         "bullets": []
       },
       "ru": {
-        "title": "The Destiny 2 mobile game that was nominated at The Game Awards last year is being shut down next year",
-        "summary": "Despite a strong start, NetEase is pulling the plug on Destiny: Rising.",
+        "title": "Мобильная игра Destiny 2, номинированная на The Game Awards в прошлом году, будет закрыта в следующем году",
+        "summary": "Несмотря на успешный старт, NetEase прекращает поддержку Destiny: Rising.",
         "bullets": []
       }
     },
@@ -2849,15 +2849,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-21",
       "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
         "summary": "Larkspur Interactive will announce its debut title next year.",
         "bullets": []
       },
       "ru": {
-        "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
-        "summary": "Larkspur Interactive will announce its debut title next year.",
+        "title": "После увольнения из Xbox в 2024 году дизайнер Portal Kim Swift основала новую студию",
+        "summary": "Larkspur Interactive анонсирует свой дебютный проект в следующем году.",
         "bullets": []
       }
     },
@@ -2868,15 +2868,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-21",
       "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
         "summary": "Beloved Doom and Quake developer id Software was heavily impacted by recent mass layoffs aimed at several Xbox-owned studios . There's been a lot of speculation about where the Doomslayer's makers go from here, but studio head Marty Stratton has now offered a little bit of insight. A Fallout FPS isn't happening, at lea…",
         "bullets": []
       },
       "ru": {
-        "title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
-        "summary": "Beloved Doom and Quake developer id Software was heavily impacted by recent mass layoffs aimed at several Xbox-owned studios . There's been a lot of speculation about where the Doomslayer's makers go from here, but studio head Marty Stratton has now offered a little bit of insight. A Fallout FPS isn't happening, at lea…",
+        "title": "Руководитель Doom studio опроверг слухи о Fallout FPS, но подтвердил, что id Software когда-то рассматривала идеи для новой Perfect Dark",
+        "summary": "Разработчик любимых Doom и Quake — id Software — сильно пострадал от недавних массовых сокращений в нескольких студиях, принадлежащих Xbox. Было много спекуляций о том, куда двинутся создатели Doomslayer, но руководитель студии Marty Stratton наконец дал немного информации. Fallout FPS не планируется, по крайней мере...",
         "bullets": []
       }
     },
@@ -2887,15 +2887,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-21",
       "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
         "summary": "Destiny: Rising is shutting down in the new year, publisher NetEase has announced. Together with Destiny 2's final update , the mobile game's closure probably marks the end of any brand new Destiny content for the foreseeable future. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
-        "summary": "Destiny: Rising is shutting down in the new year, publisher NetEase has announced. Together with Destiny 2's final update , the mobile game's closure probably marks the end of any brand new Destiny content for the foreseeable future. Read more",
+        "title": "После финального обновления Destiny 2 мобильный спин-офф MMO FPS закроется в следующем году",
+        "summary": "Издатель NetEase объявил, что Destiny: Rising закроется в новом году. Вместе с финальным обновлением Destiny 2 закрытие мобильной игры, вероятно, ознаменует конец любого нового контента Destiny на ближайшее время. Подробнее",
         "bullets": []
       }
     },
@@ -2906,15 +2906,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-21",
       "url": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise",
         "summary": "Mass Effect Universe may have been cancelled alongside the sudden shutdown of developer BioWare, but we're still being treated to brief, unfinished looks at what could've been. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise",
-        "summary": "Mass Effect Universe may have been cancelled alongside the sudden shutdown of developer BioWare, but we're still being treated to brief, unfinished looks at what could've been. Read more",
+        "title": "Геймплей Mass Effect Universe продолжает появляться по частям спустя два месяца после закрытия BioWare",
+        "summary": "Проект Mass Effect Universe мог быть отменен вместе с внезапным закрытием студии BioWare, но нам всё еще показывают короткие, незавершенные кадры того, что могло бы получиться. Подробнее",
         "bullets": []
       }
     },
