@@ -1386,15 +1386,15 @@
       "sourceName": "OpenAI News",
       "date": "2026-12-22",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
         "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
         "bullets": []
       },
       "ru": {
-        "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-        "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+        "title": "Новый ChatGPT for Financial Services становится умнее с GPT-6.3 Astra",
+        "summary": "Изучите новый ChatGPT for Financial Services с моделью GPT-6.3 Astra: более мощные возможности финансового анализа, улучшенный поиск финансовых данных, инструменты скрининга компаний и расширенный объем финансовых данных.",
         "bullets": []
       }
     },
@@ -1405,15 +1405,15 @@
       "sourceName": "OpenAI News",
       "date": "2026-12-22",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Opening an OpenAI Office in Canada",
         "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
         "bullets": []
       },
       "ru": {
-        "title": "Opening an OpenAI Office in Canada",
-        "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+        "title": "OpenAI открывает офис в Канаде",
+        "summary": "OpenAI открывает офис в Toronto и нанимает местных сотрудников. Узнайте, как канадские компании используют ИИ для управления запасами и анализа финансовых документов.",
         "bullets": []
       }
     },
@@ -1424,15 +1424,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-22",
       "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
         "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
         "bullets": []
       },
       "ru": {
-        "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-        "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+        "title": "Cognition принесла своего ИИ-агента для кодинга Devin на iPhone и iPad",
+        "summary": "Теперь разработчики могут делегировать задачи по написанию кода, проверять pull requests и объединять код, не привязываясь к компьютеру.",
         "bullets": []
       }
     },
@@ -1443,15 +1443,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-22",
       "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
         "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
         "bullets": []
       },
       "ru": {
-        "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-        "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+        "title": "Пусть ваша Muse поговорит с моей Muse, и мы назначим встречу",
+        "summary": "Видение Meta будущего социальных сетей подразумевает, что ваш ИИ-агент будет устанавливать связи с агентами ваших друзей и семьи.",
         "bullets": []
       }
     },
@@ -1462,15 +1462,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-22",
       "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Are we in the middle of the next crypto war?",
         "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
         "bullets": []
       },
       "ru": {
-        "title": "Are we in the middle of the next crypto war?",
-        "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+        "title": "Находимся ли мы в центре новой криптовой войны?",
+        "summary": "Ограничения на криптоанализ, недавно введенные крупными AI-лабораториями, вызвали возмущение в американском криптографическом сообществе. Многие видят в этом очередную итерацию давней борьбы за контроль над шифрованием.",
         "bullets": []
       }
     },
@@ -1481,15 +1481,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-22",
       "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
         "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
         "bullets": []
       },
       "ru": {
-        "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-        "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+        "title": "Индийская некоммерческая организация призвала регулятора антимонопольного права заблокировать Muse в WhatsApp, если не будут разрешены конкурирующие ИИ-ассистенты",
+        "summary": "Muse от Meta столкнулся с антимонопольным разбирательством в Индии всего через несколько дней после дебюта.",
         "bullets": []
       }
     },
@@ -1500,15 +1500,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-22",
       "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Google admits AI search is making ‘far fewer people’ visit websites",
         "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"…",
         "bullets": []
       },
       "ru": {
-        "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-        "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"…",
+        "title": "Google признала, что поиск с ИИ приводит к значительному сокращению посещаемости сайтов",
+        "summary": "Google признала, что функции поиска с ИИ активно снижают трафик на ресурсы и сайты, из которых они получают информацию. В теперь удаленной публикации в блоге Google Cloud от 15 декабря, которую заметило издание Search Engine Roundtable, представители Google Vinod Muralidhar и Mike Hansen заявили, что «…",
         "bullets": []
       }
     },
@@ -1519,15 +1519,15 @@
       "sourceName": "Cloudflare Blog",
       "date": "2026-12-22",
       "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "How we built UDP flood protection for Cloudflare Realtime",
         "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
         "bullets": []
       },
       "ru": {
-        "title": "How we built UDP flood protection for Cloudflare Realtime",
-        "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+        "title": "Как мы построили защиту от UDP-флуда для Cloudflare Realtime",
+        "summary": "Cloudflare Realtime обеспечивает работу глобальных высокопроизводительных продуктов в реальном времени. После того как всплеск трафика вызвал инцидент в 2025 году, мы разработали собственную защиту от DoS-атак, используя eBPF socket filters на границе сети.",
         "bullets": []
       }
     },
@@ -1538,15 +1538,15 @@
       "sourceName": "Cloudflare Blog",
       "date": "2026-12-22",
       "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
         "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
         "bullets": []
       },
       "ru": {
-        "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
-        "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+        "title": "Уроки с передовой: защита от кибератак с использованием ИИ",
+        "summary": "Количество вызовов по реагированию на инциденты выросло на 3000% с 1 декабря, так как злоумышленники развертывают agentic-фреймворки против непроизводственных сайтов, API и украденных токенов. Рассказываем, как происходят такие атаки и как их блокировать.",
         "bullets": []
       }
     },
@@ -1557,7 +1557,7 @@
       "sourceName": "Claude Code Releases",
       "date": "2026-12-22",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "v2.1.356",
         "summary": "What's changed Bug fixes and reliability improvements",
@@ -1565,7 +1565,7 @@
       },
       "ru": {
         "title": "v2.1.356",
-        "summary": "What's changed Bug fixes and reliability improvements",
+        "summary": "Что нового: исправления ошибок и улучшения стабильности",
         "bullets": []
       }
     },
@@ -1576,15 +1576,15 @@
       "sourceName": "GitHub Blog",
       "date": "2026-12-22",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "What if your data analytics agent can learn in between requests?",
         "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
         "bullets": []
       },
       "ru": {
-        "title": "What if your data analytics agent can learn in between requests?",
-        "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+        "title": "Что если ваш агент для анализа данных сможет обучаться между запросами?",
+        "summary": "Это первый шаг к созданию самосовершенствующегося аналитического агента. Пост What if your data analytics agent can learn in between requests? впервые появился в The GitHub Blog.",
         "bullets": []
       }
     },
@@ -1595,15 +1595,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-22",
       "url": "https://petapixel.com/2026/12/22/nanlites-mr-1-pairs-a-selfie-mirror-and-led-light-for-19/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Nanlite’s mr-1 Pairs a Selfie Mirror and LED Light for $19",
         "summary": "Nanlite’s new mr-1 pairs an adjustable magnetic selfie light with a built-in mirror, making it easier to frame and light shots taken with a smartphone’s rear camera. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Nanlite’s mr-1 Pairs a Selfie Mirror and LED Light for $19",
-        "summary": "Nanlite’s new mr-1 pairs an adjustable magnetic selfie light with a built-in mirror, making it easier to frame and light shots taken with a smartphone’s rear camera. [ Read More ]",
+        "title": "Nanlite mr-1 объединяет селфи-зеркало и светодиодный свет за $19",
+        "summary": "Новинка от Nanlite — mr-1 — сочетает в себе регулируемый магнитный селфи-свет со встроенным зеркалом, что упрощает кадрирование и освещение кадров, сделанных на основную камеру смартфона.",
         "bullets": []
       }
     },
@@ -1614,15 +1614,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-22",
       "url": "https://petapixel.com/2026/12/22/instagram-head-explains-why-you-might-get-a-made-with-ai-label-on-your-posts/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Instagram Head Explains Why You Might Get a ‘Made With AI’ Label on Your Posts",
         "summary": "The head of Instagram has taken to the platform to shed more light on the AI-generated labels that sometimes appear on creators' posts. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Instagram Head Explains Why You Might Get a ‘Made With AI’ Label on Your Posts",
-        "summary": "The head of Instagram has taken to the platform to shed more light on the AI-generated labels that sometimes appear on creators' posts. [ Read More ]",
+        "title": "Руководитель Instagram объяснил, почему на ваших постах может появляться метка «Сделано с помощью ИИ»",
+        "summary": "Руководитель Instagram выступил на платформе, чтобы подробнее рассказать о метках ИИ-контента, которые иногда появляются на постах авторов.",
         "bullets": []
       }
     },
@@ -1633,15 +1633,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-22",
       "url": "https://petapixel.com/2026/12/22/in-2026-being-a-photographer-means-proving-youre-real/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "In 2026, Being a Photographer Means Proving You’re Real",
         "summary": "In November, the Bundesliga (the German soccer league) posted a video of Harry Kane kicking a field goal that's equal to the NFL record, 68 yards. Kane harbors dreams of becoming an NFL kicker one day. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "In 2026, Being a Photographer Means Proving You’re Real",
-        "summary": "In November, the Bundesliga (the German soccer league) posted a video of Harry Kane kicking a field goal that's equal to the NFL record, 68 yards. Kane harbors dreams of becoming an NFL kicker one day. [ Read More ]",
+        "title": "В 2026 году быть фотографом — значит доказывать, что ты настоящий",
+        "summary": "В ноябре Bundesliga (немецкая футбольная лига) опубликовала видео, на котором Harry Kane бьет по мячу на дистанцию 68 ярдов, что равно рекорду NFL. Kane мечтает однажды стать кикером в NFL.",
         "bullets": []
       }
     },
@@ -1652,15 +1652,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-22",
       "url": "https://petapixel.com/2026/12/22/german-auction-house-faces-backlash-over-sale-of-nazi-officers-photo-album/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "German Auction House Faces Backlash Over Sale of Nazi Officer’s Photo Album",
         "summary": "Poland has condemned a German auction house for selling a photo album belonging to a Nazi SS officer that documents atrocities committed during the country’s occupation. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "German Auction House Faces Backlash Over Sale of Nazi Officer’s Photo Album",
-        "summary": "Poland has condemned a German auction house for selling a photo album belonging to a Nazi SS officer that documents atrocities committed during the country’s occupation. [ Read More ]",
+        "title": "Немецкий аукционный дом подверг критике за продажу фотоальбома офицера нацистов",
+        "summary": "Польша осудила немецкий аукционный дом за продажу фотоальбома, принадлежавшего офицеру SS, в котором задокументированы зверства, совершенные в период оккупации страны.",
         "bullets": []
       }
     },
