@@ -626,15 +626,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-22",
       "url": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
         "summary": "Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox , not to mention its record-breaking sales , we wanted to look at how many of those millions of players actually finished the game. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
-        "summary": "Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox , not to mention its record-breaking sales , we wanted to look at how many of those millions of players actually finished the game. Read more",
+        "title": "Где вы в GTA 6? Лишь малая часть игроков смогла пройти игру, и большинство, судя по всему, находится на Chapter 3",
+        "summary": "С момента выхода Grand Theft Auto 6 прошло чуть больше месяца. Учитывая, что игра доминирует по времени прохождения на PlayStation и Xbox, не говоря уже о рекордных продажах, мы решили выяснить, сколько из миллионов игроков на самом деле прошли её до конца. Подробнее",
         "bullets": []
       }
     },
