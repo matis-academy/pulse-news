@@ -341,15 +341,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-22",
       "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Meta Muses can now talk to each other",
         "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties ar…",
         "bullets": []
       },
       "ru": {
-        "title": "Meta Muses can now talk to each other",
-        "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties ar…",
+        "title": "Meta Muse теперь могут общаться друг с другом",
+        "summary": "Meta наделила своих агентов Muse способностью взаимодействовать и сотрудничать друг с другом для достижения общих целей. Недавно анонсированная Muse Network позволяет вашему личному Muse связываться с Muses, принадлежащими семье, друзьям и коллегам, что дает агентам возможность координировать действия в фоновом режиме и обмениваться информацией, чтобы обе стороны...",
         "bullets": []
       }
     },
@@ -360,15 +360,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-22",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261222T064612Z-v1.0.8",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent canary canary.20261222T064612Z-v1.0.8",
         "summary": "Hermes Agent v1.0.8+canary.20261222T064612Z (canary.20261222T064612Z-v1.0.8) Release Date: December 22, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent canary canary.20261222T064612Z-v1.0.8",
-        "summary": "Hermes Agent v1.0.8+canary.20261222T064612Z (canary.20261222T064612Z-v1.0.8) Release Date: December 22, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "title": "Выход Hermes Agent canary canary.20261222T064612Z-v1.0.8",
+        "summary": "Дата выхода Hermes Agent v1.0.8+canary.20261222T064612Z (canary.20261222T064612Z-v1.0.8): 22 декабря 2026 года. Скачать для Hermes Desktop: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления)",
         "bullets": []
       }
     },
@@ -379,7 +379,7 @@
       "sourceName": "Claude Code Releases",
       "date": "2026-12-22",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "v2.1.355",
         "summary": "What's changed Bug fixes and reliability improvements",
@@ -387,7 +387,7 @@
       },
       "ru": {
         "title": "v2.1.355",
-        "summary": "What's changed Bug fixes and reliability improvements",
+        "summary": "Что нового: исправления ошибок и улучшения стабильности",
         "bullets": []
       }
     },
@@ -398,15 +398,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-22",
       "url": "https://petapixel.com/2026/12/22/set-photographer-peter-sorel-behind-die-hard-and-one-flew-over-the-cuckoos-nest-dies/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Set Photographer Peter Sorel Behind ‘Die Hard’ and ‘One Flew Over the Cuckoo’s Nest’ Dies",
         "summary": "Peter Sorel, a longtime set photographer who shot stills for classic movies like One Flew Over the Cuckoo’s Nest, Die Hard, and Easy Rider has died. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Set Photographer Peter Sorel Behind ‘Die Hard’ and ‘One Flew Over the Cuckoo’s Nest’ Dies",
-        "summary": "Peter Sorel, a longtime set photographer who shot stills for classic movies like One Flew Over the Cuckoo’s Nest, Die Hard, and Easy Rider has died. [ Read More ]",
+        "title": "Скончался Peter Sorel, сет-фотограф фильмов «Die Hard» и «One Flew Over the Cuckoo’s Nest»",
+        "summary": "Скончался Peter Sorel, опытный сет-фотограф, который работал над такими классическими фильмами, как One Flew Over the Cuckoo’s Nest, Die Hard и Easy Rider.",
         "bullets": []
       }
     },
@@ -417,15 +417,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-22",
       "url": "https://petapixel.com/2026/12/22/a-bright-supermoon-will-shine-bright-the-night-before-christmas/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "A Bright Supermoon Will Light Up the Sky on Christmas Eve",
         "summary": "Christmas is coming early for astrophotographers in 2026 when the biggest supermoon in almost nine years arrives this Thursday. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "A Bright Supermoon Will Light Up the Sky on Christmas Eve",
-        "summary": "Christmas is coming early for astrophotographers in 2026 when the biggest supermoon in almost nine years arrives this Thursday. [ Read More ]",
+        "title": "Яркий суперлунный свет озарит небо в Сочельник",
+        "summary": "Для астрофотографов Рождество наступит раньше: в этот четверг появится самый крупный суперлунный свет за почти девять лет.",
         "bullets": []
       }
     },
@@ -436,15 +436,15 @@
       "sourceName": "CineD",
       "date": "2026-12-22",
       "url": "https://www.cined.com/splitrig-1-1-13-released-better-bluetooth-mic-sound-for-the-free-iphone-dual-camera-app/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "SplitRig 1.1.13 Released – Better Bluetooth Mic Sound for the Free iPhone Dual Camera App",
         "summary": "SplitRig, the free app that records the front and rear iPhone cameras into one video, has just been updated to version 1.1.13. It is a small release: the sound with Bluetooth microphones gets better, the front camera now stays upright in landscape when mirroring is off, and the app runs more smoothly. Here is what chan…",
         "bullets": []
       },
       "ru": {
-        "title": "SplitRig 1.1.13 Released – Better Bluetooth Mic Sound for the Free iPhone Dual Camera App",
-        "summary": "SplitRig, the free app that records the front and rear iPhone cameras into one video, has just been updated to version 1.1.13. It is a small release: the sound with Bluetooth microphones gets better, the front camera now stays upright in landscape when mirroring is off, and the app runs more smoothly. Here is what chan…",
+        "title": "Вышел SplitRig 1.1.13 — улучшен звук Bluetooth-микрофонов в бесплатном приложении для двойной камеры iPhone",
+        "summary": "SplitRig, бесплатное приложение для записи видео с передней и задней камер iPhone в один ролик, обновилось до версии 1.1.13. Это небольшое обновление: улучшилось качество звука с Bluetooth-микрофонами, передняя камера теперь остается вертикальной в альбомной ориентации при выключенном зеркальном эффекте, а работа приложения стала более плавной. Вот что chan…",
         "bullets": []
       }
     },
@@ -455,15 +455,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-22",
       "url": "https://www.newsshooter.com/2026/12/22/lexar-1tb-professional-gold-cfexpress-4-0-type-b-memory-card-2-pack-on-sale-for-949-99-usd/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Lexar 1TB Professional GOLD CFexpress 4.0 Type B Memory Card (2-Pack) on sale for $949.99 USD",
         "summary": "The Lexar 1TB Professional GOLD CFexpress 4.0 Type B Memory Card (2-Pack) is on sale for $949.99 USD, which is a discount of $300 USD. Key features The 1TB Professional GOLD CFexpress 4.0 Type B Memory Card delivers claimed read speeds of up to 3600 MB/s, write speeds of up to 3300 MB/s, and sustained ... Read more The…",
         "bullets": []
       },
       "ru": {
-        "title": "Lexar 1TB Professional GOLD CFexpress 4.0 Type B Memory Card (2-Pack) on sale for $949.99 USD",
-        "summary": "The Lexar 1TB Professional GOLD CFexpress 4.0 Type B Memory Card (2-Pack) is on sale for $949.99 USD, which is a discount of $300 USD. Key features The 1TB Professional GOLD CFexpress 4.0 Type B Memory Card delivers claimed read speeds of up to 3600 MB/s, write speeds of up to 3300 MB/s, and sustained ... Read more The…",
+        "title": "Набор из двух карт памяти Lexar 1TB Professional GOLD CFexpress 4.0 Type B продается за $949.99",
+        "summary": "Набор из двух карт памяти Lexar 1TB Professional GOLD CFexpress 4.0 Type B продается за $949.99, что составляет скидку в $300. Ключевые характеристики: карта памяти 1TB Professional GOLD CFexpress 4.0 Type B обеспечивает заявленную скорость чтения до 3600 МБ/с, скорость записи до 3300 МБ/с и стабильную...",
         "bullets": []
       }
     },
@@ -474,15 +474,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-22",
       "url": "https://www.newsshooter.com/2026/12/21/blackmagic-design-blackmagic-camera-10-4-update/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Blackmagic Design Blackmagic Camera 10.4 update",
         "summary": "Blackmagic Design has released the Blackmagic Camera 10.4 update, which adds improved SMPTE-2110 video support in HD and Ultra HD to Blackmagic Studio Camera 4K Pro, 4K Pro G2 and 6K Pro models. When connected to Blackmagic 2110 IP Converter 4x12G PWR over the 10G Ethernet connection, you can connect all signals to the…",
         "bullets": []
       },
       "ru": {
-        "title": "Blackmagic Design Blackmagic Camera 10.4 update",
-        "summary": "Blackmagic Design has released the Blackmagic Camera 10.4 update, which adds improved SMPTE-2110 video support in HD and Ultra HD to Blackmagic Studio Camera 4K Pro, 4K Pro G2 and 6K Pro models. When connected to Blackmagic 2110 IP Converter 4x12G PWR over the 10G Ethernet connection, you can connect all signals to the…",
+        "title": "Обновление Blackmagic Camera 10.4 от Blackmagic Design",
+        "summary": "Blackmagic Design выпустила обновление Blackmagic Camera 10.4, которое добавляет улучшенную поддержку видео SMPTE-2110 в форматах HD и Ultra HD для моделей Blackmagic Studio Camera 4K Pro, 4K Pro G2 и 6K Pro. При подключении к Blackmagic 2110 IP Converter 4x12G PWR через соединение 10G Ethernet вы сможете подключить все сигналы к…",
         "bullets": []
       }
     },
@@ -493,15 +493,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-22",
       "url": "https://www.newsshooter.com/2026/12/21/gopro-max-360-action-camera-on-sale-for-179-99-usd/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "GoPro MAX 360 Action Camera on sale for $179.99 USD",
         "summary": "The GoPro MAX 360 Action Camera is on sale for $179.99 USD, which is a discount of $190 USD. Key features The GoPro MAX 360 Action Camera uses opposite-side lenses so that it can capture everything that happens in a 360° view in up to 4992 x 2496 resolution video and 5760 x 2880 still ... Read more The post GoPro MAX 3…",
         "bullets": []
       },
       "ru": {
-        "title": "GoPro MAX 360 Action Camera on sale for $179.99 USD",
-        "summary": "The GoPro MAX 360 Action Camera is on sale for $179.99 USD, which is a discount of $190 USD. Key features The GoPro MAX 360 Action Camera uses opposite-side lenses so that it can capture everything that happens in a 360° view in up to 4992 x 2496 resolution video and 5760 x 2880 still ... Read more The post GoPro MAX 3…",
+        "title": "GoPro MAX 360 Action Camera продается за $179.99 USD",
+        "summary": "GoPro MAX 360 Action Camera продается за $179.99 USD, что составляет скидку в $190 USD. Ключевые особенности: GoPro MAX 360 Action Camera использует линзы на противоположных сторонах, чтобы фиксировать всё происходящее в 360° в видео с разрешением до 4992 x 2496 и фотографиях 5760 x 2880...",
         "bullets": []
       }
     },
@@ -512,7 +512,7 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-22",
       "url": "https://www.newsshooter.com/2026/12/21/godox-knowled-bf12-bowens-mount-fresnel/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Godox KNOWLED BF12 Bowens Mount Fresnel",
         "summary": "Godox has announced the KNOWLED BF12, a Bowens mount Fresnel that provides a 15°–50° adjustable spot-to-flood beam angle. Key features The KNOWLED BF12 weighs 8.71 lb / 3.95 kg, and it is compatible with the Godox PL Series PL600 RF / PL Series PL1200 RF / M Series, although, as it has a Bowens Mount, ... Read more The…",
@@ -520,7 +520,7 @@
       },
       "ru": {
         "title": "Godox KNOWLED BF12 Bowens Mount Fresnel",
-        "summary": "Godox has announced the KNOWLED BF12, a Bowens mount Fresnel that provides a 15°–50° adjustable spot-to-flood beam angle. Key features The KNOWLED BF12 weighs 8.71 lb / 3.95 kg, and it is compatible with the Godox PL Series PL600 RF / PL Series PL1200 RF / M Series, although, as it has a Bowens Mount, ... Read more The…",
+        "summary": "Godox анонсировала KNOWLED BF12 — Fresnel с креплением Bowens, обеспечивающий регулируемый угол луча от 15° до 50° (от направленного до рассеянного). Ключевые характеристики: вес KNOWLED BF12 составляет 3,95 кг (8,71 фунта), устройство совместимо с Godox PL Series PL600 RF / PL Series PL1200 RF / M Series, однако, поскольку оно оснащено креплением Bowens...",
         "bullets": []
       }
     },
@@ -531,15 +531,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-22",
       "url": "https://www.newsshooter.com/2026/12/21/panasonic-lumix-flow-lumix-lab-app-updates/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Panasonic LUMIX Flow & LUMIX Lab App Updates",
         "summary": "Panasonic has released LUMIX Flow and LUMIX Lab App updates. The latest versions of LUMIX Flow and LUMIX Lab bring the following new features and improvements: LUMIX Flow Ver. 1.8.0 *Smartphone Sync Recording and Sequential Play are only available with the LUMIX SHX1. If you are not familiar with LUMIX Flow, it is a fr…",
         "bullets": []
       },
       "ru": {
-        "title": "Panasonic LUMIX Flow & LUMIX Lab App Updates",
-        "summary": "Panasonic has released LUMIX Flow and LUMIX Lab App updates. The latest versions of LUMIX Flow and LUMIX Lab bring the following new features and improvements: LUMIX Flow Ver. 1.8.0 *Smartphone Sync Recording and Sequential Play are only available with the LUMIX SHX1. If you are not familiar with LUMIX Flow, it is a fr…",
+        "title": "Обновления Panasonic LUMIX Flow и LUMIX Lab App",
+        "summary": "Panasonic выпустила обновления для LUMIX Flow и LUMIX Lab App. Последние версии LUMIX Flow и LUMIX Lab включают следующие новые функции и улучшения: LUMIX Flow Ver. 1.8.0 *Smartphone Sync Recording и Sequential Play доступны только с LUMIX SHX1. Если вы не знакомы с LUMIX Flow, это...",
         "bullets": []
       }
     },
@@ -550,15 +550,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-22",
       "url": "https://www.newsshooter.com/2026/12/21/sony-pulls-out-of-acquiring-tamron/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Sony pulls out of acquiring Tamron",
         "summary": "A disclosure by Tamron on the Tokyo Stock Exchange states that Sony has withdrawn its acquisition proposal. Following the withdrawal, Tamron’s stock price fell by around 16%, although it had risen by almost 20% days before this announcement was made. Sony has not released any official statement about pulling their with…",
         "bullets": []
       },
       "ru": {
-        "title": "Sony pulls out of acquiring Tamron",
-        "summary": "A disclosure by Tamron on the Tokyo Stock Exchange states that Sony has withdrawn its acquisition proposal. Following the withdrawal, Tamron’s stock price fell by around 16%, although it had risen by almost 20% days before this announcement was made. Sony has not released any official statement about pulling their with…",
+        "title": "Sony отказалась от покупки Tamron",
+        "summary": "Согласно раскрытию информации компании Tamron на Токийской фондовой бирже, Sony отозвала свое предложение о поглощении. После отзыва акции Tamron упали примерно на 16%, хотя за несколько дней до этого объявления они выросли почти на 20%. Sony не выпустила никаких официальных заявлений об отказе от покупки...",
         "bullets": []
       }
     },
@@ -569,15 +569,15 @@
       "sourceName": "Rock Paper Shotgun",
       "date": "2026-12-22",
       "url": "https://www.rockpapershotgun.com/organisers-of-parallels-indie-game-event-apologise-to-unpacking-developer-after-investigation-found-zionism-allegations-were-baseless",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Organisers of Parallels indie game event apologise to Unpacking developer after investigation found Zionism allegations were \"baseless\"",
         "summary": "The Freeplay board, organisers of the Australian gaming conference Parallels 2026, have issued an unequivocal apology to Unpacking developer Wren Brier. In October it emerged the group had revoked Brier's sponsorship of the event following an accusation of \"Zionism\". After an investigation into the claim, the board ack…",
         "bullets": []
       },
       "ru": {
-        "title": "Organisers of Parallels indie game event apologise to Unpacking developer after investigation found Zionism allegations were \"baseless\"",
-        "summary": "The Freeplay board, organisers of the Australian gaming conference Parallels 2026, have issued an unequivocal apology to Unpacking developer Wren Brier. In October it emerged the group had revoked Brier's sponsorship of the event following an accusation of \"Zionism\". After an investigation into the claim, the board ack…",
+        "title": "Организаторы инди-игрового события Parallels извинились перед разработчиком Unpacking после расследования, признавшего обвинения в «сионизме» беспочвенными",
+        "summary": "Совет Freeplay, организаторы австралийской игровой конференции Parallels 2026, принес безоговорочные извинения разработчику Unpacking Wren Brier. В октябре выяснилось, что группа отозвала спонсорство Brier на мероприятии после обвинения в «сионизме». После расследования данного заявления совет признал...",
         "bullets": []
       }
     },
@@ -588,15 +588,15 @@
       "sourceName": "Rock Paper Shotgun",
       "date": "2026-12-22",
       "url": "https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Alundra devs Matrix Corporation warn of \"firm action\" against the RPG's dodgy-looking Steam remaster, while confirming they weren't involved",
         "summary": "You know the saying: if it quacks like a duck, then it's probably a sloppily cobbled-together recompilation that's been poorly disguised as an authorised remaster. Matrix Corporation, the original developers of classic PS1 RPG Alundra, have confirmed that they had nothing to do with a supposedly updated version that re…",
         "bullets": []
       },
       "ru": {
-        "title": "Alundra devs Matrix Corporation warn of \"firm action\" against the RPG's dodgy-looking Steam remaster, while confirming they weren't involved",
-        "summary": "You know the saying: if it quacks like a duck, then it's probably a sloppily cobbled-together recompilation that's been poorly disguised as an authorised remaster. Matrix Corporation, the original developers of classic PS1 RPG Alundra, have confirmed that they had nothing to do with a supposedly updated version that re…",
+        "title": "Разработчики Alundra из Matrix Corporation предупреждают о «решительных действиях» против сомнительного ремастера RPG в Steam, подтвердив отсутствие своего участия",
+        "summary": "Есть поговорка: если это крякает как утка, то это, скорее всего, небрежно собранная рекомпиляция, плохо замаскированная под официальный ремастер. Matrix Corporation, оригинальные разработчики классической RPG Alundra для PS1, подтвердили, что не имеют никакого отношения к якобы обновленной версии, которая...",
         "bullets": []
       }
     },
@@ -607,15 +607,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-22",
       "url": "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
         "summary": "Epic Games might be all-in on supporting generative AI tools and language models, but it doesn't want them trained on games it publishes. The company has released new terms of service agreements for games like Fortnite and Fall Guys , and others, prohibiting the training of LLMs on them. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
-        "summary": "Epic Games might be all-in on supporting generative AI tools and language models, but it doesn't want them trained on games it publishes. The company has released new terms of service agreements for games like Fortnite and Fall Guys , and others, prohibiting the training of LLMs on them. Read more",
+        "title": "\"Вы ищете здесь больше, чем есть на самом деле\" — Epic запрещает обучение gen-AI на Fortnite, несмотря на полную поддержку самой технологии",
+        "summary": "Epic Games может и активно поддерживать инструменты генеративного ИИ и языковые модели, но она не хочет, чтобы их обучали на играх, которые она издает. Компания выпустила новые условия обслуживания для таких игр, как Fortnite и Fall Guys, и других, запрещающие обучение LLM на их основе. Подробнее",
         "bullets": []
       }
     },
