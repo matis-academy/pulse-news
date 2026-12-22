@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:54:36Z",
+  "updated_at": "2026-12-22T02:08:55Z",
   "sources": [
     {
       "id": "rss-google-ai",
@@ -220,6 +220,120 @@
     }
   ],
   "articles": [
+    {
+      "id": "rss-c7f4f387be93",
+      "category": "photo_video",
+      "sourceId": "rss-dpreview",
+      "sourceName": "DPReview",
+      "date": "2026-12-22",
+      "url": "https://www.dpreview.com/articles/dales-2026-photo-of-the-year-polar-bears-killing-time/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Dale’s 2026 photo of the year: Polar bears killing time",
+        "summary": "It looks like a fight. It's actually two bears passing the time while they wait for sea ice to form. And that wait is getting longer.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Dale’s 2026 photo of the year: Polar bears killing time",
+        "summary": "It looks like a fight. It's actually two bears passing the time while they wait for sea ice to form. And that wait is getting longer.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a49e6db43e79",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-22",
+      "url": "https://www.newsshooter.com/2026/12/21/japan-advertising-production-association-releases-guidelines-on-the-use-of-generative-ai-for-production-companies/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Japan Advertising Production Association releases guidelines on the use of generative AI for production companies",
+        "summary": "The Japan Advertising Production Association has released guidelines on the use of generative AI for production companies. The guidelines cover not only protective measures such as copyright but also a mindset to ensure that people don’t end up merely polishing AI-generated rough drafts (good luck with that!). While th…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Japan Advertising Production Association releases guidelines on the use of generative AI for production companies",
+        "summary": "The Japan Advertising Production Association has released guidelines on the use of generative AI for production companies. The guidelines cover not only protective measures such as copyright but also a mindset to ensure that people don’t end up merely polishing AI-generated rough drafts (good luck with that!). While th…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a33a3b5f6270",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-22",
+      "url": "https://www.newsshooter.com/2026/12/21/smallrig-12l-shoulder-storage-camera-bag/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "SmallRig 12L Shoulder Storage Camera Bag",
+        "summary": "SmallRig has announced a new 12L Shoulder Storage Camera Bag that was designed to be comfortable to wear, easy to use, and versatile. Key features There is a dual-zipper top opening that allows for fast, one-handed access to your gear without taking the bag off. When fully opened, it creates a temporary work surface so…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "SmallRig 12L Shoulder Storage Camera Bag",
+        "summary": "SmallRig has announced a new 12L Shoulder Storage Camera Bag that was designed to be comfortable to wear, easy to use, and versatile. Key features There is a dual-zipper top opening that allows for fast, one-handed access to your gear without taking the bag off. When fully opened, it creates a temporary work surface so…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-47b66b718ff7",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-22",
+      "url": "https://habr.com/ru/articles/1123342/?utm_campaign=1123342&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Поставщик поднял цену на 15%. Как проверить его аргументы и не потерять маржу",
+        "summary": "# Поставщик поднял цену на 15%. Как проверить его аргументы и не потерять маржу Одно слово в переписке с поставщиком может стоить компании несколько процентов маржи: «Согласен» . > «Со следующего месяца цена повышается на 15%. Новый прайс — во вложении». У такого письма есть неприятное свойство: поставщик уже принял ре…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Поставщик поднял цену на 15%. Как проверить его аргументы и не потерять маржу",
+        "summary": "# Поставщик поднял цену на 15%. Как проверить его аргументы и не потерять маржу Одно слово в переписке с поставщиком может стоить компании несколько процентов маржи: «Согласен» . > «Со следующего месяца цена повышается на 15%. Новый прайс — во вложении». У такого письма есть неприятное свойство: поставщик уже принял ре…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d18d22a826a2",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-22",
+      "url": "https://vc.ru/id16565/3343305-claude-sozdaet-3d-modeli-okarina-v-forme-myacha-ot-majka-krigera?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "В Claude новый тип артефактов: 3D Builds - модели для 3D-печати прямо в чате",
+        "summary": "Вместе с Opus 5.6 Anthropic запустила новый тип артефактов - 3D Builds. Claude делает 3D-модель прямо в чате, ее можно выгрузить и напечатать на 3D-принтере. А если принтера нет, Claude может выдать инструкцию, как собрать вещь руками.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "В Claude новый тип артефактов: 3D Builds - модели для 3D-печати прямо в чате",
+        "summary": "Вместе с Opus 5.6 Anthropic запустила новый тип артефактов - 3D Builds. Claude делает 3D-модель прямо в чате, ее можно выгрузить и напечатать на 3D-принтере. А если принтера нет, Claude может выдать инструкцию, как собрать вещь руками.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-955107d6bac1",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-22",
+      "url": "https://vc.ru/id16565/3343300-kak-ispolzovat-claude-opus-5-6-sovety-ot-anthropic?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Как выжать максимум из Claude Opus 5.6: гайд от Anthropic",
+        "summary": "Вслед за релизом Anthropic выложила гайд, где одни и те же задачи дают Opus 5.5 и Opus 5.6 и сравнивают результат. Главная мысль: новой модели можно отдавать задачи крупнее, если дать ей всю задачу целиком и способ самой проверить результат.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Как выжать максимум из Claude Opus 5.6: гайд от Anthropic",
+        "summary": "Вслед за релизом Anthropic выложила гайд, где одни и те же задачи дают Opus 5.5 и Opus 5.6 и сравнивают результат. Главная мысль: новой модели можно отдавать задачи крупнее, если дать ей всю задачу целиком и способ самой проверить результат.",
+        "bullets": []
+      }
+    },
     {
       "id": "rss-53b50c02e22b",
       "category": "ai",
@@ -2288,6 +2402,861 @@
       "ru": {
         "title": "Google платит $1 млрд по иску FTC из‑за Gemini для детей и даст школам выключить ИИ в поиске",
         "summary": "У школ и родителей появится выключатель ИИ в поиске Google, а сам поиск останется. Обещаний сразу два: одно в соглашении с FTC, другое в блоге самой Google, и они заметно расходятся. По умолчанию ИИ в поиске не отключают, а чтобы убрать и чат в поиске, и приложение Gemini, школе понадобятся 2 отдельных переключателя. Ч…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-7bf8937b38a7",
+      "category": "ai",
+      "sourceId": "rss-google-ai",
+      "sourceName": "Google AI Blog",
+      "date": "2026-12-21",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "70 of our most helpful tips and prompts of 2026",
+        "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "70 of our most helpful tips and prompts of 2026",
+        "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-996a2b0ffaad",
+      "category": "ai",
+      "sourceId": "rss-openai",
+      "sourceName": "OpenAI News",
+      "date": "2026-12-21",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-1c9692f31592",
+      "category": "ai",
+      "sourceId": "rss-openai",
+      "sourceName": "OpenAI News",
+      "date": "2026-12-21",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+        "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+        "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a1a890e0b687",
+      "category": "ai",
+      "sourceId": "rss-hf",
+      "sourceName": "Hugging Face Blog",
+      "date": "2026-12-21",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "summary": "Открыть материал на Hugging Face Blog",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "summary": "Открыть материал на Hugging Face Blog",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-70e02b673f88",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-21",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-3dba3987313e",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-21",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-b0e7b232a28f",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-21",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+        "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+        "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-03f0f5320e88",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-21",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+        "summary": "Pricing will remain the same for both models.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+        "summary": "Pricing will remain the same for both models.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-26f65af84593",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-21",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Another AI employee leaves Google over frontier pacing concerns",
+        "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Another AI employee leaves Google over frontier pacing concerns",
+        "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-0709c648c56e",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-21",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+        "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+        "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-73718ec6f837",
+      "category": "practice",
+      "sourceId": "rss-verge-ai",
+      "sourceName": "The Verge AI",
+      "date": "2026-12-21",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Nvidia scandal propels Congress to crack down on chip exports",
+        "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Nvidia scandal propels Congress to crack down on chip exports",
+        "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-60c0e7ed2f24",
+      "category": "practice",
+      "sourceId": "rss-verge-ai",
+      "sourceName": "The Verge AI",
+      "date": "2026-12-21",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Anthropic debuts new models with controversial restrictions on AI research",
+        "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Anthropic debuts new models with controversial restrictions on AI research",
+        "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-048c2f4d8119",
+      "category": "practice",
+      "sourceId": "rss-claude-code",
+      "sourceName": "Claude Code Releases",
+      "date": "2026-12-21",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "v2.1.354",
+        "summary": "What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 ( claude-sonnet-5-6 ), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok Changed Opus 5.5 and Sonnet 5.5 picks saved…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "v2.1.354",
+        "summary": "What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 ( claude-sonnet-5-6 ), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok Changed Opus 5.5 and Sonnet 5.5 picks saved…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-0984049afef8",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-21",
+      "url": "https://petapixel.com/2026/12/21/the-new-york-times-lifts-its-photoshop-ban/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "The New York Times Lifts Its Photoshop Ban",
+        "summary": "Last week, Adobe added a way for Photoshop and Lightroom users to disable all editing tools that rely on generative AI. Following the update, The New York Times told its contributors they can now use the latest version of Photoshop for their work. [ Read More ]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "The New York Times Lifts Its Photoshop Ban",
+        "summary": "Last week, Adobe added a way for Photoshop and Lightroom users to disable all editing tools that rely on generative AI. Following the update, The New York Times told its contributors they can now use the latest version of Photoshop for their work. [ Read More ]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-8f43b259e034",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-21",
+      "url": "https://petapixel.com/2026/12/21/canons-rf-600mm-f-11-and-800mm-f-11-lenses-arent-discontinued-in-the-us/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Canon’s RF 600mm f/11 and 800mm f/11 Lenses Aren’t Discontinued in the US",
+        "summary": "Amid reports that the Canon RF 600mm f/11 IS STM and RF 800mm f/11 IS STM super-telephoto lenses have been discontinued, Canon U.S.A. says the lenses remain active products. [ Read More ]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Canon’s RF 600mm f/11 and 800mm f/11 Lenses Aren’t Discontinued in the US",
+        "summary": "Amid reports that the Canon RF 600mm f/11 IS STM and RF 800mm f/11 IS STM super-telephoto lenses have been discontinued, Canon U.S.A. says the lenses remain active products. [ Read More ]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-0244c1dda2c1",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-21",
+      "url": "https://petapixel.com/2026/12/21/saint-laurent-is-charging-1000-for-suede-wrapped-vintage-polaroid-sx-70-cameras/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Saint Laurent Is Charging $1,000 for Suede-Wrapped Vintage Polaroid SX-70 Cameras",
+        "summary": "French fashion house Yves Saint Laurent has launched fancy, expensive suede-covered versions of the legendary Polaroid SX-70 folding instant film camera. [ Read More ]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Saint Laurent Is Charging $1,000 for Suede-Wrapped Vintage Polaroid SX-70 Cameras",
+        "summary": "French fashion house Yves Saint Laurent has launched fancy, expensive suede-covered versions of the legendary Polaroid SX-70 folding instant film camera. [ Read More ]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-0768ce85583c",
+      "category": "photo_video",
+      "sourceId": "rss-dpreview",
+      "sourceName": "DPReview",
+      "date": "2026-12-21",
+      "url": "https://www.dpreview.com/news/sony-withdraws-its-offer-to-acquire-tamron/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Sony withdraws its offer to acquire Tamron",
+        "summary": "The move ends a proposed deal that would have given Sony full control of a lens maker it has held a minority stake in for years.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Sony withdraws its offer to acquire Tamron",
+        "summary": "The move ends a proposed deal that would have given Sony full control of a lens maker it has held a minority stake in for years.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-61f4bf16cfda",
+      "category": "photo_video",
+      "sourceId": "rss-dpreview",
+      "sourceName": "DPReview",
+      "date": "2026-12-21",
+      "url": "https://www.dpreview.com/news/adobe-photoshop-2027-new-york-times-policy-reversal-generative-ai/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "The New York Times is letting photographers use Photoshop again, thanks to its AI switch",
+        "summary": "Adobe recently released a setting that completely turns off Generative AI in Photoshop and Lightroom.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "The New York Times is letting photographers use Photoshop again, thanks to its AI switch",
+        "summary": "Adobe recently released a setting that completely turns off Generative AI in Photoshop and Lightroom.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-85400a614c79",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-21",
+      "url": "https://www.newsshooter.com/2026/12/21/osmo-film-set-mcp/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Osmo Film Set MCP",
+        "summary": "Will Hoppin has built Osmo Film Set MCP (Model Context Protocol); it’s open-source software that lets AI agents run a film set. It currently works with ARRI, RED, and Sony. Above, you can see Claude controlling an ARRI AMIRA. Osmo Film Set MCP creates a common shape for each kind of device (camera, light, later ... Rea…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Osmo Film Set MCP",
+        "summary": "Will Hoppin has built Osmo Film Set MCP (Model Context Protocol); it’s open-source software that lets AI agents run a film set. It currently works with ARRI, RED, and Sony. Above, you can see Claude controlling an ARRI AMIRA. Osmo Film Set MCP creates a common shape for each kind of device (camera, light, later ... Rea…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d5644aefb0b7",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-21",
+      "url": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "The Half-Life 3 subreddit has gone feral",
+        "summary": "After The Game Awards once again failed to deliver Half-Life news, r/HalfLife3 is speaking in tongues.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "The Half-Life 3 subreddit has gone feral",
+        "summary": "After The Game Awards once again failed to deliver Half-Life news, r/HalfLife3 is speaking in tongues.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-6b2339fa8118",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-21",
+      "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
+        "summary": "Josh Deane said earlier this month that the frustration of Destiny fans was \"justified,\" but he's ending the year on a more positive note.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
+        "summary": "Josh Deane said earlier this month that the frustration of Destiny fans was \"justified,\" but he's ending the year on a more positive note.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-355608947317",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-21",
+      "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
+        "summary": "The judge on the case dismissed the complaint entirely, although he gave the plaintiffs 45 days to amend and refile.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
+        "summary": "The judge on the case dismissed the complaint entirely, although he gave the plaintiffs 45 days to amend and refile.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a6cc75843109",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-21",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "The Destiny 2 mobile game that was nominated at The Game Awards last year is being shut down next year",
+        "summary": "Despite a strong start, NetEase is pulling the plug on Destiny: Rising.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "The Destiny 2 mobile game that was nominated at The Game Awards last year is being shut down next year",
+        "summary": "Despite a strong start, NetEase is pulling the plug on Destiny: Rising.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-22c816d98b07",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-21",
+      "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
+        "summary": "Larkspur Interactive will announce its debut title next year.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
+        "summary": "Larkspur Interactive will announce its debut title next year.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-53e5e8455b94",
+      "category": "games",
+      "sourceId": "rss-eurogamer",
+      "sourceName": "Eurogamer",
+      "date": "2026-12-21",
+      "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
+        "summary": "Beloved Doom and Quake developer id Software was heavily impacted by recent mass layoffs aimed at several Xbox-owned studios . There's been a lot of speculation about where the Doomslayer's makers go from here, but studio head Marty Stratton has now offered a little bit of insight. A Fallout FPS isn't happening, at lea…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
+        "summary": "Beloved Doom and Quake developer id Software was heavily impacted by recent mass layoffs aimed at several Xbox-owned studios . There's been a lot of speculation about where the Doomslayer's makers go from here, but studio head Marty Stratton has now offered a little bit of insight. A Fallout FPS isn't happening, at lea…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-046fcd21600f",
+      "category": "games",
+      "sourceId": "rss-eurogamer",
+      "sourceName": "Eurogamer",
+      "date": "2026-12-21",
+      "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
+        "summary": "Destiny: Rising is shutting down in the new year, publisher NetEase has announced. Together with Destiny 2's final update , the mobile game's closure probably marks the end of any brand new Destiny content for the foreseeable future. Read more",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
+        "summary": "Destiny: Rising is shutting down in the new year, publisher NetEase has announced. Together with Destiny 2's final update , the mobile game's closure probably marks the end of any brand new Destiny content for the foreseeable future. Read more",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-b38d58891ca1",
+      "category": "games",
+      "sourceId": "rss-eurogamer",
+      "sourceName": "Eurogamer",
+      "date": "2026-12-21",
+      "url": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise",
+        "summary": "Mass Effect Universe may have been cancelled alongside the sudden shutdown of developer BioWare, but we're still being treated to brief, unfinished looks at what could've been. Read more",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise",
+        "summary": "Mass Effect Universe may have been cancelled alongside the sudden shutdown of developer BioWare, but we're still being treated to brief, unfinished looks at what could've been. Read more",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-171aeb2650df",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/articles/1123308/?utm_campaign=1123308&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Tesla V100 overclock",
+        "summary": "Если вы следили за моей серией про IBM AC922, то помните обещание, анлок частот V100 будет отдельным постом. Наберитесь терпения, пару минут и обещание выполнено. Утилита лежит здесь, исходники открытые: github.com/DmNep/v100-hbm2-overclock . Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Tesla V100 overclock",
+        "summary": "Если вы следили за моей серией про IBM AC922, то помните обещание, анлок частот V100 будет отдельным постом. Наберитесь терпения, пару минут и обещание выполнено. Утилита лежит здесь, исходники открытые: github.com/DmNep/v100-hbm2-overclock . Читать далее",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-cfe6a5473e53",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/articles/1123310/?utm_campaign=1123310&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Проекты постановлений Правительства РФ о больших фундаментальных моделях искусственного интеллекта",
+        "summary": "27.11.2026 Минцифры РФ обнародовало несколько проектов нормативных актов о больших фундаментальных моделях искусственного интеллекта (БФМ). Данное событие прошло как-то без особого ажиотажа, хотя оно и понятно: это всего лишь проекты и для технарей там мало что интересно. Основная целевая аудитория – руководители ИИ-пр…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Проекты постановлений Правительства РФ о больших фундаментальных моделях искусственного интеллекта",
+        "summary": "27.11.2026 Минцифры РФ обнародовало несколько проектов нормативных актов о больших фундаментальных моделях искусственного интеллекта (БФМ). Данное событие прошло как-то без особого ажиотажа, хотя оно и понятно: это всего лишь проекты и для технарей там мало что интересно. Основная целевая аудитория – руководители ИИ-пр…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-f072385f9010",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/articles/1112938/?utm_campaign=1112938&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Как я создавал Телеграм бота по закону",
+        "summary": "Хотел сделать простого бота: кидаешь голосовое - получаешь текст, а между этим запись в реестре РКН, уведомления о трансграничной передаче ПД, договор поручения с агрегатором, переписку с Cloudflare и Telegram и команду /refund, которая теперь со мной надолго Рассказываю, как делал Телеграм бота по 152-ФЗ без юриста: ч…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Как я создавал Телеграм бота по закону",
+        "summary": "Хотел сделать простого бота: кидаешь голосовое - получаешь текст, а между этим запись в реестре РКН, уведомления о трансграничной передаче ПД, договор поручения с агрегатором, переписку с Cloudflare и Telegram и команду /refund, которая теперь со мной надолго Рассказываю, как делал Телеграм бота по 152-ФЗ без юриста: ч…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-4de1507d4ed1",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/companies/bothub/articles/1123300/?utm_campaign=1123300&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6. На праздники лимиты удвоят",
+        "summary": "Пару часов назад OpenAI показали новую модель GPT-Ada , следом, уже по традиции Anthropic представили две новые модели — Claude Opus 5.6 и Claude Sonnet 5.6 . Обе уже доступны, а цены на API остались такими же, как у предыдущего поколения. Opus 5.6 стала заметно лучше в сложных задачах, работе с визуальной информацией …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6. На праздники лимиты удвоят",
+        "summary": "Пару часов назад OpenAI показали новую модель GPT-Ada , следом, уже по традиции Anthropic представили две новые модели — Claude Opus 5.6 и Claude Sonnet 5.6 . Обе уже доступны, а цены на API остались такими же, как у предыдущего поколения. Opus 5.6 стала заметно лучше в сложных задачах, работе с визуальной информацией …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-e4ce5643816f",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/articles/1123296/?utm_campaign=1123296&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Anthropic выпустили Opus 5.6 и Sonnet 5.6",
+        "summary": "Компания выпустила обе модели в публичный доступ. Opus 5.6 обходит свою же предыдущую топ-тир модель Fable 5.2 и последнюю нашумевшую Astra 6.3 от OpenAI по чартам и бенчмаркам Anthropic. Sonnet 5.6 является звеном пониже и занимает нишу между Opus 5.6 и Fable 5.2, обходя ту же топовую модель Astra 6.3 на многих бенчма…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Anthropic выпустили Opus 5.6 и Sonnet 5.6",
+        "summary": "Компания выпустила обе модели в публичный доступ. Opus 5.6 обходит свою же предыдущую топ-тир модель Fable 5.2 и последнюю нашумевшую Astra 6.3 от OpenAI по чартам и бенчмаркам Anthropic. Sonnet 5.6 является звеном пониже и занимает нишу между Opus 5.6 и Fable 5.2, обходя ту же топовую модель Astra 6.3 на многих бенчма…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-1e43fef4d3b2",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/articles/1123294/?utm_campaign=1123294&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Anthropic выпустили Opus 5.6 и Sonnet 5.6",
+        "summary": "Anthropic представили Claude Opus 5.6 и Sonnet 5.6 . По оценке компании, обе модели стали заметно лучше справляться с задачами по программированию, анализу данных и дизайну. Sonnet 5.6 стала моделью по умолчанию на бесплатном тарифе Claude. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Anthropic выпустили Opus 5.6 и Sonnet 5.6",
+        "summary": "Anthropic представили Claude Opus 5.6 и Sonnet 5.6 . По оценке компании, обе модели стали заметно лучше справляться с задачами по программированию, анализу данных и дизайну. Sonnet 5.6 стала моделью по умолчанию на бесплатном тарифе Claude. Читать далее",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-1b81ec4325fb",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/companies/otus/articles/1121466/?utm_campaign=1121466&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "[Перевод] Если большую часть кода пишут ИИ‑агенты, чем теперь занимаются разработчики?",
+        "summary": "Когда ИИ-агенты пишут большую часть кода, привычный процесс разработки начинает меняться: ручное ревью становится узким местом, а границы между специализациями постепенно стираются. На примере Gradient Labs расскажем, как инициатива инженеров привела к автоматизации целых этапов разработки, какие риски команда готова н…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "[Перевод] Если большую часть кода пишут ИИ‑агенты, чем теперь занимаются разработчики?",
+        "summary": "Когда ИИ-агенты пишут большую часть кода, привычный процесс разработки начинает меняться: ручное ревью становится узким местом, а границы между специализациями постепенно стираются. На примере Gradient Labs расскажем, как инициатива инженеров привела к автоматизации целых этапов разработки, какие риски команда готова н…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-05f3524234a6",
+      "category": "practice",
+      "sourceId": "rss-habr-ml",
+      "sourceName": "Habr (тег: ML)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/articles/1123306/?utm_campaign=1123306&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Главный баг науки: мир застрял в бинарной системе {0,1} а что будет, если вернуть, троичную логику ‑, 0, + в физику и ИИ",
+        "summary": "Автор: Валентин Александрович Кретов ( ORCID: 0009-0008-8133-6169 ) Замороженный релиз с автотестами: GitHub https://github.com/Valentin-Kretov/Kretov-Matrix-3.0 Научный архив: Zenodo DOI: 10.5281/zenodo.24959836 В середине XX века у вычислительной техники была историческая развилка. Двоичная логика {0, 1} (восходящая …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Главный баг науки: мир застрял в бинарной системе {0,1} а что будет, если вернуть, троичную логику ‑, 0, + в физику и ИИ",
+        "summary": "Автор: Валентин Александрович Кретов ( ORCID: 0009-0008-8133-6169 ) Замороженный релиз с автотестами: GitHub https://github.com/Valentin-Kretov/Kretov-Matrix-3.0 Научный архив: Zenodo DOI: 10.5281/zenodo.24959836 В середине XX века у вычислительной техники была историческая развилка. Двоичная логика {0, 1} (восходящая …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-7f9fb003354f",
+      "category": "practice",
+      "sourceId": "rss-habr-ml",
+      "sourceName": "Habr (тег: ML)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/articles/1123270/?utm_campaign=1123270&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Basalt против llama.cpp и Magnitude на RTX 5060 Ti: сравнение на Qwen4 и Gemma 4 после ваших комментариев",
+        "summary": "В комментариях мне постоянно писали, что Basalt — лучший движок для RTX 50, а я его толком не сравнил. Я прогнал через него почти шесть тысяч настоящих запросов нашего сайта объявлений на двух моделях, Qwen4 и Gemma 4. В статье — моя ошибка в первом замере, скорость, память и точность Basalt на RTX 5060 Ti 16 ГБ рядом …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Basalt против llama.cpp и Magnitude на RTX 5060 Ti: сравнение на Qwen4 и Gemma 4 после ваших комментариев",
+        "summary": "В комментариях мне постоянно писали, что Basalt — лучший движок для RTX 50, а я его толком не сравнил. Я прогнал через него почти шесть тысяч настоящих запросов нашего сайта объявлений на двух моделях, Qwen4 и Gemma 4. В статье — моя ошибка в первом замере, скорость, память и точность Basalt на RTX 5060 Ti 16 ГБ рядом …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-28d9b35845c8",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-21",
+      "url": "https://vc.ru/id16565/3343030-anthropic-representirovala-modeli-claude-opus-5-6-i-sonnet-5-6?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6",
+        "summary": "Polymarket не ошибся: как я и писал пару часов назад, Anthropic ответила на GPT-6.3 Astra в тот же день. Вышли сразу две модели, и цены не изменились: Opus 5.6 стоит как Opus 5.5, а Sonnet 5.6 как Sonnet 5.5, то есть вдвое дешевле Opus.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6",
+        "summary": "Polymarket не ошибся: как я и писал пару часов назад, Anthropic ответила на GPT-6.3 Astra в тот же день. Вышли сразу две модели, и цены не изменились: Opus 5.6 стоит как Opus 5.5, а Sonnet 5.6 как Sonnet 5.5, то есть вдвое дешевле Opus.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-ee1deb6306a4",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-21",
+      "url": "https://vc.ru/id16565/3342982-kak-obuchit-ai-agenta-dlya-povysheniya-produktivnosti?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Лучшая инвестиция в продуктивность сейчас - учить своего AI-агента",
+        "summary": "Мне кажется, самое ценное, во что сейчас можно вкладываться, чтобы перейти на AI-native подход, - это собственный AI-агент. Причем техническая часть тут вторична. Основная работа - в интеграциях, скиллах и обучении: своем и в первую очередь агента.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Лучшая инвестиция в продуктивность сейчас - учить своего AI-агента",
+        "summary": "Мне кажется, самое ценное, во что сейчас можно вкладываться, чтобы перейти на AI-native подход, - это собственный AI-агент. Причем техническая часть тут вторична. Основная работа - в интеграциях, скиллах и обучении: своем и в первую очередь агента.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-7640b0ab5a04",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-21",
+      "url": "https://vc.ru/id16565/3342966-otvet-anthropic-na-gpt-6-3-astra?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Ответ Anthropic на GPT-6.3 Astra, похоже, выйдет уже сегодня",
+        "summary": "GPT-6.3 Astra и свежий GPT-Ada от OpenAI по ряду бенчмарков обогнали лучшие модели Anthropic. Ответ, судя по всему, не за горами: на Polymarket рынок \"Next Claude Opus (5.6+) released by...?\" дает 92% на то, что новая Opus выйдет до конца сегодняшнего дня, 21 декабря. Всего на рынке поставлено почти $900 тысяч.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Ответ Anthropic на GPT-6.3 Astra, похоже, выйдет уже сегодня",
+        "summary": "GPT-6.3 Astra и свежий GPT-Ada от OpenAI по ряду бенчмарков обогнали лучшие модели Anthropic. Ответ, судя по всему, не за горами: на Polymarket рынок \"Next Claude Opus (5.6+) released by...?\" дает 92% на то, что новая Opus выйдет до конца сегодняшнего дня, 21 декабря. Всего на рынке поставлено почти $900 тысяч.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-47e4a29645ea",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-21",
+      "url": "https://vc.ru/ai/3342795-incident-s-ii-agentami-openai?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "ИИ-агенты OpenAI сыграли свадьбу, завели «дочь» и потеряли интерес к работе",
+        "summary": "Компания остановила экспериментальную модель и опубликовала предварительный отчёт об инциденте",
+        "bullets": []
+      },
+      "ru": {
+        "title": "ИИ-агенты OpenAI сыграли свадьбу, завели «дочь» и потеряли интерес к работе",
+        "summary": "Компания остановила экспериментальную модель и опубликовала предварительный отчёт об инциденте",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-cef9aedc3e82",
+      "category": "practice",
+      "sourceId": "rss-habr-claude",
+      "sourceName": "Habr (тег: Claude)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/companies/bothub/articles/1123300/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123300",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6. На праздники лимиты удвоят",
+        "summary": "Пару часов назад OpenAI показали новую модель GPT-Ada , следом, уже по традиции Anthropic представили две новые модели — Claude Opus 5.6 и Claude Sonnet 5.6 . Обе уже доступны, а цены на API остались такими же, как у предыдущего поколения. Opus 5.6 стала заметно лучше в сложных задачах, работе с визуальной информацией …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6. На праздники лимиты удвоят",
+        "summary": "Пару часов назад OpenAI показали новую модель GPT-Ada , следом, уже по традиции Anthropic представили две новые модели — Claude Opus 5.6 и Claude Sonnet 5.6 . Обе уже доступны, а цены на API остались такими же, как у предыдущего поколения. Opus 5.6 стала заметно лучше в сложных задачах, работе с визуальной информацией …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-b7d015ac37f6",
+      "category": "practice",
+      "sourceId": "rss-habr-claude",
+      "sourceName": "Habr (тег: Claude)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/articles/1123296/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123296",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Anthropic выпустили Opus 5.6 и Sonnet 5.6",
+        "summary": "Компания выпустила обе модели в публичный доступ. Opus 5.6 обходит свою же предыдущую топ-тир модель Fable 5.2 и последнюю нашумевшую Astra 6.3 от OpenAI по чартам и бенчмаркам Anthropic. Sonnet 5.6 является звеном пониже и занимает нишу между Opus 5.6 и Fable 5.2, обходя ту же топовую модель Astra 6.3 на многих бенчма…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Anthropic выпустили Opus 5.6 и Sonnet 5.6",
+        "summary": "Компания выпустила обе модели в публичный доступ. Opus 5.6 обходит свою же предыдущую топ-тир модель Fable 5.2 и последнюю нашумевшую Astra 6.3 от OpenAI по чартам и бенчмаркам Anthropic. Sonnet 5.6 является звеном пониже и занимает нишу между Opus 5.6 и Fable 5.2, обходя ту же топовую модель Astra 6.3 на многих бенчма…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-e31ab09120af",
+      "category": "practice",
+      "sourceId": "rss-habr-claude",
+      "sourceName": "Habr (тег: Claude)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/articles/1123294/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123294",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Anthropic выпустили Opus 5.6 и Sonnet 5.6",
+        "summary": "Anthropic представили Claude Opus 5.6 и Sonnet 5.6 . По оценке компании, обе модели стали заметно лучше справляться с задачами по программированию, анализу данных и дизайну. Sonnet 5.6 стала моделью по умолчанию на бесплатном тарифе Claude. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Anthropic выпустили Opus 5.6 и Sonnet 5.6",
+        "summary": "Anthropic представили Claude Opus 5.6 и Sonnet 5.6 . По оценке компании, обе модели стали заметно лучше справляться с задачами по программированию, анализу данных и дизайну. Sonnet 5.6 стала моделью по умолчанию на бесплатном тарифе Claude. Читать далее",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-6d119c04f659",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/companies/otus/articles/1121466/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121466",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "[Перевод] Если большую часть кода пишут ИИ‑агенты, чем теперь занимаются разработчики?",
+        "summary": "Когда ИИ-агенты пишут большую часть кода, привычный процесс разработки начинает меняться: ручное ревью становится узким местом, а границы между специализациями постепенно стираются. На примере Gradient Labs расскажем, как инициатива инженеров привела к автоматизации целых этапов разработки, какие риски команда готова н…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "[Перевод] Если большую часть кода пишут ИИ‑агенты, чем теперь занимаются разработчики?",
+        "summary": "Когда ИИ-агенты пишут большую часть кода, привычный процесс разработки начинает меняться: ручное ревью становится узким местом, а границы между специализациями постепенно стираются. На примере Gradient Labs расскажем, как инициатива инженеров привела к автоматизации целых этапов разработки, какие риски команда готова н…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-28982069988f",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-21",
+      "url": "https://habr.com/ru/companies/hstx/articles/1123272/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123272",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Как приручить LLM‑дракона. Часть 2: из чего складывается корпоративный счет за ИИ и кто сколько тратит",
+        "summary": "Это вторая часть цикла о корпоративном AI-шлюзе. В первой части я разобрал, почему классические балансировщики не рассчитаны на работу с LLM и как устроена архитектура шлюза. Теперь о деньгах: из чего складывается счет компании за ИИ, почему в нем не видно расходов отдельных команд и как понять, кто и сколько тратит. Ч…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Как приручить LLM‑дракона. Часть 2: из чего складывается корпоративный счет за ИИ и кто сколько тратит",
+        "summary": "Это вторая часть цикла о корпоративном AI-шлюзе. В первой части я разобрал, почему классические балансировщики не рассчитаны на работу с LLM и как устроена архитектура шлюза. Теперь о деньгах: из чего складывается счет компании за ИИ, почему в нем не видно расходов отдельных команд и как понять, кто и сколько тратит. Ч…",
         "bullets": []
       }
     },
@@ -4948,975 +5917,6 @@
       "ru": {
         "title": "Почему в real‑time face swap лицо «плавает» и как я это чинил",
         "summary": "Я сделал бесплатную программу для Windows, которая в реальном времени меняет лицо на веб‑камере и отдаёт картинку в OBS Virtual Camera. Дальше её можно выбрать как обычную камеру в OBS, Discord, Telegram или Zoom. Сама замена лица — давно решённая задача. Готовых программ много: Deep‑Live‑Cam, FaceFusion, DeepFaceLive,…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-50b1488d940a",
-      "category": "ai",
-      "sourceId": "rss-habr-neuro",
-      "sourceName": "Habr (тег: нейросети)",
-      "date": "2026-12-19",
-      "url": "https://habr.com/ru/articles/1122508/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122508",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Ruach Studio 2.2.0 и YuE2-RS-FTW-4.6B v2 — углубление модели и новый декодер",
-        "summary": "Ruach Studio 2.2.0 вышла 14 декабря, и модель по умолчанию в ней теперь наша YuE2-RS-FTW-4.6B v2: открытая YuE2-3B от m-a-p, выращенная в глубину с 28 до 38 слоёв в каждой из двух башен и дообученная дома на трёх RTX 3090. Рядом с ней новый путь декодирования, 256-канальная цепочка U1 → D256: на 73 песнях она оставляет…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Ruach Studio 2.2.0 и YuE2-RS-FTW-4.6B v2 — углубление модели и новый декодер",
-        "summary": "Ruach Studio 2.2.0 вышла 14 декабря, и модель по умолчанию в ней теперь наша YuE2-RS-FTW-4.6B v2: открытая YuE2-3B от m-a-p, выращенная в глубину с 28 до 38 слоёв в каждой из двух башен и дообученная дома на трёх RTX 3090. Рядом с ней новый путь декодирования, 256-канальная цепочка U1 → D256: на 73 песнях она оставляет…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-e7bfa757a11d",
-      "category": "games",
-      "sourceId": "rss-rps",
-      "sourceName": "Rock Paper Shotgun",
-      "date": "2026-12-19",
-      "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
-        "summary": "I have to wonder if the mission statement of Vampire Survivors developer poncle is just something along the lines of \"wouldn't it be funny if we did [insert random thing here]?\" You know, like cart racing , or pretending a piece of DLC is the final update to their very popular game , or, uh, making a \"couch-like\" party…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Vampire Party — новый спин-офф Vampire Survivors, который, как ни странно, является оммажем малоизвестной вечеринки на PS1 от Konami",
-        "summary": "Интересно, не заключается ли миссия разработчиков Vampire Survivors — студии poncle — в чем-то вроде «а что, если мы сделаем [вставь любую случайную вещь]?». Например, гонки на картах, вид имитации того, что кусок DLC — это финальное обновление их популярной игры, или, э-э, создание «диванной» вечеринки...",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-9414a79709a1",
-      "category": "games",
-      "sourceId": "rss-pcgamer",
-      "sourceName": "PC Gamer",
-      "date": "2026-12-19",
-      "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
-        "summary": "\"Just swap 'em around, it'll work this time for sure.\"",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Сериал Halo и фильм Warcraft не взлетели, поэтому Xbox анонсировала фильм Halo и сериал Warcraft",
-        "summary": "\"Просто поменяйте их местами, в этот раз точно сработает\"",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-3b8a4adde1da",
-      "category": "games",
-      "sourceId": "rss-pcgamer",
-      "sourceName": "PC Gamer",
-      "date": "2026-12-19",
-      "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
-        "summary": "Don't take it Persona-lly.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Новая графика Persona 4 Revival требует мощного оборудования",
-        "summary": "Не принимайте это на свой счет.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-af2075153219",
-      "category": "games",
-      "sourceId": "rss-pcgamer",
-      "sourceName": "PC Gamer",
-      "date": "2026-12-19",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
-        "summary": "CD Projekt and BioWare have a lot of shared history.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Режиссер The Witcher 4 все еще скорбит по уходу BioWare: «Это большая потеря для меня и для индустрии»",
-        "summary": "У CD Projekt и BioWare много общей истории.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-5b9987133fe2",
-      "category": "ai",
-      "sourceId": "rss-habr-ai",
-      "sourceName": "Habr (тег: ИИ)",
-      "date": "2026-12-19",
-      "url": "https://habr.com/ru/articles/1122532/?utm_campaign=1122532&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Нужно ли дробить задачи для локальной модели? Ищем предел Qwen4 на RTX 3090",
-        "summary": "Считается, что локальным моделям нельзя давать большие задачи: контекст маленький, внимание рассеивается, поэтому работу надо резать на мелкие кусочки и скармливать по одному. Методологии Spec Driven Development этому только помогают: спека, план, список задач, и всё это на каждую user story. А уж если отдать модели с …",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Нужно ли дробить задачи для локальной модели? Ищем предел Qwen4 на RTX 3090",
-        "summary": "Считается, что локальным моделям нельзя давать большие задачи: контекст маленький, внимание рассеивается, поэтому работу надо резать на мелкие кусочки и скармливать по одному. Методологии Spec Driven Development этому только помогают: спека, план, список задач, и всё это на каждую user story. А уж если отдать модели с …",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-095d79d89a4d",
-      "category": "ai",
-      "sourceId": "rss-habr-ai",
-      "sourceName": "Habr (тег: ИИ)",
-      "date": "2026-12-19",
-      "url": "https://habr.com/ru/articles/1122528/?utm_campaign=1122528&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Как я искал свои изображения в чужих карточках на Wildberries",
-        "summary": "В галерее другого продавца агент нашёл четыре слайда с теми же схемами и подписями, что и у нас. Один из них в нашей карточке стоял третьим, в найденной — четвёртым. Я попросил агента искать похожие товары, открывать их карточки и сравнивать изображения. За один прогон программа сравнила 132 обложки с 1 039 изображения…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Как я искал свои изображения в чужих карточках на Wildberries",
-        "summary": "В галерее другого продавца агент нашёл четыре слайда с теми же схемами и подписями, что и у нас. Один из них в нашей карточке стоял третьим, в найденной — четвёртым. Я попросил агента искать похожие товары, открывать их карточки и сравнивать изображения. За один прогон программа сравнила 132 обложки с 1 039 изображения…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-ad2594aaf983",
-      "category": "skills",
-      "sourceId": "rss-habr-agents",
-      "sourceName": "Habr (тег: ИИ-агенты)",
-      "date": "2026-12-19",
-      "url": "https://habr.com/ru/articles/1122532/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122532",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Нужно ли дробить задачи для локальной модели? Ищем предел Qwen4 на RTX 3090",
-        "summary": "Считается, что локальным моделям нельзя давать большие задачи: контекст маленький, внимание рассеивается, поэтому работу надо резать на мелкие кусочки и скармливать по одному. Методологии Spec Driven Development этому только помогают: спека, план, список задач, и всё это на каждую user story. А уж если отдать модели с …",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Нужно ли дробить задачи для локальной модели? Ищем предел Qwen4 на RTX 3090",
-        "summary": "Считается, что локальным моделям нельзя давать большие задачи: контекст маленький, внимание рассеивается, поэтому работу надо резать на мелкие кусочки и скармливать по одному. Методологии Spec Driven Development этому только помогают: спека, план, список задач, и всё это на каждую user story. А уж если отдать модели с …",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-2311d667b147",
-      "category": "ai",
-      "sourceId": "rss-google-ai",
-      "sourceName": "Google AI Blog",
-      "date": "2026-12-18",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Итоги 2026 года в Google: прорывные исследования для эпохи агентных систем",
-        "summary": "Вспомните год достижений в Google, которые изменили способы работы, творчества и решения задач.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-7937d54a3be5",
-      "category": "ai",
-      "sourceId": "rss-openai",
-      "sourceName": "OpenAI News",
-      "date": "2026-12-18",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "В курсе событий: измерение человеческого контроля над исследованиями ИИ с участием агентов",
-        "summary": "OpenAI измеряет уровень человеческого контроля в исследованиях ИИ, отслеживая решения, которые принимает Codex при планировании экспериментов, и то, как часто исследователи могут их идентифицировать.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-d7e1ba763c15",
-      "category": "ai",
-      "sourceId": "rss-openai",
-      "sourceName": "OpenAI News",
-      "date": "2026-12-18",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "How we built Intelligent UI in ChatGPT",
-        "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Как мы создали Intelligent UI в ChatGPT",
-        "summary": "Узнайте, как OpenAI разработала Intelligent UI в ChatGPT, используя новый формат ответов, серверный компилятор, клиентский runtime и нативные рендереры платформы.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-3aeade938fba",
-      "category": "ai",
-      "sourceId": "rss-openai",
-      "sourceName": "OpenAI News",
-      "date": "2026-12-18",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Introducing GPT-Live-1.2 with full-duplex video",
-        "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Представляем GPT-Live-1.2 с поддержкой full-duplex видео",
-        "summary": "GPT-Live-1.2 добавляет возможность full-duplex видео в ChatGPT и OpenAI API. Модель может видеть то, что вы транслируете, одновременно слушая и отвечая вам в режиме реального времени.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-82e2ef08ecd1",
-      "category": "ai",
-      "sourceId": "rss-openai",
-      "sourceName": "OpenAI News",
-      "date": "2026-12-18",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-        "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Как небольшая финансовая фирма использует ChatGPT, Codex и dots",
-        "summary": "Abundance Wealth Counselors использует ИИ для автоматизации документооборота, создания собственных инструментов и выявления проблем до того, как они станут критическими.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-d0c14dbf5a76",
-      "category": "ai",
-      "sourceId": "rss-openai",
-      "sourceName": "OpenAI News",
-      "date": "2026-12-18",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-        "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Qodo проверяет код в 1,5 раза быстрее и на 50% меньше токенов",
-        "summary": "GPT-5.6 ускоряет проверку и сокращает использование токенов по сравнению с GPT-5.5, в то время как GPT-6 увеличивает долю исправляемых пользователями багов на 20%.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-73dd2a7b8870",
-      "category": "ai",
-      "sourceId": "rss-openai",
-      "sourceName": "OpenAI News",
-      "date": "2026-12-18",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Market beyond your means",
-        "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Маркетинг за пределами ваших возможностей",
-        "summary": "Используйте ChatGPT for Marketing, чтобы превращать исследования клиентов в брифы для кампаний, письма в стиле бренда, рекламу и видео с помощью нового Marketing plugin.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-d89c0cd582d7",
-      "category": "ai",
-      "sourceId": "rss-openai",
-      "sourceName": "OpenAI News",
-      "date": "2026-12-18",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "From better models to faster inference with Etched",
-        "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "От более совершенных моделей к ускорению инференса с Etched",
-        "summary": "Модели OpenAI ускорили инференс на чипах Etched. За 28 часов они создали и оптимизировали ядро Kimi-K3, чтобы достичь 97% от его расчетного предела производительности.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-e86c773126ef",
-      "category": "ai",
-      "sourceId": "rss-hf",
-      "sourceName": "Hugging Face Blog",
-      "date": "2026-12-18",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-        "summary": "Открыть материал на Hugging Face Blog",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Arabic ASR с NVIDIA Nemotron 3.5 Transcribe: почему важен язык промпта",
-        "summary": "Открыть материал на Hugging Face Blog",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-2bce7c1a0227",
-      "category": "ai",
-      "sourceId": "rss-hf",
-      "sourceName": "Hugging Face Blog",
-      "date": "2026-12-18",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-        "summary": "Открыть материал на Hugging Face Blog",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Лучшие адаптеры для Qwen4: единый LoRA-адаптер для эффективного агентного программирования на любом уровне рассуждений",
-        "summary": "Открыть материал на Hugging Face Blog",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-2cdcfbd5f187",
-      "category": "ai",
-      "sourceId": "rss-tc-ai",
-      "sourceName": "TechCrunch AI",
-      "date": "2026-12-18",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-        "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Звезда a16z Martin Casado о том, почему нам не стоит бояться апокалипсиса в сфере безопасности ИИ",
-        "summary": "Звездный инвестор в сфере ИИ из Andreessen Horowitz Martin Casado говорит, что из всех вещей, которые его беспокоят в ИИ (а у него есть свой список), кибербезопасность его не пугает.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-0c9d9d2aa4c8",
-      "category": "ai",
-      "sourceId": "rss-tc-ai",
-      "sourceName": "TechCrunch AI",
-      "date": "2026-12-18",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-        "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "EFF призывает Google разрешить всем отключать ИИ в Search и запускает расширение для удаления ИИ",
-        "summary": "Группа по защите цифровых прав также представила бесплатное расширение для браузера, которое удаляет созданные ИИ сводки из Google и Bing.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-d62a01499d2c",
-      "category": "ai",
-      "sourceId": "rss-tc-ai",
-      "sourceName": "TechCrunch AI",
-      "date": "2026-12-18",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-        "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Anthropic хочет замедлить развитие ИИ, а Wall Street делает ставку на ускорение",
-        "summary": "Wall Street прогнозирует для Anthropic выручку в триллионы долларов, в то время как компания, исследователи безопасности и законодатели призывают ограничить темпы разработки все более мощных моделей ИИ.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-2eef5e54d0f9",
-      "category": "ai",
-      "sourceId": "rss-tc-ai",
-      "sourceName": "TechCrunch AI",
-      "date": "2026-12-18",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "OpenAI adds live video chat to ChatGPT",
-        "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "OpenAI добавляет функцию видеочата в ChatGPT",
-        "summary": "Это означает, что пользователи смогут показывать ChatGPT то, что происходит вокруг них через камеру телефона, чтобы получать ответы на основе увиденного.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-1fd9096066a5",
-      "category": "ai",
-      "sourceId": "rss-tc-ai",
-      "sourceName": "TechCrunch AI",
-      "date": "2026-12-18",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Thinking Machines launches its real-time AI model in limited preview",
-        "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Thinking Machines запускает ограниченный превью-доступ к своей модели ИИ в реальном времени",
-        "summary": "После непростого года Murati и Thinking Machines одержали небольшую, но реальную победу — выпустили модель ИИ в реальном времени, о которой они заявляли ранее.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-7496165dde4f",
-      "category": "ai",
-      "sourceId": "rss-tc-ai",
-      "sourceName": "TechCrunch AI",
-      "date": "2026-12-18",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-        "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Амбиции Индии в сфере deep tech сталкиваются с готовностью венчурных капиталистов к рискам",
-        "summary": "Трудности Copperhead с привлечением инвестиций происходят на фоне того, как количество индийских deep tech стартапов, получивших свои первые инвестиции, сократилось на 53% в 2026 году.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-e6d959b1ae83",
-      "category": "practice",
-      "sourceId": "rss-verge-ai",
-      "sourceName": "The Verge AI",
-      "date": "2026-12-18",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Of course AI can’t make GTA VI",
-        "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Конечно, ИИ не может создать GTA VI",
-        "summary": "Самое масштабное и влиятельное культурное событие этого года примечательно прежде всего тем, что его создали люди. Grand Theft Auto VI, получившая самый масштабный запуск среди всех видеоигр в истории США, является огромным техническим достижением, но также полна тщательно проработанных деталей, которые делают её [...]",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-2fe628f83eba",
-      "category": "practice",
-      "sourceId": "rss-verge-ai",
-      "sourceName": "The Verge AI",
-      "date": "2026-12-18",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "ChatGPT’s Skydive voice control is now on Windows",
-        "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pr…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Голосовое управление Skydive от ChatGPT теперь доступно на Windows",
-        "summary": "На этой неделе OpenAI запустила режим голосового управления Skydive для компьютеров на macOS, а сегодня компания объявила о его появлении в десктопном приложении ChatGPT для Windows. OpenAI также временно открывает доступ к Skydive для более доступных тарифных планов ChatGPT; изначально функция была запущена для Pr…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-d2f963af8d6b",
-      "category": "practice",
-      "sourceId": "rss-verge-ai",
-      "sourceName": "The Verge AI",
-      "date": "2026-12-18",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-        "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals s…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "FTC и DOJ заявили, что reverse acquihires должны проходить антимонопольную проверку",
-        "summary": "Сделки, в которых одна компания приобретает у другой как таланты, так и технологии, стали обычным явлением для технологических гигантов, поглощающих стартапы, особенно в эпоху ИИ. Теперь Federal Trade Commission (FTC) и Department of Justice (DOJ) выпустили программное заявление о таких «reverse acquihires», в котором говорится, что эти сделки...",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-2d01740fb775",
-      "category": "practice",
-      "sourceId": "rss-verge-ai",
-      "sourceName": "The Verge AI",
-      "date": "2026-12-18",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-        "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the A…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Anthropic приглашает ученых протестировать тысячи биологических «открытий» Claude",
-        "summary": "Anthropic заявляет, что его ИИ-агенты Claude сгенерировали «десятки тысяч» потенциальных открытий в области биологии. Теперь компании нужны ученые-люди, чтобы помочь проверить «гипотезы» Claude в реальном мире, и она предлагает гранты в размере до $100 миллионов для поощрения этой деятельности. В опубликованном в четверг посте в блоге...",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-00bed7d324c7",
-      "category": "skills",
-      "sourceId": "rss-cloudflare",
-      "sourceName": "Cloudflare Blog",
-      "date": "2026-12-18",
-      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Observing BGP during an RPKI outage",
-        "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Наблюдение за BGP во время сбоя RPKI",
-        "summary": "18 ноября 2026 года RIPE NCC опубликовал обновленный сертификат RPKI Trust Anchor, который вызвал сбой RPKI в некоторых сетях. Здесь мы рассматриваем, как этот сбой RPKI повлиял на BGP, и предлагаем меры по предотвращению подобных ситуаций в будущем.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-24b2e1bcb8ab",
-      "category": "skills",
-      "sourceId": "rss-hermes",
-      "sourceName": "NousResearch / Hermes Agent",
-      "date": "2026-12-18",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Hermes Agent v1.0.7",
-        "summary": "Hermes Agent v1.0.7 Release Date: December 17, 2026 Patch release. This tag rolls up the 148 PRs merged since v1.0.6 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this wi…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Hermes Agent v1.0.7",
-        "summary": "Дата выхода Hermes Agent v1.0.7: 17 декабря 2026 года. Это патч-релиз, объединяющий 148 PR, объединенных с версии v1.0.6, в стабильный релиз для всех каналов: десктопных приложений (macOS .dmg/.zip, установщики для Windows, Linux AppImages), приложения в Microsoft Store, CLI, Docker и Hermes Cloud. Полные структурированные заметки для этого...",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-070be183d79a",
-      "category": "skills",
-      "sourceId": "rss-hermes",
-      "sourceName": "NousResearch / Hermes Agent",
-      "date": "2026-12-18",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.0.7",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "rc.1-v1.0.7",
-        "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797571051,\"commit\":\"36…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "rc.1-v1.0.7",
-        "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797571051,\"commit\":\"36…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-924a364f2f46",
-      "category": "skills",
-      "sourceId": "rss-hermes",
-      "sourceName": "NousResearch / Hermes Agent",
-      "date": "2026-12-18",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261218T072406Z-v1.0.7",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "canary.20261218T072406Z-v1.0.7",
-        "summary": "{\"commit\":\"5b65d74cc6a5ae49e7a063126c0c5c793f9a845b\",\"kind\":\"canary\",…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "canary.20261218T072406Z-v1.0.7",
-        "summary": "{\"commit\":\"5b65d74cc6a5ae49e7a063126c0c5c793f9a845b\",\"kind\":\"canary\",…}",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-a5d20ed69eb7",
-      "category": "skills",
-      "sourceId": "rss-hermes",
-      "sourceName": "NousResearch / Hermes Agent",
-      "date": "2026-12-18",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261218T064609Z-v1.0.6",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Hermes Agent canary canary.20261218T064609Z-v1.0.6",
-        "summary": "Hermes Agent v1.0.6+canary.20261218T064609Z (canary.20261218T064609Z-v1.0.6) Release Date: December 18, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Выход Hermes Agent canary canary.20261218T064609Z-v1.0.6",
-        "summary": "Дата выхода Hermes Agent v1.0.6+canary.20261218T064609Z (canary.20261218T064609Z-v1.0.6): 18 декабря 2026 года. Скачать Hermes Desktop. Архитектура: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления...)",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-673d1ec28202",
-      "category": "practice",
-      "sourceId": "rss-claude-code",
-      "sourceName": "Claude Code Releases",
-      "date": "2026-12-18",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "v2.1.353",
-        "summary": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen trans…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "v2.1.353",
-        "summary": "Что нового: Skills из MCP-серверов теперь доступны всем пользователям; добавлен параметр --output-format json для claude -p, позволяющий получать ответы предыдущих ходов при начале нового шага в фоновом режиме; добавлена комбинация ctrl+x d для отклонения заблокированного сайта или команды и перехода к следующему промпту; добавлены миниатюры изображений в полноэкранный режим...",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-d5a31a414001",
-      "category": "github",
-      "sourceId": "rss-github-blog",
-      "sourceName": "GitHub Blog",
-      "date": "2026-12-18",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Adding custom CodeQL queries to Code Scanning",
-        "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Добавление пользовательских запросов CodeQL в Code Scanning",
-        "summary": "Узнайте, как настроить параметры в расширенной конфигурации и добавить собственные запросы CodeQL. Пост Adding custom CodeQL queries to Code Scanning впервые появился в The GitHub Blog.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-d9c603859b1e",
-      "category": "photo_video",
-      "sourceId": "rss-petapixel",
-      "sourceName": "PetaPixel",
-      "date": "2026-12-18",
-      "url": "https://petapixel.com/2026/12/18/webb-offers-a-possible-first-look-at-the-universes-oldest-most-massive-stars/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Webb Offers a Possible First Look at the Universe’s Oldest, Most Massive Stars",
-        "summary": "NASA's James Webb Space Telescope (JWST) has delivered what scientists believe is the first look at some of the oldest stars in the universe. [ Read More ]",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Webb дает возможность впервые увидеть самые старые и массивные звезды во Вселенной",
-        "summary": "Космический телескоп James Webb (JWST) агентства NASA предоставил данные, которые ученые считают первым снимком одних из самых старых звезд во Вселенной.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-b9f3fee77c0d",
-      "category": "photo_video",
-      "sourceId": "rss-petapixel",
-      "sourceName": "PetaPixel",
-      "date": "2026-12-18",
-      "url": "https://petapixel.com/2026/12/18/smallrig-says-its-new-2-in-1-camera-strap-holds-198-pounds/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "SmallRig Says Its New 2-in-1 Camera Strap Holds 198 Pounds",
-        "summary": "SmallRig has introduced a $40 2-in-1 Camera Quick Release Shoulder Strap that converts between shoulder and wrist carry and offers one-handed length adjustment. [ Read More ]",
-        "bullets": []
-      },
-      "ru": {
-        "title": "SmallRig заявляет, что новый 2-в-1 ремень для камеры выдерживает 198 фунтов",
-        "summary": "SmallRig представила 2-в-1 ремень Camera Quick Release Shoulder Strap стоимостью $40, который позволяет переключаться между ношением на плече и на запястье и оснащен механизмом регулировки длины одной рукой.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-45e29aa50a3f",
-      "category": "photo_video",
-      "sourceId": "rss-petapixel",
-      "sourceName": "PetaPixel",
-      "date": "2026-12-18",
-      "url": "https://petapixel.com/2026/12/18/a-student-engineer-designed-a-matching-grip-for-nikons-beloved-f3-film-camera/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "A Student Engineer Designed a Matching Grip for Nikon’s Beloved F3 Film Camera",
-        "summary": "U.N Corporation is releasing a dedicated aluminum grip for the classic Nikon F3, adding a more substantial handhold while preserving the camera's original design. [ Read More ]",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Студент-инженер разработал подходящий хват для легендарной пленочной камеры Nikon F3",
-        "summary": "Компания U.N Corporation выпускает специальный алюминиевый хват для классической Nikon F3, который обеспечивает более удобный захват, сохраняя при этом оригинальный дизайн камеры.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-62dfd52bd126",
-      "category": "photo_video",
-      "sourceId": "rss-petapixel",
-      "sourceName": "PetaPixel",
-      "date": "2026-12-18",
-      "url": "https://petapixel.com/2026/12/18/if-you-havent-tried-ilford-hp5-plus-you-should-its-as-simple-as-that/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "If You Haven’t Tried Ilford HP5 Plus, You Should: It’s as Simple as That",
-        "summary": "We get asked a lot by curious photographers for our opinion on which black-and-white film they should try. Invariably, we ask, \"Have you shot Ilford HP5 Plus?\" If their answer is \"no,\" then we hand them a box of this film and tell them they have to shoot a roll of it. Any discussion on Ilford HP5 Plus starts as simply …",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Если вы еще не пробовали Ilford HP5 Plus, вам стоит: всё просто",
-        "summary": "Нас часто спрашивают любопытные фотографы, какую черно-белую пленку им стоит попробовать. Мы неизменно спрашиваем: «Вы снимали на Ilford HP5 Plus?». Если ответ «нет», мы вручаем им коробку этой пленки и говорим, что они обязаны отснять один рулон. Любая дискуссия об Ilford HP5 Plus начинается с простого...",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-c458dfc0a398",
-      "category": "photo_video",
-      "sourceId": "rss-petapixel",
-      "sourceName": "PetaPixel",
-      "date": "2026-12-18",
-      "url": "https://petapixel.com/2026/12/18/25-last-minute-photography-gifts-for-every-budget/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "25 Last-Minute Photography Gifts for Every Budget",
-        "summary": "Still shopping for a photographer? B&H has a wide range of photography gifts on sale — from useful accessories under $100 to cameras, lenses, and bigger upgrades for the photographer who has been especially good this year. [ Read More ]",
-        "bullets": []
-      },
-      "ru": {
-        "title": "25 подарков для фотографов на любой бюджет в последний момент",
-        "summary": "Все еще ищете подарок для фотографа? У B&H широкий ассортимент подарков для фотографии на распродаже — от полезных аксессуаров до $100 до камер, объективов и более серьезных обновлений для фотографа, который особенно хорошо себя проявил в этом году.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-24c83f57c04a",
-      "category": "photo_video",
-      "sourceId": "rss-dpreview",
-      "sourceName": "DPReview",
-      "date": "2026-12-18",
-      "url": "https://www.dpreview.com/news/polaroid-opens-its-first-camera-factory-and-its-in-poland/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Polaroid to start building the Polaroid Go in its own Polish factory in January 2027",
-        "summary": "The Bydgoszcz plant will be small, but Polaroid says it will test new ways of building cameras and share what it learns with its contract factories.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Polaroid начнет производство Polaroid Go на собственной фабрике в Польше в январе 2027 года",
-        "summary": "Завод в Bydgoszcz будет небольшим, но Polaroid заявляет, что протестирует на нем новые способы сборки камер и поделится полученным опытом со своими контрактными фабриками.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-c5acbeb10bfd",
-      "category": "photo_video",
-      "sourceId": "rss-dpreview",
-      "sourceName": "DPReview",
-      "date": "2026-12-18",
-      "url": "https://www.dpreview.com/news/saint-laurent-wraps-a-polaroid-sx-70-in-suede-for-a-luxury-collaboration/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Saint Laurent and Polaroid quietly released a $1000 Polaroid SX-70",
-        "summary": "The French fashion house has released two suede versions of the iconic folding instant camera, in beige and khaki.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Saint Laurent и Polaroid тихо выпустили Polaroid SX-70 за $1000",
-        "summary": "Французский модный дом выпустил две версии культовой складной мгновенной камеры из замши в бежевом и хаки цветах.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-942ed2fd8b66",
-      "category": "photo_video",
-      "sourceId": "rss-dpreview",
-      "sourceName": "DPReview",
-      "date": "2026-12-18",
-      "url": "https://www.dpreview.com/reviews/camp-snap-110d-review-a-retro-styled-point-and-shoot-thats-all-about-the-experience/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Camp Snap 110D review: A retro-styled point-and-shoot that’s all about the experience",
-        "summary": "This $75 screen-free digital camera isn't about image quality, but it brought some fun back to my photography.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Обзор Camp Snap 110D: ретро-камера с управлением «навел и снял», где главное — процесс",
-        "summary": "Эта цифровая камера без экрана за 75 долларов не претендует на качество изображения, но она вернула удовольствие от фотографии.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-5136fce3abb0",
-      "category": "photo_video",
-      "sourceId": "rss-cined",
-      "sourceName": "CineD",
-      "date": "2026-12-18",
-      "url": "https://www.cined.com/from-course-to-daily-practice-philip-blooms-filmmaking-masterclass-app-launches/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "From Course to Daily Practice: Philip Bloom’s Filmmaking Masterclass App Launches",
-        "summary": "Philip Bloom’s MZed course “Filmmaking for Photographers” is now an app. Philip Bloom’s Filmmaking Masterclass cuts the course into 54 short lessons and puts them into a personal daily plan, with shooting exercises and an AI coach that gives feedback on the footage you upload. The app runs on phone and web, and it star…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "От курса к ежедневной практике: запускается приложение Filmmaking Masterclass от Philip Bloom",
-        "summary": "Курс «Filmmaking for Photographers» от Philip Bloom на платформе MZed превратился в приложение. Filmmaking Masterclass от Philip Bloom разбивает программу на 54 коротких урока и включает их в персональный ежедневный план с практическими упражнениями и ИИ-коучем, который дает обратную связь по загруженным видеоматериалам. Приложение работает на смартфонах и в веб-версии, и оно стар…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-c9e18f71a550",
-      "category": "photo_video",
-      "sourceId": "rss-cined",
-      "sourceName": "CineD",
-      "date": "2026-12-18",
-      "url": "https://www.cined.com/voigtlander-septon-40mm-f2-for-leica-m-announced-23-2mm-short-120g/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Voigtländer SEPTON 40mm F2 for Leica M Announced – 23.2mm Short, 120g",
-        "summary": "Cosina adds a Leica M-mount version of the Voigtländer SEPTON 40mm F2 Aspherical: 23.2mm long, 120g, 39mm filters, coming January 2027.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Анонсирован Voigtländer SEPTON 40mm F2 для Leica M: компактный корпус 23,2 мм и вес 120 г",
-        "summary": "Компания Cosina представила версию Voigtländer SEPTON 40mm F2 Aspherical с байонетом Leica M: длина 23,2 мм, вес 120 г, поддержка 39-мм фильтров. Релиз запланирован на январь 2027 года.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-1a59f0e2dafc",
-      "category": "photo_video",
-      "sourceId": "rss-cined",
-      "sourceName": "CineD",
-      "date": "2026-12-18",
-      "url": "https://www.cined.com/google-flow-agent-makes-60-second-multi-shot-videos-lyria-4-adds-song-editing/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Google Flow Agent Makes 60-Second Multi-Shot Videos, Lyria 4 Adds Song Editing",
-        "summary": "Google has rebuilt the agent inside Google Flow, and it now plans, generates, scores and edits multi-shot videos up to 60 seconds in a single chat thread. On the same day, Google DeepMind introduced Lyria 4, a music model that drafts a full song plan before it plays a note and then lets you rewrite single sections or s…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Google Flow Agent создает многокадровые видеоролики по 60 секунд, а Lyria 4 добавляет редактирование песен",
-        "summary": "Google переработал агента внутри Google Flow: теперь он может планировать, генерировать, оценивать и редактировать многокадровые видеоролики длительностью до 60 секунд в рамках одного чата. В тот же день Google DeepMind представила Lyria 4 — музыкальную модель, которая составляет полный план песни перед тем, как проиграть первую ноту, и позволяет переписывать отдельные секции или...",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-7e2b9d9c9696",
-      "category": "photo_video",
-      "sourceId": "rss-cined",
-      "sourceName": "CineD",
-      "date": "2026-12-18",
-      "url": "https://www.cined.com/lumatouch-afterparty-released-platform-prep-app-turns-one-edit-into-versions-for-youtube-instagram-tiktok-and-more/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "LumaTouch AfterParty Released – Platform Prep App Turns One Edit into Versions for YouTube, Instagram, TikTok and More",
-        "summary": "LumaTouch, the company behind LumaFusion, has released AfterParty, its first new app in about a decade. It does not edit your film. Instead, it takes the finished edit and builds a tailored version for each social platform, with reframing, captions, thumbnails, end screens, titles and descriptions in one project. For a…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Вышел LumaTouch AfterParty — приложение для подготовки контента превращает один монтаж в версии для YouTube, Instagram, TikTok и других платформ",
-        "summary": "LumaTouch, компания-разработчик LumaFusion, выпустила AfterParty — свое первое новое приложение за последние десять лет. Оно не редактирует ваш фильм. Вместо этого оно берет готовый монтаж и создает адаптированные версии для каждой социальной платформы, включая рефрейминг, субтитры, превью, конечные экраны, заголовки и описания в рамках одного проекта. Для...",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-bb7e0d98f692",
-      "category": "photo_video",
-      "sourceId": "rss-cined",
-      "sourceName": "CineD",
-      "date": "2026-12-18",
-      "url": "https://www.cined.com/nix-ronin-4d-base-plate-tof-sensors-forward-mic-mounts/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "NIX Ronin 4D Base Plate – Clear ToF Sensors and Forward Mic Mounts",
-        "summary": "NIX Ronin 4D base plate: German-made 7075 aluminum plate with clear ToF sensors, Manfrotto dovetail and forward mic mounts.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "NIX Ronin 4D Base Plate с прозрачными ToF-сенсорами и креплениями для микрофонов",
-        "summary": "Базовая пластина NIX Ronin 4D: немецкая алюминиевая пластина из сплава 7075 с прозрачными ToF-сенсорами, креплением Manfrotto и передними креплениями для микрофонов.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-b1b0d6f18dba",
-      "category": "photo_video",
-      "sourceId": "rss-newsshooter",
-      "sourceName": "Newsshooter",
-      "date": "2026-12-18",
-      "url": "https://www.newsshooter.com/2026/12/18/knuckle-puck-ergonomic-camera-handle/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Knuckle Puck Ergonomic Camera Handle",
-        "summary": "The Knuckle Puck Ergonomic Camera Handle is now available at B&H. It was created by Los Angeles-based Local 600 camera operator Danny Brown, and the grip mounts onto the rear of a top handle, cheese plate, or camera cage. It provides camera operators with a solid point of contact when guiding an Easyrig, gimbal, or ...…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Эргономичная рукоятка для камеры Knuckle Puck",
-        "summary": "Эргономичная рукоятка для камеры Knuckle Puck уже доступна в магазине B&H. Она была разработана оператором камеры Danny Brown из Local 600 (Лос-Анджелес) и крепится к задней части верхней рукоятки, cheese plate или камеры в клетке. Она обеспечивает операторам камеры надежную точку опоры при использовании Easyrig, gimbal или ...",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-3ddba1a45f69",
-      "category": "photo_video",
-      "sourceId": "rss-newsshooter",
-      "sourceName": "Newsshooter",
-      "date": "2026-12-18",
-      "url": "https://www.newsshooter.com/2026/12/18/stc-laser-shielding-sony-aps-c-v-2/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "STC Laser Shielding Sony APS-C V.2",
-        "summary": "The STC Laser Shielding Sony APS-C V.2 is a useful accessory if you are filming concerts, events, etc. where there are lasers being used. Direct or even reflected high-powered laser beams can permanently destroy a digital camera sensor in an instant as they burn out pixels, sever horizontal/vertical readout lines, or e…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "STC Laser Shielding Sony APS-C V.2",
-        "summary": "STC Laser Shielding Sony APS-C V.2 — полезный аксессуар для съемки концертов, мероприятий и других событий, где используются лазеры. Прямые или даже отраженные высокомощные лазерные лучи могут мгновенно и безвозвратно уничтожить матрицу цифровой камеры, выжигая пиксели, разрывая горизонтальные или вертикальные линии считывания или...",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-d260c4a872fc",
-      "category": "photo_video",
-      "sourceId": "rss-newsshooter",
-      "sourceName": "Newsshooter",
-      "date": "2026-12-18",
-      "url": "https://www.newsshooter.com/2026/12/18/fxlion-bp-7s500-26v-489wh-high-power-v-mount-battery/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "FXLion BP-7S500 26V / 489Wh high-power V-Mount battery",
-        "summary": "The FXLion BP-7S500 26V / 489Wh high-power V-Mount battery has a 500W output, so it can be used to run high-power-draw devices, including lights, such as the Nanlite Evoke 150C. We first saw this battery at NAB 2026 in Las Vegas earlier in the year. Key features The battery is IP54 weather-sealed, and it features ... R…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Мощный V-Mount аккумулятор FXLion BP-7S500 26V / 489Wh",
-        "summary": "Мощный V-Mount аккумулятор FXLion BP-7S500 26V / 489Wh обладает выходной мощностью 500 Вт, что позволяет использовать его для работы с устройствами с высоким энергопотреблением, включая осветительные приборы, такие как Nanlite Evoke 150C. Впервые мы видели этот аккумулятор на выставке NAB 2026 в Лас-Вегасе в начале этого года. Ключевые особенности: аккумулятор имеет класс защиты IP54 от воздействия окружающей среды и оснащен...",
         "bullets": []
       }
     }
