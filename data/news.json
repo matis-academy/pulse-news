@@ -227,15 +227,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-22",
       "url": "https://www.dpreview.com/articles/dales-2026-photo-of-the-year-polar-bears-killing-time/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Dale’s 2026 photo of the year: Polar bears killing time",
         "summary": "It looks like a fight. It's actually two bears passing the time while they wait for sea ice to form. And that wait is getting longer.",
         "bullets": []
       },
       "ru": {
-        "title": "Dale’s 2026 photo of the year: Polar bears killing time",
-        "summary": "It looks like a fight. It's actually two bears passing the time while they wait for sea ice to form. And that wait is getting longer.",
+        "title": "Фото года 2026 от Dale: белые медведи убивают время",
+        "summary": "Это похоже на драку, но на самом деле два медведя просто проводят время в ожидании образования морского льда. И это ожидание становится всё длиннее.",
         "bullets": []
       }
     },
@@ -246,15 +246,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-22",
       "url": "https://www.newsshooter.com/2026/12/21/japan-advertising-production-association-releases-guidelines-on-the-use-of-generative-ai-for-production-companies/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Japan Advertising Production Association releases guidelines on the use of generative AI for production companies",
         "summary": "The Japan Advertising Production Association has released guidelines on the use of generative AI for production companies. The guidelines cover not only protective measures such as copyright but also a mindset to ensure that people don’t end up merely polishing AI-generated rough drafts (good luck with that!). While th…",
         "bullets": []
       },
       "ru": {
-        "title": "Japan Advertising Production Association releases guidelines on the use of generative AI for production companies",
-        "summary": "The Japan Advertising Production Association has released guidelines on the use of generative AI for production companies. The guidelines cover not only protective measures such as copyright but also a mindset to ensure that people don’t end up merely polishing AI-generated rough drafts (good luck with that!). While th…",
+        "title": "Japan Advertising Production Association выпустила рекомендации по использованию генеративного ИИ для продакшн-компаний",
+        "summary": "Japan Advertising Production Association выпустила рекомендации по использованию генеративного ИИ для продакшн-компаний. Рекомендации охватывают не только меры защиты, такие как авторское право, но и подход к работе, чтобы люди не ограничивались простой доработкой черновых набросков, созданных ИИ (удачи с этим!). В то время как...",
         "bullets": []
       }
     },
@@ -265,15 +265,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-22",
       "url": "https://www.newsshooter.com/2026/12/21/smallrig-12l-shoulder-storage-camera-bag/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "SmallRig 12L Shoulder Storage Camera Bag",
         "summary": "SmallRig has announced a new 12L Shoulder Storage Camera Bag that was designed to be comfortable to wear, easy to use, and versatile. Key features There is a dual-zipper top opening that allows for fast, one-handed access to your gear without taking the bag off. When fully opened, it creates a temporary work surface so…",
         "bullets": []
       },
       "ru": {
-        "title": "SmallRig 12L Shoulder Storage Camera Bag",
-        "summary": "SmallRig has announced a new 12L Shoulder Storage Camera Bag that was designed to be comfortable to wear, easy to use, and versatile. Key features There is a dual-zipper top opening that allows for fast, one-handed access to your gear without taking the bag off. When fully opened, it creates a temporary work surface so…",
+        "title": "Плечевая сумка для камеры SmallRig 12L Shoulder Storage Camera Bag",
+        "summary": "Компания SmallRig анонсировала новую плечевую сумку для камеры SmallRig 12L Shoulder Storage Camera Bag, которая отличается удобством ношения, простотой использования и универсальностью. Ключевые особенности: верхнее отверстие с двойной молнией обеспечивает быстрый доступ к оборудованию одной рукой без необходимости снимать сумку. При полном открытии она превращается во временную рабочую поверхность, что...",
         "bullets": []
       }
     },
@@ -2412,15 +2412,15 @@
       "sourceName": "Google AI Blog",
       "date": "2026-12-21",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "70 of our most helpful tips and prompts of 2026",
         "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
         "bullets": []
       },
       "ru": {
-        "title": "70 of our most helpful tips and prompts of 2026",
-        "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+        "title": "70 самых полезных советов и промптов 2026 года",
+        "summary": "Вот 70 самых полезных советов и промптов от Google за 2026 год для Gemini, Gemini Notebook, AI Mode в Search, Google Photos и других сервисов.",
         "bullets": []
       }
     },
@@ -2431,15 +2431,15 @@
       "sourceName": "OpenAI News",
       "date": "2026-12-21",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
         "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
         "bullets": []
       },
       "ru": {
-        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-        "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+        "title": "Представляем GPT-6.2 Cyber и модели для критических киберугроз в Daybreak",
+        "summary": "Знакомьтесь с GPT-6.2 Cyber — новейшей моделью OpenAI для исследования уязвимостей и реверс-инжиниринга бинарных файлов с возможностью раннего доступа через Daybreak Red.",
         "bullets": []
       }
     },
@@ -2450,15 +2450,15 @@
       "sourceName": "OpenAI News",
       "date": "2026-12-21",
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
         "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
         "bullets": []
       },
       "ru": {
-        "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-        "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+        "title": "Hebbia находит правильный ответ на 40% быстрее с помощью GPT-6.3",
+        "summary": "С помощью GPT-6.3 Astra компания Hebbia помогает командам аналитиков тратить меньше времени на сбор данных и больше — на оценку их значимости.",
         "bullets": []
       }
     },
@@ -2469,14 +2469,14 @@
       "sourceName": "Hugging Face Blog",
       "date": "2026-12-21",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       },
       "ru": {
-        "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "title": "LFM3 работает до 4,5 раз быстрее на ноутбуках и смартфонах с drafters DFlash2",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       }
@@ -2488,15 +2488,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-21",
       "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
         "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
         "bullets": []
       },
       "ru": {
-        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-        "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+        "title": "CEO Microsoft критикует AI-лаборатории за создание киберкризиса и получение прибыли на нем",
+        "summary": "В эссе в своем личном блоге в воскресенье Satya Nadella упрекнул AI-лаборатории не только в создании этой ситуации, но и в том, что они наживаются на кризисах, вызванных их собственной деятельностью.",
         "bullets": []
       }
     },
@@ -2507,15 +2507,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-21",
       "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
         "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
         "bullets": []
       },
       "ru": {
-        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-        "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+        "title": "OpenAI смягчает ограничения на свои модели для специалистов по кибербезопасности",
+        "summary": "В ответ на жалобы со стороны корпоративных клиентов OpenAI выпустила новую модель для кибербезопасности, предназначенную для того, чтобы помогать защитникам быстрее исправлять уязвимости в своих системах.",
         "bullets": []
       }
     },
@@ -2526,15 +2526,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-21",
       "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
         "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
         "bullets": []
       },
       "ru": {
-        "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-        "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+        "title": "Google объясняет удаление поста о поиске на базе ИИ и падение трафика «редакционной ошибкой»",
+        "summary": "Компания заявила, что удаленный пост в Google Cloud был сформулирован слишком обобщенно и не отражал официальные рекомендации команды Search.",
         "bullets": []
       }
     },
@@ -2545,15 +2545,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-21",
       "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
         "summary": "Pricing will remain the same for both models.",
         "bullets": []
       },
       "ru": {
-        "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-        "summary": "Pricing will remain the same for both models.",
+        "title": "Anthropic выпустила новые модели Sonnet и Opus с улучшенными навыками работы с 3D",
+        "summary": "Стоимость обеих моделей останется прежней.",
         "bullets": []
       }
     },
@@ -2564,15 +2564,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-21",
       "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Another AI employee leaves Google over frontier pacing concerns",
         "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
         "bullets": []
       },
       "ru": {
-        "title": "Another AI employee leaves Google over frontier pacing concerns",
-        "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+        "title": "Еще один сотрудник Google покинул компанию из-за опасений по поводу темпов развития ИИ",
+        "summary": "Исследователь интерпретируемости Google DeepMind Neel Nanda уволился из-за беспокойства по поводу стремительного прогресса ИИ, призвав правительство вмешаться, чтобы замедлить разработку передовых технологий ИИ, так как существующие механизмы безопасности рискуют устареть.",
         "bullets": []
       }
     },
@@ -2583,15 +2583,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-21",
       "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
         "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
         "bullets": []
       },
       "ru": {
-        "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-        "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+        "title": "OpenAI ищет партнеров для GPT-Ada — мощной невыпущенной модели ИИ",
+        "summary": "OpenAI приглашает к сотрудничеству тех, кто готов протестировать мощную невыпущенную модель GPT-Ada.",
         "bullets": []
       }
     },
@@ -2602,15 +2602,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-21",
       "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Nvidia scandal propels Congress to crack down on chip exports",
         "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
         "bullets": []
       },
       "ru": {
-        "title": "Nvidia scandal propels Congress to crack down on chip exports",
-        "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+        "title": "Скандал с Nvidia подтолкнул Конгресс к ужесточению контроля над экспортом чипов",
+        "summary": "Конгресс направил три законопроекта об экспортном контроле чипов на стол президента Donald Trump после масштабного скандала в сфере безопасности в Nvidia, который объединил законодателей в последние недели года. В понедельник Палата представителей единогласно (331–0) проголосовала за пакет, включающий AI OVERWATCH Act, MATCH Act и Chip […]",
         "bullets": []
       }
     },
@@ -2621,15 +2621,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-21",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Anthropic debuts new models with controversial restrictions on AI research",
         "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI…",
         "bullets": []
       },
       "ru": {
-        "title": "Anthropic debuts new models with controversial restrictions on AI research",
-        "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI…",
+        "title": "Anthropic представила новые модели с неоднозначными ограничениями на исследования в области ИИ",
+        "summary": "В понедельник Anthropic представила две новые модели — Claude Opus 5.6 и Claude Sonnet 5.6, назвав их «более умными моделями для повседневного программирования и профессиональной работы». Однако главной новостью в рамках релиза моделей, пожалуй, стало объявление, сделанное за несколько дней до этого: Anthropic блокирует использование своих моделей для помощи в создании других форм ИИ…",
         "bullets": []
       }
     },
