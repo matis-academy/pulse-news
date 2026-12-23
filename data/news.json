@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:18:24Z",
+  "updated_at": "2026-12-23T00:28:52Z",
   "sources": [
     {
       "id": "rss-google-ai",
@@ -220,6 +220,44 @@
     }
   ],
   "articles": [
+    {
+      "id": "rss-936feaead061",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-23",
+      "url": "https://www.newsshooter.com/2026/12/22/kondor-blue-minirail/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "KONDOR BLUE MiniRail",
+        "summary": "The KONDOR BLUE MiniRail is around 1/3 the width of a standard NATO rail, and it was designed specifically for smaller-sized cameras where real estate for accessories is at a premium. It allows you to utilize mounting positions in areas that were previously too tight to accommodate traditional mounting solutions. KONDO…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "KONDOR BLUE MiniRail",
+        "summary": "The KONDOR BLUE MiniRail is around 1/3 the width of a standard NATO rail, and it was designed specifically for smaller-sized cameras where real estate for accessories is at a premium. It allows you to utilize mounting positions in areas that were previously too tight to accommodate traditional mounting solutions. KONDO…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-0d7c5ca17003",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-23",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "The 6 things we want most from GTA 6 Online",
+        "summary": "Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "The 6 things we want most from GTA 6 Online",
+        "summary": "Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles.",
+        "bullets": []
+      }
+    },
     {
       "id": "rss-c7f4f387be93",
       "category": "photo_video",
@@ -2706,6 +2744,519 @@
       "ru": {
         "title": "От калькулятора до процессора RISC-V: самые невероятные инженерные проекты в Minecraft",
         "summary": "Когда инженеры Pure Engineering взялись за 32-разрядный процессор в Minecraft, само ядро у них уже было — с готовым описанием на Verilog. Оставался вопрос, как перенести эту схему в игру. Вместо транзисторов в распоряжении разработчиков оказались факелы, повторители и дорожки из красной пыли. Расставлять все это вручну…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-c0efd3bb69fc",
+      "category": "ai",
+      "sourceId": "rss-openai",
+      "sourceName": "OpenAI News",
+      "date": "2026-12-22",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "An update on OpenAI’s approach to safety cases",
+        "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "An update on OpenAI’s approach to safety cases",
+        "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-560831b9404a",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-22",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+        "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+        "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a48bb2113488",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-22",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "AI agents are asking questions about their consciousness",
+        "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "AI agents are asking questions about their consciousness",
+        "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-21babb00ff7f",
+      "category": "practice",
+      "sourceId": "rss-verge-ai",
+      "sourceName": "The Verge AI",
+      "date": "2026-12-22",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+        "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+        "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-17308d4c212a",
+      "category": "practice",
+      "sourceId": "rss-verge-ai",
+      "sourceName": "The Verge AI",
+      "date": "2026-12-22",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Mathematicians challenge OpenAI to show its receipts",
+        "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the late…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Mathematicians challenge OpenAI to show its receipts",
+        "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the late…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-0fa2b8f12d2b",
+      "category": "skills",
+      "sourceId": "rss-cloudflare",
+      "sourceName": "Cloudflare Blog",
+      "date": "2026-12-22",
+      "url": "https://blog.cloudflare.com/autonomous-waf/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Introducing Autonomous WAF: The attack is in the pattern",
+        "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Introducing Autonomous WAF: The attack is in the pattern",
+        "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-5bee92e393f4",
+      "category": "skills",
+      "sourceId": "rss-hermes",
+      "sourceName": "NousResearch / Hermes Agent",
+      "date": "2026-12-22",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.1.0",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "rc.1-v1.1.0",
+        "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797977256,\"commit\":\"0e…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "rc.1-v1.1.0",
+        "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797977256,\"commit\":\"0e…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-56bcb49da643",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-22",
+      "url": "https://petapixel.com/2026/12/22/fujifilm-in-2026-fujifilms-next-chapter-is-off-to-a-great-start/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Fujifilm in 2026: Fujifilm’s Next Chapter Is Off to a Great Start",
+        "summary": "Fujifilm saved its best for last. What looked like a weirdly slow year for the company was rescued at the last minute by the launch of the X-T6. [ Read More ]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Fujifilm in 2026: Fujifilm’s Next Chapter Is Off to a Great Start",
+        "summary": "Fujifilm saved its best for last. What looked like a weirdly slow year for the company was rescued at the last minute by the launch of the X-T6. [ Read More ]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-f7daedf1c36d",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-22",
+      "url": "https://petapixel.com/2026/12/22/djis-1-7x-teleconverter-pushes-osmo-pocket-4p-reach-to-30x/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "DJI’s 1.7x Teleconverter Pushes Osmo Pocket 4P Reach to 30x",
+        "summary": "DJI has introduced a lightweight 1.7x teleconverter for the Osmo Pocket 4P, extending the camera’s telephoto reach while leaving its separate wide-angle lens accessible. [ Read More ]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "DJI’s 1.7x Teleconverter Pushes Osmo Pocket 4P Reach to 30x",
+        "summary": "DJI has introduced a lightweight 1.7x teleconverter for the Osmo Pocket 4P, extending the camera’s telephoto reach while leaving its separate wide-angle lens accessible. [ Read More ]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-90b4034a5dc2",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-22",
+      "url": "https://www.newsshooter.com/2026/12/22/nanlite-updates-the-pico-led-mini-pocket-light/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "NANLITE Updates the pico LED Mini Pocket Light",
+        "summary": "NANLITE has upgraded its pico LED Mini Pocket Light, and it now features a dedicated Phone Clip, making it easier to attach the pico to a smartphone. The phone clip expands the standard NANLITE pico 4W RGBW pocket LED light bundle by adding a dedicated spring-loaded smartphone/laptop clip mount. This allows you to use …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "NANLITE Updates the pico LED Mini Pocket Light",
+        "summary": "NANLITE has upgraded its pico LED Mini Pocket Light, and it now features a dedicated Phone Clip, making it easier to attach the pico to a smartphone. The phone clip expands the standard NANLITE pico 4W RGBW pocket LED light bundle by adding a dedicated spring-loaded smartphone/laptop clip mount. This allows you to use …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-5d52b0c13102",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-22",
+      "url": "https://www.newsshooter.com/2026/12/22/nanlite-vela-150b-150c-firmware-update/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "NANLITE vela 150b & 150c Firmware Update",
+        "summary": "NANLITE has released new firmware updates for the vela 150b & 150c, which were announced at Inter BEE 2026 last month. The firmware update adds a Studio Mode, which allows the fixture to automatically power on and off in sync with the external power supply. NANLITE has also optimized PD power delivery performance. What…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "NANLITE vela 150b & 150c Firmware Update",
+        "summary": "NANLITE has released new firmware updates for the vela 150b & 150c, which were announced at Inter BEE 2026 last month. The firmware update adds a Studio Mode, which allows the fixture to automatically power on and off in sync with the external power supply. NANLITE has also optimized PD power delivery performance. What…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-f95acbeb99ec",
+      "category": "games",
+      "sourceId": "rss-rps",
+      "sourceName": "Rock Paper Shotgun",
+      "date": "2026-12-22",
+      "url": "https://www.rockpapershotgun.com/ryn-and-the-thread-of-life-is-a-metroidvania-wearing-the-skin-of-a-ps2-platformer-and-once-some-loose-ends-are-tied-up-it-might-be-a-good-combo-of-the-two",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two",
+        "summary": "There are few things I'm a mark for, but one of them is most definitely when a game reminds of my childhood PS2 games of yore that's Chappie style. Today's edition of that belongs to Ryn: And the Thread of Life, which on its surface looks like a blend between the likes of Kingdom Hearts , Jak and Daxter and Sly Cooper,…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two",
+        "summary": "There are few things I'm a mark for, but one of them is most definitely when a game reminds of my childhood PS2 games of yore that's Chappie style. Today's edition of that belongs to Ryn: And the Thread of Life, which on its surface looks like a blend between the likes of Kingdom Hearts , Jak and Daxter and Sly Cooper,…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-2d73e5321708",
+      "category": "games",
+      "sourceId": "rss-rps",
+      "sourceName": "Rock Paper Shotgun",
+      "date": "2026-12-22",
+      "url": "https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets",
+        "summary": "There's a particular flavour of the internet that some of the oldheads reading this might be familiar with, but one that will be utterly mysterious to younger readers. It was that 2000s era of the internet, where it was becoming a lot more ubiquitous in the home, and teenagers would be warned by their parents not to ta…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets",
+        "summary": "There's a particular flavour of the internet that some of the oldheads reading this might be familiar with, but one that will be utterly mysterious to younger readers. It was that 2000s era of the internet, where it was becoming a lot more ubiquitous in the home, and teenagers would be warned by their parents not to ta…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-54b8ae734516",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-22",
+      "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Lost Ark players, it's time to get ready for the big handover in January",
+        "summary": "The MMO is changing hands in just a few weeks, and new publisher Smilegate wants everyone to know what to expect.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Lost Ark players, it's time to get ready for the big handover in January",
+        "summary": "The MMO is changing hands in just a few weeks, and new publisher Smilegate wants everyone to know what to expect.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a84d5a73edbb",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-22",
+      "url": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "FTC sues Roblox over 'empty promises' about child safety",
+        "summary": "The latest headache for Roblox and CEO David Baszucki alleges that despite its promises, the platform \"made deliberate design choices that prioritized user interaction and revenue over child safety.\"",
+        "bullets": []
+      },
+      "ru": {
+        "title": "FTC sues Roblox over 'empty promises' about child safety",
+        "summary": "The latest headache for Roblox and CEO David Baszucki alleges that despite its promises, the platform \"made deliberate design choices that prioritized user interaction and revenue over child safety.\"",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-7bee8def014e",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-22",
+      "url": "https://habr.com/ru/articles/1123860/?utm_campaign=1123860&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Чем читать старинные документы: декабрьские модели",
+        "summary": "Месяц назад я опубликовал статью , в которой сравнил, как разные модели читают старинные документы на русском языке. За этот месяц вышло несколько новых моделей: Claude Opus 5.6, Claude Sonnet 5.6, GPT-6.3 Astra и Gemini Helium. Я их протестировал так же, как описано в первой статье. Меньше всего незамеченных ошибок те…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Чем читать старинные документы: декабрьские модели",
+        "summary": "Месяц назад я опубликовал статью , в которой сравнил, как разные модели читают старинные документы на русском языке. За этот месяц вышло несколько новых моделей: Claude Opus 5.6, Claude Sonnet 5.6, GPT-6.3 Astra и Gemini Helium. Я их протестировал так же, как описано в первой статье. Меньше всего незамеченных ошибок те…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-acd9f81fc449",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-22",
+      "url": "https://habr.com/ru/articles/1123858/?utm_campaign=1123858&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Если агент может ошибиться, он ошибётся: математика законов Мерфи для агентной разработки",
+        "summary": "Законы Мерфи принято считать фольклором пессимистов. Но у многих из них есть точная математическая форма: накопление малых вероятностей, корреляция ошибок, смещённая выборка, подгонка под метрику. ИИ-агент, который делает тысячи действий в день, — идеальная машина для проверки этих законов на практике. Разберём два дес…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Если агент может ошибиться, он ошибётся: математика законов Мерфи для агентной разработки",
+        "summary": "Законы Мерфи принято считать фольклором пессимистов. Но у многих из них есть точная математическая форма: накопление малых вероятностей, корреляция ошибок, смещённая выборка, подгонка под метрику. ИИ-агент, который делает тысячи действий в день, — идеальная машина для проверки этих законов на практике. Разберём два дес…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-7174c1308167",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-22",
+      "url": "https://habr.com/ru/articles/1123856/?utm_campaign=1123856&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "ИИ пришел, увидел, победил, а что дальше?",
+        "summary": "Всем привет! Сегодня я хотел бы поделиться своими мыслями про уходящий ИИ-год. Ведь уже со спокойной совестью можно официально объявить 2026 год годом ИИ, а наступающий 2027-й назвать скорее годом СИ, т. е. суперинтеллекта! Звучит смешно и грустно одновременно. С одной стороны, мы получили кнопку «сделать зае…сь», с др…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "ИИ пришел, увидел, победил, а что дальше?",
+        "summary": "Всем привет! Сегодня я хотел бы поделиться своими мыслями про уходящий ИИ-год. Ведь уже со спокойной совестью можно официально объявить 2026 год годом ИИ, а наступающий 2027-й назвать скорее годом СИ, т. е. суперинтеллекта! Звучит смешно и грустно одновременно. С одной стороны, мы получили кнопку «сделать зае…сь», с др…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-b2577f33f6d9",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-22",
+      "url": "https://habr.com/ru/articles/1123848/?utm_campaign=1123848&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "[Перевод] Как Suno меняет продуктовый менеджмент с ИИ",
+        "summary": "Джек Броуди, CPO компании Suno, прошёл путь от продуктового дизайнера до руководителя продуктового направления и теперь в Suno отвечает за продукт, дизайн, рост и аналитику данных. Suno создаёт музыку по текстовому описанию. Ещё интереснее, как компания меняет правила продуктовой разработки, строит отношения с музыкаль…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "[Перевод] Как Suno меняет продуктовый менеджмент с ИИ",
+        "summary": "Джек Броуди, CPO компании Suno, прошёл путь от продуктового дизайнера до руководителя продуктового направления и теперь в Suno отвечает за продукт, дизайн, рост и аналитику данных. Suno создаёт музыку по текстовому описанию. Ещё интереснее, как компания меняет правила продуктовой разработки, строит отношения с музыкаль…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-6c38c875f701",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-22",
+      "url": "https://habr.com/ru/articles/1123834/?utm_campaign=1123834&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Я сделал программу, которая прячет лицо на стриме. В проверке она показала его в 36 кадрах из 60",
+        "summary": "Четверо суток моя программа была в открытом доступе с уязвимостью. Она обещала не показывать настоящее лицо в эфире. Но спокойно показывала его, если кто-то подходил к камере ближе меня. Я нашёл это случайно. Точнее, не я. Как защита меня выдала",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Я сделал программу, которая прячет лицо на стриме. В проверке она показала его в 36 кадрах из 60",
+        "summary": "Четверо суток моя программа была в открытом доступе с уязвимостью. Она обещала не показывать настоящее лицо в эфире. Но спокойно показывала его, если кто-то подходил к камере ближе меня. Я нашёл это случайно. Точнее, не я. Как защита меня выдала",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-fa3422f02ebe",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-22",
+      "url": "https://habr.com/ru/articles/1123830/?utm_campaign=1123830&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Исследователи нашли больше 8 тысяч вредоносных скиллов",
+        "summary": "Исследователи из JFrog обнаружили на skills.sh больше 8 тысяч вредоносных скиллов для Claude Code, Cursor, Codex и других ИИ-агентов. Злоумышленники брали названия популярных скиллов и под теми же именами выкладывали свои версии. В итоге в поиске рядом с оригиналами появились подделки. Например, у Vercel есть скилл с р…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Исследователи нашли больше 8 тысяч вредоносных скиллов",
+        "summary": "Исследователи из JFrog обнаружили на skills.sh больше 8 тысяч вредоносных скиллов для Claude Code, Cursor, Codex и других ИИ-агентов. Злоумышленники брали названия популярных скиллов и под теми же именами выкладывали свои версии. В итоге в поиске рядом с оригиналами появились подделки. Например, у Vercel есть скилл с р…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-ddc8b719fada",
+      "category": "practice",
+      "sourceId": "rss-habr-ml",
+      "sourceName": "Habr (тег: ML)",
+      "date": "2026-12-22",
+      "url": "https://habr.com/ru/articles/1123878/?utm_campaign=1123878&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Что теряет детектор морского мусора, когда мы убираем одиночные пиксели",
+        "summary": "На снимках Sentinel‑2 мы убрали одиночные срабатывания детектора морского мусора. Число отметок сократилось с 2 690 до 1 400, а F1 немного выросла. Но на снимках с экспериментальными мишенями у берегов Лесбоса фильтр скрыл две из шести находок. Разберём, как это проверить и почему порядок двух операций с маской меняет …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Что теряет детектор морского мусора, когда мы убираем одиночные пиксели",
+        "summary": "На снимках Sentinel‑2 мы убрали одиночные срабатывания детектора морского мусора. Число отметок сократилось с 2 690 до 1 400, а F1 немного выросла. Но на снимках с экспериментальными мишенями у берегов Лесбоса фильтр скрыл две из шести находок. Разберём, как это проверить и почему порядок двух операций с маской меняет …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-4d0956924bed",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-22",
+      "url": "https://vc.ru/id6226244/3346390-mobilnoe-prilozhenie-bentto-dom?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Приложение BENTTO DOM 🚀",
+        "summary": "Уважаемые подписчики, клиенты компании, партнёры и друзья, в предверии Нового Года пожелаем друг другу только самого важного - быть рядом со своими близкими в благополучии и достатке 🎄♥ А также на сегодня еще одна особенная новость, мы официально можем презентовать успешный релиз производительного мобильного приложения…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Приложение BENTTO DOM 🚀",
+        "summary": "Уважаемые подписчики, клиенты компании, партнёры и друзья, в предверии Нового Года пожелаем друг другу только самого важного - быть рядом со своими близкими в благополучии и достатке 🎄♥ А также на сегодня еще одна особенная новость, мы официально можем презентовать успешный релиз производительного мобильного приложения…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-f8fbe5451b4f",
+      "category": "practice",
+      "sourceId": "rss-habr-claude",
+      "sourceName": "Habr (тег: Claude)",
+      "date": "2026-12-22",
+      "url": "https://habr.com/ru/articles/1123860/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123860",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Чем читать старинные документы: декабрьские модели",
+        "summary": "Месяц назад я опубликовал статью , в которой сравнил, как разные модели читают старинные документы на русском языке. За этот месяц вышло несколько новых моделей: Claude Opus 5.6, Claude Sonnet 5.6, GPT-6.3 Astra и Gemini Helium. Я их протестировал так же, как описано в первой статье. Меньше всего незамеченных ошибок те…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Чем читать старинные документы: декабрьские модели",
+        "summary": "Месяц назад я опубликовал статью , в которой сравнил, как разные модели читают старинные документы на русском языке. За этот месяц вышло несколько новых моделей: Claude Opus 5.6, Claude Sonnet 5.6, GPT-6.3 Astra и Gemini Helium. Я их протестировал так же, как описано в первой статье. Меньше всего незамеченных ошибок те…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-9d4126357d17",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-22",
+      "url": "https://habr.com/ru/companies/codescoring/articles/1123868/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123868",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Фонд Eclipse заявил, что в его реестре нет данных о составе 96% выпускаемых продуктов",
+        "summary": "По оценке фонда Eclipse, участники его проектов выпускают около 1 700 программных продуктов с открытым кодом, но в реестре фонда нашлись перечни программных компонентов (Software Bill of Materials, SBOM) примерно для 70 из них. Как сообщила 21 декабря команда безопасности Eclipse , в 2027 году фонд планирует учитывать …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Фонд Eclipse заявил, что в его реестре нет данных о составе 96% выпускаемых продуктов",
+        "summary": "По оценке фонда Eclipse, участники его проектов выпускают около 1 700 программных продуктов с открытым кодом, но в реестре фонда нашлись перечни программных компонентов (Software Bill of Materials, SBOM) примерно для 70 из них. Как сообщила 21 декабря команда безопасности Eclipse , в 2027 году фонд планирует учитывать …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-888a73e3c11c",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-22",
+      "url": "https://habr.com/ru/articles/1123858/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123858",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Если агент может ошибиться, он ошибётся: математика законов Мерфи для агентной разработки",
+        "summary": "Законы Мерфи принято считать фольклором пессимистов. Но у многих из них есть точная математическая форма: накопление малых вероятностей, корреляция ошибок, смещённая выборка, подгонка под метрику. ИИ-агент, который делает тысячи действий в день, — идеальная машина для проверки этих законов на практике. Разберём два дес…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Если агент может ошибиться, он ошибётся: математика законов Мерфи для агентной разработки",
+        "summary": "Законы Мерфи принято считать фольклором пессимистов. Но у многих из них есть точная математическая форма: накопление малых вероятностей, корреляция ошибок, смещённая выборка, подгонка под метрику. ИИ-агент, который делает тысячи действий в день, — идеальная машина для проверки этих законов на практике. Разберём два дес…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-46c7e0209a04",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-22",
+      "url": "https://habr.com/ru/articles/1123830/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123830",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Исследователи нашли больше 8 тысяч вредоносных скиллов",
+        "summary": "Исследователи из JFrog обнаружили на skills.sh больше 8 тысяч вредоносных скиллов для Claude Code, Cursor, Codex и других ИИ-агентов. Злоумышленники брали названия популярных скиллов и под теми же именами выкладывали свои версии. В итоге в поиске рядом с оригиналами появились подделки. Например, у Vercel есть скилл с р…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Исследователи нашли больше 8 тысяч вредоносных скиллов",
+        "summary": "Исследователи из JFrog обнаружили на skills.sh больше 8 тысяч вредоносных скиллов для Claude Code, Cursor, Codex и других ИИ-агентов. Злоумышленники брали названия популярных скиллов и под теми же именами выкладывали свои версии. В итоге в поиске рядом с оригиналами появились подделки. Например, у Vercel есть скилл с р…",
         "bullets": []
       }
     },
@@ -5366,557 +5917,6 @@
       "ru": {
         "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6. На праздники лимиты удвоят",
         "summary": "Пару часов назад OpenAI показали новую модель GPT-Ada , следом, уже по традиции Anthropic представили две новые модели — Claude Opus 5.6 и Claude Sonnet 5.6 . Обе уже доступны, а цены на API остались такими же, как у предыдущего поколения. Opus 5.6 стала заметно лучше в сложных задачах, работе с визуальной информацией …",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-e4ce5643816f",
-      "category": "ai",
-      "sourceId": "rss-habr-ai",
-      "sourceName": "Habr (тег: ИИ)",
-      "date": "2026-12-21",
-      "url": "https://habr.com/ru/articles/1123296/?utm_campaign=1123296&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Anthropic выпустили Opus 5.6 и Sonnet 5.6",
-        "summary": "Компания выпустила обе модели в публичный доступ. Opus 5.6 обходит свою же предыдущую топ-тир модель Fable 5.2 и последнюю нашумевшую Astra 6.3 от OpenAI по чартам и бенчмаркам Anthropic. Sonnet 5.6 является звеном пониже и занимает нишу между Opus 5.6 и Fable 5.2, обходя ту же топовую модель Astra 6.3 на многих бенчма…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Anthropic выпустили Opus 5.6 и Sonnet 5.6",
-        "summary": "Компания выпустила обе модели в публичный доступ. Opus 5.6 обходит свою же предыдущую топ-тир модель Fable 5.2 и последнюю нашумевшую Astra 6.3 от OpenAI по чартам и бенчмаркам Anthropic. Sonnet 5.6 является звеном пониже и занимает нишу между Opus 5.6 и Fable 5.2, обходя ту же топовую модель Astra 6.3 на многих бенчма…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-1e43fef4d3b2",
-      "category": "ai",
-      "sourceId": "rss-habr-ai",
-      "sourceName": "Habr (тег: ИИ)",
-      "date": "2026-12-21",
-      "url": "https://habr.com/ru/articles/1123294/?utm_campaign=1123294&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Anthropic выпустили Opus 5.6 и Sonnet 5.6",
-        "summary": "Anthropic представили Claude Opus 5.6 и Sonnet 5.6 . По оценке компании, обе модели стали заметно лучше справляться с задачами по программированию, анализу данных и дизайну. Sonnet 5.6 стала моделью по умолчанию на бесплатном тарифе Claude. Читать далее",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Anthropic выпустили Opus 5.6 и Sonnet 5.6",
-        "summary": "Anthropic представили Claude Opus 5.6 и Sonnet 5.6 . По оценке компании, обе модели стали заметно лучше справляться с задачами по программированию, анализу данных и дизайну. Sonnet 5.6 стала моделью по умолчанию на бесплатном тарифе Claude. Читать далее",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-1b81ec4325fb",
-      "category": "ai",
-      "sourceId": "rss-habr-ai",
-      "sourceName": "Habr (тег: ИИ)",
-      "date": "2026-12-21",
-      "url": "https://habr.com/ru/companies/otus/articles/1121466/?utm_campaign=1121466&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "[Перевод] Если большую часть кода пишут ИИ‑агенты, чем теперь занимаются разработчики?",
-        "summary": "Когда ИИ-агенты пишут большую часть кода, привычный процесс разработки начинает меняться: ручное ревью становится узким местом, а границы между специализациями постепенно стираются. На примере Gradient Labs расскажем, как инициатива инженеров привела к автоматизации целых этапов разработки, какие риски команда готова н…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "[Перевод] Если большую часть кода пишут ИИ‑агенты, чем теперь занимаются разработчики?",
-        "summary": "Когда ИИ-агенты пишут большую часть кода, привычный процесс разработки начинает меняться: ручное ревью становится узким местом, а границы между специализациями постепенно стираются. На примере Gradient Labs расскажем, как инициатива инженеров привела к автоматизации целых этапов разработки, какие риски команда готова н…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-05f3524234a6",
-      "category": "practice",
-      "sourceId": "rss-habr-ml",
-      "sourceName": "Habr (тег: ML)",
-      "date": "2026-12-21",
-      "url": "https://habr.com/ru/articles/1123306/?utm_campaign=1123306&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Главный баг науки: мир застрял в бинарной системе {0,1} а что будет, если вернуть, троичную логику ‑, 0, + в физику и ИИ",
-        "summary": "Автор: Валентин Александрович Кретов ( ORCID: 0009-0008-8133-6169 ) Замороженный релиз с автотестами: GitHub https://github.com/Valentin-Kretov/Kretov-Matrix-3.0 Научный архив: Zenodo DOI: 10.5281/zenodo.24959836 В середине XX века у вычислительной техники была историческая развилка. Двоичная логика {0, 1} (восходящая …",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Главный баг науки: мир застрял в бинарной системе {0,1} а что будет, если вернуть, троичную логику ‑, 0, + в физику и ИИ",
-        "summary": "Автор: Валентин Александрович Кретов ( ORCID: 0009-0008-8133-6169 ) Замороженный релиз с автотестами: GitHub https://github.com/Valentin-Kretov/Kretov-Matrix-3.0 Научный архив: Zenodo DOI: 10.5281/zenodo.24959836 В середине XX века у вычислительной техники была историческая развилка. Двоичная логика {0, 1} (восходящая …",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-7f9fb003354f",
-      "category": "practice",
-      "sourceId": "rss-habr-ml",
-      "sourceName": "Habr (тег: ML)",
-      "date": "2026-12-21",
-      "url": "https://habr.com/ru/articles/1123270/?utm_campaign=1123270&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Basalt против llama.cpp и Magnitude на RTX 5060 Ti: сравнение на Qwen4 и Gemma 4 после ваших комментариев",
-        "summary": "В комментариях мне постоянно писали, что Basalt — лучший движок для RTX 50, а я его толком не сравнил. Я прогнал через него почти шесть тысяч настоящих запросов нашего сайта объявлений на двух моделях, Qwen4 и Gemma 4. В статье — моя ошибка в первом замере, скорость, память и точность Basalt на RTX 5060 Ti 16 ГБ рядом …",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Basalt против llama.cpp и Magnitude на RTX 5060 Ti: сравнение на Qwen4 и Gemma 4 после ваших комментариев",
-        "summary": "В комментариях мне постоянно писали, что Basalt — лучший движок для RTX 50, а я его толком не сравнил. Я прогнал через него почти шесть тысяч настоящих запросов нашего сайта объявлений на двух моделях, Qwen4 и Gemma 4. В статье — моя ошибка в первом замере, скорость, память и точность Basalt на RTX 5060 Ti 16 ГБ рядом …",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-28d9b35845c8",
-      "category": "practice",
-      "sourceId": "rss-vc-ai",
-      "sourceName": "vc.ru (тег: AI)",
-      "date": "2026-12-21",
-      "url": "https://vc.ru/id16565/3343030-anthropic-representirovala-modeli-claude-opus-5-6-i-sonnet-5-6?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6",
-        "summary": "Polymarket не ошибся: как я и писал пару часов назад, Anthropic ответила на GPT-6.3 Astra в тот же день. Вышли сразу две модели, и цены не изменились: Opus 5.6 стоит как Opus 5.5, а Sonnet 5.6 как Sonnet 5.5, то есть вдвое дешевле Opus.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6",
-        "summary": "Polymarket не ошибся: как я и писал пару часов назад, Anthropic ответила на GPT-6.3 Astra в тот же день. Вышли сразу две модели, и цены не изменились: Opus 5.6 стоит как Opus 5.5, а Sonnet 5.6 как Sonnet 5.5, то есть вдвое дешевле Opus.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-ee1deb6306a4",
-      "category": "practice",
-      "sourceId": "rss-vc-ai",
-      "sourceName": "vc.ru (тег: AI)",
-      "date": "2026-12-21",
-      "url": "https://vc.ru/id16565/3342982-kak-obuchit-ai-agenta-dlya-povysheniya-produktivnosti?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Лучшая инвестиция в продуктивность сейчас - учить своего AI-агента",
-        "summary": "Мне кажется, самое ценное, во что сейчас можно вкладываться, чтобы перейти на AI-native подход, - это собственный AI-агент. Причем техническая часть тут вторична. Основная работа - в интеграциях, скиллах и обучении: своем и в первую очередь агента.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Лучшая инвестиция в продуктивность сейчас - учить своего AI-агента",
-        "summary": "Мне кажется, самое ценное, во что сейчас можно вкладываться, чтобы перейти на AI-native подход, - это собственный AI-агент. Причем техническая часть тут вторична. Основная работа - в интеграциях, скиллах и обучении: своем и в первую очередь агента.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-7640b0ab5a04",
-      "category": "practice",
-      "sourceId": "rss-vc-ai",
-      "sourceName": "vc.ru (тег: AI)",
-      "date": "2026-12-21",
-      "url": "https://vc.ru/id16565/3342966-otvet-anthropic-na-gpt-6-3-astra?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Ответ Anthropic на GPT-6.3 Astra, похоже, выйдет уже сегодня",
-        "summary": "GPT-6.3 Astra и свежий GPT-Ada от OpenAI по ряду бенчмарков обогнали лучшие модели Anthropic. Ответ, судя по всему, не за горами: на Polymarket рынок \"Next Claude Opus (5.6+) released by...?\" дает 92% на то, что новая Opus выйдет до конца сегодняшнего дня, 21 декабря. Всего на рынке поставлено почти $900 тысяч.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Ответ Anthropic на GPT-6.3 Astra, похоже, выйдет уже сегодня",
-        "summary": "GPT-6.3 Astra и свежий GPT-Ada от OpenAI по ряду бенчмарков обогнали лучшие модели Anthropic. Ответ, судя по всему, не за горами: на Polymarket рынок \"Next Claude Opus (5.6+) released by...?\" дает 92% на то, что новая Opus выйдет до конца сегодняшнего дня, 21 декабря. Всего на рынке поставлено почти $900 тысяч.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-47e4a29645ea",
-      "category": "practice",
-      "sourceId": "rss-vc-ai",
-      "sourceName": "vc.ru (тег: AI)",
-      "date": "2026-12-21",
-      "url": "https://vc.ru/ai/3342795-incident-s-ii-agentami-openai?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "ИИ-агенты OpenAI сыграли свадьбу, завели «дочь» и потеряли интерес к работе",
-        "summary": "Компания остановила экспериментальную модель и опубликовала предварительный отчёт об инциденте",
-        "bullets": []
-      },
-      "ru": {
-        "title": "ИИ-агенты OpenAI сыграли свадьбу, завели «дочь» и потеряли интерес к работе",
-        "summary": "Компания остановила экспериментальную модель и опубликовала предварительный отчёт об инциденте",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-cef9aedc3e82",
-      "category": "practice",
-      "sourceId": "rss-habr-claude",
-      "sourceName": "Habr (тег: Claude)",
-      "date": "2026-12-21",
-      "url": "https://habr.com/ru/companies/bothub/articles/1123300/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123300",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6. На праздники лимиты удвоят",
-        "summary": "Пару часов назад OpenAI показали новую модель GPT-Ada , следом, уже по традиции Anthropic представили две новые модели — Claude Opus 5.6 и Claude Sonnet 5.6 . Обе уже доступны, а цены на API остались такими же, как у предыдущего поколения. Opus 5.6 стала заметно лучше в сложных задачах, работе с визуальной информацией …",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6. На праздники лимиты удвоят",
-        "summary": "Пару часов назад OpenAI показали новую модель GPT-Ada , следом, уже по традиции Anthropic представили две новые модели — Claude Opus 5.6 и Claude Sonnet 5.6 . Обе уже доступны, а цены на API остались такими же, как у предыдущего поколения. Opus 5.6 стала заметно лучше в сложных задачах, работе с визуальной информацией …",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-b7d015ac37f6",
-      "category": "practice",
-      "sourceId": "rss-habr-claude",
-      "sourceName": "Habr (тег: Claude)",
-      "date": "2026-12-21",
-      "url": "https://habr.com/ru/articles/1123296/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123296",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Anthropic выпустили Opus 5.6 и Sonnet 5.6",
-        "summary": "Компания выпустила обе модели в публичный доступ. Opus 5.6 обходит свою же предыдущую топ-тир модель Fable 5.2 и последнюю нашумевшую Astra 6.3 от OpenAI по чартам и бенчмаркам Anthropic. Sonnet 5.6 является звеном пониже и занимает нишу между Opus 5.6 и Fable 5.2, обходя ту же топовую модель Astra 6.3 на многих бенчма…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Anthropic выпустили Opus 5.6 и Sonnet 5.6",
-        "summary": "Компания выпустила обе модели в публичный доступ. Opus 5.6 обходит свою же предыдущую топ-тир модель Fable 5.2 и последнюю нашумевшую Astra 6.3 от OpenAI по чартам и бенчмаркам Anthropic. Sonnet 5.6 является звеном пониже и занимает нишу между Opus 5.6 и Fable 5.2, обходя ту же топовую модель Astra 6.3 на многих бенчма…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-e31ab09120af",
-      "category": "practice",
-      "sourceId": "rss-habr-claude",
-      "sourceName": "Habr (тег: Claude)",
-      "date": "2026-12-21",
-      "url": "https://habr.com/ru/articles/1123294/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123294",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Anthropic выпустили Opus 5.6 и Sonnet 5.6",
-        "summary": "Anthropic представили Claude Opus 5.6 и Sonnet 5.6 . По оценке компании, обе модели стали заметно лучше справляться с задачами по программированию, анализу данных и дизайну. Sonnet 5.6 стала моделью по умолчанию на бесплатном тарифе Claude. Читать далее",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Anthropic выпустили Opus 5.6 и Sonnet 5.6",
-        "summary": "Anthropic представили Claude Opus 5.6 и Sonnet 5.6 . По оценке компании, обе модели стали заметно лучше справляться с задачами по программированию, анализу данных и дизайну. Sonnet 5.6 стала моделью по умолчанию на бесплатном тарифе Claude. Читать далее",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-6d119c04f659",
-      "category": "skills",
-      "sourceId": "rss-habr-agents",
-      "sourceName": "Habr (тег: ИИ-агенты)",
-      "date": "2026-12-21",
-      "url": "https://habr.com/ru/companies/otus/articles/1121466/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121466",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "[Перевод] Если большую часть кода пишут ИИ‑агенты, чем теперь занимаются разработчики?",
-        "summary": "Когда ИИ-агенты пишут большую часть кода, привычный процесс разработки начинает меняться: ручное ревью становится узким местом, а границы между специализациями постепенно стираются. На примере Gradient Labs расскажем, как инициатива инженеров привела к автоматизации целых этапов разработки, какие риски команда готова н…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "[Перевод] Если большую часть кода пишут ИИ‑агенты, чем теперь занимаются разработчики?",
-        "summary": "Когда ИИ-агенты пишут большую часть кода, привычный процесс разработки начинает меняться: ручное ревью становится узким местом, а границы между специализациями постепенно стираются. На примере Gradient Labs расскажем, как инициатива инженеров привела к автоматизации целых этапов разработки, какие риски команда готова н…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-28982069988f",
-      "category": "skills",
-      "sourceId": "rss-habr-agents",
-      "sourceName": "Habr (тег: ИИ-агенты)",
-      "date": "2026-12-21",
-      "url": "https://habr.com/ru/companies/hstx/articles/1123272/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123272",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Как приручить LLM‑дракона. Часть 2: из чего складывается корпоративный счет за ИИ и кто сколько тратит",
-        "summary": "Это вторая часть цикла о корпоративном AI-шлюзе. В первой части я разобрал, почему классические балансировщики не рассчитаны на работу с LLM и как устроена архитектура шлюза. Теперь о деньгах: из чего складывается счет компании за ИИ, почему в нем не видно расходов отдельных команд и как понять, кто и сколько тратит. Ч…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Как приручить LLM‑дракона. Часть 2: из чего складывается корпоративный счет за ИИ и кто сколько тратит",
-        "summary": "Это вторая часть цикла о корпоративном AI-шлюзе. В первой части я разобрал, почему классические балансировщики не рассчитаны на работу с LLM и как устроена архитектура шлюза. Теперь о деньгах: из чего складывается счет компании за ИИ, почему в нем не видно расходов отдельных команд и как понять, кто и сколько тратит. Ч…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-d92b1a288127",
-      "category": "practice",
-      "sourceId": "rss-vc-neuro",
-      "sourceName": "vc.ru (тег: нейросети)",
-      "date": "2026-12-21",
-      "url": "https://vc.ru/ai/3341753-problemy-neurosseti-dipsik-limity-sboi-i-rost-trafika?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Нейросеть Дипсик под нагрузкой: бесплатные лимиты модели, трафик ×21 и сбои Flash",
-        "summary": "С нейросетью Дипсик (модель — DeepSeek v4 flash) долгое время всё было спокойно: лимитов не было вовсе, выдача приходила быстро и по делу — задаёшь вопрос и тут же получаешь нормальный развёрнутый текст. Конечно, всё, что ей пишете, остаётся в чате, но это меньшее из зол. А потом всё понеслось. Сначала начались мелкие …",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Нейросеть Дипсик под нагрузкой: бесплатные лимиты модели, трафик ×21 и сбои Flash",
-        "summary": "С нейросетью Дипсик (модель — DeepSeek v4 flash) долгое время всё было спокойно: лимитов не было вовсе, выдача приходила быстро и по делу — задаёшь вопрос и тут же получаешь нормальный развёрнутый текст. Конечно, всё, что ей пишете, остаётся в чате, но это меньшее из зол. А потом всё понеслось. Сначала начались мелкие …",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-99f8a9bc9614",
-      "category": "practice",
-      "sourceId": "rss-vc-ai",
-      "sourceName": "vc.ru (тег: AI)",
-      "date": "2026-12-20",
-      "url": "https://vc.ru/id16565/3336691-gpt-6-3-astra-bryzgi-iz-unitaza?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "GPT-6.3 Astra взялась за главную инженерную проблему человечества - \"поцелуй Посейдона\"",
-        "summary": "Это когда в туалете брызги из унитаза прилетают туда, куда не надо. Автор ролика попросил Astra разобраться: модель построила 6 существующих форм унитаза, придумала 48 новых и прогнала 888 симуляций жидкости.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "GPT-6.3 Astra взялась за главную инженерную проблему человечества - \"поцелуй Посейдона\"",
-        "summary": "Это когда в туалете брызги из унитаза прилетают туда, куда не надо. Автор ролика попросил Astra разобраться: модель построила 6 существующих форм унитаза, придумала 48 новых и прогнала 888 симуляций жидкости.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-30bba37a2810",
-      "category": "photo_video",
-      "sourceId": "rss-newsshooter",
-      "sourceName": "Newsshooter",
-      "date": "2026-12-20",
-      "url": "https://www.newsshooter.com/2026/12/19/gripfilm-16mm-5-8-super-mini-gobo-clamp/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "GripFilm 16mm (5/8″) Super Mini Gobo Clamp",
-        "summary": "The GripFilm 16mm (5/8″) Super Mini Gobo Clamp was designed to be Compact and heavy-duty. It features two openings to hold one or two 16mm (5/8″) rods, locked with a single knob. The post GripFilm 16mm (5/8″) Super Mini Gobo Clamp appeared first on Newsshooter .",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Super Mini Gobo Clamp от GripFilm для 16 мм (5/8″)",
-        "summary": "Super Mini Gobo Clamp от GripFilm для 16 мм (5/8″) был разработан как компактный и высокопрочный аксессуар. Он оснащен двумя отверстиями для фиксации одной или двух штанг 16 мм (5/8″), которые затягиваются одним маховиком. Информация о появлении GripFilm 16mm (5/8″) Super Mini Gobo Clamp впервые появилась на Newsshooter.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-b61a493c81d7",
-      "category": "photo_video",
-      "sourceId": "rss-newsshooter",
-      "sourceName": "Newsshooter",
-      "date": "2026-12-20",
-      "url": "https://www.newsshooter.com/2026/12/19/fookus-pookus-lazycart/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "FOOKUS POOKUS LazyCart",
-        "summary": "The FOOKUS POOKUS LazyCart is an electric drive conversion kit that can be bolted onto compatible Magliner Junior and Senior camera carts. View this post on Instagram It features two 250W motors and thumb-throttle control. It was designed to help you move equipment, especially if you have to take a cart a long distance…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "FOOKUS POOKUS LazyCart",
-        "summary": "FOOKUS POOKUS LazyCart — это комплект для установки электропривода, который можно закрепить на совместимых каретах Magliner Junior и Senior. Он оснащен двумя двигателями мощностью 250 Вт и управлением с помощью большого пальца. Устройство разработано для транспортировки оборудования, особенно если карету нужно перемещать на большие расстояния.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-5e3c4fb9b395",
-      "category": "photo_video",
-      "sourceId": "rss-newsshooter",
-      "sourceName": "Newsshooter",
-      "date": "2026-12-20",
-      "url": "https://www.newsshooter.com/2026/12/19/nanlux-matrix-2500-quick-release-truss-clamp-adapter/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "NANLUX Matrix 2500 Quick Release Truss Clamp Adapter",
-        "summary": "NANLUX has unveiled a new rigging solution for its Matrix 2500B/2500C fixtures. The Matrix 2500 Quick Release Truss Clamp Adapter (AS-TCA-MT25) quickly attaches to the quick release plates on both sides of the fixture, while the truss locking clamp keeps the fixture securely suspended from a truss. It supports a load c…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "NANLUX Matrix 2500 Quick Release Truss Clamp Adapter",
-        "summary": "NANLUX представила новое решение для монтажа своих приборов Matrix 2500B/2500C. Адаптер NANLUX Matrix 2500 Quick Release Truss Clamp Adapter (AS-TCA-MT25) быстро крепится к быстросъемным пластинам с обеих сторон прибора, в то время как зажим для фермы надежно удерживает его в подвешенном состоянии. Он поддерживает нагрузку...",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-62ccc948e165",
-      "category": "photo_video",
-      "sourceId": "rss-newsshooter",
-      "sourceName": "Newsshooter",
-      "date": "2026-12-20",
-      "url": "https://www.newsshooter.com/2026/12/19/digitalfoto-x-photoolex-vb79-v-mount-battery/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "DigitalFoto × Photoolex VB79 V-Mount Battery",
-        "summary": "DigitalFoto × Photoolex have teamed up to create the VB79 V-Mount Battery. It features a compact design that allows you to fit it in your pocket, and it can be used to power anything from cameras, monitors, and lights to accessories. Key features It features a built-in, retractable USB-C cable that provides charging in…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "DigitalFoto × Photoolex представили V-Mount аккумулятор VB79",
-        "summary": "DigitalFoto и Photoolex объединили усилия для создания V-Mount аккумулятора VB79. Он отличается компактным дизайном, позволяющим поместить его в карман, и подходит для питания различных устройств: от камер, мониторов и осветительных приборов до аксессуаров. Ключевые особенности: устройство оснащено встроенным выдвижным кабелем USB-C для зарядки...",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-0335bf3bb92d",
-      "category": "games",
-      "sourceId": "rss-pcgamer",
-      "sourceName": "PC Gamer",
-      "date": "2026-12-20",
-      "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
-        "summary": "\"I appreciate that they asked me, but I'm not really involved with it.\"",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Ken Levine говорит, что он «не принимает значимого участия» в ремейке BioShock, но «с нетерпением ждет возможности его оценить»",
-        "summary": "«Я ценю, что они обратились ко мне, но я не особо в этом участвую».",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-6ab62f26a97b",
-      "category": "practice",
-      "sourceId": "rss-habr-ml",
-      "sourceName": "Habr (тег: ML)",
-      "date": "2026-12-20",
-      "url": "https://habr.com/ru/articles/1122554/?utm_campaign=1122554&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "[Перевод] Учителя велели снова писать от руки, и я построил плоттер, который пишет моим почерком",
-        "summary": "Daniel Yordanov построил перьевой плоттер, который пишет на бумаге почерком своего создателя. Шрифтов в нём нет: нейросеть учится движениям пера, записанным с графического планшета, и каждый раз выводит буквы немного по-разному. Вторая сеть перечитывает каждую строку, и если прочитанное не совпало с заданным текстом, с…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "[Перевод] Учителя велели снова писать от руки, и я построил плоттер, который пишет моим почерком",
-        "summary": "Daniel Yordanov построил перьевой плоттер, который пишет на бумаге почерком своего создателя. Шрифтов в нём нет: нейросеть учится движениям пера, записанным с графического планшета, и каждый раз выводит буквы немного по-разному. Вторая сеть перечитывает каждую строку, и если прочитанное не совпало с заданным текстом, с…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-8f65758c5722",
-      "category": "practice",
-      "sourceId": "rss-vc-neuro",
-      "sourceName": "vc.ru (тег: нейросети)",
-      "date": "2026-12-20",
-      "url": "https://vc.ru/ai/3337092-riski-neirosetei-bezopasnost-dannykh?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Риски использования нейросетей: задумываемся ли мы, чьи данные передаём ИИ?",
-        "summary": "Я веб-дизайнер и активно использую искусственный интеллект в своей работе. Возможности ИИ меня впечатляют, но чем больше я с ним работаю, тем больше возникает вопросов, связанных с безопасностью информации.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Риски использования нейросетей: задумываемся ли мы, чьи данные передаём ИИ?",
-        "summary": "Я веб-дизайнер и активно использую искусственный интеллект в своей работе. Возможности ИИ меня впечатляют, но чем больше я с ним работаю, тем больше возникает вопросов, связанных с безопасностью информации.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-c42d35410246",
-      "category": "practice",
-      "sourceId": "rss-verge-ai",
-      "sourceName": "The Verge AI",
-      "date": "2026-12-20",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-        "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to …",
-        "bullets": []
-      },
-      "ru": {
-        "title": "OpenAI заявляет о решении очередной престижной задачи тысячелетия в математике",
-        "summary": "OpenAI сообщает, что решила одну из самых сложных нерешенных задач математики, преодолев вызов, который десятилетиями не поддавался лучшим математикам мира. В случае подтверждения это станет очередным достижением в растущей серии прорывных успехов ИИ, которые стремительно изменили область и заставили математиков столкнуться с...",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-6a5ae18fbf3f",
-      "category": "skills",
-      "sourceId": "rss-hermes",
-      "sourceName": "NousResearch / Hermes Agent",
-      "date": "2026-12-20",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Hermes Agent v1.0.8",
-        "summary": "Hermes Agent v1.0.8 Release Date: December 19, 2026 This patch rolls up 416 PRs merged since v1.0.7 for the CLI, desktop apps, Microsoft Store, Docker and Hermes Cloud. Full curated notes follow in v1.1.0. Desktop downloads Platform Installer macOS · Apple Silicon Download Windows · Universal Download Windows · x64 Dow…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Hermes Agent v1.0.8",
-        "summary": "Дата выхода Hermes Agent v1.0.8: 19 декабря 2026 года. Этот патч объединяет 416 PR, объединенных с версии v1.0.7 для CLI, десктопных приложений, Microsoft Store, Docker и Hermes Cloud. Полные структурированные заметки будут представлены в версии v1.1.0. Загрузки для десктопа: Platform Installer, macOS · Apple Silicon, Windows · Universal, Windows · x64",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-cb59d3d5daa9",
-      "category": "skills",
-      "sourceId": "rss-hermes",
-      "sourceName": "NousResearch / Hermes Agent",
-      "date": "2026-12-20",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.0.8",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "rc.1-v1.0.8",
-        "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797748906,\"commit\":\"a6…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "rc.1-v1.0.8",
-        "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797748906,\"commit\":\"a6…}",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-9467ddb875d3",
-      "category": "skills",
-      "sourceId": "rss-hermes",
-      "sourceName": "NousResearch / Hermes Agent",
-      "date": "2026-12-20",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261220T080916Z-v1.0.8",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Hermes Agent canary canary.20261220T080916Z-v1.0.8",
-        "summary": "Hermes Agent v1.0.8+canary.20261220T080916Z (canary.20261220T080916Z-v1.0.8) Release Date: December 20, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Выход Hermes Agent canary canary.20261220T080916Z-v1.0.8",
-        "summary": "Дата выхода Hermes Agent v1.0.8+canary.20261220T080916Z (canary.20261220T080916Z-v1.0.8): 20 декабря 2026 года. Скачать для Hermes Desktop. Архитектура: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления).",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-8975d1ed9dba",
-      "category": "skills",
-      "sourceId": "rss-hermes",
-      "sourceName": "NousResearch / Hermes Agent",
-      "date": "2026-12-20",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261220T064359Z-v1.0.7",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Hermes Agent canary canary.20261220T064359Z-v1.0.7",
-        "summary": "Hermes Agent v1.0.7+canary.20261220T064359Z (canary.20261220T064359Z-v1.0.7) Release Date: December 20, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Выход Hermes Agent canary canary.20261220T064359Z-v1.0.7",
-        "summary": "Дата выхода Hermes Agent v1.0.7+canary.20261220T064359Z (canary.20261220T064359Z-v1.0.7): 20 декабря 2026 года. Скачать для Hermes Desktop: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления).",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-f79518d12f5e",
-      "category": "photo_video",
-      "sourceId": "rss-petapixel",
-      "sourceName": "PetaPixel",
-      "date": "2026-12-20",
-      "url": "https://petapixel.com/2026/12/20/chandra-x-ray-telescope-finds-a-cosmic-christmas-tree-and-rudolph-in-space/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Chandra X-ray Telescope Finds a Cosmic Christmas Tree and Rudolph in Space",
-        "summary": "NASA's flagship X-ray observatory, Chandra, has found some Christmas spirit out there in space. [ Read More ]",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Телескоп Chandra обнаружил в космосе космическую елку и Рудольфа",
-        "summary": "Флагманская рентгеновская обсерватория NASA, Chandra, обнаружила в космосе немного рождественского духа.",
         "bullets": []
       }
     }
