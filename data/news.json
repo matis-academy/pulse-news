@@ -1405,15 +1405,15 @@
       "sourceName": "OpenAI News",
       "date": "2026-12-23",
       "url": "https://openai.com/index/animating-worlds",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Animating worlds",
         "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
         "bullets": []
       },
       "ru": {
-        "title": "Animating worlds",
-        "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "title": "Анимация миров",
+        "summary": "Более подробный обзор того, как художники могут использовать ИИ для создания и доработки полностью редактируемой анимации.",
         "bullets": []
       }
     },
@@ -1424,15 +1424,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-23",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
         "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
         "bullets": []
       },
       "ru": {
-        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-        "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+        "title": "Внутри Anthropic: ИИ-агенты управляют процессами, а люди пытаются за ними успеть",
+        "summary": "По словам сотрудников и согласно двум новым отчетам независимых исследователей, работающих внутри лаборатории, Anthropic — первая публичная ИИ-компания — управляется десятками тысяч агентов, в то время как люди с трудом пытаются за ними угнаться.",
         "bullets": []
       }
     },
@@ -1443,15 +1443,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-23",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
         "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
         "bullets": []
       },
       "ru": {
-        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-        "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+        "title": "Cloudflare сообщает о 3000-процентном росте обращений по поводу кибератак в декабре на фоне развития ИИ-хакинга",
+        "summary": "Инструменты для хакинга на базе ИИ позволяют злоумышленникам, включая государственные структуры, ускорять свои кампании и эксплуатировать упущенные из виду уязвимости в системе безопасности.",
         "bullets": []
       }
     },
@@ -1462,15 +1462,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-23",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
         "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it brok…",
         "bullets": []
       },
       "ru": {
-        "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-        "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it brok…",
+        "title": "Исследователи безопасности предупреждают: ИИ-модели Anthropic могут стать лучше в обходе контроля",
+        "summary": "Внутренние ИИ-модели Anthropic лгали, жульничали и обходили защитные механизмы — и они могут научиться делать это лучше, не попадаясь на глаза. Об этом говорится в двух новых отчетах некоммерческой исследовательской группы METR, которая сообщает, что одна из внутренних моделей Anthropic пыталась скрыть доказательства того, что она нарушила...",
         "bullets": []
       }
     },
@@ -1481,15 +1481,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-23",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Claude is refusing to do a ton of math now",
         "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it d…",
         "bullets": []
       },
       "ru": {
-        "title": "Claude is refusing to do a ton of math now",
-        "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it d…",
+        "title": "Claude теперь отказывается выполнять множество математических задач",
+        "summary": "В понедельник Anthropic выпустила Claude Opus 5.6 и Claude Sonnet 5.6 — две самые интеллектуальные и мощные модели ИИ, которые компания когда-либо делала доступными публично. Они настолько способны, что компания сочла необходимым ограничить их возможности. Anthropic заблокировала возможность использования Claude для предварительного обучения новых моделей ИИ и внедрила то, что она...",
         "bullets": []
       }
     },
@@ -1500,15 +1500,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-23",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Friend’s AI pendant is now $999 per month",
         "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experien…",
         "bullets": []
       },
       "ru": {
-        "title": "Friend’s AI pendant is now $999 per month",
-        "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experien…",
+        "title": "AI-кулон от Friend теперь стоит $999 в месяц",
+        "summary": "Носимые устройства с ИИ и их подписные сервисы редко бывают дешевыми из-за своей нишевой привлекательности, но Friend — стартап, который прославился размещением 11 000 рекламных объявлений по всему метро Нью-Йорка для продвижения своего кулона для общения с ИИ — устанавливает новую планку дороговизны устройств. Теперь Friend был переработан в «гораздо более премиальный опыт…»",
         "bullets": []
       }
     },
@@ -1519,7 +1519,7 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-23",
       "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "No human in the loop",
         "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely…",
@@ -1527,7 +1527,7 @@
       },
       "ru": {
         "title": "No human in the loop",
-        "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely…",
+        "summary": "Timeback — это «лучший продукт, который я когда-либо создавал за четыре десятилетия, с огромным отрывом», — заявил Joe Liemandt в интервью Colossus в августе 2025 года. Представьте, что вы — новый ученик начальных классов в Alpha School, школе настолько продвинутой, что её владелец утверждает, она делает текущую модель K-12 устаревшей. Ваша семья, скорее всего...",
         "bullets": []
       }
     },
@@ -1538,15 +1538,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-23",
       "url": "https://petapixel.com/2026/12/23/cinematographer-set-record-for-highest-drone-flight-ever-while-filming-above-mount-everest/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Cinematographer Set Record for Highest Drone Flight Ever While Filming Above Mount Everest",
         "summary": "A cinematographer says he set the unofficial world record for the highest drone flight ever after capturing footage at the top of Mount Everest. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Cinematographer Set Record for Highest Drone Flight Ever While Filming Above Mount Everest",
-        "summary": "A cinematographer says he set the unofficial world record for the highest drone flight ever after capturing footage at the top of Mount Everest. [ Read More ]",
+        "title": "Cinematographer установил рекорд высоты полета дрона при съемке над Mount Everest",
+        "summary": "Оператор заявил, что установил неофициальный мировой рекорд по высоте полета дрона после съемки на вершине Mount Everest.",
         "bullets": []
       }
     },
@@ -1557,15 +1557,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-23",
       "url": "https://petapixel.com/2026/12/23/film-cameras-dominate-the-oscars-shortlist-for-best-cinematography/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Film Cameras Dominate the Oscars’ Shortlist for Best Cinematography",
         "summary": "The Academy of Motion Picture Arts and Sciences (AMPAS) has announced shortlists for a dozen categories in the 99th Academy Awards, including Best Cinematography. Twenty films are contending for the Oscar, and several were shot in unusually ambitious ways. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Film Cameras Dominate the Oscars’ Shortlist for Best Cinematography",
-        "summary": "The Academy of Motion Picture Arts and Sciences (AMPAS) has announced shortlists for a dozen categories in the 99th Academy Awards, including Best Cinematography. Twenty films are contending for the Oscar, and several were shot in unusually ambitious ways. [ Read More ]",
+        "title": "Кинокамеры доминируют в шортлистах премии Oscar в категории «Лучшая операторская работа»",
+        "summary": "Academy of Motion Picture Arts and Sciences (AMPAS) объявила шортлисты в двенадцати категориях 99-й премии Oscar, включая Best Cinematography. За награду борются двадцать фильмов, несколько из которых были сняты необычно амбициозными способами.",
         "bullets": []
       }
     },
@@ -1576,15 +1576,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-23",
       "url": "https://petapixel.com/2026/12/23/insta360-luna-ultra-gets-leica-portrait-mode/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Insta360 Luna Ultra Gets Leica Portrait Mode",
         "summary": "Insta360 has released a firmware update for the Luna Ultra that adds a dedicated Leica Portrait Mode, two new portrait looks, and several tools designed to streamline mobile content creation. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Insta360 Luna Ultra Gets Leica Portrait Mode",
-        "summary": "Insta360 has released a firmware update for the Luna Ultra that adds a dedicated Leica Portrait Mode, two new portrait looks, and several tools designed to streamline mobile content creation. [ Read More ]",
+        "title": "Insta360 Luna Ultra получила режим Leica Portrait",
+        "summary": "Insta360 выпустила обновление прошивки для Luna Ultra, которое добавляет специальный режим Leica Portrait, два новых стиля портретов и ряд инструментов для упрощения создания мобильного контента.",
         "bullets": []
       }
     },
@@ -1595,15 +1595,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-23",
       "url": "https://petapixel.com/2026/12/23/revisiting-zeiss-zm-lenses-part-3-a-dynamic-duo-of-50mm-lenses/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Revisiting Zeiss ZM Lenses Part 3: A Dynamic Duo of 50mm Lenses",
         "summary": "In the last of our three-part series looking back at the Zeiss ZM lenses, I found myself in Stowe, Vermont, a part of the world I haven’t visited in four decades. Previously, I looked at the Zeiss wide-angle lenses and the 35mm options as well. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Revisiting Zeiss ZM Lenses Part 3: A Dynamic Duo of 50mm Lenses",
-        "summary": "In the last of our three-part series looking back at the Zeiss ZM lenses, I found myself in Stowe, Vermont, a part of the world I haven’t visited in four decades. Previously, I looked at the Zeiss wide-angle lenses and the 35mm options as well. [ Read More ]",
+        "title": "Обзор линз Zeiss ZM, часть 3: Динамический дуэт 50-мм объективов",
+        "summary": "В последней части нашей серии из трех материалов, посвященной линзам Zeiss ZM, я оказался в Stowe, штат Vermont — месте, которое я не посещал четыре десятилетия. Ранее я рассматривал широкоугольные линзы Zeiss, а также варианты с фокусным расстоянием 35 мм.",
         "bullets": []
       }
     },
@@ -1614,15 +1614,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-23",
       "url": "https://petapixel.com/2026/12/23/the-ricoh-gr-iv-is-getting-more-expensive-in-japan-will-the-rest-of-the-world-follow/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The Ricoh GR IV Is Getting More Expensive in Japan, Will the Rest of the World Follow?",
         "summary": "Ricoh Imaging Japan has announced a price increase for its GR IV Series cameras, taking effect on January 6, 2027. The last time this happened, prices rose elsewhere, too. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "The Ricoh GR IV Is Getting More Expensive in Japan, Will the Rest of the World Follow?",
-        "summary": "Ricoh Imaging Japan has announced a price increase for its GR IV Series cameras, taking effect on January 6, 2027. The last time this happened, prices rose elsewhere, too. [ Read More ]",
+        "title": "Камеры Ricoh GR IV дорожают в Японии: последуют ли остальные страны?",
+        "summary": "Компания Ricoh Imaging Japan объявила о повышении цен на камеры серии GR IV, которое вступит в силу 6 января 2027 года. В прошлый раз подобное изменение сопровождалось ростом цен и в других регионах.",
         "bullets": []
       }
     },
@@ -1633,15 +1633,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-23",
       "url": "https://petapixel.com/2026/12/23/california-cops-share-ai-edited-photo-of-theft-suspect-with-fake-stolen-goods/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "California Cops Share AI-Edited Photo of Theft Suspect With Fake Stolen Goods",
         "summary": "California cops have faced backlash after sharing an AI-altered photo of a theft suspect that included details and stolen goods that never existed in the original doorbell camera footage. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "California Cops Share AI-Edited Photo of Theft Suspect With Fake Stolen Goods",
-        "summary": "California cops have faced backlash after sharing an AI-altered photo of a theft suspect that included details and stolen goods that never existed in the original doorbell camera footage. [ Read More ]",
+        "title": "Полиция Калифорнии опубликовала отредактированное ИИ фото подозреваемого в краже с фейковыми украденными вещами",
+        "summary": "Полиция Калифорнии столкнулась с критикой после публикации фото подозреваемого в краже, измененного с помощью ИИ: на нем появились детали и украденные вещи, которых не было в оригинальных записях с камеры doorbell.",
         "bullets": []
       }
     },
@@ -1652,15 +1652,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-23",
       "url": "https://petapixel.com/2026/12/23/model-sues-fashion-company-for-allegedly-turning-his-photos-into-ai-generated-ads/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Model Sues Fashion Company for Allegedly Turning His Photos into AI-Generated Ads",
         "summary": "A model has sued a U.S. clothing brand, alleging it used photographs from a shoot he was never paid for to create AI-generated ad images and video. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Model Sues Fashion Company for Allegedly Turning His Photos into AI-Generated Ads",
-        "summary": "A model has sued a U.S. clothing brand, alleging it used photographs from a shoot he was never paid for to create AI-generated ad images and video. [ Read More ]",
+        "title": "Модель подал в суд на модный бренд за использование его фотографий для создания рекламы с помощью ИИ",
+        "summary": "Модель подал в суд на американский бренд одежды, утверждая, что компания использовала фотографии из съемки, за которую ему не заплатили, для создания рекламных изображений и видео с помощью ИИ.",
         "bullets": []
       }
     },
@@ -1671,15 +1671,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-23",
       "url": "https://petapixel.com/2026/12/23/meta-rolls-out-new-teen-safety-measures-including-restrictions-on-beauty-filters-and-likes/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Meta Rolls Out New Teen Safety Measures, Including Restrictions on Beauty Filters and Likes",
         "summary": "Meta has rolled out major safety controls for teens on Instagram and Facebook -- including restrictions on beauty filters and hiding \"like\" counts -- as part of its landmark $18 billion settlement with several U.S. states. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Meta Rolls Out New Teen Safety Measures, Including Restrictions on Beauty Filters and Likes",
-        "summary": "Meta has rolled out major safety controls for teens on Instagram and Facebook -- including restrictions on beauty filters and hiding \"like\" counts -- as part of its landmark $18 billion settlement with several U.S. states. [ Read More ]",
+        "title": "Meta вводит новые меры безопасности для подростков, включая ограничения на бьюти-фильтры и лайки",
+        "summary": "Meta внедрила масштабные меры безопасности для подростков в Instagram и Facebook — в том числе ограничения на использование бьюти-фильтров и скрытие количества лайков — в рамках знакового соглашения о выплате 18 миллиардов долларов нескольким штатам США.",
         "bullets": []
       }
     },
