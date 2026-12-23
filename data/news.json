@@ -265,15 +265,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-23",
       "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "This $99 phone has a vibe-codable OS",
         "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source Vi…",
         "bullets": []
       },
       "ru": {
-        "title": "This $99 phone has a vibe-codable OS",
-        "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source Vi…",
+        "title": "У этого телефона за $99 есть ОС для vibe-coding",
+        "summary": "Использование ИИ для написания собственных кастомных приложений постепенно набирает обороты, и теперь появился телефон, позволяющий vibe-кодить почти всё программное обеспечение. Violet Phone за $99 от Immortal Protocols разработан как альтернатива таким устоявшимся операционным системам, как iOS, Android и Linux, и поставляется с открытым исходным кодом Vi…",
         "bullets": []
       }
     },
@@ -284,7 +284,7 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-23",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261223T064618Z-v1.0.8",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "canary.20261223T064618Z-v1.0.8",
         "summary": "{\"commit\":\"c080d3496615cbee89c848b52b0157eb52354ed4\",\"kind\":\"canary\",…",
@@ -292,7 +292,7 @@
       },
       "ru": {
         "title": "canary.20261223T064618Z-v1.0.8",
-        "summary": "{\"commit\":\"c080d3496615cbee89c848b52b0157eb52354ed4\",\"kind\":\"canary\",…",
+        "summary": "{\"commit\":\"c080d3496615cbee89c848b52b0157eb52354ed4\",\"kind\":\"canary\",…}",
         "bullets": []
       }
     },
@@ -303,7 +303,7 @@
       "sourceName": "Claude Code Releases",
       "date": "2026-12-23",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "v2.1.357",
         "summary": "What's changed Bug fixes and reliability improvements",
@@ -311,7 +311,7 @@
       },
       "ru": {
         "title": "v2.1.357",
-        "summary": "What's changed Bug fixes and reliability improvements",
+        "summary": "Что нового: исправления ошибок и улучшения стабильности",
         "bullets": []
       }
     },
@@ -322,15 +322,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-23",
       "url": "https://petapixel.com/2026/12/23/myflickryear-lets-photographers-recap-their-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "MyFlickrYear Lets Photographers Recap Their 2026",
         "summary": "Flickr, the last major photography platform on the internet, has rolled out \"MyFlickrYear\" for 2026. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "MyFlickrYear Lets Photographers Recap Their 2026",
-        "summary": "Flickr, the last major photography platform on the internet, has rolled out \"MyFlickrYear\" for 2026. [ Read More ]",
+        "title": "MyFlickrYear поможет фотографам подвести итоги 2026 года",
+        "summary": "Flickr, последняя крупная платформа для фотографии в интернете, запустила функцию «MyFlickrYear» для 2026 года.",
         "bullets": []
       }
     },
@@ -341,15 +341,15 @@
       "sourceName": "CineD",
       "date": "2026-12-23",
       "url": "https://www.cined.com/lumix-flow-1-8-and-lab-3-2-add-shx1-support-and-frame-preview/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "LUMIX Flow 1.8 and Lab 3.2 Add SHX1 Support and Frame Preview",
         "summary": "Panasonic’s two smartphone apps are now ready for its new box camera. LUMIX Flow 1.8 and LUMIX Lab 3.2 have just been released for iOS and Android, and both add support for the LUMIX SHX1. Flow also gets Frame Preview, which fills your phone screen with the frame you are going to deliver, plus two functions that only w…",
         "bullets": []
       },
       "ru": {
-        "title": "LUMIX Flow 1.8 and Lab 3.2 Add SHX1 Support and Frame Preview",
-        "summary": "Panasonic’s two smartphone apps are now ready for its new box camera. LUMIX Flow 1.8 and LUMIX Lab 3.2 have just been released for iOS and Android, and both add support for the LUMIX SHX1. Flow also gets Frame Preview, which fills your phone screen with the frame you are going to deliver, plus two functions that only w…",
+        "title": "LUMIX Flow 1.8 и Lab 3.2 получили поддержку SHX1 и функцию Frame Preview",
+        "summary": "Два смартфона приложения от Panasonic теперь готовы к работе с новой камерой в боксе. LUMIX Flow 1.8 и LUMIX Lab 3.2 вышли для iOS и Android, и оба получили поддержку LUMIX SHX1. В Flow также появилась функция Frame Preview, которая заполняет экран телефона кадром, который вы собираетесь отправить, а также две функции, доступные только для...",
         "bullets": []
       }
     },
@@ -360,15 +360,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-23",
       "url": "https://www.newsshooter.com/2026/12/22/save-180-usd-on-the-think-tank-photo-urban-access-13-backpack/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Save $180 USD on the Think Tank Photo Urban Access 13 Backpack",
         "summary": "You can save $180 USD on the Think Tank Photo Urban Access 13 Backpack and purchase it for $85.75 USD. Key features The Urban Access 13 Backpack has a spacious main compartment that accommodates your DSLR or mirrorless camera with an attached 24-70mm f/2.8 lens, four to five additional lenses, and a shoe mount flash. .…",
         "bullets": []
       },
       "ru": {
-        "title": "Save $180 USD on the Think Tank Photo Urban Access 13 Backpack",
-        "summary": "You can save $180 USD on the Think Tank Photo Urban Access 13 Backpack and purchase it for $85.75 USD. Key features The Urban Access 13 Backpack has a spacious main compartment that accommodates your DSLR or mirrorless camera with an attached 24-70mm f/2.8 lens, four to five additional lenses, and a shoe mount flash. .…",
+        "title": "Скидка $180 на рюкзак Think Tank Photo Urban Access 13",
+        "summary": "Вы можете сэкономить $180 на рюкзаке Think Tank Photo Urban Access 13 и приобрести его за $85.75. Ключевые особенности: рюкзак Urban Access 13 оснащен просторным основным отделением, в которое помещаются ваша камера DSLR или mirrorless с подключенным объективом 24-70mm f/2.8, четыре или пять дополнительных объективов и вспышка с башмаком.",
         "bullets": []
       }
     },
@@ -379,15 +379,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-23",
       "url": "https://www.newsshooter.com/2026/12/22/save-1200-usd-on-the-smallhd-cine-7-red-rcp2-monitor-kit-for-komodo-dsmc3-2/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Save $1,200 USD on the SmallHD Cine 7 RED RCP2 Monitor Kit for KOMODO/DSMC3",
         "summary": "You can save $1,200 USD on the SmallHD Cine 7 RED RCP2 Monitor Kit for KOMODO/DSMC3 and purchase it for $1,399 USD. Key features The Cine 7 RED RCP2 Monitor Kit provides professional monitoring for your KOMODO or RED DSMC3 camera with a sharp 7″ display suitable for indoor or outdoor use. The kit includes ... Read more…",
         "bullets": []
       },
       "ru": {
-        "title": "Save $1,200 USD on the SmallHD Cine 7 RED RCP2 Monitor Kit for KOMODO/DSMC3",
-        "summary": "You can save $1,200 USD on the SmallHD Cine 7 RED RCP2 Monitor Kit for KOMODO/DSMC3 and purchase it for $1,399 USD. Key features The Cine 7 RED RCP2 Monitor Kit provides professional monitoring for your KOMODO or RED DSMC3 camera with a sharp 7″ display suitable for indoor or outdoor use. The kit includes ... Read more…",
+        "title": "Скидка $1,200 на комплект мониторов SmallHD Cine 7 RED RCP2 для KOMODO/DSMC3",
+        "summary": "Вы можете сэкономить $1,200 на комплекте мониторов SmallHD Cine 7 RED RCP2 для KOMODO/DSMC3 и приобрести его за $1,399. Ключевые особенности: комплект SmallHD Cine 7 RED RCP2 обеспечивает профессиональный мониторинг для вашей камеры KOMODO или RED DSMC3 с четким 7-дюймовым дисплеем, подходящим для использования в помещении или на улице. В комплект входит...",
         "bullets": []
       }
     },
@@ -398,7 +398,7 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-23",
       "url": "https://www.newsshooter.com/2026/12/22/pgytech-roller-air-camera-case-21/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PGYTECH Roller Air Camera Case 21",
         "summary": "PGYTECH is teasing a new upcoming Roller Air Camera Case 21 which is expected to be available in February 2027. The hard-shell rolling carry-on camera case features a rugged ribbed polycarbonate/hard-shell exterior sized for 21-inch international airline carry-on overhead bins. All we currently know is that the case ha…",
@@ -406,7 +406,7 @@
       },
       "ru": {
         "title": "PGYTECH Roller Air Camera Case 21",
-        "summary": "PGYTECH is teasing a new upcoming Roller Air Camera Case 21 which is expected to be available in February 2027. The hard-shell rolling carry-on camera case features a rugged ribbed polycarbonate/hard-shell exterior sized for 21-inch international airline carry-on overhead bins. All we currently know is that the case ha…",
+        "summary": "PGYTECH анонсировала новый Roller Air Camera Case 21, который ожидается в феврале 2027 года. Этот чехол для камеры с жестким корпусом и колесами выполнен из прочного ребристого поликарбоната и предназначен для перевозки в ручной клади в верхних отсеках самолетов размером до 21 дюйма. На данный момент известно лишь то, что чехол...",
         "bullets": []
       }
     },
@@ -417,7 +417,7 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-23",
       "url": "https://www.newsshooter.com/2026/12/22/atomos-atomos-12-9-0/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Atomos AtomOS 12.9.0",
         "summary": "Atomos has released AtomOS 12.9.0, which brings new features and enhancements to the Ninja RAW, Ninja TX GO and Ninja TX. The post Atomos AtomOS 12.9.0 appeared first on Newsshooter .",
@@ -425,7 +425,7 @@
       },
       "ru": {
         "title": "Atomos AtomOS 12.9.0",
-        "summary": "Atomos has released AtomOS 12.9.0, which brings new features and enhancements to the Ninja RAW, Ninja TX GO and Ninja TX. The post Atomos AtomOS 12.9.0 appeared first on Newsshooter .",
+        "summary": "Atomos выпустила AtomOS 12.9.0, которая добавляет новые функции и улучшения для Ninja RAW, Ninja TX GO и Ninja TX. Информация об Atomos AtomOS 12.9.0 впервые появилась на Newsshooter.",
         "bullets": []
       }
     },
@@ -436,7 +436,7 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-23",
       "url": "https://www.newsshooter.com/2026/12/22/blackmagic-design-atem-macro-editor/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Blackmagic Design ATEM Macro Editor",
         "summary": "Blackmagic Design has an ATEM Macro Editor (Beta) available that gives users a new way to build macros using simple drag-and-drop action blocks. Plus, you can even build macros using AI. It is part of the ATEM 11.1 Public Beta release, which can be downloaded here. ATEM 11.1 Public Beta This update adds new features ..…",
@@ -444,7 +444,7 @@
       },
       "ru": {
         "title": "Blackmagic Design ATEM Macro Editor",
-        "summary": "Blackmagic Design has an ATEM Macro Editor (Beta) available that gives users a new way to build macros using simple drag-and-drop action blocks. Plus, you can even build macros using AI. It is part of the ATEM 11.1 Public Beta release, which can be downloaded here. ATEM 11.1 Public Beta This update adds new features ..…",
+        "summary": "Blackmagic Design выпустила ATEM Macro Editor (Beta), который позволяет пользователям создавать макросы с помощью простых блоков действий в режиме drag-and-drop. Кроме того, теперь можно создавать макросы с помощью ИИ. Инструмент входит в состав Public Beta версии ATEM 11.1, которую можно скачать здесь. ATEM 11.1 Public Beta: это обновление добавляет новые функции...",
         "bullets": []
       }
     },
@@ -455,15 +455,15 @@
       "sourceName": "Rock Paper Shotgun",
       "date": "2026-12-23",
       "url": "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins",
         "summary": "Hollow Knight: Silksong is still damp from its recent, rather enjoyable paddle in the Sea of Sorrow expansion , but devs Team Cherry have just revealed the next one: Steelslayer . Promising \"lethal boss fights, new tools to expand your arsenal, awesome new music from Chris [Larkin],\" and more besides, it's releasing ne…",
         "bullets": []
       },
       "ru": {
-        "title": "Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins",
-        "summary": "Hollow Knight: Silksong is still damp from its recent, rather enjoyable paddle in the Sea of Sorrow expansion , but devs Team Cherry have just revealed the next one: Steelslayer . Promising \"lethal boss fights, new tools to expand your arsenal, awesome new music from Chris [Larkin],\" and more besides, it's releasing ne…",
+        "title": "В следующем дополнении Hollow Knight: Silksong под названием Steelslayer Hornet будут охотиться таинственные убийцы",
+        "summary": "Hollow Knight: Silksong еще не успела остыть после недавнего довольно приятного приключения в дополнении Sea of Sorrow, но разработчики Team Cherry уже анонсировали следующее: Steelslayer. Обещая «смертоносные битвы с боссами, новые инструменты для расширения арсенала, потрясающую новую музыку от Chris [Larkin]» и многое другое, оно выйдет в...",
         "bullets": []
       }
     },
@@ -474,15 +474,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-23",
       "url": "https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Gaming keyboard deals",
         "summary": "We test a lot of gaming keyboards, so let's find you a good deal on one.",
         "bullets": []
       },
       "ru": {
-        "title": "Gaming keyboard deals",
-        "summary": "We test a lot of gaming keyboards, so let's find you a good deal on one.",
+        "title": "Скидки на игровые клавиатуры",
+        "summary": "Мы тестируем множество игровых клавиатур, поэтому давайте подберем для вас выгодное предложение.",
         "bullets": []
       }
     },
@@ -493,15 +493,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-23",
       "url": "https://www.pcgamer.com/hardware/gaming-headsets/the-best-gaming-headset-deals-today-the-biggest-discounts-at-amazon-newegg-best-buy-and-beyond/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The best gaming headset deals today - the biggest discounts at Amazon, Newegg, Best Buy and beyond",
         "summary": "Don't underestimate how much more immersive a good headset can make your games.",
         "bullets": []
       },
       "ru": {
-        "title": "The best gaming headset deals today - the biggest discounts at Amazon, Newegg, Best Buy and beyond",
-        "summary": "Don't underestimate how much more immersive a good headset can make your games.",
+        "title": "Лучшие предложения на игровые гарнитуры сегодня — самые большие скидки в Amazon, Newegg, Best Buy и других магазинах",
+        "summary": "Не недооценивайте, насколько более иммерсивными могут стать ваши игры с хорошей гарнитурой.",
         "bullets": []
       }
     },
@@ -512,15 +512,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-23",
       "url": "https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "After Ace Combat 8, all I want is more time in the cockpit",
         "summary": "It's better up there.",
         "bullets": []
       },
       "ru": {
-        "title": "After Ace Combat 8, all I want is more time in the cockpit",
-        "summary": "It's better up there.",
+        "title": "После Ace Combat 8 мне хочется только больше времени в кабине",
+        "summary": "Там лучше.",
         "bullets": []
       }
     },
@@ -531,15 +531,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-23",
       "url": "https://www.pcgamer.com/hardware/gaming-mice/gaming-mouse-deals-the-biggest-discounts-on-logitech-razer-and-corsair-gaming-mice/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Gaming mouse deals 2026",
         "summary": "A new squeaker makes a big difference to your gaming setup.",
         "bullets": []
       },
       "ru": {
-        "title": "Gaming mouse deals 2026",
-        "summary": "A new squeaker makes a big difference to your gaming setup.",
+        "title": "Скидки на игровые мыши в 2026 году",
+        "summary": "Новый сквикер существенно меняет ваш игровой сетап.",
         "bullets": []
       }
     },
