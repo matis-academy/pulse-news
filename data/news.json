@@ -1975,15 +1975,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-23",
       "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\"",
         "summary": "After waiting for what feels like a bajillion years for one KOTOR remake to release, developer Saber Interactive has said the chances of another KOTOR remake are high - talking, of course, about Obsidian's Star Wars: Knights of the Old Republic 2. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\"",
-        "summary": "After waiting for what feels like a bajillion years for one KOTOR remake to release, developer Saber Interactive has said the chances of another KOTOR remake are high - talking, of course, about Obsidian's Star Wars: Knights of the Old Republic 2. Read more",
+        "title": "После многолетнего ожидания ремейка KOTOR CEO Saber Interactive заявил, что возрождение Star Wars: Knights of the Old Republic 2 «более вероятно, чем нет»",
+        "summary": "После того как фанаты годами ждали выхода ремейка KOTOR, разработчик Saber Interactive заявил о высокой вероятности создания еще одного ремейка — разумеется, речь идет о Star Wars: Knights of the Old Republic 2 от Obsidian.",
         "bullets": []
       }
     },
@@ -1994,15 +1994,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-23",
       "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
         "summary": "Félix \"xQc\" Lengyel, the former Overwatch pro turned general streamer, is facing backlash after AI-cloning an indie game live on camera to his large audience. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
-        "summary": "Félix \"xQc\" Lengyel, the former Overwatch pro turned general streamer, is facing backlash after AI-cloning an indie game live on camera to his large audience. Read more",
+        "title": "Волна критики в адрес популярного стримера xQc за демонстрацию ИИ-клона инди-игры в прямом эфире",
+        "summary": "Félix \"xQc\" Lengyel, бывший профессиональный игрок в Overwatch, ставший популярным стримером, столкнулся с критикой после того, как продемонстрировал ИИ-клон инди-игры в прямом эфире перед своей огромной аудиторией. Подробнее",
         "bullets": []
       }
     },
@@ -2013,15 +2013,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-23",
       "url": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
         "summary": "The US Federal Trade Commission (FTC), alongside the American states of Utah and Pennsylvania, are suing the Roblox Corporation for putting children at risk of online sexual predation, as well as deceiving users of safety and control features, and violating the privacy of children. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
-        "summary": "The US Federal Trade Commission (FTC), alongside the American states of Utah and Pennsylvania, are suing the Roblox Corporation for putting children at risk of online sexual predation, as well as deceiving users of safety and control features, and violating the privacy of children. Read more",
+        "title": "US Federal Trade Commission подала в суд на Roblox за подвергание детей риску онлайн-эксплуатации",
+        "summary": "US Federal Trade Commission (FTC) совместно с штатами Utah и Pennsylvania подала в суд на Roblox Corporation за подвергание детей риску онлайн-эксплуатации, введение пользователей в заблуждение относительно функций безопасности и контроля, а также нарушение конфиденциальности детей. Подробнее",
         "bullets": []
       }
     },
@@ -2032,15 +2032,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-23",
       "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone",
         "summary": "Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold, publisher Playstack has announced. The game, released in August on PC, PS5 and Xbox Series X/S, achieved the sales milestone in four months. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone",
-        "summary": "Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold, publisher Playstack has announced. The game, released in August on PC, PS5 and Xbox Series X/S, achieved the sales milestone in four months. Read more",
+        "title": "Mortal Shell 2, один из самых брутальных Soulslike, достиг «невероятно вознаграждающей» отметки продаж",
+        "summary": "Издатель Playstack объявил, что брутальная action RPG Mortal Shell 2 превысила отметку в 1 миллион проданных копий. Игра, вышедшая в августе на PC, PS5 и Xbox Series X/S, достигла этого показателя за четыре месяца. Подробнее",
         "bullets": []
       }
     },
@@ -5661,15 +5661,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-22",
       "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Meta is glasslighting me on smart glasses privacy",
         "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystand…",
         "bullets": []
       },
       "ru": {
-        "title": "Meta is glasslighting me on smart glasses privacy",
-        "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystand…",
+        "title": "Meta занимается «гласслайтингом» в вопросах приватности умных очков",
+        "summary": "В прошлом месяце я получил странное письмо от Meta. Представитель компании Thomas Richards сообщил мне, что на протяжении многих лет компания включала в свои умные очки уникальную функцию конфиденциальности — ту, которая должна была успокоить защитников приватности и обеспокоенных потребителей. Он сказал, что эта функция автоматически скрывает лица и окружающих...",
         "bullets": []
       }
     },
