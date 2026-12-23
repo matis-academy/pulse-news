@@ -550,15 +550,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-23",
       "url": "https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "My favorite game this year is a timely reminder about the importance of human connection",
         "summary": "Art is an attempt to connect, and I'm thankful I answered Schrödinger's Call.",
         "bullets": []
       },
       "ru": {
-        "title": "My favorite game this year is a timely reminder about the importance of human connection",
-        "summary": "Art is an attempt to connect, and I'm thankful I answered Schrödinger's Call.",
+        "title": "Моя любимая игра этого года — своевременное напоминание о важности человеческих связей",
+        "summary": "Искусство — это попытка установить контакт, и я рад, что ответил на Call от Schrödinger",
         "bullets": []
       }
     },
@@ -569,15 +569,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-23",
       "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
         "summary": "The sort of casual FPS that's become far too rare.",
         "bullets": []
       },
       "ru": {
-        "title": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
-        "summary": "The sort of casual FPS that's become far too rare.",
+        "title": "Steam mini-hit Standard Procedures — это FPS про переговоры с заложниками с «разболтанными» ragdoll-физиками",
+        "summary": "Тот самый казуальный FPS, который стал слишком редким.",
         "bullets": []
       }
     },
@@ -588,15 +588,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-23",
       "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
         "summary": "Project G.G, the superhero game being developed by PlatinumGames, which was originally announced back in 2020 but has been missing in action ever since , has been placed into suspended development. While not cancelled outright, PlatinumGames has moved onto making other projects. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
-        "summary": "Project G.G, the superhero game being developed by PlatinumGames, which was originally announced back in 2020 but has been missing in action ever since , has been placed into suspended development. While not cancelled outright, PlatinumGames has moved onto making other projects. Read more",
+        "title": "PlatinumGames приостанавливает разработку супергеройской игры Project G.G после «фундаментального переосмысления» подхода студии к созданию игр",
+        "summary": "Разработка Project G.G — супергеройской игры от PlatinumGames, которая была анонсирована еще в 2020 году, но с тех пор не появлялась в новостях, приостановлена. Хотя проект не был отменен полностью, PlatinumGames переключилась на другие задачи. Подробнее",
         "bullets": []
       }
     },
@@ -607,15 +607,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-23",
       "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has \"no idea\" why the logo appeared on a leaked Xbox trailer",
         "summary": "Prior to its official reveal at The Game Awards 2026 , the Star Wars: Knights of the Old Republic Remake suffered a pretty major leak . The game's Microsoft Store page went up early, revealing the story details, the new real-time combat system, the first screenshots and - the big one - the full reveal trailer. Read mor…",
         "bullets": []
       },
       "ru": {
-        "title": "Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has \"no idea\" why the logo appeared on a leaked Xbox trailer",
-        "summary": "Prior to its official reveal at The Game Awards 2026 , the Star Wars: Knights of the Old Republic Remake suffered a pretty major leak . The game's Microsoft Store page went up early, revealing the story details, the new real-time combat system, the first screenshots and - the big one - the full reveal trailer. Read mor…",
+        "title": "Star Wars KOTOR Remake не появится в Game Pass в первый день — Saber «не знает», почему логотип появился в утекшем трейлере Xbox",
+        "summary": "Перед официальным анонсом на The Game Awards 2026 проект Star Wars: Knights of the Old Republic Remake подвергся довольно масштабной утечке. Страница игры в Microsoft Store появилась раньше срока, раскрыв детали сюжета, новую систему боя в реальном времени, первые скриншоты и — самое главное — полный анонсовый трейлер. Читайте подробнее…",
         "bullets": []
       }
     },
