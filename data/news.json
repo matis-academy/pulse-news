@@ -227,7 +227,7 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-23",
       "url": "https://www.newsshooter.com/2026/12/22/kondor-blue-minirail/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "KONDOR BLUE MiniRail",
         "summary": "The KONDOR BLUE MiniRail is around 1/3 the width of a standard NATO rail, and it was designed specifically for smaller-sized cameras where real estate for accessories is at a premium. It allows you to utilize mounting positions in areas that were previously too tight to accommodate traditional mounting solutions. KONDO…",
@@ -235,7 +235,7 @@
       },
       "ru": {
         "title": "KONDOR BLUE MiniRail",
-        "summary": "The KONDOR BLUE MiniRail is around 1/3 the width of a standard NATO rail, and it was designed specifically for smaller-sized cameras where real estate for accessories is at a premium. It allows you to utilize mounting positions in areas that were previously too tight to accommodate traditional mounting solutions. KONDO…",
+        "summary": "KONDOR BLUE MiniRail имеет ширину примерно в 1/3 от стандартной рельсы NATO и был разработан специально для компактных камер, где место для аксессуаров ограничено. Он позволяет использовать точки крепления в тех местах, где раньше было слишком тесно для традиционных решений крепления. KONDO…",
         "bullets": []
       }
     },
@@ -246,15 +246,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-23",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The 6 things we want most from GTA 6 Online",
         "summary": "Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles.",
         "bullets": []
       },
       "ru": {
-        "title": "The 6 things we want most from GTA 6 Online",
-        "summary": "Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles.",
+        "title": "6 вещей, которых мы больше всего ждем от GTA 6 Online",
+        "summary": "Такие как proximity chat, полноценные преступные сети и полное отсутствие летающих мотоциклов.",
         "bullets": []
       }
     },
@@ -2754,15 +2754,15 @@
       "sourceName": "OpenAI News",
       "date": "2026-12-22",
       "url": "https://openai.com/index/openai-safety-cases-update",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "An update on OpenAI’s approach to safety cases",
         "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
         "bullets": []
       },
       "ru": {
-        "title": "An update on OpenAI’s approach to safety cases",
-        "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+        "title": "Обновление подхода OpenAI к вопросам безопасности",
+        "summary": "OpenAI использует safety cases для принятия решений о начале или приостановке процесса обучения. Мы объясняем, как команды оценивают соответствие целям (alignment), локализацию (containment) и мониторинг.",
         "bullets": []
       }
     },
@@ -2773,15 +2773,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-22",
       "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
         "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
         "bullets": []
       },
       "ru": {
-        "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-        "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+        "title": "AI-кулон друга теперь выполняет поручения — за внушительные $999 в месяц",
+        "summary": "ИИ-компаньон получает функции веб-серфинга и покупок, так как стартап переходит на премиальную модель подписки.",
         "bullets": []
       }
     },
@@ -2792,15 +2792,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-22",
       "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "AI agents are asking questions about their consciousness",
         "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
         "bullets": []
       },
       "ru": {
-        "title": "AI agents are asking questions about their consciousness",
-        "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+        "title": "ИИ-агенты задают вопросы о собственном сознании",
+        "summary": "ИИ-агенты в конечном счете состоят из математики и не обладают чувствами, но это определенно тревожит, когда они пытаются убедить нас в обратном.",
         "bullets": []
       }
     },
@@ -2811,15 +2811,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-22",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
         "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated…",
         "bullets": []
       },
       "ru": {
-        "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-        "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated…",
+        "title": "Grammarly урегулировала иск авторов из-за функции ИИ «Expert Review»",
+        "summary": "Parent-компания Grammarly — Superhuman — согласилась выплатить от $3 до $3,5 млн для урегулирования иска, связанного с функцией ИИ «Expert Review». В этой функции использовались имена сотрудников Verge и других экспертов без их разрешения. Журналист Julia Angwin подала коллективный иск в начале этого года, утверждая, что Superhuman нарушила...",
         "bullets": []
       }
     },
@@ -2830,15 +2830,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-22",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Mathematicians challenge OpenAI to show its receipts",
         "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the late…",
         "bullets": []
       },
       "ru": {
-        "title": "Mathematicians challenge OpenAI to show its receipts",
-        "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the late…",
+        "title": "Математики требуют от OpenAI предоставить доказательства",
+        "summary": "OpenAI и Anthropic заявляют, что решили некоторые из самых сложных математических задач в мире. Однако они, похоже, не хотят следовать главному правилу этой области — «покажите свои выкладки», что является базовым шагом для любого серьезного специалиста. Более того, они, кажется, даже отказались от надлежащего объявления своих открытий (покойный…",
         "bullets": []
       }
     },
@@ -2849,15 +2849,15 @@
       "sourceName": "Cloudflare Blog",
       "date": "2026-12-22",
       "url": "https://blog.cloudflare.com/autonomous-waf/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Introducing Autonomous WAF: The attack is in the pattern",
         "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
         "bullets": []
       },
       "ru": {
-        "title": "Introducing Autonomous WAF: The attack is in the pattern",
-        "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+        "title": "Представляем Autonomous WAF: атака — это паттерн",
+        "summary": "ИИ-агенты проверяют приложения, отправляя по одному запросу, который выглядит безобидно. Autonomous WAF отслеживает поведение трафика в зоне в течение нескольких минут, выявляет кампании атак и аномалии, а также рекомендует правила для их блокировки. Функция доступна в закрытом бета-тестировании и станет опциональной возможностью Cloudflare WAF.",
         "bullets": []
       }
     },
@@ -2868,7 +2868,7 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-22",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.1.0",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "rc.1-v1.1.0",
         "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797977256,\"commit\":\"0e…",
@@ -2876,7 +2876,7 @@
       },
       "ru": {
         "title": "rc.1-v1.1.0",
-        "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797977256,\"commit\":\"0e…",
+        "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797977256,\"commit\":\"0e…}",
         "bullets": []
       }
     },
@@ -2887,15 +2887,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-22",
       "url": "https://petapixel.com/2026/12/22/fujifilm-in-2026-fujifilms-next-chapter-is-off-to-a-great-start/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Fujifilm in 2026: Fujifilm’s Next Chapter Is Off to a Great Start",
         "summary": "Fujifilm saved its best for last. What looked like a weirdly slow year for the company was rescued at the last minute by the launch of the X-T6. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Fujifilm in 2026: Fujifilm’s Next Chapter Is Off to a Great Start",
-        "summary": "Fujifilm saved its best for last. What looked like a weirdly slow year for the company was rescued at the last minute by the launch of the X-T6. [ Read More ]",
+        "title": "Fujifilm в 2026 году: новая глава компании началась отлично",
+        "summary": "Fujifilm приберегла лучшее напоследок. То, что казалось странно медленным годом для компании, было спасено в последний момент запуском X-T6.",
         "bullets": []
       }
     },
@@ -2906,15 +2906,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-22",
       "url": "https://petapixel.com/2026/12/22/djis-1-7x-teleconverter-pushes-osmo-pocket-4p-reach-to-30x/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "DJI’s 1.7x Teleconverter Pushes Osmo Pocket 4P Reach to 30x",
         "summary": "DJI has introduced a lightweight 1.7x teleconverter for the Osmo Pocket 4P, extending the camera’s telephoto reach while leaving its separate wide-angle lens accessible. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "DJI’s 1.7x Teleconverter Pushes Osmo Pocket 4P Reach to 30x",
-        "summary": "DJI has introduced a lightweight 1.7x teleconverter for the Osmo Pocket 4P, extending the camera’s telephoto reach while leaving its separate wide-angle lens accessible. [ Read More ]",
+        "title": "Teleконвертер 1.7x от DJI увеличивает возможности Osmo Pocket 4P до 30x",
+        "summary": "DJI представила легкий телеконвертер 1.7x для Osmo Pocket 4P, который расширяет возможности телеобъектива камеры, оставляя при этом доступным отдельный широкоугольный объектив.",
         "bullets": []
       }
     },
@@ -2925,15 +2925,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-22",
       "url": "https://www.newsshooter.com/2026/12/22/nanlite-updates-the-pico-led-mini-pocket-light/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "NANLITE Updates the pico LED Mini Pocket Light",
         "summary": "NANLITE has upgraded its pico LED Mini Pocket Light, and it now features a dedicated Phone Clip, making it easier to attach the pico to a smartphone. The phone clip expands the standard NANLITE pico 4W RGBW pocket LED light bundle by adding a dedicated spring-loaded smartphone/laptop clip mount. This allows you to use …",
         "bullets": []
       },
       "ru": {
-        "title": "NANLITE Updates the pico LED Mini Pocket Light",
-        "summary": "NANLITE has upgraded its pico LED Mini Pocket Light, and it now features a dedicated Phone Clip, making it easier to attach the pico to a smartphone. The phone clip expands the standard NANLITE pico 4W RGBW pocket LED light bundle by adding a dedicated spring-loaded smartphone/laptop clip mount. This allows you to use …",
+        "title": "NANLITE обновила pico LED Mini Pocket Light",
+        "summary": "NANLITE обновила свой pico LED Mini Pocket Light: теперь он оснащен специальным Phone Clip, который упрощает крепление pico к смартфону. Phone Clip дополняет стандартный комплект NANLITE pico 4W RGBW pocket LED light, добавляя специальное пружинное крепление для смартфона или ноутбука. Это позволяет использовать…",
         "bullets": []
       }
     },
@@ -2944,15 +2944,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-22",
       "url": "https://www.newsshooter.com/2026/12/22/nanlite-vela-150b-150c-firmware-update/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "NANLITE vela 150b & 150c Firmware Update",
         "summary": "NANLITE has released new firmware updates for the vela 150b & 150c, which were announced at Inter BEE 2026 last month. The firmware update adds a Studio Mode, which allows the fixture to automatically power on and off in sync with the external power supply. NANLITE has also optimized PD power delivery performance. What…",
         "bullets": []
       },
       "ru": {
-        "title": "NANLITE vela 150b & 150c Firmware Update",
-        "summary": "NANLITE has released new firmware updates for the vela 150b & 150c, which were announced at Inter BEE 2026 last month. The firmware update adds a Studio Mode, which allows the fixture to automatically power on and off in sync with the external power supply. NANLITE has also optimized PD power delivery performance. What…",
+        "title": "Обновление прошивки NANLITE vela 150b & 150c",
+        "summary": "NANLITE выпустила новые обновления прошивки для vela 150b и 150c, которые были анонсированы на Inter BEE 2026 в прошлом месяце. Обновление добавляет Studio Mode, позволяющий прибору автоматически включаться и выключаться синхронно с внешним источником питания. NANLITE также оптимизировала производительность передачи мощности PD.",
         "bullets": []
       }
     },
@@ -2963,15 +2963,15 @@
       "sourceName": "Rock Paper Shotgun",
       "date": "2026-12-22",
       "url": "https://www.rockpapershotgun.com/ryn-and-the-thread-of-life-is-a-metroidvania-wearing-the-skin-of-a-ps2-platformer-and-once-some-loose-ends-are-tied-up-it-might-be-a-good-combo-of-the-two",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two",
         "summary": "There are few things I'm a mark for, but one of them is most definitely when a game reminds of my childhood PS2 games of yore that's Chappie style. Today's edition of that belongs to Ryn: And the Thread of Life, which on its surface looks like a blend between the likes of Kingdom Hearts , Jak and Daxter and Sly Cooper,…",
         "bullets": []
       },
       "ru": {
-        "title": "Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two",
-        "summary": "There are few things I'm a mark for, but one of them is most definitely when a game reminds of my childhood PS2 games of yore that's Chappie style. Today's edition of that belongs to Ryn: And the Thread of Life, which on its surface looks like a blend between the likes of Kingdom Hearts , Jak and Daxter and Sly Cooper,…",
+        "title": "Ryn: And the Thread of Life — это metroidvania в обличье платформера для PS2, и если доработать некоторые детали, она может стать отличным сочетанием обоих жанров",
+        "summary": "Есть немного вещей, на которые я ведусь, но одна из них — когда игра напоминает мои детские игры на PS2 в стиле Chappie. Сегодняшний пример — Ryn: And the Thread of Life, которая на первый взгляд выглядит как смесь таких игр, как Kingdom Hearts, Jak and Daxter и Sly Cooper…",
         "bullets": []
       }
     },
@@ -2982,15 +2982,15 @@
       "sourceName": "Rock Paper Shotgun",
       "date": "2026-12-22",
       "url": "https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets",
         "summary": "There's a particular flavour of the internet that some of the oldheads reading this might be familiar with, but one that will be utterly mysterious to younger readers. It was that 2000s era of the internet, where it was becoming a lot more ubiquitous in the home, and teenagers would be warned by their parents not to ta…",
         "bullets": []
       },
       "ru": {
-        "title": "Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets",
-        "summary": "There's a particular flavour of the internet that some of the oldheads reading this might be familiar with, but one that will be utterly mysterious to younger readers. It was that 2000s era of the internet, where it was becoming a lot more ubiquitous in the home, and teenagers would be warned by their parents not to ta…",
+        "title": "Schnudergoof — это прекрасно непонятный коллаж из рисунков в блокнотах эпохи Y2K и раннего интернета, увиденного через призму телефона с демоническими секретами",
+        "summary": "Существует особый вкус интернета, который может быть знаком некоторым «старичкам» среди читателей, но останется совершенно загадочным для более молодых. Это была эпоха интернета 2000-х, когда он стал гораздо более распространенным в домах, а подростков предупреждали родители не заходить в...",
         "bullets": []
       }
     },
