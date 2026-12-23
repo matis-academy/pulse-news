@@ -3001,15 +3001,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-22",
       "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Lost Ark players, it's time to get ready for the big handover in January",
         "summary": "The MMO is changing hands in just a few weeks, and new publisher Smilegate wants everyone to know what to expect.",
         "bullets": []
       },
       "ru": {
-        "title": "Lost Ark players, it's time to get ready for the big handover in January",
-        "summary": "The MMO is changing hands in just a few weeks, and new publisher Smilegate wants everyone to know what to expect.",
+        "title": "Игрокам Lost Ark пора готовиться к большой передаче прав в январе",
+        "summary": "MMO сменит владельца всего через несколько недель, и новый издатель Smilegate хочет, чтобы все знали, чего ожидать.",
         "bullets": []
       }
     },
@@ -3020,15 +3020,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-22",
       "url": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "FTC sues Roblox over 'empty promises' about child safety",
         "summary": "The latest headache for Roblox and CEO David Baszucki alleges that despite its promises, the platform \"made deliberate design choices that prioritized user interaction and revenue over child safety.\"",
         "bullets": []
       },
       "ru": {
-        "title": "FTC sues Roblox over 'empty promises' about child safety",
-        "summary": "The latest headache for Roblox and CEO David Baszucki alleges that despite its promises, the platform \"made deliberate design choices that prioritized user interaction and revenue over child safety.\"",
+        "title": "FTC подает в суд на Roblox за «пустые обещания» в области безопасности детей",
+        "summary": "В новом иске против Roblox и CEO David Baszucki утверждается, что, несмотря на обещания компании, платформа «сознательно принимала дизайнерские решения, в которых приоритет отдавался взаимодействию пользователей и доходу, а не безопасности детей».",
         "bullets": []
       }
     },
