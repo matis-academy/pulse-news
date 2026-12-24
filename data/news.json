@@ -1424,15 +1424,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-24",
       "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "2026 was the year I got into MOBAs, but only one managed to stick",
         "summary": "Deadlock is overcomplicated and confusing. It's also the only MOBA I've ever enjoyed.",
         "bullets": []
       },
       "ru": {
-        "title": "2026 was the year I got into MOBAs, but only one managed to stick",
-        "summary": "Deadlock is overcomplicated and confusing. It's also the only MOBA I've ever enjoyed.",
+        "title": "2026 год стал моим годом знакомства с MOBA, но только одна игра смогла меня удержать",
+        "summary": "Deadlock слишком сложная и запутанная. Но это единственная MOBA, которая мне когда-либо понравилась.",
         "bullets": []
       }
     },
@@ -1443,15 +1443,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-24",
       "url": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
         "summary": "Consider this our apology for 2025.",
         "bullets": []
       },
       "ru": {
-        "title": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
-        "summary": "Consider this our apology for 2025.",
+        "title": "Наш список GOTY 2026 — лучший, потому что в него вошли сразу 3 стратегии",
+        "summary": "Считайте это нашим извинением за 2025 год.",
         "bullets": []
       }
     },
@@ -1462,15 +1462,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-24",
       "url": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
         "summary": "With the software and hardware sewn up it looked like a done deal, but the only pieces of Valve tech you can buy today are the ones you really shouldn't.",
         "bullets": []
       },
       "ru": {
-        "title": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
-        "summary": "With the software and hardware sewn up it looked like a done deal, but the only pieces of Valve tech you can buy today are the ones you really shouldn't.",
+        "title": "Я по глупости подумал, что полная экосистема Valve может завершить развитие PC-гейминга в этом году",
+        "summary": "С учетом программного и аппаратного обеспечения всё казалось решенным вопросом, но единственные части технологий Valve, которые можно купить сегодня, — это те, которые вам действительно не стоит покупать.",
         "bullets": []
       }
     },
@@ -1481,15 +1481,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-24",
       "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
         "summary": "Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many polished and well-received games. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
-        "summary": "Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many polished and well-received games. Read more",
+        "title": "В чем секрет недавнего успеха Capcom? Хороший QA, говорит компания — это «огромный фактор, позволяющий Capcom делать то, что она делает»",
+        "summary": "Сотрудники Quality Assurance часто остаются незамеченными героями разработки игр, но Capcom полагается на них и хвалит их за помощь в выпуске стольких отполированных и высоко оцененных проектов. Подробнее",
         "bullets": []
       }
     },
@@ -1500,15 +1500,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-24",
       "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
         "summary": "As 2026 comes to a close, AI-powered malware attacks have taken two more victims: the Steam Workshop page for indie top-down shooter Brotato, and beloved ROM website Vimm's Lair. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
-        "summary": "As 2026 comes to a close, AI-powered malware attacks have taken two more victims: the Steam Workshop page for indie top-down shooter Brotato, and beloved ROM website Vimm's Lair. Read more",
+        "title": "Gen-AI вредоносное ПО атаковало еще две жертвы в конце 2026 года, включая популярный сайт с ROM и страницу Steam Workshop инди-игры",
+        "summary": "В конце 2026 года атаки вредоносного ПО на базе ИИ затронули еще две цели: страницу Steam Workshop инди-шутера Brotato и популярный сайт с ROM Vimm's Lair. Подробнее",
         "bullets": []
       }
     },
