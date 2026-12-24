@@ -227,15 +227,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-24",
       "url": "https://www.newsshooter.com/2026/12/23/owc-usb4-portable-dock-review/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "OWC USB4 Portable Dock Review",
         "summary": "The new OWC USB4 Portable Dock was designed for people who travel and need to add additional connectivity to a laptop. The dock supports dual monitors, fast data transfers, wired networking, and pass-through charging, all through one cable. It looks to be a good bus-powered solution at an affordable price. Key features…",
         "bullets": []
       },
       "ru": {
-        "title": "OWC USB4 Portable Dock Review",
-        "summary": "The new OWC USB4 Portable Dock was designed for people who travel and need to add additional connectivity to a laptop. The dock supports dual monitors, fast data transfers, wired networking, and pass-through charging, all through one cable. It looks to be a good bus-powered solution at an affordable price. Key features…",
+        "title": "Обзор OWC USB4 Portable Dock",
+        "summary": "Новый OWC USB4 Portable Dock предназначен для тех, кто часто путешествует и нуждается в дополнительных портах для ноутбука. Док-станция поддерживает работу с двумя мониторами, быструю передачу данных, проводное сетевое соединение и сквозную зарядку — и всё это через один кабель. Устройство выглядит как достойное решение с питанием от шины по доступной цене. Ключевые особенности…",
         "bullets": []
       }
     },
@@ -2678,15 +2678,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-23",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
         "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
         "bullets": []
       },
       "ru": {
-        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-        "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+        "title": "Sam Altman предлагает создать новое федеральное агентство и заявляет, что безопасность ИИ «требует внимания федерального правительства»",
+        "summary": "\"Модели теперь умнее людей в некоторых важных аспектах\", — написал Altman в посте в X.",
         "bullets": []
       }
     },
@@ -2697,15 +2697,15 @@
       "sourceName": "Cloudflare Blog",
       "date": "2026-12-23",
       "url": "https://blog.cloudflare.com/tepd-disaggregation/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
         "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
         "bullets": []
       },
       "ru": {
-        "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
-        "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+        "title": "Дальше, чем prefill-decode: масштабирование open-weight мультимодальных LLM с помощью TEPD-дисагрегации",
+        "summary": "Стандартная дисагрегация prefill-decode недостаточно эффективна для масштабируемого обслуживания мультимодальных LLM. Рассказываем, как мы дисагрегировали токенизатор и vision encoder для обеспечения более эффективной маршрутизации и повышения пропускной способности.",
         "bullets": []
       }
     },
@@ -2716,7 +2716,7 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-23",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent v1.1.0 — The Marquee Release",
         "summary": "Hermes Agent v1.1.0 — The Marquee Release Release Date: December 23, 2026 Since v1.0.0: ~9,880 commits · ~2,250 merged PRs · ~12,850 files changed · ~993,000 insertions · ~435,000 deletions · ~810 issues closed · 850+ contributors The Marquee Release. v1.0 put Hermes on Olympus. v1.1 puts you and what you make on the m…",
@@ -2724,7 +2724,7 @@
       },
       "ru": {
         "title": "Hermes Agent v1.1.0 — The Marquee Release",
-        "summary": "Hermes Agent v1.1.0 — The Marquee Release Release Date: December 23, 2026 Since v1.0.0: ~9,880 commits · ~2,250 merged PRs · ~12,850 files changed · ~993,000 insertions · ~435,000 deletions · ~810 issues closed · 850+ contributors The Marquee Release. v1.0 put Hermes on Olympus. v1.1 puts you and what you make on the m…",
+        "summary": "Hermes Agent v1.1.0 — The Marquee Release\nДата выхода: 23 декабря 2026 года\nС версии v1.0.0: ~9 880 коммитов · ~2 250 объединенных PR · ~12 850 измененных файлов · ~993 000 вставок · ~435 000 удалений · ~810 закрытых issue · более 850 контрибьюторов\nThe Marquee Release. v1.0 вывел Hermes на Olympus. v1.1 выводит вас и то, что вы создаете, на m…",
         "bullets": []
       }
     },
@@ -2735,7 +2735,7 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-23",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.2-v1.1.0",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "rc.2-v1.1.0",
         "summary": "{\"attempt\":2,\"autopublish\":false,\"claimEpoch\":1798053339,\"commit\":\"06…",
@@ -2743,7 +2743,7 @@
       },
       "ru": {
         "title": "rc.2-v1.1.0",
-        "summary": "{\"attempt\":2,\"autopublish\":false,\"claimEpoch\":1798053339,\"commit\":\"06…",
+        "summary": "{\"attempt\":2,\"autopublish\":false,\"claimEpoch\":1798053339,\"commit\":\"06…}",
         "bullets": []
       }
     },
@@ -2754,15 +2754,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-23",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261223T203905Z-v1.1.0",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent canary canary.20261223T203905Z-v1.1.0",
         "summary": "Hermes Agent v1.1.0+canary.20261223T203905Z (canary.20261223T203905Z-v1.1.0) Release Date: December 23, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent canary canary.20261223T203905Z-v1.1.0",
-        "summary": "Hermes Agent v1.1.0+canary.20261223T203905Z (canary.20261223T203905Z-v1.1.0) Release Date: December 23, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "title": "Выход Hermes Agent canary canary.20261223T203905Z-v1.1.0",
+        "summary": "Дата выхода Hermes Agent v1.1.0+canary.20261223T203905Z (canary.20261223T203905Z-v1.1.0): 23 декабря 2026 года. Скачать для Hermes Desktop: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления)",
         "bullets": []
       }
     },
@@ -2773,7 +2773,7 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-23",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/abandoned-rc.1-v1.1.0",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "abandoned-rc.1-v1.1.0",
         "summary": "{\"attempt\":1,\"attemptRef\":\"rc.1-v1.1.0\",\"schema\":1,\"version\":\"1.1.0\"}",
@@ -2792,15 +2792,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-23",
       "url": "https://petapixel.com/2026/12/23/nikon-in-2026-a-strong-year-headlined-by-the-z70/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Nikon in 2026: A Strong Year Headlined by the Z70",
         "summary": "Nikon had a strong 2026, headlined by the Z70 released earlier this month. Still, the company's success relied on more than a single new camera - this was a good year for the company overall. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Nikon in 2026: A Strong Year Headlined by the Z70",
-        "summary": "Nikon had a strong 2026, headlined by the Z70 released earlier this month. Still, the company's success relied on more than a single new camera - this was a good year for the company overall. [ Read More ]",
+        "title": "Nikon в 2026 году: сильный год под знаком Z70",
+        "summary": "2026 год стал успешным для Nikon, главным событием которого стал релиз Z70 в начале этого месяца. Тем не менее, успех компании зависел не только от одной новой камеры — это был хороший год для компании в целом.",
         "bullets": []
       }
     },
@@ -2811,15 +2811,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-23",
       "url": "https://petapixel.com/2026/12/23/photographers-gain-some-clarity-after-sony-pulls-bid-to-buy-tamron/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Photographers Gain Some Clarity After Sony Pulls Bid to Buy Tamron",
         "summary": "Earlier this week, news broke that Sony was withdrawing its proposal to acquire Tamron. Both companies have since commented on the matter, leaving photographers wondering: what now? [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Photographers Gain Some Clarity After Sony Pulls Bid to Buy Tamron",
-        "summary": "Earlier this week, news broke that Sony was withdrawing its proposal to acquire Tamron. Both companies have since commented on the matter, leaving photographers wondering: what now? [ Read More ]",
+        "title": "Фотографы получили разъяснения после того, как Sony отозвала предложение о покупке Tamron",
+        "summary": "На этой неделе стало известно, что Sony отзывает свое предложение о поглощении Tamron. Обе компании уже прокомментировали ситуацию, оставив фотографов с вопросом: что дальше?",
         "bullets": []
       }
     },
@@ -2830,15 +2830,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-23",
       "url": "https://petapixel.com/2026/12/23/darkroom-update-adds-avif-and-jpeg-xl-export-video-editing-tools-and-more/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Darkroom Update Adds AVIF and JPEG XL Export, Video Editing Tools, and More",
         "summary": "Darkroom has released a major update that adds new export options, sharper before-and-after comparisons, video editing tools, and support for sharing presets as standalone files. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Darkroom Update Adds AVIF and JPEG XL Export, Video Editing Tools, and More",
-        "summary": "Darkroom has released a major update that adds new export options, sharper before-and-after comparisons, video editing tools, and support for sharing presets as standalone files. [ Read More ]",
+        "title": "Обновление Darkroom добавляет экспорт в AVIF и JPEG XL, инструменты для видеомонтажа и многое другое",
+        "summary": "Darkroom выпустил крупное обновление, в котором появились новые варианты экспорта, более четкое сравнение «до и после», инструменты для редактирования видео и поддержка возможности делиться пресетами как отдельными файлами.",
         "bullets": []
       }
     },
@@ -2849,15 +2849,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-23",
       "url": "https://www.newsshooter.com/2026/12/23/tilta-camera-cage-for-osmo-360-ii-with-horizontal-mounting-kit/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Tilta Camera Cage for Osmo 360 II with Horizontal Mounting Kit",
         "summary": "The Tilta Camera Cage for Osmo 360 II with Horizontal Mounting Kit was designed to not only protect the DJI Osmo 360 II, but to also expand mounting options. The cage features an aerospace-grade aluminum alloy construction with silicone padding, and it weighs in at 36.8g / 1.3 oz. It protects the camera without obstruc…",
         "bullets": []
       },
       "ru": {
-        "title": "Tilta Camera Cage for Osmo 360 II with Horizontal Mounting Kit",
-        "summary": "The Tilta Camera Cage for Osmo 360 II with Horizontal Mounting Kit was designed to not only protect the DJI Osmo 360 II, but to also expand mounting options. The cage features an aerospace-grade aluminum alloy construction with silicone padding, and it weighs in at 36.8g / 1.3 oz. It protects the camera without obstruc…",
+        "title": "Tilta Camera Cage для Osmo 360 II с горизонтальным монтажным комплектом",
+        "summary": "Tilta Camera Cage для Osmo 360 II с горизонтальным монтажным комплектом предназначен не только для защиты DJI Osmo 360 II, но и для расширения возможностей крепления. Кейдж выполнен из авиационного алюминиевого сплава с силиконовыми вставками и весит 36,8 г (1,3 унции). Он защищает камеру, не ограничивая...",
         "bullets": []
       }
     },
@@ -2868,15 +2868,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-23",
       "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
         "summary": "It had 87% positive user reviews, so it was probably one of the good ones.",
         "bullets": []
       },
       "ru": {
-        "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
-        "summary": "It had 87% positive user reviews, so it was probably one of the good ones.",
+        "title": "Игру Lego Incredibles удалили из Steam в разгар распродажи со скидкой 95%",
+        "summary": "У неё было 87% положительных отзывов пользователей, так что она, вероятно, была одной из хороших.",
         "bullets": []
       }
     },
@@ -2887,15 +2887,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-23",
       "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
         "summary": "The suspension is temporary, but going forward Brotato mods will have to be approved by the game's developers before they're made available to the public.",
         "bullets": []
       },
       "ru": {
-        "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
-        "summary": "The suspension is temporary, but going forward Brotato mods will have to be approved by the game's developers before they're made available to the public.",
+        "title": "Brotato приостанавливает поддержку Steam Workshop из-за вредоносных модов, созданных с помощью ИИ: «Мы опасались за безопасность игроков с модами»",
+        "summary": "Приостановка временная, но в дальнейшем моды для Brotato будут проходить проверку разработчиками игры перед тем, как стать доступными для публики.",
         "bullets": []
       }
     },
@@ -2906,15 +2906,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-23",
       "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
         "summary": "To make amends for anyone who had to suffer through two long games worth of Chadley - the Final Fantasy 7 Remake trilogy's android intern, who absolutely sucks - Final Fantasy 7 Revelation is finally letting folks choose how often they're interrupted by its AI NPCs. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
-        "summary": "To make amends for anyone who had to suffer through two long games worth of Chadley - the Final Fantasy 7 Remake trilogy's android intern, who absolutely sucks - Final Fantasy 7 Revelation is finally letting folks choose how often they're interrupted by its AI NPCs. Read more",
+        "title": "После двух RPG с Chadley в Final Fantasy 7 Revelation наконец можно выбрать частоту получения подсказок",
+        "summary": "Чтобы загладить вину перед теми, кому пришлось терпеть две длинные игры с Chadley — андроидом-стажером из трилогии Final Fantasy 7 Remake, который абсолютно ужасен, — в Final Fantasy 7 Revelation наконец можно выбрать, как часто будут прерываться подсказками ИИ-NPC.",
         "bullets": []
       }
     },
@@ -2925,15 +2925,15 @@
       "sourceName": "Steam News",
       "date": "2026-12-23",
       "url": "https://store.steampowered.com/news/300785/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Team Fortress 2 Update Released",
         "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed some map scripts not being able to read certain player information Updated item_type_name and pickup/drop sounds for many items (community fix from Chickenman) Upda…",
         "bullets": []
       },
       "ru": {
-        "title": "Team Fortress 2 Update Released",
-        "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed some map scripts not being able to read certain player information Updated item_type_name and pickup/drop sounds for many items (community fix from Chickenman) Upda…",
+        "title": "Вышло обновление Team Fortress 2",
+        "summary": "Вышло обновление Team Fortress 2. Оно применится автоматически при перезапуске игры. Основные изменения включают: исправление ошибок в скриптах карт, из-за которых не читалась информация о некоторых игроках; обновление item_type_name и звуков подбора/выбрасывания для многих предметов (сообщество, Chickenman); обновление...",
         "bullets": []
       }
     },
