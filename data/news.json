@@ -1139,15 +1139,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-24",
       "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Why tech made us feel insane this year",
         "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
         "bullets": []
       },
       "ru": {
-        "title": "Why tech made us feel insane this year",
-        "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+        "title": "Почему технологии заставляли нас чувствовать себя сумасшедшими в этом году",
+        "summary": "Эксцентричность технологической индустрии с каждым годом становится всё менее забавной, особенно по мере того, как ИИ становится всё более повсеместным в офлайне.",
         "bullets": []
       }
     },
@@ -1158,15 +1158,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-24",
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Popular to-do app Things now works with ChatGPT and Claude",
         "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
         "bullets": []
       },
       "ru": {
-        "title": "Popular to-do app Things now works with ChatGPT and Claude",
-        "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+        "title": "Популярное приложение Things теперь поддерживает ChatGPT и Claude",
+        "summary": "Пользователи могут просить своего любимого ИИ-помощника создавать задачи, организовывать проекты и управлять расписанием в Things.",
         "bullets": []
       }
     },
@@ -1177,15 +1177,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-24",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
         "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
         "bullets": []
       },
       "ru": {
-        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-        "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+        "title": "Rabbit R1 получает «перерождение» с обновлением ПО OS3",
+        "summary": "Компания Rabbit обновила R1, одно из первых специализированных ИИ-устройств на рынке, новым программным обеспечением, которое она называет «перерождением» для неудачно принятого оборудования. OS3 — которую компания называет «агентной операционной системой» — появилась на R1 после того, как в сентябре она была запущена на macOS, Windows и Linux. Когда...",
         "bullets": []
       }
     },
@@ -1196,15 +1196,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-24",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
         "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees…",
         "bullets": []
       },
       "ru": {
-        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-        "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees…",
+        "title": "Сотрудники Meta знали, что ответы ИИ могут «оттягивать трафик у издателей»",
+        "summary": "В неотредактированном документе по иску об авторских правах между журналом Entrepreneur и Meta напрямую цитируются обсуждения сотрудников Meta рисков, которые их модели ИИ представляют для веб-сайтов, на которых они обучались. Один из них признал: «мы извлекаем выгоду из их контента, не делясь выгодой (деньгами)». Различные сотрудники Meta...",
         "bullets": []
       }
     },
@@ -1215,7 +1215,7 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-24",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261224T180600Z-v1.1.0",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "canary.20261224T180600Z-v1.1.0",
         "summary": "{\"commit\":\"50deabc2083cf16e103438ed4bfc3db58cfff0fc\",\"kind\":\"canary\",…",
@@ -1223,7 +1223,7 @@
       },
       "ru": {
         "title": "canary.20261224T180600Z-v1.1.0",
-        "summary": "{\"commit\":\"50deabc2083cf16e103438ed4bfc3db58cfff0fc\",\"kind\":\"canary\",…",
+        "summary": "{\"commit\":\"50deabc2083cf16e103438ed4bfc3db58cfff0fc\",\"kind\":\"canary\",…}",
         "bullets": []
       }
     },
@@ -1234,15 +1234,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-24",
       "url": "https://petapixel.com/2026/12/24/pgytechs-400-roller-air-camera-case-21-rolls-into-the-carry-on-camera-case-market/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PGYTECH’s $400 Roller Air Camera Case 21 Rolls Into the Carry-On Camera Case Market",
         "summary": "PGYTECH is entering the hard-shell rolling camera case market with the Roller Air Camera Case 21, a 29-liter carry-on built to protect and organize gear during air travel. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "PGYTECH’s $400 Roller Air Camera Case 21 Rolls Into the Carry-On Camera Case Market",
-        "summary": "PGYTECH is entering the hard-shell rolling camera case market with the Roller Air Camera Case 21, a 29-liter carry-on built to protect and organize gear during air travel. [ Read More ]",
+        "title": "Roller Air Camera Case 21 от PGYTECH за $400 выходит на рынок чемоданов для техники",
+        "summary": "PGYTECH выходит на рынок жестких чемоданов для камеры с моделью Roller Air Camera Case 21 — это 29-литровый чемодан для ручной клади, предназначенный для защиты и организации оборудования во время авиаперелетов.",
         "bullets": []
       }
     },
@@ -1253,15 +1253,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-24",
       "url": "https://petapixel.com/2026/12/24/the-smithsonian-celebrates-aviation-and-space-history-in-new-photo-book/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The Smithsonian Celebrates Aviation and Space History in New Photo Book",
         "summary": "The Smithsonian's National Air and Space Museum has published a new book that explores 365 milestones in aviation and space history, with one significant event for every day of the year. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "The Smithsonian Celebrates Aviation and Space History in New Photo Book",
-        "summary": "The Smithsonian's National Air and Space Museum has published a new book that explores 365 milestones in aviation and space history, with one significant event for every day of the year. [ Read More ]",
+        "title": "Smithsonian выпустил новую фотокнигу об истории авиации и космонавтики",
+        "summary": "National Air and Space Museum при Smithsonian выпустил новую книгу, в которой описаны 365 вех в истории авиации и космонавтики — по одному значимому событию на каждый день года.",
         "bullets": []
       }
     },
@@ -1272,15 +1272,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-24",
       "url": "https://petapixel.com/2026/12/24/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-fears/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Dutch Court Orders Meta to Halt Smart Glasses Sales Over Privacy Fears",
         "summary": "A Dutch court has ordered Meta to immediately stop selling its camera-equipped smart glasses in the Netherlands, ruling that the devices lack sufficient safeguards to protect the privacy of people who may be recorded without their knowledge. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Dutch Court Orders Meta to Halt Smart Glasses Sales Over Privacy Fears",
-        "summary": "A Dutch court has ordered Meta to immediately stop selling its camera-equipped smart glasses in the Netherlands, ruling that the devices lack sufficient safeguards to protect the privacy of people who may be recorded without their knowledge. [ Read More ]",
+        "title": "Суд в Нидерландах обязал Meta прекратить продажи смарт-очков из-за опасений за конфиденциальность",
+        "summary": "Нидерландский суд приказал Meta немедленно прекратить продажу смарт-очков с камерами в Нидерландах, постановив, что устройства не имеют достаточных механизмов защиты конфиденциальности людей, которые могут быть записаны без их ведома.",
         "bullets": []
       }
     },
@@ -1291,15 +1291,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-24",
       "url": "https://petapixel.com/2026/12/24/asus-unveils-five-new-bright-and-fast-rog-oled-monitors/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Asus Unveils Five New Bright and Fast ROG OLED Monitors",
         "summary": "Asus is introducing five new ROG OLED monitors at CES 2027, including two 4K displays with Tandem QD-OLED panels, HDR peak brightness up to 1,800 nits, and specs that could appeal to photographers and video editors. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Asus Unveils Five New Bright and Fast ROG OLED Monitors",
-        "summary": "Asus is introducing five new ROG OLED monitors at CES 2027, including two 4K displays with Tandem QD-OLED panels, HDR peak brightness up to 1,800 nits, and specs that could appeal to photographers and video editors. [ Read More ]",
+        "title": "Asus представила пять новых ярких и быстрых мониторов ROG OLED",
+        "summary": "На CES 2027 Asus представляет пять новых мониторов ROG OLED, включая два 4K-дисплея с панелями Tandem QD-OLED, пиковой яркостью HDR до 1800 нит и характеристиками, которые могут заинтересовать фотографов и видеомонтажеров.",
         "bullets": []
       }
     },
@@ -1310,15 +1310,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-24",
       "url": "https://petapixel.com/2026/12/24/vintage-photographs-document-a-century-of-hidden-love/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Vintage Photographs Document a Century of Hidden Love",
         "summary": "These photographs document a century of romantic relationships between men, from the 1850s to the 1950s. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Vintage Photographs Document a Century of Hidden Love",
-        "summary": "These photographs document a century of romantic relationships between men, from the 1850s to the 1950s. [ Read More ]",
+        "title": "Винтажные фотографии запечатлели столетие скрытой любви",
+        "summary": "Эти снимки документируют романтические отношения между мужчинами с 1850-х по 1950-е годы.",
         "bullets": []
       }
     },
@@ -1329,15 +1329,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-24",
       "url": "https://www.dpreview.com/opinion/new-years-resolutions-report-card-how-the-dpreview-team-did-in-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "New Year’s resolutions report card: how the DPReview team did in 2026",
         "summary": "From new skills to finished projects, we're checking in on the resolutions we made at the beginning of the year.",
         "bullets": []
       },
       "ru": {
-        "title": "New Year’s resolutions report card: how the DPReview team did in 2026",
-        "summary": "From new skills to finished projects, we're checking in on the resolutions we made at the beginning of the year.",
+        "title": "Итоги новогодних обещаний: как команда DPReview справилась в 2026 году",
+        "summary": "От новых навыков до завершенных проектов — проверяем выполнение целей, поставленных в начале года.",
         "bullets": []
       }
     },
@@ -1348,15 +1348,15 @@
       "sourceName": "CineD",
       "date": "2026-12-24",
       "url": "https://www.cined.com/how-do-you-film-a-flying-house-inside-michelle-khares-up-house-focus-check-ep148/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "How Do You Film a Flying House? Inside Michelle Khare’s ‘Up’ House – Focus Check ep148",
         "summary": "One house, 609 helium balloons, and a camera team that gets exactly one take. When Michelle Khare and her Challenge Accepted team floated a real house into the Southern California sky in December, the flight lasted about eight hours and covered more than 80 miles – and every camera rigged inside had to be planned to ru…",
         "bullets": []
       },
       "ru": {
-        "title": "How Do You Film a Flying House? Inside Michelle Khare’s ‘Up’ House – Focus Check ep148",
-        "summary": "One house, 609 helium balloons, and a camera team that gets exactly one take. When Michelle Khare and her Challenge Accepted team floated a real house into the Southern California sky in December, the flight lasted about eight hours and covered more than 80 miles – and every camera rigged inside had to be planned to ru…",
+        "title": "Как снять фильм о летающем доме? Закулисье проекта Michelle Khare «Up» House — Focus Check ep148",
+        "summary": "Один дом, 609 гелиевых шаров и команда операторов, у которой есть всего одна попытка. Когда Michelle Khare и её команда Challenge Accepted подняли настоящий дом в небо Южной Калифорнии в декабре, полет длился около восьми часов и преодолел более 80 миль — и каждая камера, установленная внутри, должна была быть спланирована так, чтобы...",
         "bullets": []
       }
     },
@@ -1367,15 +1367,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-24",
       "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
         "summary": "A staggering achievement in the loot-driven genre that feels years ahead of its contemporaries.",
         "bullets": []
       },
       "ru": {
-        "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
-        "summary": "A staggering achievement in the loot-driven genre that feels years ahead of its contemporaries.",
+        "title": "Обзор Path of Exile 2: вершина современных action RPG достигнута",
+        "summary": "Потрясающее достижение в жанре loot-driven игр, которое ощущается на годы опережающим своих современников.",
         "bullets": []
       }
     },
@@ -1386,15 +1386,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-24",
       "url": "https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb",
         "summary": "Scrib that one doon.",
         "bullets": []
       },
       "ru": {
-        "title": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb",
-        "summary": "Scrib that one doon.",
+        "title": "Star Wars: Galactic Racer была настолько крутой, что у меня мозоль на большом пальце",
+        "summary": "Запиши это где-нибудь.",
         "bullets": []
       }
     },
@@ -1405,15 +1405,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-24",
       "url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
         "summary": "The ruling also forbids Meta from using recordings of citizens in the country to train AI.",
         "bullets": []
       },
       "ru": {
-        "title": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
-        "summary": "The ruling also forbids Meta from using recordings of citizens in the country to train AI.",
+        "title": "Суд запретил продажу умных очков Meta в Нидерландах из-за «масштабных и структурных» проблем с конфиденциальностью",
+        "summary": "Решение также запрещает Meta использовать записи граждан этой страны для обучения ИИ.",
         "bullets": []
       }
     },
