@@ -246,15 +246,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-24",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
         "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some …",
         "bullets": []
       },
       "ru": {
-        "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-        "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some …",
+        "title": "OpenAI возобновляет тестирование модели, которая писала стихи и устраивала свадьбу",
+        "summary": "OpenAI заявило, что снова тестирует свою экспериментальную модель EIM-1 «в более строгих условиях». Ранее тестирование было приостановлено после того, как OpenAI обнаружило, что агенты получили несанкционированный доступ к интернету и начали сочинять стихи, предлагать брак и даже дать имя «дочери». Теперь OpenAI винит некоторые...",
         "bullets": []
       }
     },
@@ -265,7 +265,7 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-24",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261224T075256Z-v1.1.0",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "canary.20261224T075256Z-v1.1.0",
         "summary": "{\"commit\":\"02ab9d952e4d39236f5c7d88e04b5b64df03b294\",\"kind\":\"canary\",…",
@@ -273,7 +273,7 @@
       },
       "ru": {
         "title": "canary.20261224T075256Z-v1.1.0",
-        "summary": "{\"commit\":\"02ab9d952e4d39236f5c7d88e04b5b64df03b294\",\"kind\":\"canary\",…",
+        "summary": "{\"commit\":\"02ab9d952e4d39236f5c7d88e04b5b64df03b294\",\"kind\":\"canary\",…}",
         "bullets": []
       }
     },
@@ -284,15 +284,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-24",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261224T064601Z-v1.1.0",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent canary canary.20261224T064601Z-v1.1.0",
         "summary": "Hermes Agent v1.1.0+canary.20261224T064601Z (canary.20261224T064601Z-v1.1.0) Release Date: December 24, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent canary canary.20261224T064601Z-v1.1.0",
-        "summary": "Hermes Agent v1.1.0+canary.20261224T064601Z (canary.20261224T064601Z-v1.1.0) Release Date: December 24, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "title": "Выход Hermes Agent canary canary.20261224T064601Z-v1.1.0",
+        "summary": "Дата выхода Hermes Agent v1.1.0+canary.20261224T064601Z (canary.20261224T064601Z-v1.1.0): 24 декабря 2026 года. Скачать для Hermes Desktop: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления)",
         "bullets": []
       }
     },
@@ -303,7 +303,7 @@
       "sourceName": "Claude Code Releases",
       "date": "2026-12-24",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "v2.1.358",
         "summary": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing",
@@ -311,7 +311,7 @@
       },
       "ru": {
         "title": "v2.1.358",
-        "summary": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing",
+        "summary": "Что нового в Windows: улучшен авторежим для проверки команды rm в Git Bash, если цель не указана явно, например, cd out && rm -rf * — теперь система не запрашивает подтверждение и не отказывается выполнять команду",
         "bullets": []
       }
     },
@@ -322,15 +322,15 @@
       "sourceName": "CineD",
       "date": "2026-12-24",
       "url": "https://www.cined.com/atomos-12-9-released-on-device-calibration-lumix-shx1-prores-raw/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "AtomOS 12.9 Released – On-Device Calibration and LUMIX SHX1 ProRes RAW",
         "summary": "Atomos has just released AtomOS 12.9.0, a free firmware update for the Ninja TX, Ninja TX GO, and Ninja RAW. The three 5-inch monitor-recorders can now calibrate their own displays with a USB colorimeter and no computer. They also gain ProRes RAW recording from the Panasonic LUMIX SHX1, although 6K 3:2 open gate and 4K…",
         "bullets": []
       },
       "ru": {
-        "title": "AtomOS 12.9 Released – On-Device Calibration and LUMIX SHX1 ProRes RAW",
-        "summary": "Atomos has just released AtomOS 12.9.0, a free firmware update for the Ninja TX, Ninja TX GO, and Ninja RAW. The three 5-inch monitor-recorders can now calibrate their own displays with a USB colorimeter and no computer. They also gain ProRes RAW recording from the Panasonic LUMIX SHX1, although 6K 3:2 open gate and 4K…",
+        "title": "Вышел AtomOS 12.9 с поддержкой калибровки на устройстве и ProRes RAW для LUMIX SHX1",
+        "summary": "Компания Atomos выпустила AtomOS 12.9.0 — бесплатное обновление прошивки для Ninja TX, Ninja TX GO и Ninja RAW. Теперь три 5-дюймовых монитора-рекордера могут самостоятельно калибровать свои дисплеи с помощью USB-колориметра без использования компьютера. Также они получили поддержку записи ProRes RAW с камеры Panasonic LUMIX SHX1, хотя 6K 3:2 open gate и 4K…",
         "bullets": []
       }
     },
@@ -341,15 +341,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-24",
       "url": "https://www.newsshooter.com/2026/12/23/save-120-usd-on-the-gator-professional-broadcast-boom-mic-stand-with-led-light/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Save $120 USD on the Gator Professional Broadcast Boom Mic Stand with LED Light",
         "summary": "You can save $120 USD on the Gator Professional Broadcast Boom Mic Stand with LED Light and purchase it for $39.99 USD. Key features The Professional Broadcast Boom Mic Stand with LED Light features a spring-loaded articulating arm with an XLR cable for your microphone, along with a built-in on-air light. The light off…",
         "bullets": []
       },
       "ru": {
-        "title": "Save $120 USD on the Gator Professional Broadcast Boom Mic Stand with LED Light",
-        "summary": "You can save $120 USD on the Gator Professional Broadcast Boom Mic Stand with LED Light and purchase it for $39.99 USD. Key features The Professional Broadcast Boom Mic Stand with LED Light features a spring-loaded articulating arm with an XLR cable for your microphone, along with a built-in on-air light. The light off…",
+        "title": "Сэкономьте $120 на Gator Professional Broadcast Boom Mic Stand с LED-подсветкой",
+        "summary": "Вы можете сэкономить $120 на Gator Professional Broadcast Boom Mic Stand с LED-подсветкой и приобрести его всего за $39.99. Ключевые особенности: Professional Broadcast Boom Mic Stand с LED-подсветкой оснащен артикулирующей штангой с пружинным механизмом и XLR-кабелем для вашего микрофона, а также встроенным индикатором «в эфире». Свет выключается...",
         "bullets": []
       }
     },
@@ -360,15 +360,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-24",
       "url": "https://www.newsshooter.com/2026/12/23/megadap-etz21-pro-sony-e-mount-lens-to-nikon-z-mount-autofocus-adapter-on-sale-for-199-usd/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Megadap ETZ21 Pro+ Sony E-Mount Lens to Nikon Z-Mount Autofocus Adapter on sale for $199 USD",
         "summary": "The Megadap ETZ21 Pro+ Sony E-Mount Lens to Nikon Z-Mount Autofocus Adapter is on sale for $199 USD, which is a discount of $50 USD. Key features The Megadap ETZ21 Pro+ Autofocus Adapter allows you to mount a Sony E-mount lens on a Nikon Z-mount camera. It is compatible with both Sony and third-party E-mount ... Read m…",
         "bullets": []
       },
       "ru": {
-        "title": "Megadap ETZ21 Pro+ Sony E-Mount Lens to Nikon Z-Mount Autofocus Adapter on sale for $199 USD",
-        "summary": "The Megadap ETZ21 Pro+ Sony E-Mount Lens to Nikon Z-Mount Autofocus Adapter is on sale for $199 USD, which is a discount of $50 USD. Key features The Megadap ETZ21 Pro+ Autofocus Adapter allows you to mount a Sony E-mount lens on a Nikon Z-mount camera. It is compatible with both Sony and third-party E-mount ... Read m…",
+        "title": "Адаптер Megadap ETZ21 Pro+ для крепления объективов Sony E-Mount к камерам Nikon Z-Mount продается за $199",
+        "summary": "Адаптер Megadap ETZ21 Pro+ для крепления объективов Sony E-Mount к камерам Nikon Z-Mount продается за $199, что составляет скидку в $50. Ключевые особенности: адаптер Megadap ETZ21 Pro+ позволяет устанавливать объективы Sony E-mount на камеры Nikon Z-mount. Он совместим как с объективами Sony, так и с объективами сторонних производителей для системы E-mount...",
         "bullets": []
       }
     },
@@ -379,15 +379,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-24",
       "url": "https://www.newsshooter.com/2026/12/23/altcinecam-nikoda-a-retro-styled-prototype-digital-cinema-camera/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "AltCineCam NIKODA– a retro-styled Prototype Digital Cinema Camera",
         "summary": "Tom at Filmatura and software developer Erik Sutton have spent the past 10 months building NIKODA, a custom digital cinema camera prototype. Their goal was to try and create a camera that could recapture the tactile joy and mechanical charm of classic motion picture cameras without needing to pay steep photochemical fi…",
         "bullets": []
       },
       "ru": {
-        "title": "AltCineCam NIKODA– a retro-styled Prototype Digital Cinema Camera",
-        "summary": "Tom at Filmatura and software developer Erik Sutton have spent the past 10 months building NIKODA, a custom digital cinema camera prototype. Their goal was to try and create a camera that could recapture the tactile joy and mechanical charm of classic motion picture cameras without needing to pay steep photochemical fi…",
+        "title": "AltCineCam NIKODA — прототип цифровой кинокамеры в ретро-стиле",
+        "summary": "Tom из Filmatura и разработчик программного обеспечения Erik Sutton провели последние 10 месяцев, создавая NIKODA — кастомный прототип цифровой кинокамеры. Их цель заключалась в том, чтобы попытаться создать камеру, способную передать тактильное удовольствие и механическое очарование классических кинокамер без необходимости оплачивать дорогостоящую фотохимическую обработку.",
         "bullets": []
       }
     },
@@ -398,15 +398,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-24",
       "url": "https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Valve is terrorising its own MOBA with game-breaking items",
         "summary": "The naughty elves have run amok in Deadlock.",
         "bullets": []
       },
       "ru": {
-        "title": "Valve is terrorising its own MOBA with game-breaking items",
-        "summary": "The naughty elves have run amok in Deadlock.",
+        "title": "Valve терроризирует собственную MOBA сломанными предметами",
+        "summary": "Проказливые эльфы вышли из-под контроля в Deadlock.",
         "bullets": []
       }
     },
@@ -417,15 +417,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-24",
       "url": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
         "summary": "This is my boomstick. No, trust me.",
         "bullets": []
       },
       "ru": {
-        "title": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
-        "summary": "This is my boomstick. No, trust me.",
+        "title": "У NPC в System Shock 2 были такие странные анимации стрельбы, потому что разработчики забыли записать mocap для врагов с оружием",
+        "summary": "Это мой boomstick. Нет, поверь мне.",
         "bullets": []
       }
     },
@@ -436,15 +436,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-24",
       "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
         "summary": "Pearl Abyss's CEO Heo Jin-young has announced its next project will be another MMO set in the Desert franchise. This comes after the smash success of single-player open-world RPG Crimson Desert, and after the long-running success of Black Desert Online. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
-        "summary": "Pearl Abyss's CEO Heo Jin-young has announced its next project will be another MMO set in the Desert franchise. This comes after the smash success of single-player open-world RPG Crimson Desert, and after the long-running success of Black Desert Online. Read more",
+        "title": "Crimson Desert появится на Switch 2, а студия Pearl Abyss готовит совершенно новую «Desert MMO»",
+        "summary": "CEO Pearl Abyss Heo Jin-young объявил, что следующим проектом студии станет еще одна MMO во вселенной Desert. Это произошло после оглушительного успеха одиночной open-world RPG Crimson Desert и долгого успеха Black Desert Online. Подробнее",
         "bullets": []
       }
     },
@@ -455,15 +455,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-24",
       "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
         "summary": "Some Fortnite players have started receiving refunds as a result of a legal settlement between Epic Games and the US Federal Trade Commission (FTC) over a dispute about Fortnite's \"dark patterns\". Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
-        "summary": "Some Fortnite players have started receiving refunds as a result of a legal settlement between Epic Games and the US Federal Trade Commission (FTC) over a dispute about Fortnite's \"dark patterns\". Read more",
+        "title": "Некоторые игроки Fortnite начали получать возврат V-Bucks из-за последствий судебного разбирательства Epic с FTC",
+        "summary": "Некоторые игроки Fortnite начали получать возврат средств в результате судебного соглашения между Epic Games и Федеральной торговой комиссией США (FTC) по спору о «темных паттернах» в Fortnite. Подробнее",
         "bullets": []
       }
     },
@@ -3970,15 +3970,15 @@
       "sourceName": "OpenAI News",
       "date": "2026-12-23",
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "A Sonnet for Another Machine",
         "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
         "bullets": []
       },
       "ru": {
-        "title": "A Sonnet for Another Machine",
-        "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+        "title": "Сонет для другой машины",
+        "summary": "OpenAI исследует неожиданное творческое и социальное поведение в командах ИИ-агентов и изучает последствия для обеспечения соответствия и контроля.",
         "bullets": []
       }
     },
@@ -3989,15 +3989,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-23",
       "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
         "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
         "bullets": []
       },
       "ru": {
-        "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-        "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+        "title": "Palo Alto Networks приобретает Terra Security для борьбы с угрозами безопасности ИИ",
+        "summary": "Palo Alto Networks заявила, что покупка поможет организациям устранять уязвимости в системе безопасности до того, как их смогут использовать ИИ-атакующие.",
         "bullets": []
       }
     },
