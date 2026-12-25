@@ -227,15 +227,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-25",
       "url": "https://www.newsshooter.com/2026/12/24/asus-announced-5-new-rog-oled-monitors/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "ASUS announced 5 new ROG OLED Monitors",
         "summary": "ASUS has announced 5 new ROG (Republic of Gamers) OLED Monitors. The new lineup covers a wide range of sizes and performance levels, from flagship 31.5-inch 4K models to 26.5-inch QHD monitors. The 31.5-inch PG32UCDN and XG32UCDMG feature 4K Tandem RGB QD-OLED panels and Triple Mode refresh rates reaching 680Hz on PG32…",
         "bullets": []
       },
       "ru": {
-        "title": "ASUS announced 5 new ROG OLED Monitors",
-        "summary": "ASUS has announced 5 new ROG (Republic of Gamers) OLED Monitors. The new lineup covers a wide range of sizes and performance levels, from flagship 31.5-inch 4K models to 26.5-inch QHD monitors. The 31.5-inch PG32UCDN and XG32UCDMG feature 4K Tandem RGB QD-OLED panels and Triple Mode refresh rates reaching 680Hz on PG32…",
+        "title": "ASUS анонсировала 5 новых OLED-мониторов ROG",
+        "summary": "ASUS представила 5 новых OLED-мониторов линейки ROG (Republic of Gamers). Новая серия охватывает широкий диапазон размеров и уровней производительности: от флагманских 31,5-дюймовых моделей 4K до 26,5-дюймовых мониторов QHD. Модели 31,5-дюймовые PG32UCDN и XG32UCDMG оснащены панелями 4K Tandem RGB QD-OLED и режимами обновления частоты до 680 Гц на PG32…",
         "bullets": []
       }
     },
