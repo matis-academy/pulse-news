@@ -360,15 +360,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-25",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Jensen Huang and the dark side of the founder myth",
         "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
         "bullets": []
       },
       "ru": {
-        "title": "Jensen Huang and the dark side of the founder myth",
-        "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+        "title": "Jensen Huang и темная сторона мифа о основателе",
+        "summary": "Возвращение Jensen Huang на пост главы Nvidia было настолько очевидно плохой идеей, что меня забавляло, как кто-то может его защищать, а удивляло то, что совет директоров действительно пошел на это. Однако сам Huang этого хотел — его пост о готовности вернуться сигнализировал о сожалении по поводу ухода, и он получил [...]",
         "bullets": []
       }
     },
@@ -379,15 +379,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-25",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261225T064627Z-v1.1.1",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent canary canary.20261225T064627Z-v1.1.1",
         "summary": "Hermes Agent v1.1.1+canary.20261225T064627Z (canary.20261225T064627Z-v1.1.1) Release Date: December 25, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent canary canary.20261225T064627Z-v1.1.1",
-        "summary": "Hermes Agent v1.1.1+canary.20261225T064627Z (canary.20261225T064627Z-v1.1.1) Release Date: December 25, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "title": "Выход Hermes Agent canary canary.20261225T064627Z-v1.1.1",
+        "summary": "Дата выхода Hermes Agent v1.1.1+canary.20261225T064627Z (canary.20261225T064627Z-v1.1.1): 25 декабря 2026 года. Скачать для Hermes Desktop: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления).",
         "bullets": []
       }
     },
@@ -398,15 +398,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-25",
       "url": "https://petapixel.com/2026/12/25/this-19th-century-inventor-used-photography-to-create-a-precursor-to-3d-printing/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "This 19th-Century Inventor Used Photography To Create a Precursor To 3D Printing",
         "summary": "An exhibition explores an early attempt to use photography to create three-dimensional portraits, offering a glimpse into an unusual chapter of photographic history. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "This 19th-Century Inventor Used Photography To Create a Precursor To 3D Printing",
-        "summary": "An exhibition explores an early attempt to use photography to create three-dimensional portraits, offering a glimpse into an unusual chapter of photographic history. [ Read More ]",
+        "title": "Изобретатель XIX века использовал фотографию для создания предшественника 3D-печати",
+        "summary": "На выставке представлена ранняя попытка использования фотографии для создания трехмерных портретов, позволяющая заглянуть в необычную главу истории фотографии.",
         "bullets": []
       }
     },
@@ -417,15 +417,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-25",
       "url": "https://petapixel.com/2026/12/25/festive-film-friday-the-best-color-films-to-fill-your-christmas-stocking/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Festive Film Friday: The Best Color Films to Fill Your Christmas Stocking",
         "summary": "‘Tis the holiday season and however you celebrate it we wanted to give you one more reason, so today we are launching our first Color Film Friday as a bit of a Christmas present from us to all of you. Today’s celebration covers every film stock in our inventory, from Polaroid to Portra (don’t worry, we aren’t doing thi…",
         "bullets": []
       },
       "ru": {
-        "title": "Festive Film Friday: The Best Color Films to Fill Your Christmas Stocking",
-        "summary": "‘Tis the holiday season and however you celebrate it we wanted to give you one more reason, so today we are launching our first Color Film Friday as a bit of a Christmas present from us to all of you. Today’s celebration covers every film stock in our inventory, from Polaroid to Portra (don’t worry, we aren’t doing thi…",
+        "title": "Festive Film Friday: лучшие цветные пленки для вашего рождественского подарка",
+        "summary": "Наступил праздничный сезон, и как бы вы его ни отмечали, мы хотели дать вам еще один повод: сегодня мы запускаем нашу первую Color Film Friday в качестве рождественского подарка для всех вас. Сегодняшнее событие охватывает все виды пленок в нашем ассортименте — от Polaroid до Portra (не волнуйтесь, мы не делаем это...",
         "bullets": []
       }
     },
@@ -436,15 +436,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-25",
       "url": "https://www.dpreview.com/articles/holiday-greetings-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Merry Christmas and happy holidays from DPReview!",
         "summary": "Thanks for sticking with us through a big year of changes.",
         "bullets": []
       },
       "ru": {
-        "title": "Merry Christmas and happy holidays from DPReview!",
-        "summary": "Thanks for sticking with us through a big year of changes.",
+        "title": "Merry Christmas and happy holidays from DPReview",
+        "summary": "Спасибо, что оставались с нами в этот насыщенный год перемен.",
         "bullets": []
       }
     },
@@ -455,15 +455,15 @@
       "sourceName": "CineD",
       "date": "2026-12-25",
       "url": "https://www.cined.com/nablet-x-ocn-media-extension-final-cut-pro-sony-fx5/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Free nablet Extension Brings Sony FX5 X-OCN Footage to Final Cut Pro",
         "summary": "nablet has released version 1.3.1 of its free X-OCN Media Extension for macOS, which lets Final Cut Pro and other Mac apps play and edit Sony X-OCN and legacy Sony RAW files. The Sony FX5 is now supported, including the camera’s new X-OCN C1 and C2 flavors and 32-bit float audio, while the latest update corrects how th…",
         "bullets": []
       },
       "ru": {
-        "title": "Free nablet Extension Brings Sony FX5 X-OCN Footage to Final Cut Pro",
-        "summary": "nablet has released version 1.3.1 of its free X-OCN Media Extension for macOS, which lets Final Cut Pro and other Mac apps play and edit Sony X-OCN and legacy Sony RAW files. The Sony FX5 is now supported, including the camera’s new X-OCN C1 and C2 flavors and 32-bit float audio, while the latest update corrects how th…",
+        "title": "Бесплатное расширение nablet позволяет работать с футажами Sony FX5 X-OCN в Final Cut Pro",
+        "summary": "nablet выпустил версию 1.3.1 своего бесплатного расширения X-OCN Media Extension для macOS, которое позволяет запускать и редактировать файлы Sony X-OCN и устаревшие файлы Sony RAW в Final Cut Pro и других приложениях для Mac. Теперь поддерживается Sony FX5, включая новые форматы X-OCN C1 и C2 этой камеры, а также 32-bit float аудио, в то время как последнее обновление исправляет работу с...",
         "bullets": []
       }
     },
@@ -474,15 +474,15 @@
       "sourceName": "CineD",
       "date": "2026-12-25",
       "url": "https://www.cined.com/osmo-film-set-mcp-ai-agents-control-arri-red-sony-cameras/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Osmo Film Set MCP Lets AI Agents Control ARRI, RED and Sony Cameras",
         "summary": "Osmo Film Set MCP is a free, open-source tool that lets AI agents such as Claude read, check and control real cinema cameras on a film set. It has been tested on an ARRI AMIRA, a RED KOMODO 6K and a Sony FX3, and it can roll and cut all of them at once while it keeps the take log. It is also a very early release, and i…",
         "bullets": []
       },
       "ru": {
-        "title": "Osmo Film Set MCP Lets AI Agents Control ARRI, RED and Sony Cameras",
-        "summary": "Osmo Film Set MCP is a free, open-source tool that lets AI agents such as Claude read, check and control real cinema cameras on a film set. It has been tested on an ARRI AMIRA, a RED KOMODO 6K and a Sony FX3, and it can roll and cut all of them at once while it keeps the take log. It is also a very early release, and i…",
+        "title": "Osmo Film Set MCP позволяет ИИ-агентам управлять камерами ARRI, RED и Sony",
+        "summary": "Osmo Film Set MCP — это бесплатный инструмент с открытым исходным кодом, который позволяет ИИ-агентам, таким как Claude, читать, проверять и управлять реальными кинокамерами на съемочной площадке. Инструмент был протестирован на камерах ARRI AMIRA, RED KOMODO 6K и Sony FX3; он может одновременно запускать запись и делать склейки на всех трех моделях, ведя при этом лог дублей. Это очень ранняя версия, и...",
         "bullets": []
       }
     },
@@ -493,15 +493,15 @@
       "sourceName": "Rock Paper Shotgun",
       "date": "2026-12-25",
       "url": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The first RPS Christmas Cracker 2026",
         "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
         "bullets": []
       },
       "ru": {
-        "title": "The first RPS Christmas Cracker 2026",
-        "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
+        "title": "Первый RPS Christmas Cracker 2026",
+        "summary": "В этих странных сумерках между Рождеством и следующим звездным путешествием RPS treehouse спешно замышляет нечто. Перья скрежещут, а пергаменты разлетаются, пока его паникующие обитатели сворачивают свои взрывные гамбиты: Christmas Crackers. Последний отчаянный шанс в этом году быть смешными. Время насладиться вашей прекрасной шуткой! Читайте далее",
         "bullets": []
       }
     },
@@ -512,15 +512,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-25",
       "url": "https://www.pcgamer.com/gaming-industry/the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share-their-fondest-pc-gaming-christmas-memories-i-think-thats-when-i-realized-games-could-be-more-than-just-games/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games could be more than just games'",
         "summary": "Disk Cleanup is getting festive.",
         "bullets": []
       },
       "ru": {
-        "title": "The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games could be more than just games'",
-        "summary": "Disk Cleanup is getting festive.",
+        "title": "Создатели Doom, Duke Nukem, Esoteric Ebb и других игр делятся любимыми воспоминаниями о рождественском гейминге на ПК: «Я думаю, именно тогда я понял, что игры могут быть чем-то большим, чем просто играми»",
+        "summary": "Disk Cleanup становится праздничным.",
         "bullets": []
       }
     },
@@ -531,15 +531,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-25",
       "url": "https://www.pcgamer.com/hardware/controllers/pc-gamer-hardware-awards-the-best-pc-controller-of-2026-is-the-gamesir-nova-lite-2/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PC Gamer Hardware Awards: The best PC controller of 2026 is... the GameSir Nova Lite 2",
         "summary": "A win for budget gear.",
         "bullets": []
       },
       "ru": {
-        "title": "PC Gamer Hardware Awards: The best PC controller of 2026 is... the GameSir Nova Lite 2",
-        "summary": "A win for budget gear.",
+        "title": "PC Gamer Hardware Awards: лучшим контроллером для ПК 2026 года стал GameSir Nova Lite 2",
+        "summary": "Победа бюджетного устройства.",
         "bullets": []
       }
     },
@@ -550,15 +550,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-25",
       "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
         "summary": "For the second year running, Razer's bagged the best gaming laptop crown.",
         "bullets": []
       },
       "ru": {
-        "title": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
-        "summary": "For the second year running, Razer's bagged the best gaming laptop crown.",
+        "title": "PC Gamer Hardware Awards: лучшим игровым ноутбуком 2026 года стал Razer Blade 16",
+        "summary": "Уже второй год подряд Razer забирает титул лучшего игрового ноутбука.",
         "bullets": []
       }
     },
