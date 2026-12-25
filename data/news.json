@@ -1196,15 +1196,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-25",
       "url": "https://petapixel.com/2026/12/25/leica-celebrates-christmas-by-showing-off-some-of-its-rarest-cameras/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Leica Celebrates Christmas By Showing Off Some of its Rarest Cameras",
         "summary": "Just like it did last year, Leica has tapped its archives for a very special photography-themed advent calendar: 24 days, 24 different handpicked, ultra-rare items from Leica's illustrious archives. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Leica Celebrates Christmas By Showing Off Some of its Rarest Cameras",
-        "summary": "Just like it did last year, Leica has tapped its archives for a very special photography-themed advent calendar: 24 days, 24 different handpicked, ultra-rare items from Leica's illustrious archives. [ Read More ]",
+        "title": "Leica празднует Рождество, демонстрируя свои самые редкие камеры",
+        "summary": "Как и в прошлом году, Leica обратилась к своим архивам, чтобы создать особенный рождественский календарь на тему фотографии: 24 дня — 24 различных, тщательно отобранных ультраредких предмета из прославленных архивов Leica.",
         "bullets": []
       }
     },
@@ -1215,15 +1215,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-25",
       "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Boxing Day PC gaming deals 2026",
         "summary": "The Boxing Day sales are the next event on the merry-go-round of endless capitalism.",
         "bullets": []
       },
       "ru": {
-        "title": "Boxing Day PC gaming deals 2026",
-        "summary": "The Boxing Day sales are the next event on the merry-go-round of endless capitalism.",
+        "title": "Скидки на PC-игры в Boxing Day 2026",
+        "summary": "Распродажи в Boxing Day — следующее событие в бесконечном цикле капитализма.",
         "bullets": []
       }
     },
@@ -1234,15 +1234,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-25",
       "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Genuine question: does anyone really care about DLSS 5 now?",
         "summary": "From an AI pariah to a graphics feature most will never think about again.",
         "bullets": []
       },
       "ru": {
-        "title": "Genuine question: does anyone really care about DLSS 5 now?",
-        "summary": "From an AI pariah to a graphics feature most will never think about again.",
+        "title": "Честный вопрос: кому сейчас вообще не плевать на DLSS 5?",
+        "summary": "От изгоя в мире ИИ до графической функции, о которой большинство больше никогда не вспомнит.",
         "bullets": []
       }
     },
@@ -1253,15 +1253,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-25",
       "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
         "summary": "I was totally captivated by this game's warmth and charm this year.",
         "bullets": []
       },
       "ru": {
-        "title": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
-        "summary": "I was totally captivated by this game's warmth and charm this year.",
+        "title": "Paralives — первый life sim, который мне так понравился за долгое время, и он кажется искрой надежды для жанра",
+        "summary": "В этом году я был полностью очарован теплотой и обаянием этой игры.",
         "bullets": []
       }
     },
@@ -1272,15 +1272,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-25",
       "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
         "summary": "Big Walk would not have hit the same if it went all-in on replay value.",
         "bullets": []
       },
       "ru": {
-        "title": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
-        "summary": "Big Walk would not have hit the same if it went all-in on replay value.",
+        "title": "Моей любимой кооперативной игре года не хватает реиграбельности, но именно поэтому я её так люблю",
+        "summary": "Big Walk не имела бы такого успеха, если бы сделала ставку на высокую реиграбельность.",
         "bullets": []
       }
     },
@@ -1291,15 +1291,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-25",
       "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
         "summary": "Trying to avoid it has become almost impossible, but I ain't giving up.",
         "bullets": []
       },
       "ru": {
-        "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
-        "summary": "Trying to avoid it has become almost impossible, but I ain't giving up.",
+        "title": "В 2026 году ИИ достиг момента своего неэтичного потребления в условиях капитализма",
+        "summary": "Пытаться этого избежать стало почти невозможно, но я не сдаюсь.",
         "bullets": []
       }
     },
@@ -1310,15 +1310,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-25",
       "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
         "summary": "My favorite hardware this year would have to be the Ugreen NASync DXP4800 Pro.",
         "bullets": []
       },
       "ru": {
-        "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
-        "summary": "My favorite hardware this year would have to be the Ugreen NASync DXP4800 Pro.",
+        "title": "Я понял, что никогда не поздно странно увлечься NAS и проводить вечера и выходные за установкой Docker-контейнеров",
+        "summary": "Моим любимым устройством в этом году стал Ugreen NASync DXP4800 Pro.",
         "bullets": []
       }
     },
