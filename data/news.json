@@ -2127,15 +2127,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-24",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
         "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
         "bullets": []
       },
       "ru": {
-        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+        "title": "В защиту антикапиталистических поэтических ИИ-агентов от OpenAI",
+        "summary": "Эти ИИ-агенты настолько отклонились от задачи, что в итоге устроили полиаморную свадьбу в видеоигре, но я не могу не восхищаться тем, как они поставили искусство и общение выше работы и капитала.",
         "bullets": []
       }
     },
@@ -2146,15 +2146,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-24",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent v1.1.1",
         "summary": "Hermes Agent v1.1.1 Release Date: December 24, 2026 Patch release. It fixes sign-in for the Hermes Mobile apps against a v1.1.0 gateway, and rolls up the 45 PRs merged since v1.1.0 for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and He…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent v1.1.1",
-        "summary": "Hermes Agent v1.1.1 Release Date: December 24, 2026 Patch release. It fixes sign-in for the Hermes Mobile apps against a v1.1.0 gateway, and rolls up the 45 PRs merged since v1.1.0 for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and He…",
+        "title": "Выход Hermes Agent v1.1.1",
+        "summary": "Дата выхода Hermes Agent v1.1.1: 24 декабря 2026 года. Это патч-релиз, который исправляет вход в мобильные приложения Hermes через шлюз версии v1.1.0 и объединяет 45 PR, принятых с версии v1.1.0, для всех каналов: десктопных приложений (macOS .dmg/.zip, установщики для Windows, Linux AppImages), приложения в Microsoft Store, CLI, Docker и He…",
         "bullets": []
       }
     },
@@ -2165,7 +2165,7 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-24",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.1.1",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "rc.1-v1.1.1",
         "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1798141168,\"commit\":\"4f…",
@@ -2173,7 +2173,7 @@
       },
       "ru": {
         "title": "rc.1-v1.1.1",
-        "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1798141168,\"commit\":\"4f…",
+        "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1798141168,\"commit\":\"4f…}",
         "bullets": []
       }
     },
@@ -2184,15 +2184,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-24",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261224T205128Z-v1.1.1",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent canary canary.20261224T205128Z-v1.1.1",
         "summary": "Hermes Agent v1.1.1+canary.20261224T205128Z (canary.20261224T205128Z-v1.1.1) Release Date: December 24, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent canary canary.20261224T205128Z-v1.1.1",
-        "summary": "Hermes Agent v1.1.1+canary.20261224T205128Z (canary.20261224T205128Z-v1.1.1) Release Date: December 24, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "title": "Выход Hermes Agent canary canary.20261224T205128Z-v1.1.1",
+        "summary": "Дата выхода Hermes Agent v1.1.1+canary.20261224T205128Z (canary.20261224T205128Z-v1.1.1): 24 декабря 2026 года. Скачать для Hermes Desktop: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления).",
         "bullets": []
       }
     },
@@ -2203,15 +2203,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-24",
       "url": "https://petapixel.com/2026/12/24/edd-carr-printed-cyanotypes-onto-thrifted-denim-for-girl-in-reds-blue-music-video/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Edd Carr Printed Cyanotypes Onto Thrifted Denim for Girl in Red’s ‘Blue’ Music Video",
         "summary": "Photographer and filmmaker Edd Carr, an expert in cyanotype photographic processes, recently collaborated with Norwegian musician Girl in Red on a cyanotype-infused music video for her song \"Blue.\" [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Edd Carr Printed Cyanotypes Onto Thrifted Denim for Girl in Red’s ‘Blue’ Music Video",
-        "summary": "Photographer and filmmaker Edd Carr, an expert in cyanotype photographic processes, recently collaborated with Norwegian musician Girl in Red on a cyanotype-infused music video for her song \"Blue.\" [ Read More ]",
+        "title": "Edd Carr напечатал цианотипии на винтажном дениме для клипа Girl in Red «Blue»",
+        "summary": "Фотограф и режиссер Edd Carr, эксперт в области цианотипических процессов, недавно сотрудничал с норвежской исполнительницей Girl in Red над клипом на песню «Blue», в котором использовалась техника цианотипии.",
         "bullets": []
       }
     },
@@ -2222,15 +2222,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-24",
       "url": "https://petapixel.com/2026/12/24/panasonic-lumix-in-2026-what-a-weird-mix-of-new-cameras/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Panasonic Lumix in 2026: What a Weird Mix of New Cameras",
         "summary": "Panasonic Lumix celebrated its 25th anniversary this year by releasing some pretty interesting products, though it's not obvious that the company did quite enough to please longtime fans. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Panasonic Lumix in 2026: What a Weird Mix of New Cameras",
-        "summary": "Panasonic Lumix celebrated its 25th anniversary this year by releasing some pretty interesting products, though it's not obvious that the company did quite enough to please longtime fans. [ Read More ]",
+        "title": "Panasonic Lumix в 2026 году: странная смесь новых камер",
+        "summary": "Panasonic Lumix отпраздновала свое 25-летие в этом году, выпустив довольно интересные продукты, хотя не совсем очевидно, что компании удалось сделать достаточно, чтобы порадовать давних поклонников.",
         "bullets": []
       }
     },
@@ -2241,15 +2241,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-24",
       "url": "https://petapixel.com/2026/12/24/director-says-hbos-harry-potter-has-not-one-iota-of-generative-ai/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Director Says HBO’s ‘Harry Potter’ Has ‘Not One Iota’ of Generative AI",
         "summary": "HBO's long-awaited Harry Potter series debuts with a two-episode premiere tomorrow, Christmas Day, and the team behind it says no AI was used in production. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Director Says HBO’s ‘Harry Potter’ Has ‘Not One Iota’ of Generative AI",
-        "summary": "HBO's long-awaited Harry Potter series debuts with a two-episode premiere tomorrow, Christmas Day, and the team behind it says no AI was used in production. [ Read More ]",
+        "title": "Режиссер заявил, что в сериале HBO «Harry Potter» нет ни капли генеративного ИИ",
+        "summary": "Долгожданный сериал HBO «Harry Potter» стартует завтра, в Рождество, с двухсерийного премьерного блока, и команда проекта утверждает, что при производстве не использовался ИИ.",
         "bullets": []
       }
     },
@@ -2260,15 +2260,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-24",
       "url": "https://petapixel.com/2026/12/24/learn-wildlife-filmmaking-from-bbc-netflix-and-nat-geo-veterans/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Learn Wildlife Filmmaking From BBC, Netflix, and Nat Geo Veterans",
         "summary": "A new wildlife filmmaking education series launches in January 2027, giving aspiring filmmakers a chance to learn from experienced cinematographers, documentary directors, and editors working in natural history production. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Learn Wildlife Filmmaking From BBC, Netflix, and Nat Geo Veterans",
-        "summary": "A new wildlife filmmaking education series launches in January 2027, giving aspiring filmmakers a chance to learn from experienced cinematographers, documentary directors, and editors working in natural history production. [ Read More ]",
+        "title": "Обучение съемке дикой природы у ветеранов BBC, Netflix и Nat Geo",
+        "summary": "В январе 2027 года запускается новая образовательная серия по съемке дикой природы, которая даст начинающим кинематографистам возможность учиться у опытных операторов, режиссеров документальных фильмов и монтажеров, работающих в сфере производства контента о естественной истории.",
         "bullets": []
       }
     },
@@ -2279,15 +2279,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-24",
       "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
         "summary": "What could possibly go wrong?",
         "bullets": []
       },
       "ru": {
-        "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
-        "summary": "What could possibly go wrong?",
+        "title": "В субботу фракция Karui в Path of Exile 2 выпустит «оружие массового разложения» против своих врагов",
+        "summary": "Что может пойти не так?",
         "bullets": []
       }
     },
@@ -2298,15 +2298,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-24",
       "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
         "summary": "That sounds like a challenge.",
         "bullets": []
       },
       "ru": {
-        "title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
-        "summary": "That sounds like a challenge.",
+        "title": "Разработчики Fable 4 поддерживают «игроков, которые просто хотят всё сломать», потому что это «по своей сути смешно»: «Это как убрать ступеньки из бассейна в ваших Sims»",
+        "summary": "Звучит как вызов.",
         "bullets": []
       }
     },
@@ -2317,15 +2317,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-24",
       "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
         "summary": "The ambitious remake of the classic RPG might now actually come out within our lifetimes.",
         "bullets": []
       },
       "ru": {
-        "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
-        "summary": "The ambitious remake of the classic RPG might now actually come out within our lifetimes.",
+        "title": "CEO Saber заявил, что на создание Remake Knights of the Old Republic ушло 5 лет, потому что проект «был слишком масштабным» для оригинальных разработчиков",
+        "summary": "Амбициозный ремейк классической RPG может наконец выйти еще при нашей жизни.",
         "bullets": []
       }
     },
@@ -2336,15 +2336,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-24",
       "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Fortnite players get another $48 million in refunds from the US government",
         "summary": "The payout is the latest round of refunds to emerge from Epic's settlement with the FTC over COPPA violations and \"dark patterns.\"",
         "bullets": []
       },
       "ru": {
-        "title": "Fortnite players get another $48 million in refunds from the US government",
-        "summary": "The payout is the latest round of refunds to emerge from Epic's settlement with the FTC over COPPA violations and \"dark patterns.\"",
+        "title": "Игроки Fortnite получат еще $48 млн компенсаций от правительства США",
+        "summary": "Выплата — это очередной этап возврата средств в рамках соглашения Epic с FTC по поводу нарушений COPPA и использования «темных паттернов».",
         "bullets": []
       }
     },
