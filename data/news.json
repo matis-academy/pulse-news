@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T20:07:37Z",
+  "updated_at": "2026-12-26T23:39:57Z",
   "sources": [
     {
       "id": "rss-google-ai",
@@ -1414,6 +1414,177 @@
       "ru": {
         "title": "Нехилый hardening: зачем, что и как рефакторить силами ИИ-агентов",
         "summary": "Команда оценила проект в месяц плюс-минус три недели. До релиза выясняется, что для одной новой функции придётся менять половину монолита. Бизнес-правило распределено по нескольким слоям приложения, а разработчик, который помнит причины такого решения, уволился ещё до прихода нынешнего CTO. Сколько времени вы заложили …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-1088c21ad796",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-26",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-36f697c7afce",
+      "category": "skills",
+      "sourceId": "rss-hermes",
+      "sourceName": "NousResearch / Hermes Agent",
+      "date": "2026-12-26",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T205946Z-v1.1.1",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Hermes Agent canary canary.20261226T205946Z-v1.1.1",
+        "summary": "Hermes Agent v1.1.1+canary.20261226T205946Z (canary.20261226T205946Z-v1.1.1) Release Date: December 26, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Hermes Agent canary canary.20261226T205946Z-v1.1.1",
+        "summary": "Hermes Agent v1.1.1+canary.20261226T205946Z (canary.20261226T205946Z-v1.1.1) Release Date: December 26, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-f854ea55a225",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-26",
+      "url": "https://www.newsshooter.com/2026/12/26/bright-tangerine-cheese-cube/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Bright Tangerine Cheese Cube",
+        "summary": "The Bright Tangerine Cheese Cube is a small little rigging accessory. The Cheese Cube features 3/8” screw threads as well as MAP M4 points. You can add a quick-release with Bright Tangerine’s optional NATO Clamp, or bolt directly via the screw threads on every face. Key features It was designed to be used in conjunctio…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Bright Tangerine Cheese Cube",
+        "summary": "The Bright Tangerine Cheese Cube is a small little rigging accessory. The Cheese Cube features 3/8” screw threads as well as MAP M4 points. You can add a quick-release with Bright Tangerine’s optional NATO Clamp, or bolt directly via the screw threads on every face. Key features It was designed to be used in conjunctio…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-f664853e50dc",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-26",
+      "url": "https://www.newsshooter.com/2026/12/26/3d-film-parts-13-inch-ipad-holder-with-a-built-in-can-holder/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "3D Film Parts 13-inch iPad holder with a built-in can holder",
+        "summary": "3D Film Parts has a new 13-inch iPad holder with a built-in can holder, so you can work while also having access to your favorite beverage! The iPad holder is for mic stands and music stands. It clamps to the pole and holds a 13-inch iPad in front of you and a 375 ml can ... Read more The post 3D Film Parts 13-inch iPa…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "3D Film Parts 13-inch iPad holder with a built-in can holder",
+        "summary": "3D Film Parts has a new 13-inch iPad holder with a built-in can holder, so you can work while also having access to your favorite beverage! The iPad holder is for mic stands and music stands. It clamps to the pole and holds a 13-inch iPad in front of you and a 375 ml can ... Read more The post 3D Film Parts 13-inch iPa…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-613181a7dac0",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-26",
+      "url": "https://habr.com/ru/articles/1125556/?utm_campaign=1125556&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Запретил LLM считать цены и выбирать складские строки: как я переписал ИИ-подбор серверов по B2B-остаткам",
+        "summary": "У системных интеграторов и в B2B-дистрибуции железа есть рутинная, но дорогая по времени задача. Менеджеру в Telegram падает запрос от заказчика в свободном стиле: «нужен сервер 2U под виртуализацию, два процессора EPYC, 512 ГБ памяти, быстрые NVMe, пара сетевых карт 25GbE SFP28, самый дешевый рабочий вариант из наличи…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Запретил LLM считать цены и выбирать складские строки: как я переписал ИИ-подбор серверов по B2B-остаткам",
+        "summary": "У системных интеграторов и в B2B-дистрибуции железа есть рутинная, но дорогая по времени задача. Менеджеру в Telegram падает запрос от заказчика в свободном стиле: «нужен сервер 2U под виртуализацию, два процессора EPYC, 512 ГБ памяти, быстрые NVMe, пара сетевых карт 25GbE SFP28, самый дешевый рабочий вариант из наличи…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-7d9f0df3639b",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-26",
+      "url": "https://habr.com/ru/articles/1125552/?utm_campaign=1125552&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Хватит хоронить профессию: почему ИИ‑агенты 2026 года — это просто новый компилятор",
+        "summary": "За последние пару недель в ленте накопилось слишком много однотипных постов. Сценарий везде примерно одинаковый: «месяц не открывал редактор кода», «агенты сами собрали и выкатили фичу на миллионы пользователей», «классической разработке конец». Если отложить эмоции и посмотреть на историю IT хотя бы на дистанции в 60–…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Хватит хоронить профессию: почему ИИ‑агенты 2026 года — это просто новый компилятор",
+        "summary": "За последние пару недель в ленте накопилось слишком много однотипных постов. Сценарий везде примерно одинаковый: «месяц не открывал редактор кода», «агенты сами собрали и выкатили фичу на миллионы пользователей», «классической разработке конец». Если отложить эмоции и посмотреть на историю IT хотя бы на дистанции в 60–…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-0c39dde6fa14",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-26",
+      "url": "https://habr.com/ru/articles/1125546/?utm_campaign=1125546&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Радиосвязь без единого бита: DeepJSCC + Wavelet OFDM для семантической передачи видео на 5.8 ГГц",
+        "summary": "В предыдущей публикации рассматривалась практическая реализация семантической связи (JSCC) для передачи коротких текстовых сообщений на КВ и УКВ поверх чирп-модуляции (CSS), позволяющая работать ниже уровня шумов и обходить классический \"эффект обрыва\" без кодов коррекции ошибок и CRC. В данной статье задача масштабиру…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Радиосвязь без единого бита: DeepJSCC + Wavelet OFDM для семантической передачи видео на 5.8 ГГц",
+        "summary": "В предыдущей публикации рассматривалась практическая реализация семантической связи (JSCC) для передачи коротких текстовых сообщений на КВ и УКВ поверх чирп-модуляции (CSS), позволяющая работать ниже уровня шумов и обходить классический \"эффект обрыва\" без кодов коррекции ошибок и CRC. В данной статье задача масштабиру…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-c841f726f989",
+      "category": "ai",
+      "sourceId": "rss-habr-neuro",
+      "sourceName": "Habr (тег: нейросети)",
+      "date": "2026-12-26",
+      "url": "https://habr.com/ru/articles/1125552/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125552",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Хватит хоронить профессию: почему ИИ‑агенты 2026 года — это просто новый компилятор",
+        "summary": "За последние пару недель в ленте накопилось слишком много однотипных постов. Сценарий везде примерно одинаковый: «месяц не открывал редактор кода», «агенты сами собрали и выкатили фичу на миллионы пользователей», «классической разработке конец». Если отложить эмоции и посмотреть на историю IT хотя бы на дистанции в 60–…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Хватит хоронить профессию: почему ИИ‑агенты 2026 года — это просто новый компилятор",
+        "summary": "За последние пару недель в ленте накопилось слишком много однотипных постов. Сценарий везде примерно одинаковый: «месяц не открывал редактор кода», «агенты сами собрали и выкатили фичу на миллионы пользователей», «классической разработке конец». Если отложить эмоции и посмотреть на историю IT хотя бы на дистанции в 60–…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-7f6f2ad564d1",
+      "category": "ai",
+      "sourceId": "rss-habr-neuro",
+      "sourceName": "Habr (тег: нейросети)",
+      "date": "2026-12-26",
+      "url": "https://habr.com/ru/articles/1125546/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125546",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Радиосвязь без единого бита: DeepJSCC + Wavelet OFDM для семантической передачи видео на 5.8 ГГц",
+        "summary": "В предыдущей публикации рассматривалась практическая реализация семантической связи (JSCC) для передачи коротких текстовых сообщений на КВ и УКВ поверх чирп-модуляции (CSS), позволяющая работать ниже уровня шумов и обходить классический \"эффект обрыва\" без кодов коррекции ошибок и CRC. В данной статье задача масштабиру…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Радиосвязь без единого бита: DeepJSCC + Wavelet OFDM для семантической передачи видео на 5.8 ГГц",
+        "summary": "В предыдущей публикации рассматривалась практическая реализация семантической связи (JSCC) для передачи коротких текстовых сообщений на КВ и УКВ поверх чирп-модуляции (CSS), позволяющая работать ниже уровня шумов и обходить классический \"эффект обрыва\" без кодов коррекции ошибок и CRC. В данной статье задача масштабиру…",
         "bullets": []
       }
     },
@@ -5746,177 +5917,6 @@
       "ru": {
         "title": "Агент на LangGraph в чате поддержки: как наш бот закрывает две трети диалогов",
         "summary": "Всем привет! Я Рушан, руковожу ML-командой в Банки.ру. Мы отвечаем за умную часть Финпомощника — чата поддержки на сайте и в приложении. В декабре 2024 года бот в этом чате закрывал около 1% диалогов. Сейчас 68%. За год обращений стало вдвое больше, а нагрузка на операторов почти не изменилась. Последним большим шагом …",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-37c06684c394",
-      "category": "practice",
-      "sourceId": "rss-habr-ml",
-      "sourceName": "Habr (тег: ML)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/articles/1124006/?utm_campaign=1124006&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "200 тысяч криптозаголовков, оценённых LLM в момент публикации: что они знают о будущей цене",
-        "summary": "Про новости и крипту говорят две вещи. Первая: новости двигают цену. Вторая: пока новость написали, движение уже закончилось. Я два года собирал данные, чтобы проверить обе, и оказалось, что обе верны, только на разных масштабах. Отдельный заголовок описывает то, что уже случилось. А поток заголовков о монете за полдня…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "200 тысяч криптозаголовков, оценённых LLM в момент публикации: что они знают о будущей цене",
-        "summary": "Про новости и крипту говорят две вещи. Первая: новости двигают цену. Вторая: пока новость написали, движение уже закончилось. Я два года собирал данные, чтобы проверить обе, и оказалось, что обе верны, только на разных масштабах. Отдельный заголовок описывает то, что уже случилось. А поток заголовков о монете за полдня…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-4768b2dfea00",
-      "category": "practice",
-      "sourceId": "rss-habr-ml",
-      "sourceName": "Habr (тег: ML)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/companies/ecom_tech/articles/1123568/?utm_campaign=1123568&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "«Я спросил у Ясеня…» или как мы data ассистента делали",
-        "summary": "Привет, Хабр! Я Лёша Ильметов, делаю data-платформу в ecom.tech . Расскажу вам про создание AI помощника по работе с данными и путь от RAG + LangGraph до DeepAgents, субагентов, MCP и 350 пользователей за 3 месяца. Читать далее",
-        "bullets": []
-      },
-      "ru": {
-        "title": "«Я спросил у Ясеня…» или как мы data ассистента делали",
-        "summary": "Привет, Хабр! Я Лёша Ильметов, делаю data-платформу в ecom.tech . Расскажу вам про создание AI помощника по работе с данными и путь от RAG + LangGraph до DeepAgents, субагентов, MCP и 350 пользователей за 3 месяца. Читать далее",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-b80cfe698e58",
-      "category": "practice",
-      "sourceId": "rss-habr-ml",
-      "sourceName": "Habr (тег: ML)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/companies/tbank/articles/1123968/?utm_campaign=1123968&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Как мы готовим и оцениваем продуктовые запуски",
-        "summary": "Привет, Хабр! Я Иван Тетерин. В Т-Банке я отвечаю за техническое развитие нескольких продуктов. Один из них — Т-Запуск, внутренний продукт, который помогает подготовить обслуживание и другие команды к изменениям. Раньше многое делали вручную: от опыта сотрудника зависело, кого он подключит к подготовке и какие инструкц…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Как мы готовим и оцениваем продуктовые запуски",
-        "summary": "Привет, Хабр! Я Иван Тетерин. В Т-Банке я отвечаю за техническое развитие нескольких продуктов. Один из них — Т-Запуск, внутренний продукт, который помогает подготовить обслуживание и другие команды к изменениям. Раньше многое делали вручную: от опыта сотрудника зависело, кого он подключит к подготовке и какие инструкц…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-d7900c9339e0",
-      "category": "practice",
-      "sourceId": "rss-habr-ml",
-      "sourceName": "Habr (тег: ML)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/companies/otus/articles/1123710/?utm_campaign=1123710&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Как усилить своё резюме в 2027 году: 25 открытых разборов по ML, LLM и ИИ-агентам",
-        "summary": "«Работаю с LLM» — строчка в резюме, за которой может стоять что угодно, от написания промптов до разработки корпоративного ИИ-ассистента. Гораздо интереснее рассказать, как вы сократили расходы на токены или автоматизировали задачу, на которую у команды уходило несколько часов в неделю. Собрали 25 бесплатных практикумо…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Как усилить своё резюме в 2027 году: 25 открытых разборов по ML, LLM и ИИ-агентам",
-        "summary": "«Работаю с LLM» — строчка в резюме, за которой может стоять что угодно, от написания промптов до разработки корпоративного ИИ-ассистента. Гораздо интереснее рассказать, как вы сократили расходы на токены или автоматизировали задачу, на которую у команды уходило несколько часов в неделю. Собрали 25 бесплатных практикумо…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-41850974f081",
-      "category": "practice",
-      "sourceId": "rss-vc-ai",
-      "sourceName": "vc.ru (тег: AI)",
-      "date": "2026-12-23",
-      "url": "https://vc.ru/id5238714/3347863-korus-konsalting-ai-first-sistemy-1s?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "«Корус Консалтинг» представила агентный подход AI First для внедрения и развития систем «1С»",
-        "summary": "ГК «Корус Консалтинг» разработала методологию AI First, в которой ИИ-агенты автоматизируют сквозную цепочку работ по проектам «1С» — от анализа текущей конфигурации и проектирования изменений до генерации кода и тестирования, — сообщил CNews. Агенты работают в едином контексте системы, пользовательских сценариев и техн…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "«Корус Консалтинг» представила агентный подход AI First для внедрения и развития систем «1С»",
-        "summary": "ГК «Корус Консалтинг» разработала методологию AI First, в которой ИИ-агенты автоматизируют сквозную цепочку работ по проектам «1С» — от анализа текущей конфигурации и проектирования изменений до генерации кода и тестирования, — сообщил CNews. Агенты работают в едином контексте системы, пользовательских сценариев и техн…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-c9f66e204648",
-      "category": "practice",
-      "sourceId": "rss-vc-ai",
-      "sourceName": "vc.ru (тег: AI)",
-      "date": "2026-12-23",
-      "url": "https://vc.ru/id5238714/3347588-onapsis-analiz-riskov-inyektsiy-v-abap-kode?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Onapsis разобрала риски инъекций в ИИ-сгенерированном ABAP-коде и защиту транспортного пайплайна",
-        "summary": "Специалисты Onapsis опубликовали разбор уязвимостей инъекций в пользовательском ABAP-коде — в частности, динамического Open SQL и небезопасных вызовов команд ОС. По оценке компании, ИИ-ассистенты ускоряют создание расширений, но при работе с внешним вводом нередко генерируют код без нужной валидации, который проходит о…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Onapsis разобрала риски инъекций в ИИ-сгенерированном ABAP-коде и защиту транспортного пайплайна",
-        "summary": "Специалисты Onapsis опубликовали разбор уязвимостей инъекций в пользовательском ABAP-коде — в частности, динамического Open SQL и небезопасных вызовов команд ОС. По оценке компании, ИИ-ассистенты ускоряют создание расширений, но при работе с внешним вводом нередко генерируют код без нужной валидации, который проходит о…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-d6e4009aa5be",
-      "category": "practice",
-      "sourceId": "rss-vc-ai",
-      "sourceName": "vc.ru (тег: AI)",
-      "date": "2026-12-23",
-      "url": "https://vc.ru/id5238714/3347292-infostart-opros-1s-soobshchestva-ob-ii-i-ii-agentakh?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Инфостарт запустил Большой опрос сообщества 1С с расширенным блоком об ИИ и ИИ-агентах",
-        "summary": "Инфостарт открыл Большой опрос 1С-сообщества 2026 года для разработчиков, аналитиков и руководителей проектов. В этом году блок об искусственном интеллекте расширили: появились отдельные разделы о выборе языковых моделей и инструментах для запуска ИИ-агентов.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Инфостарт запустил Большой опрос сообщества 1С с расширенным блоком об ИИ и ИИ-агентах",
-        "summary": "Инфостарт открыл Большой опрос 1С-сообщества 2026 года для разработчиков, аналитиков и руководителей проектов. В этом году блок об искусственном интеллекте расширили: появились отдельные разделы о выборе языковых моделей и инструментах для запуска ИИ-агентов.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-11d58f000dff",
-      "category": "practice",
-      "sourceId": "rss-vc-ai",
-      "sourceName": "vc.ru (тег: AI)",
-      "date": "2026-12-23",
-      "url": "https://vc.ru/ai/3345623-tsifrovoy-eden-i-ii?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Цифровой Эдем, ифрит в сети и ИИ-иезуиты: зачем кремниевому разуму свой нейропсихолог. TLLGeek",
-        "summary": "За последние пару суток из лабораторий главных ИИ-гигантов пришли две новости, которые читаются как готовый сценарий научно-фантастического триллера — и одновременно как точный системный аудит нашей реальности конца 2026 года.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Цифровой Эдем, ифрит в сети и ИИ-иезуиты: зачем кремниевому разуму свой нейропсихолог. TLLGeek",
-        "summary": "За последние пару суток из лабораторий главных ИИ-гигантов пришли две новости, которые читаются как готовый сценарий научно-фантастического триллера — и одновременно как точный системный аудит нашей реальности конца 2026 года.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-a2e9e4924a74",
-      "category": "practice",
-      "sourceId": "rss-vc-neuro",
-      "sourceName": "vc.ru (тег: нейросети)",
-      "date": "2026-12-23",
-      "url": "https://vc.ru/life/3347544-sozdanie-servisa-dlya-poiska-alfakaltsidola-s-pomoshchyu-ii?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Как дефицит жизненно важного лекарства заставил меня создать собственный сервис с помощью ИИ",
-        "summary": "Я не планировала создавать медицинский сервис. Мне просто нужно было найти лекарство, которое я принимаю на постоянной основе. Но в какой-то момент поиск препарата превратился в полноценную работу: мониторинг аптек, звонки, поиск в других городах и странах, обращения к знакомым и незнакомым людям.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Как дефицит жизненно важного лекарства заставил меня создать собственный сервис с помощью ИИ",
-        "summary": "Я не планировала создавать медицинский сервис. Мне просто нужно было найти лекарство, которое я принимаю на постоянной основе. Но в какой-то момент поиск препарата превратился в полноценную работу: мониторинг аптек, звонки, поиск в других городах и странах, обращения к знакомым и незнакомым людям.",
         "bullets": []
       }
     }
