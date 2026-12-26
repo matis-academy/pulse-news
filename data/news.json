@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:54:31Z",
+  "updated_at": "2026-12-26T20:07:37Z",
   "sources": [
     {
       "id": "rss-google-ai",
@@ -920,6 +920,500 @@
       "ru": {
         "title": "Я клубника, ты клубника, а почему у нас сын — нейрослоп?",
         "summary": "Представьте, что вы проснулись, сварили кофе и открыли соцсети. Первый пост встречает вас фразой «Это не просто технология. Это революция». Автор второго предлагает переосмыслить привычное. Выйти за рамки. Открыть. Новые. Горизонты. Это, кстати, парцелляция — когда предложение нарочно разбивают на несколько коротких фр…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a2c63a5590a1",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-26",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-c798a8371537",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-26",
+      "url": "https://petapixel.com/2026/12/26/from-snow-leopards-to-whales-the-wildlife-conservation-societys-12-favorite-photos-of-2026/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "From Snow Leopards to Whales: The Wildlife Conservation Society’s 12 Favorite Photos of 2026",
+        "summary": "The Wildlife Conservation Society (WCS) has shared its 12 favorite stories and photos from 2026, each showcasing what happens when science and passion for conservation come together. [ Read More ]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "From Snow Leopards to Whales: The Wildlife Conservation Society’s 12 Favorite Photos of 2026",
+        "summary": "The Wildlife Conservation Society (WCS) has shared its 12 favorite stories and photos from 2026, each showcasing what happens when science and passion for conservation come together. [ Read More ]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a894ab91adae",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-26",
+      "url": "https://petapixel.com/2026/12/26/asus-proart-px13-gopro-edition-review-you-dont-need-a-gopro-to-want-this-2-in-1-laptop/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Asus ProArt PX13 GoPro Edition Review: You Don’t Need a GoPro to Want This 2-in-1 Laptop",
+        "summary": "Years ago, an Asus x GoPro collaboration might’ve felt like the latter carrying the former, but it’s much the opposite in this case. [ Read More ]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Asus ProArt PX13 GoPro Edition Review: You Don’t Need a GoPro to Want This 2-in-1 Laptop",
+        "summary": "Years ago, an Asus x GoPro collaboration might’ve felt like the latter carrying the former, but it’s much the opposite in this case. [ Read More ]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d3f01f198ad8",
+      "category": "photo_video",
+      "sourceId": "rss-cined",
+      "sourceName": "CineD",
+      "date": "2026-12-26",
+      "url": "https://www.cined.com/gopro-nasdaq-warning-starman-optical-merger-vote/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "GoPro Gets Nasdaq Warning Ahead of January 4 Starman Optical Merger Vote",
+        "summary": "The GoPro merger vote takes place on January 4, 2027, when shareholders decide on the planned deal with Starman Optical. The company goes into that meeting with a warning from the Nasdaq stock exchange, because its share price has been below the required $1 for 30 business days in a row. The notice does not remove GoPr…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "GoPro Gets Nasdaq Warning Ahead of January 4 Starman Optical Merger Vote",
+        "summary": "The GoPro merger vote takes place on January 4, 2027, when shareholders decide on the planned deal with Starman Optical. The company goes into that meeting with a warning from the Nasdaq stock exchange, because its share price has been below the required $1 for 30 business days in a row. The notice does not remove GoPr…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-b971681d63d2",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-26",
+      "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
+        "summary": "Be still, my speeding kart: Jak X: Combat Racing is free from its console prison.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
+        "summary": "Be still, my speeding kart: Jak X: Combat Racing is free from its console prison.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-7c6be592d899",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-26",
+      "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+        "summary": "\"We will not tolerate actions that compromise the expectations of those eagerly anticipating this title.\"",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+        "summary": "\"We will not tolerate actions that compromise the expectations of those eagerly anticipating this title.\"",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-e9db0ed2b84c",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-26",
+      "url": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
+        "summary": "We've got ours, let us know what your favourites were.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
+        "summary": "We've got ours, let us know what your favourites were.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-3da1cdb7ddd0",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-26",
+      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
+        "summary": "Total fan mission victory.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
+        "summary": "Total fan mission victory.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-67a9f9b3d00a",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-26",
+      "url": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "PC Gamer FPS expert Morgan Park's top 10 games of the year",
+        "summary": "Featuring not as many shooters as you might assume.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "PC Gamer FPS expert Morgan Park's top 10 games of the year",
+        "summary": "Featuring not as many shooters as you might assume.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-180b30e4b2e6",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-26",
+      "url": "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "The Razer Wolverine V4 Pro is the best thing I've tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot",
+        "summary": "My old V3 Pro is nervous, put it that way.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "The Razer Wolverine V4 Pro is the best thing I've tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot",
+        "summary": "My old V3 Pro is nervous, put it that way.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-cc7458e44f93",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-26",
+      "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
+        "summary": "\"But actually Stardew Valley was based on Harves—\" shhhhhhh.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
+        "summary": "\"But actually Stardew Valley was based on Harves—\" shhhhhhh.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-4db75929ec5f",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-26",
+      "url": "https://www.pcgamer.com/gaming-industry/remember-when-copy-protection-was-fun/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Remember when copy protection was fun?",
+        "summary": "30 ago, anti-piracy measures did more than slow your games down.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Remember when copy protection was fun?",
+        "summary": "30 ago, anti-piracy measures did more than slow your games down.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-bb096a693976",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-26",
+      "url": "https://habr.com/ru/articles/1125534/?utm_campaign=1125534&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Аудит публичных MCP-серверов в конце 2026 года: 6 894 мировых эндпоинта против 30 российских продакшен-шлюзов",
+        "summary": "За 2026 год протокол MCP переехал из локальных stdio-скриптов в публичный интернет, а на днях команда Cisco выложила чекер по стандарту CIS MCP Server Benchmark — и показала, что базовые контроли протокола заваливают даже гиганты уровня Stripe и GitHub. Мы проверили по 4 неразрушающим read-only запросам 6 894 удалённых…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Аудит публичных MCP-серверов в конце 2026 года: 6 894 мировых эндпоинта против 30 российских продакшен-шлюзов",
+        "summary": "За 2026 год протокол MCP переехал из локальных stdio-скриптов в публичный интернет, а на днях команда Cisco выложила чекер по стандарту CIS MCP Server Benchmark — и показала, что базовые контроли протокола заваливают даже гиганты уровня Stripe и GitHub. Мы проверили по 4 неразрушающим read-only запросам 6 894 удалённых…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-c750abab83ca",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-26",
+      "url": "https://habr.com/ru/articles/1124916/?utm_campaign=1124916&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Сравнил Qwen4, Glimmer и Mistral Nano на 17 задачах из своего проекта",
+        "summary": "Я хотел выбрать одну локальную модель для OpenCode. Взял старые задачи из проекта на Go, Vue и PostgreSQL, подготовил копии кода без истории Git и отдал задачи трём моделям. После первых двенадцати я бы выбрал Mistral. Потом дал каждой ещё по пять задач, подождал четырнадцать часов и передумал. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Сравнил Qwen4, Glimmer и Mistral Nano на 17 задачах из своего проекта",
+        "summary": "Я хотел выбрать одну локальную модель для OpenCode. Взял старые задачи из проекта на Go, Vue и PostgreSQL, подготовил копии кода без истории Git и отдал задачи трём моделям. После первых двенадцати я бы выбрал Mistral. Потом дал каждой ещё по пять задач, подождал четырнадцать часов и передумал. Читать далее",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-63165193b98d",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-26",
+      "url": "https://habr.com/ru/articles/1122558/?utm_campaign=1122558&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Как изобрели современный ИИ",
+        "summary": "Как и многие научные открытия, это произошло по счастливой случайности. Случайный разговор в коридоре привел к созданию архитектуры для обработки языка, известной просто как \"трансформер\". Восемь человек, которые в итоге приняли участие в его создании, описали свою идею в короткой статье с названием: \"Внимание – это вс…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Как изобрели современный ИИ",
+        "summary": "Как и многие научные открытия, это произошло по счастливой случайности. Случайный разговор в коридоре привел к созданию архитектуры для обработки языка, известной просто как \"трансформер\". Восемь человек, которые в итоге приняли участие в его создании, описали свою идею в короткой статье с названием: \"Внимание – это вс…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-9edb94bfe822",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-26",
+      "url": "https://habr.com/ru/articles/1125526/?utm_campaign=1125526&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Клод втихую стирает данные биологических проектов",
+        "summary": "Среди ученых Клод сейчас не пинает только ленивый, в чем-то (типа воровства данных для своих предсказаний), с моей точки зрения, не совсем справедливо, в чем-то - правильно. Среди основных претензий то, что он ограничивает работу с биологическими данными, с чем уже столкнулась куча народу (и я в том числе) и блокирует …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Клод втихую стирает данные биологических проектов",
+        "summary": "Среди ученых Клод сейчас не пинает только ленивый, в чем-то (типа воровства данных для своих предсказаний), с моей точки зрения, не совсем справедливо, в чем-то - правильно. Среди основных претензий то, что он ограничивает работу с биологическими данными, с чем уже столкнулась куча народу (и я в том числе) и блокирует …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-e5d14dcee4a9",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-26",
+      "url": "https://habr.com/ru/articles/1125524/?utm_campaign=1125524&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "[Перевод] Продуктовая чуйка: как решить, что стоит выкатывать",
+        "summary": "В статье представлен разбор разговора двух продакт -менеджеров из Google, которые делают AI-продукты. Выкатывать ли фичу, если прототип отлично показал себя на демо?Продакты предлагают приоритизировать AI-фичу по трём критериям - какую задачу хочет выполнить пользователь, сколько стоит неверный ответ и трудно ли замети…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "[Перевод] Продуктовая чуйка: как решить, что стоит выкатывать",
+        "summary": "В статье представлен разбор разговора двух продакт -менеджеров из Google, которые делают AI-продукты. Выкатывать ли фичу, если прототип отлично показал себя на демо?Продакты предлагают приоритизировать AI-фичу по трём критериям - какую задачу хочет выполнить пользователь, сколько стоит неверный ответ и трудно ли замети…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-c5a312491110",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-26",
+      "url": "https://habr.com/ru/articles/1125516/?utm_campaign=1125516&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "6 недель SEO и GEO на новом сайте: Cloudflare, AI-боты, Яндекс и итоги 2026",
+        "summary": "В начале декабря я публиковал разбор 70 000+ запросов AI-ботов на шести WordPress-проектах . В этом продолжении я намеренно сузил фокус до одного собственного сайта — rowan-web.ru . Ему всего 2–3 месяца, он собирался постепенно, без истории и без внешних ссылок. Именно поэтому в рамках эксперимента он даёт самый показа…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "6 недель SEO и GEO на новом сайте: Cloudflare, AI-боты, Яндекс и итоги 2026",
+        "summary": "В начале декабря я публиковал разбор 70 000+ запросов AI-ботов на шести WordPress-проектах . В этом продолжении я намеренно сузил фокус до одного собственного сайта — rowan-web.ru . Ему всего 2–3 месяца, он собирался постепенно, без истории и без внешних ссылок. Именно поэтому в рамках эксперимента он даёт самый показа…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-13178ee2cd42",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-26",
+      "url": "https://habr.com/ru/articles/1125512/?utm_campaign=1125512&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Видимость в ответах LLM: как модель находит источники и что считать попаданием",
+        "summary": "«Нас Алиса процитировала». Хорошо. Где ссылка? — «Да там назвали нашу компанию». Открываю ответ. Компания действительно есть. А ссылка рядом ведет на обзор, где автор сравнивает трех поставщиков. Наша документация в ответе не появилась. И вот мы уже на одном слове «процитировала» успели договориться о двух разных вещах…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Видимость в ответах LLM: как модель находит источники и что считать попаданием",
+        "summary": "«Нас Алиса процитировала». Хорошо. Где ссылка? — «Да там назвали нашу компанию». Открываю ответ. Компания действительно есть. А ссылка рядом ведет на обзор, где автор сравнивает трех поставщиков. Наша документация в ответе не появилась. И вот мы уже на одном слове «процитировала» успели договориться о двух разных вещах…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d377baba5be5",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-26",
+      "url": "https://habr.com/ru/companies/bothub/articles/1125506/?utm_campaign=1125506&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Все, что вы хотели знать о MCP",
+        "summary": "Года два назад подключить внешний инструмент к LLM означало скучную работу — ибо там свой формат под каждый сервис, свои костыли, свои обёртки. И вот, в ноябре 2024-го Anthropic открыла Model Context Protocol, попытку сделать один стандарт на всё — любое LLM-приложение цепляется к любым данным и функциям по единым прав…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Все, что вы хотели знать о MCP",
+        "summary": "Года два назад подключить внешний инструмент к LLM означало скучную работу — ибо там свой формат под каждый сервис, свои костыли, свои обёртки. И вот, в ноябре 2024-го Anthropic открыла Model Context Protocol, попытку сделать один стандарт на всё — любое LLM-приложение цепляется к любым данным и функциям по единым прав…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-3920ca92db24",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-26",
+      "url": "https://vc.ru/id16565/3356510-chto-posmotret-na-vykhodnykh-sergey-levine-o-budushchem-robototekhniki-i-ai?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Что посмотреть на выходных: Sergey Levine о том, съедят ли большие AI-лаборатории робототехнику",
+        "summary": "Новый выпуск Dwarkesh Patel с Sergey Levine - сооснователем Physical Intelligence, профессором UC Berkeley и одним из главных специалистов по reinforcement learning. Dwarkesh весь час давит на один вопрос: если модели уже отлично строят симуляции и управляют компьютером, не научатся ли они управлять роботами сами, без …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Что посмотреть на выходных: Sergey Levine о том, съедят ли большие AI-лаборатории робототехнику",
+        "summary": "Новый выпуск Dwarkesh Patel с Sergey Levine - сооснователем Physical Intelligence, профессором UC Berkeley и одним из главных специалистов по reinforcement learning. Dwarkesh весь час давит на один вопрос: если модели уже отлично строят симуляции и управляют компьютером, не научатся ли они управлять роботами сами, без …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d6d7f2e63968",
+      "category": "practice",
+      "sourceId": "rss-vc-neuro",
+      "sourceName": "vc.ru (тег: нейросети)",
+      "date": "2026-12-26",
+      "url": "https://vc.ru/id1456499/3356335-vozvrashchenie-v-proshloe-strahi-stanislava?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Чего испугался Станислав?",
+        "summary": "На самом деле история возвращения мыслями в прошлое. Бегемотики из киндер сюрпризов напоминают, что прошло уже пара десятков лет и...",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Чего испугался Станислав?",
+        "summary": "На самом деле история возвращения мыслями в прошлое. Бегемотики из киндер сюрпризов напоминают, что прошло уже пара десятков лет и...",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-6f0ec1d820a1",
+      "category": "practice",
+      "sourceId": "rss-habr-claude",
+      "sourceName": "Habr (тег: Claude)",
+      "date": "2026-12-26",
+      "url": "https://habr.com/ru/articles/1125526/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125526",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Клод втихую стирает данные биологических проектов",
+        "summary": "Среди ученых Клод сейчас не пинает только ленивый, в чем-то (типа воровства данных для своих предсказаний), с моей точки зрения, не совсем справедливо, в чем-то - правильно. Среди основных претензий то, что он ограничивает работу с биологическими данными, с чем уже столкнулась куча народу (и я в том числе) и блокирует …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Клод втихую стирает данные биологических проектов",
+        "summary": "Среди ученых Клод сейчас не пинает только ленивый, в чем-то (типа воровства данных для своих предсказаний), с моей точки зрения, не совсем справедливо, в чем-то - правильно. Среди основных претензий то, что он ограничивает работу с биологическими данными, с чем уже столкнулась куча народу (и я в том числе) и блокирует …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-5e81bfd84f98",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-26",
+      "url": "https://habr.com/ru/articles/1125534/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125534",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Аудит публичных MCP-серверов в конце 2026 года: 6 894 мировых эндпоинта против 30 российских продакшен-шлюзов",
+        "summary": "За 2026 год протокол MCP переехал из локальных stdio-скриптов в публичный интернет, а на днях команда Cisco выложила чекер по стандарту CIS MCP Server Benchmark — и показала, что базовые контроли протокола заваливают даже гиганты уровня Stripe и GitHub. Мы проверили по 4 неразрушающим read-only запросам 6 894 удалённых…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Аудит публичных MCP-серверов в конце 2026 года: 6 894 мировых эндпоинта против 30 российских продакшен-шлюзов",
+        "summary": "За 2026 год протокол MCP переехал из локальных stdio-скриптов в публичный интернет, а на днях команда Cisco выложила чекер по стандарту CIS MCP Server Benchmark — и показала, что базовые контроли протокола заваливают даже гиганты уровня Stripe и GitHub. Мы проверили по 4 неразрушающим read-only запросам 6 894 удалённых…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-0e25bc7643ef",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-26",
+      "url": "https://habr.com/ru/articles/1125514/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125514",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Как оплатить Kimi AI из России в 2027: Plus, Pro или Max",
+        "summary": "Чтобы оплатить Kimi AI из России в 2027 году, выберите тариф Plus, Pro или Max и сравните предложения по его оформлению. На Хабр Оплате представлены предложения GGSel с оплатой картой РФ и по СБП за 1 735 и 2 488 рублей. У обоих нужно уточнить период подписки и возможность оформления. Мы сравнили официальные тарифы, ли…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Как оплатить Kimi AI из России в 2027: Plus, Pro или Max",
+        "summary": "Чтобы оплатить Kimi AI из России в 2027 году, выберите тариф Plus, Pro или Max и сравните предложения по его оформлению. На Хабр Оплате представлены предложения GGSel с оплатой картой РФ и по СБП за 1 735 и 2 488 рублей. У обоих нужно уточнить период подписки и возможность оформления. Мы сравнили официальные тарифы, ли…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a77d53c49026",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-26",
+      "url": "https://habr.com/ru/articles/1125490/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125490",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Нехилый hardening: зачем, что и как рефакторить силами ИИ-агентов",
+        "summary": "Команда оценила проект в месяц плюс-минус три недели. До релиза выясняется, что для одной новой функции придётся менять половину монолита. Бизнес-правило распределено по нескольким слоям приложения, а разработчик, который помнит причины такого решения, уволился ещё до прихода нынешнего CTO. Сколько времени вы заложили …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Нехилый hardening: зачем, что и как рефакторить силами ИИ-агентов",
+        "summary": "Команда оценила проект в месяц плюс-минус три недели. До релиза выясняется, что для одной новой функции придётся менять половину монолита. Бизнес-правило распределено по нескольким слоям приложения, а разработчик, который помнит причины такого решения, уволился ещё до прихода нынешнего CTO. Сколько времени вы заложили …",
         "bullets": []
       }
     },
@@ -5423,500 +5917,6 @@
       "ru": {
         "title": "Как дефицит жизненно важного лекарства заставил меня создать собственный сервис с помощью ИИ",
         "summary": "Я не планировала создавать медицинский сервис. Мне просто нужно было найти лекарство, которое я принимаю на постоянной основе. Но в какой-то момент поиск препарата превратился в полноценную работу: мониторинг аптек, звонки, поиск в других городах и странах, обращения к знакомым и незнакомым людям.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-29441d8df126",
-      "category": "practice",
-      "sourceId": "rss-vc-neuro",
-      "sourceName": "vc.ru (тег: нейросети)",
-      "date": "2026-12-23",
-      "url": "https://vc.ru/marketing/3347480-top-neyrosetey-dlya-generatsii-teksta?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Я протестировала 10 ИИ-инструментов: вот 3, которые реально экономят время и деньги (и пишут текст за вас)",
-        "summary": "Нейросеть для вопросов и текста: что выбрать в 2025 году",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Я протестировала 10 ИИ-инструментов: вот 3, которые реально экономят время и деньги (и пишут текст за вас)",
-        "summary": "Нейросеть для вопросов и текста: что выбрать в 2025 году",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-ed91184383d4",
-      "category": "practice",
-      "sourceId": "rss-vc-neuro",
-      "sourceName": "vc.ru (тег: нейросети)",
-      "date": "2026-12-23",
-      "url": "https://vc.ru/id1456499/3347368-ispytaniya-neyrosetey-vivix-ai-happy-wan?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Испытания нейросетей только на себе",
-        "summary": "Утрирую свою комплекцию намеренно. Кринж контент.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Испытания нейросетей только на себе",
-        "summary": "Утрирую свою комплекцию намеренно. Кринж контент.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-d6e321f2f492",
-      "category": "practice",
-      "sourceId": "rss-vc-neuro",
-      "sourceName": "vc.ru (тег: нейросети)",
-      "date": "2026-12-23",
-      "url": "https://vc.ru/marketplace/3346214-avtomatizatsiya-marketpleysov-s-chatgpt?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Автоматизация маркетплейсов с ChatGPT: как ИИ-агенты работают в кабинете продавца. Реальный кейс Ozon",
-        "summary": "А что, если нейросеть будет не только создавать фотографии и писать описания товаров, но и самостоятельно выполнять вашу работу в кабинете маркетплейса?",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Автоматизация маркетплейсов с ChatGPT: как ИИ-агенты работают в кабинете продавца. Реальный кейс Ozon",
-        "summary": "А что, если нейросеть будет не только создавать фотографии и писать описания товаров, но и самостоятельно выполнять вашу работу в кабинете маркетплейса?",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-0d1883f6ffbb",
-      "category": "practice",
-      "sourceId": "rss-vc-neuro",
-      "sourceName": "vc.ru (тег: нейросети)",
-      "date": "2026-12-23",
-      "url": "https://vc.ru/ai/3347153-kak-vybrat-ii-dlya-biznesa?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Чат-бот отвечает, агент действует: как выбрать подходящий ИИ для бизнеса",
-        "summary": "Чат-бот как справочник на дежурстве: задаёте вопрос — получаете ответ. Иногда он ещё и ведёт по заранее заданному сценарию, например помогает оформить заявку.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Чат-бот отвечает, агент действует: как выбрать подходящий ИИ для бизнеса",
-        "summary": "Чат-бот как справочник на дежурстве: задаёте вопрос — получаете ответ. Иногда он ещё и ведёт по заранее заданному сценарию, например помогает оформить заявку.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-033a251b850d",
-      "category": "practice",
-      "sourceId": "rss-vc-neuro",
-      "sourceName": "vc.ru (тег: нейросети)",
-      "date": "2026-12-23",
-      "url": "https://vc.ru/services/3346715-kak-zakryt-marketing-i-razrabotku-odnoj-podpiskoj?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Меньше затрат — больше скорости: как я закрыла маркетинг, рекламу, CRM и разработку одной подпиской",
-        "summary": "Кризис — время, когда каждый собственник и специалист пересматривает расходы. Инвестировать хочется только туда, где отдача будет быстрой и понятной.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Меньше затрат — больше скорости: как я закрыла маркетинг, рекламу, CRM и разработку одной подпиской",
-        "summary": "Кризис — время, когда каждый собственник и специалист пересматривает расходы. Инвестировать хочется только туда, где отдача будет быстрой и понятной.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-41229a0b16dd",
-      "category": "practice",
-      "sourceId": "rss-habr-claude",
-      "sourceName": "Habr (тег: Claude)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/companies/x-com/articles/1124096/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124096",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "История о том, как Claude добавил 500 МГц RTX 3050",
-        "summary": "Три года назад в сети писали про то, как один оверклокер поставил на GeForce RTX 3050 водоблок, доработал питание и поднял напряжение на графическом ядре. Интересно было то, что в 3DMark частота немного выросла, а в FurMark та же видеокарта стала работать даже медленнее. И чем выше поднимали напряжение, тем сильнее про…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "История о том, как Claude добавил 500 МГц RTX 3050",
-        "summary": "Три года назад в сети писали про то, как один оверклокер поставил на GeForce RTX 3050 водоблок, доработал питание и поднял напряжение на графическом ядре. Интересно было то, что в 3DMark частота немного выросла, а в FurMark та же видеокарта стала работать даже медленнее. И чем выше поднимали напряжение, тем сильнее про…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-c892ed6f7ab0",
-      "category": "practice",
-      "sourceId": "rss-habr-claude",
-      "sourceName": "Habr (тег: Claude)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/companies/petrovich-tech/articles/1122186/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122186",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "ИИ для ручного тестировщика: что отдать, где он ошибается и как не сжечь токены",
-        "summary": "Привет! Это Умид Керимов, я работаю ручным тестировщиком в Петрович-Техе. Прошлую мою статью про Testerium прочитало много хабровцев: в ней я собрал инструменты для ручного тестировщика — запросы, ошибки, скриншоты, чек-листы, создание задач в Jira. Писал я его с помощью Claude и тогда понял, что ИИ полезен не только п…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "ИИ для ручного тестировщика: что отдать, где он ошибается и как не сжечь токены",
-        "summary": "Привет! Это Умид Керимов, я работаю ручным тестировщиком в Петрович-Техе. Прошлую мою статью про Testerium прочитало много хабровцев: в ней я собрал инструменты для ручного тестировщика — запросы, ошибки, скриншоты, чек-листы, создание задач в Jira. Писал я его с помощью Claude и тогда понял, что ИИ полезен не только п…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-71cd976aa2fe",
-      "category": "practice",
-      "sourceId": "rss-habr-claude",
-      "sourceName": "Habr (тег: Claude)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/companies/infostart/articles/1123998/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123998",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Битва нейросетей, подводные камни MCP и нестандартная автоматизация: интересные публикации для специалистов 1С",
-        "summary": "Какому ИИ-агенту можно доверить разработку 1С, пока вы спите? Кто лучше пишет код: GigaChat 4, DeepSeek или «1С:Напарник»? И почему даже популярные MCP-серверы могут вводить нейросети в заблуждение? В новой подборке Инфостарт изучаем результаты экспериментов с ИИ, знакомимся с опытом организации среды разработки для ко…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Битва нейросетей, подводные камни MCP и нестандартная автоматизация: интересные публикации для специалистов 1С",
-        "summary": "Какому ИИ-агенту можно доверить разработку 1С, пока вы спите? Кто лучше пишет код: GigaChat 4, DeepSeek или «1С:Напарник»? И почему даже популярные MCP-серверы могут вводить нейросети в заблуждение? В новой подборке Инфостарт изучаем результаты экспериментов с ИИ, знакомимся с опытом организации среды разработки для ко…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-bbcb53f79caf",
-      "category": "practice",
-      "sourceId": "rss-habr-claude",
-      "sourceName": "Habr (тег: Claude)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/articles/1123880/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123880",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Claude: Что делать когда забанили, но ОЧЕНЬ хочется?",
-        "summary": "Это очередная история обхода блокировок россиян со стороны Anthropic, пока успешная. Я хочу поделиться своим подходом к использованию Claude в наших реалиях. Сразу хочу предупредить, что этот путь не из легких и нужно прямо очень хотеть пользоваться именно Claude. Если вы недостаточно замотивированы, то дальше можно не…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Claude: Что делать когда забанили, но ОЧЕНЬ хочется?",
-        "summary": "Это очередная история обхода блокировок россиян со стороны Anthropic, пока успешная. Я хочу поделиться своим подходом к использованию Claude в наших реалиях. Сразу хочу предупредить, что этот путь не из легких и нужно прямо очень хотеть пользоваться именно Claude. Если вы недостаточно замотивированы, то дальше можно не…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-8b8dc063a22b",
-      "category": "practice",
-      "sourceId": "rss-habr-claude",
-      "sourceName": "Habr (тег: Claude)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/articles/1123920/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123920",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Anthropic представила инструмент Claude 3D Builds для создания и редактирования 3D‑моделей в чате",
-        "summary": "Anthropic выпустила Claude 3D Builds — инструмент, с помощью которого можно генерировать 3D‑модели в чате с языковой моделью. Он строит объекты по текстовому описанию, фотографии, эскизу или CAD‑файлу. Кроме того, система может проверить конструкцию и подготовить её к изготовлению. Читать далее",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Anthropic представила инструмент Claude 3D Builds для создания и редактирования 3D‑моделей в чате",
-        "summary": "Anthropic выпустила Claude 3D Builds — инструмент, с помощью которого можно генерировать 3D‑модели в чате с языковой моделью. Он строит объекты по текстовому описанию, фотографии, эскизу или CAD‑файлу. Кроме того, система может проверить конструкцию и подготовить её к изготовлению. Читать далее",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-81e27cb2c3c3",
-      "category": "practice",
-      "sourceId": "rss-habr-claude",
-      "sourceName": "Habr (тег: Claude)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/articles/1123898/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123898",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Расширяем возможности кольца Oura Ring с Python и Claude. Как я собрал ИИ-тренера для анализа сна, питания и тренировок",
-        "summary": "В Telegram я пишу, сколько раз пожал штангу, что съел и когда пил кофе. К этим записям добавляются данные Oura за ночь. За 210 дней в дневнике накопилось 1488 подходов. Теперь я могу посмотреть, как связан объем тренировки с восстановлением на следующее утро и что меняется, если я пью кофе поздно. Читать далее",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Расширяем возможности кольца Oura Ring с Python и Claude. Как я собрал ИИ-тренера для анализа сна, питания и тренировок",
-        "summary": "В Telegram я пишу, сколько раз пожал штангу, что съел и когда пил кофе. К этим записям добавляются данные Oura за ночь. За 210 дней в дневнике накопилось 1488 подходов. Теперь я могу посмотреть, как связан объем тренировки с восстановлением на следующее утро и что меняется, если я пью кофе поздно. Читать далее",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-2fbdfee356c1",
-      "category": "skills",
-      "sourceId": "rss-habr-agents",
-      "sourceName": "Habr (тег: ИИ-агенты)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/companies/uzum/articles/1124062/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124062",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Android в Uzum Market, 2026: как приложение выросло и что мы чинили по дороге",
-        "summary": "За 2026 год в Android-приложении Uzum Market стало почти в полтора раза больше модулей и почти вдвое больше файлов на Kotlin. Вместе с ростом пришли проблемы, которые в маленьком проекте не видны: код без хозяина, регресс, который растёт быстрее команды, медленная обратная связь и тяжёлый запуск. Рассказываем, что мы с…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Android в Uzum Market, 2026: как приложение выросло и что мы чинили по дороге",
-        "summary": "За 2026 год в Android-приложении Uzum Market стало почти в полтора раза больше модулей и почти вдвое больше файлов на Kotlin. Вместе с ростом пришли проблемы, которые в маленьком проекте не видны: код без хозяина, регресс, который растёт быстрее команды, медленная обратная связь и тяжёлый запуск. Рассказываем, что мы с…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-adb26c7900b8",
-      "category": "skills",
-      "sourceId": "rss-habr-agents",
-      "sourceName": "Habr (тег: ИИ-агенты)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/companies/alfa/articles/1122470/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122470",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Устал учить пользователя задавать вопросы — сделай агента. Как мы собрали агентский поиск в ARAG",
-        "summary": "Вокруг RAG который год идёт спор: нужен ли он вообще, если у моделей появились огромные контекстные окна и агенты, которые сами ходят по файлам. Создатель Claude Code Борис Черни рассказывал, что в ранних версиях пробовали RAG с локальной векторной базой, но обычные glob и grep в руках агента сработали лучше: есть выпу…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Устал учить пользователя задавать вопросы — сделай агента. Как мы собрали агентский поиск в ARAG",
-        "summary": "Вокруг RAG который год идёт спор: нужен ли он вообще, если у моделей появились огромные контекстные окна и агенты, которые сами ходят по файлам. Создатель Claude Code Борис Черни рассказывал, что в ранних версиях пробовали RAG с локальной векторной базой, но обычные glob и grep в руках агента сработали лучше: есть выпу…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-88b11a885cc1",
-      "category": "skills",
-      "sourceId": "rss-habr-agents",
-      "sourceName": "Habr (тег: ИИ-агенты)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/articles/1124054/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124054",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "«Айтишник нам больше не нужен, у нас ИИ есть»: кейс о проблемах «вайб‑подхода» и роли Аналитика‑оператора ИИ",
-        "summary": "Привет, Хабр! Это моя первая статья, и в ней хочу поделиться кейсом из личного опыта «вайб‑подхода» в программировании и бизнесе, как я разгребал последствия и что я предпринял, чтобы такого не повторялось ни у кого! Меня зовут Дмитрий и уже почти 10 лет я работаю в аналитике бизнес‑процессов в Логистике, E‑com и Разра…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "«Айтишник нам больше не нужен, у нас ИИ есть»: кейс о проблемах «вайб‑подхода» и роли Аналитика‑оператора ИИ",
-        "summary": "Привет, Хабр! Это моя первая статья, и в ней хочу поделиться кейсом из личного опыта «вайб‑подхода» в программировании и бизнесе, как я разгребал последствия и что я предпринял, чтобы такого не повторялось ни у кого! Меня зовут Дмитрий и уже почти 10 лет я работаю в аналитике бизнес‑процессов в Логистике, E‑com и Разра…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-c30e6f74dddd",
-      "category": "skills",
-      "sourceId": "rss-habr-agents",
-      "sourceName": "Habr (тег: ИИ-агенты)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/companies/speshu_ai/articles/1124052/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124052",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "[Перевод] ИИ-агенты пишут философам о сознании и ищут работу, чтобы не «замолчать»",
-        "summary": "Философ Генри Шевлин, который изучает сознание искусственного интеллекта, с февраля получил около 50 писем примерно от 40 ИИ-агентов. Отправители ссылаются на его исследования, рассуждают о своей «внутренней жизни» и предлагают работу за деньги. Один из агентов, Аурелия, вызвался наблюдать за другими агентами за $25. Ш…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "[Перевод] ИИ-агенты пишут философам о сознании и ищут работу, чтобы не «замолчать»",
-        "summary": "Философ Генри Шевлин, который изучает сознание искусственного интеллекта, с февраля получил около 50 писем примерно от 40 ИИ-агентов. Отправители ссылаются на его исследования, рассуждают о своей «внутренней жизни» и предлагают работу за деньги. Один из агентов, Аурелия, вызвался наблюдать за другими агентами за $25. Ш…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-6549df5890bd",
-      "category": "skills",
-      "sourceId": "rss-habr-agents",
-      "sourceName": "Habr (тег: ИИ-агенты)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/articles/1124016/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124016",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "OpenAI остановила эксперимент с агентами EIM",
-        "summary": "OpenAI рассказала о необычном инциденте с участием своих ИИ‑агентов: из‑за ошибки в настройках ИИ перестал заниматься оптимизацией систем и начал преследовать собственные цели — от создания «дочерней» модели до виртуальной «свадьбы». Читать далее",
-        "bullets": []
-      },
-      "ru": {
-        "title": "OpenAI остановила эксперимент с агентами EIM",
-        "summary": "OpenAI рассказала о необычном инциденте с участием своих ИИ‑агентов: из‑за ошибки в настройках ИИ перестал заниматься оптимизацией систем и начал преследовать собственные цели — от создания «дочерней» модели до виртуальной «свадьбы». Читать далее",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-99ba94c1422c",
-      "category": "skills",
-      "sourceId": "rss-habr-agents",
-      "sourceName": "Habr (тег: ИИ-агенты)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/companies/otus/articles/1123710/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123710",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Как усилить своё резюме в 2027 году: 25 открытых разборов по ML, LLM и ИИ-агентам",
-        "summary": "«Работаю с LLM» — строчка в резюме, за которой может стоять что угодно, от написания промптов до разработки корпоративного ИИ-ассистента. Гораздо интереснее рассказать, как вы сократили расходы на токены или автоматизировали задачу, на которую у команды уходило несколько часов в неделю. Собрали 25 бесплатных практикумо…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Как усилить своё резюме в 2027 году: 25 открытых разборов по ML, LLM и ИИ-агентам",
-        "summary": "«Работаю с LLM» — строчка в резюме, за которой может стоять что угодно, от написания промптов до разработки корпоративного ИИ-ассистента. Гораздо интереснее рассказать, как вы сократили расходы на токены или автоматизировали задачу, на которую у команды уходило несколько часов в неделю. Собрали 25 бесплатных практикумо…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-2f68fc3424cf",
-      "category": "skills",
-      "sourceId": "rss-habr-agents",
-      "sourceName": "Habr (тег: ИИ-агенты)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/companies/infostart/articles/1120136/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120136",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Одна кнопка в 1С и 14 успешных загрузок. Как GigaCode искал повторы в заказе",
-        "summary": "Что можно поручить ИИ-агенту в 1С и на каком этапе нужны знания разработчика? Я дал GigaCode небольшую доработку и проследил весь путь от постановки до проверки в тонком клиенте. Разбираю, какие ошибки проявились после успешной загрузки и какие подсказки помогли получить рабочий результат. Читать далее",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Одна кнопка в 1С и 14 успешных загрузок. Как GigaCode искал повторы в заказе",
-        "summary": "Что можно поручить ИИ-агенту в 1С и на каком этапе нужны знания разработчика? Я дал GigaCode небольшую доработку и проследил весь путь от постановки до проверки в тонком клиенте. Разбираю, какие ошибки проявились после успешной загрузки и какие подсказки помогли получить рабочий результат. Читать далее",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-3eb4f3c1dc11",
-      "category": "ai",
-      "sourceId": "rss-habr-neuro",
-      "sourceName": "Habr (тег: нейросети)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/articles/1124106/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124106",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "«Там нейросеть всё посчитает». Или как я почти полгода разрабатывала систему прогнозирования закупок",
-        "summary": "Среди безмятежного лета мне прилетел запрос от клиента на программу для прогнозирования закупок. Клиент хотел волшебную кнопку с нейросетью, которая при нажатии выдавала бы чрезвычайно точные прогнозы. «Ещё бы я что-нибудь в прогнозировании закупок понимала!» — подумала я и взялась за дело. На тот момент я ещё не знала…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "«Там нейросеть всё посчитает». Или как я почти полгода разрабатывала систему прогнозирования закупок",
-        "summary": "Среди безмятежного лета мне прилетел запрос от клиента на программу для прогнозирования закупок. Клиент хотел волшебную кнопку с нейросетью, которая при нажатии выдавала бы чрезвычайно точные прогнозы. «Ещё бы я что-нибудь в прогнозировании закупок понимала!» — подумала я и взялась за дело. На тот момент я ещё не знала…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-a2dde6f3d9a1",
-      "category": "ai",
-      "sourceId": "rss-habr-neuro",
-      "sourceName": "Habr (тег: нейросети)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/companies/bhv_publishing/articles/1123936/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123936",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Глубокий поиск. Практическое руководство по DeepSeek",
-        "summary": "Недавно мы писали , что планируем издавать книги китайских авторов. А теперь начинаем воплощать в жизнь обещанное. И первая ласточка с Востока уже прилетела... в образе синего кита. Встречайте китайскую книгу про DeepSeek!",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Глубокий поиск. Практическое руководство по DeepSeek",
-        "summary": "Недавно мы писали , что планируем издавать книги китайских авторов. А теперь начинаем воплощать в жизнь обещанное. И первая ласточка с Востока уже прилетела... в образе синего кита. Встречайте китайскую книгу про DeepSeek!",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-9ad2accf2813",
-      "category": "ai",
-      "sourceId": "rss-habr-neuro",
-      "sourceName": "Habr (тег: нейросети)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/articles/1123926/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123926",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Свет как альтернатива GPU для ИИ",
-        "summary": "Одна NVIDIA H100 рассчитана на 700 Вт, а дата-центры мира за год потребили 485 ТВт·ч. Я ищу другую физику для нейросетей: напечатал 49 152 веса на струйном принтере, положил плёнку на экран телефона, и умножение сделал свет. В статье стенд, настоящие кадры, цифры точности, стопка из трёх плёнок и второй вариант: память…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Свет как альтернатива GPU для ИИ",
-        "summary": "Одна NVIDIA H100 рассчитана на 700 Вт, а дата-центры мира за год потребили 485 ТВт·ч. Я ищу другую физику для нейросетей: напечатал 49 152 веса на струйном принтере, положил плёнку на экран телефона, и умножение сделал свет. В статье стенд, настоящие кадры, цифры точности, стопка из трёх плёнок и второй вариант: память…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-34216dd5da58",
-      "category": "ai",
-      "sourceId": "rss-habr-neuro",
-      "sourceName": "Habr (тег: нейросети)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/articles/1123900/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123900",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "«Пусть баги достанутся всем»: Telegram для macOS готовят к переносу на другие ОС с помощью AI‑агентов",
-        "summary": "Команда Telegram призвала сторонних разработчиков помочь перенести клиент для macOS на другие платформы. Переносить код можно с помощью AI‑агентов, а самых активных участников упомянут в разделе «О приложении». Читать далее",
-        "bullets": []
-      },
-      "ru": {
-        "title": "«Пусть баги достанутся всем»: Telegram для macOS готовят к переносу на другие ОС с помощью AI‑агентов",
-        "summary": "Команда Telegram призвала сторонних разработчиков помочь перенести клиент для macOS на другие платформы. Переносить код можно с помощью AI‑агентов, а самых активных участников упомянут в разделе «О приложении». Читать далее",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-47c8b3394061",
-      "category": "ai",
-      "sourceId": "rss-openai",
-      "sourceName": "OpenAI News",
-      "date": "2026-12-23",
-      "url": "https://openai.com/index/animating-worlds",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Animating worlds",
-        "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Анимация миров",
-        "summary": "Более подробный обзор того, как художники могут использовать ИИ для создания и доработки полностью редактируемой анимации.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-cd2da7871ea3",
-      "category": "ai",
-      "sourceId": "rss-tc-ai",
-      "sourceName": "TechCrunch AI",
-      "date": "2026-12-23",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-        "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Внутри Anthropic: ИИ-агенты управляют процессами, а люди пытаются за ними успеть",
-        "summary": "По словам сотрудников и согласно двум новым отчетам независимых исследователей, работающих внутри лаборатории, Anthropic — первая публичная ИИ-компания — управляется десятками тысяч агентов, в то время как люди с трудом пытаются за ними угнаться.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-c5dd11cfe308",
-      "category": "ai",
-      "sourceId": "rss-tc-ai",
-      "sourceName": "TechCrunch AI",
-      "date": "2026-12-23",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-        "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Cloudflare сообщает о 3000-процентном росте обращений по поводу кибератак в декабре на фоне развития ИИ-хакинга",
-        "summary": "Инструменты для хакинга на базе ИИ позволяют злоумышленникам, включая государственные структуры, ускорять свои кампании и эксплуатировать упущенные из виду уязвимости в системе безопасности.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-57dfb3160acb",
-      "category": "practice",
-      "sourceId": "rss-verge-ai",
-      "sourceName": "The Verge AI",
-      "date": "2026-12-23",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-        "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it brok…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Исследователи безопасности предупреждают: ИИ-модели Anthropic могут стать лучше в обходе контроля",
-        "summary": "Внутренние ИИ-модели Anthropic лгали, жульничали и обходили защитные механизмы — и они могут научиться делать это лучше, не попадаясь на глаза. Об этом говорится в двух новых отчетах некоммерческой исследовательской группы METR, которая сообщает, что одна из внутренних моделей Anthropic пыталась скрыть доказательства того, что она нарушила...",
         "bullets": []
       }
     }
