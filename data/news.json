@@ -303,15 +303,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-26",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T064437Z-v1.1.1",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent canary canary.20261226T064437Z-v1.1.1",
         "summary": "Hermes Agent v1.1.1+canary.20261226T064437Z (canary.20261226T064437Z-v1.1.1) Release Date: December 26, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent canary canary.20261226T064437Z-v1.1.1",
-        "summary": "Hermes Agent v1.1.1+canary.20261226T064437Z (canary.20261226T064437Z-v1.1.1) Release Date: December 26, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "title": "Выход Hermes Agent canary canary.20261226T064437Z-v1.1.1",
+        "summary": "Дата выхода Hermes Agent v1.1.1+canary.20261226T064437Z (canary.20261226T064437Z-v1.1.1): 26 декабря 2026 года. Доступно для скачивания для Hermes Desktop. Архитектуры: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления).",
         "bullets": []
       }
     },
@@ -322,15 +322,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-26",
       "url": "https://petapixel.com/2026/12/26/photographer-captures-the-tensions-and-contradictions-of-human-relationships/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Photographer Captures the Tensions and Contradictions of Human Relationships",
         "summary": "A photographer’s images capture the complexities of human relationships, examining the tension between our desire for closeness and our need for individuality. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Photographer Captures the Tensions and Contradictions of Human Relationships",
-        "summary": "A photographer’s images capture the complexities of human relationships, examining the tension between our desire for closeness and our need for individuality. [ Read More ]",
+        "title": "Фотограф запечатлел напряжение и противоречия в человеческих отношениях",
+        "summary": "Снимки фотографа передают сложность человеческих отношений, исследуя конфликт между стремлением к близости и потребностью в индивидуальности.",
         "bullets": []
       }
     },
@@ -341,15 +341,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-26",
       "url": "https://petapixel.com/2026/12/26/photography-deals-are-the-gift-that-keeps-giving/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Photography Deals Are the Gift That Keeps Giving",
         "summary": "Christmas may be over, but if you have holiday money left—or didn't quite get the camera gear you were hoping for—B&H has plenty of discounts worth putting toward a gift for yourself. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Photography Deals Are the Gift That Keeps Giving",
-        "summary": "Christmas may be over, but if you have holiday money left—or didn't quite get the camera gear you were hoping for—B&H has plenty of discounts worth putting toward a gift for yourself. [ Read More ]",
+        "title": "Скидки на фототехнику — подарок, который не заканчивается",
+        "summary": "Рождество может быть уже позади, но если у вас остались праздничные деньги или вы так и не получили желаемое оборудование — у B&H есть множество скидок, которые можно потратить на подарок самому себе.",
         "bullets": []
       }
     },
@@ -360,15 +360,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-26",
       "url": "https://petapixel.com/2026/12/26/how-a-19th-century-farmer-photographed-the-first-ever-snowflake/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "How a 19th-Century Farmer Photographed the First-Ever Snowflake",
         "summary": "Photography has unlocked so many of life's secrets, and the pioneering spirit of its early practitioners is perhaps best exemplified by Wilson Bentley, known as the \"Snowflake Man.\" [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "How a 19th-Century Farmer Photographed the First-Ever Snowflake",
-        "summary": "Photography has unlocked so many of life's secrets, and the pioneering spirit of its early practitioners is perhaps best exemplified by Wilson Bentley, known as the \"Snowflake Man.\" [ Read More ]",
+        "title": "Как фермер XIX века сфотографировал первую в истории снежинку",
+        "summary": "Фотография раскрыла множество тайн жизни, а новаторский дух её первых практиков, пожалуй, лучше всего воплощает Wilson Bentley, известный как «Snowflake Man».",
         "bullets": []
       }
     },
@@ -379,15 +379,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-26",
       "url": "https://www.dpreview.com/photography/the-gear-stories-that-defined-the-photography-world-in-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The camera stories that defined 2026, from a “Cinema” Instax to the OM System PEN",
         "summary": "Recapping everything that happened in photo gear and culture this year.",
         "bullets": []
       },
       "ru": {
-        "title": "The camera stories that defined 2026, from a “Cinema” Instax to the OM System PEN",
-        "summary": "Recapping everything that happened in photo gear and culture this year.",
+        "title": "Истории камер, определившие 2026 год: от Instax «Cinema» до OM System PEN",
+        "summary": "Подводим итоги событий в мире фототехники и культуры за этот год.",
         "bullets": []
       }
     },
@@ -398,15 +398,15 @@
       "sourceName": "CineD",
       "date": "2026-12-26",
       "url": "https://www.cined.com/fcc-bans-import-sale-xtra-cameras-wavego-drones/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "FCC Bans Import and Sale of XTRA Cameras and WaveGo Drones",
         "summary": "The US Federal Communications Commission (FCC) has issued a final decision that prohibits the import, advertising, distribution, and sale of XTRA cameras and of drones from WaveGo Tech, the company that markets the SKYROVER S1 and X1. Seven other brands that the agency describes as “DJI White-Label Entities” and the ag…",
         "bullets": []
       },
       "ru": {
-        "title": "FCC Bans Import and Sale of XTRA Cameras and WaveGo Drones",
-        "summary": "The US Federal Communications Commission (FCC) has issued a final decision that prohibits the import, advertising, distribution, and sale of XTRA cameras and of drones from WaveGo Tech, the company that markets the SKYROVER S1 and X1. Seven other brands that the agency describes as “DJI White-Label Entities” and the ag…",
+        "title": "FCC запретила импорт и продажу камер XTRA и дронов WaveGo",
+        "summary": "Федеральная комиссия по связи США (FCC) вынесла окончательное решение, запрещающее импорт, рекламу, распространение и продажу камер XTRA и дронов компании WaveGo Tech, которая занимается маркетингом моделей SKYROVER S1 и X1. Еще семь брендов, которые агентство называет «белыми этикетками» DJI, также попали под ограничения.",
         "bullets": []
       }
     },
@@ -417,7 +417,7 @@
       "sourceName": "Rock Paper Shotgun",
       "date": "2026-12-26",
       "url": "https://www.rockpapershotgun.com/the-second-rps-christmas-cracker-2026",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The second RPS Christmas Cracker 2026",
         "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
@@ -425,7 +425,7 @@
       },
       "ru": {
         "title": "The second RPS Christmas Cracker 2026",
-        "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
+        "summary": "В этих странных сумерках между Рождеством и следующим звездным путешествием RPS treehouse спешно замышляет недоброе. Перья скрипят, а пергаменты разлетаются, пока его паникующие обитатели сворачивают свои взрывные гамбиты: Christmas Crackers. Последний отчаянный шанс в этом году быть смешными. Время насладиться вашей прекрасной шуткой! Читайте далее",
         "bullets": []
       }
     },
@@ -436,15 +436,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-26",
       "url": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus",
         "summary": "Yes, really, an Intel chip.",
         "bullets": []
       },
       "ru": {
-        "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus",
-        "summary": "Yes, really, an Intel chip.",
+        "title": "PC Gamer Hardware Awards: лучшим игровым процессором 2026 года стал Intel Core Ultra 7 270K Plus",
+        "summary": "Да, именно так, чип от Intel.",
         "bullets": []
       }
     },
@@ -455,14 +455,14 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-26",
       "url": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
         "summary": "Rise of the Machine.",
         "bullets": []
       },
       "ru": {
-        "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
+        "title": "Я обожаю свою Steam Machine, несмотря на то, что пишет интернет, и надеюсь, что Valve не отступит от своих принципов",
         "summary": "Rise of the Machine.",
         "bullets": []
       }
@@ -474,15 +474,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-26",
       "url": "https://www.pcgamer.com/gaming-laptop-deals/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Best deals on gaming laptops",
         "summary": "Our regularly curated list of all the best gaming laptop deals you'll find today.",
         "bullets": []
       },
       "ru": {
-        "title": "Best deals on gaming laptops",
-        "summary": "Our regularly curated list of all the best gaming laptop deals you'll find today.",
+        "title": "Лучшие предложения на игровые ноутбуки",
+        "summary": "Наш регулярно обновляемый список всех лучших предложений на игровые ноутбуки, которые можно найти сегодня.",
         "bullets": []
       }
     },
@@ -493,15 +493,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-26",
       "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PC Gamer Hardware Awards: The best gaming handheld of 2026 is... the Acer Predator Atlas 8",
         "summary": "Yes, the new Intel handheld chips are really that good right now.",
         "bullets": []
       },
       "ru": {
-        "title": "PC Gamer Hardware Awards: The best gaming handheld of 2026 is... the Acer Predator Atlas 8",
-        "summary": "Yes, the new Intel handheld chips are really that good right now.",
+        "title": "PC Gamer Hardware Awards: лучшим игровым портативом 2026 года стал Acer Predator Atlas 8",
+        "summary": "Да, новые чипы Intel для портативных устройств сейчас действительно настолько хороши.",
         "bullets": []
       }
     },
