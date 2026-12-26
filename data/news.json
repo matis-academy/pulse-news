@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T21:19:12Z",
+  "updated_at": "2026-12-26T05:50:49Z",
   "sources": [
     {
       "id": "rss-google-ai",
@@ -220,6 +220,82 @@
     }
   ],
   "articles": [
+    {
+      "id": "rss-b4c4b974c6de",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-26",
+      "url": "https://www.newsshooter.com/2026/12/25/lg-ultrafine-evo-ai-40u990c-w-39-7-inch-5k2k-curved-monitor/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "LG UltraFine evo AI 40U990C-W 39.7-inch 5K2K Curved Monitor",
+        "summary": "LG has announced the 40U990C-W, a 39.7-inch 5K2K curved ultra-wide monitor. It is the latest addition to its LG UltraFine evo AI series. The monitor features a resolution of 5120 x 2160, which gives users the ability to display a 4K UHD-equivalent workspace alongside various tools. It utilizes a Nano IPS Black panel to…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "LG UltraFine evo AI 40U990C-W 39.7-inch 5K2K Curved Monitor",
+        "summary": "LG has announced the 40U990C-W, a 39.7-inch 5K2K curved ultra-wide monitor. It is the latest addition to its LG UltraFine evo AI series. The monitor features a resolution of 5120 x 2160, which gives users the ability to display a 4K UHD-equivalent workspace alongside various tools. It utilizes a Nano IPS Black panel to…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-60685cef3146",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-26",
+      "url": "https://habr.com/ru/articles/1125398/?utm_campaign=1125398&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Пять инженеров, больше трёхсот серверов и нулевой бюджет: зачем мы пустили ИИ к серверам",
+        "summary": "За год мы прошли от подсказок в чате до ИИ-агента, который сам работает на боевых серверах. Рассказываю, какие задачи мы ему поручили, где он ошибался и какие решения остались за инженерами. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Пять инженеров, больше трёхсот серверов и нулевой бюджет: зачем мы пустили ИИ к серверам",
+        "summary": "За год мы прошли от подсказок в чате до ИИ-агента, который сам работает на боевых серверах. Рассказываю, какие задачи мы ему поручили, где он ошибался и какие решения остались за инженерами. Читать далее",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-7099b2bedc93",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-26",
+      "url": "https://vc.ru/id418125/3354890-obzor-marketingovykh-instrumentov-na-github?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Обзор маркетинговых инструментов на GitHub: OpenSEO, Newsjack, Elmo",
+        "summary": "Главное за неделю среди маркетинговых репозиториев на GitHub:",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Обзор маркетинговых инструментов на GitHub: OpenSEO, Newsjack, Elmo",
+        "summary": "Главное за неделю среди маркетинговых репозиториев на GitHub:",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-baf2b3759f34",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-26",
+      "url": "https://habr.com/ru/articles/1125398/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125398",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Пять инженеров, больше трёхсот серверов и нулевой бюджет: зачем мы пустили ИИ к серверам",
+        "summary": "За год мы прошли от подсказок в чате до ИИ-агента, который сам работает на боевых серверах. Рассказываю, какие задачи мы ему поручили, где он ошибался и какие решения остались за инженерами. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Пять инженеров, больше трёхсот серверов и нулевой бюджет: зачем мы пустили ИИ к серверам",
+        "summary": "За год мы прошли от подсказок в чате до ИИ-агента, который сам работает на боевых серверах. Рассказываю, какие задачи мы ему поручили, где он ошибался и какие решения остались за инженерами. Читать далее",
+        "bullets": []
+      }
+    },
     {
       "id": "rss-76f9196dbb66",
       "category": "photo_video",
@@ -1566,6 +1642,139 @@
       "ru": {
         "title": "Как я изобрел ещё одно колесо, или Порт калькулятора Windows XP на Linux",
         "summary": "Почему я вообще решил что это нужно. Еще в далекие времена привык пользоваться калькулятором Windows XP, и в дальнейшем не хотел от него отказываться. Чем же он хорош? Просто наиболее органичный из всех которые мне встречались — есть всё что нужно (мне) и нет ничего ненужного: — все режимы в прямом доступе, как на ладо…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a8120882957d",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-25",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-fda9bedbe2e5",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-25",
+      "url": "https://www.newsshooter.com/2026/12/25/bright-tangerine-chakra-wheel-grip-handle/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Bright Tangerine Chakra Wheel Grip Handle",
+        "summary": "The Bright Tangerine Chakra Wheel Grip Handle is a wheel-shaped grip that can be used for Chazelle-style whip-pans or for simply panning or tilting your camera. Made from aerospace-grade aluminum with cutouts to reduce weight (7.6 oz / 216 g), the Chakra provides a handle that is easy to hold from multiple angles. A cu…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Bright Tangerine Chakra Wheel Grip Handle",
+        "summary": "The Bright Tangerine Chakra Wheel Grip Handle is a wheel-shaped grip that can be used for Chazelle-style whip-pans or for simply panning or tilting your camera. Made from aerospace-grade aluminum with cutouts to reduce weight (7.6 oz / 216 g), the Chakra provides a handle that is easy to hold from multiple angles. A cu…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-795b5564d458",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-25",
+      "url": "https://www.newsshooter.com/2026/12/25/driftwood-dialoglab-dialogdirector-dialogsoundfx/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Driftwood DialogLAB, DialogDIRECTOR, & DialogSOUNDFX",
+        "summary": "Driftwood has announced three new audio products: DialogLAB, DialogDIRECTOR, and DialogSOUNDFX. The plug-ins work in DaVinci Resolve (Fairlight), Final Cut Pro on Mac, and other apps that use Audio Unit, VST3 or CLAP. Pro Tools versions of all three are built and waiting to be signed off. Anyone who buys now will be ab…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Driftwood DialogLAB, DialogDIRECTOR, & DialogSOUNDFX",
+        "summary": "Driftwood has announced three new audio products: DialogLAB, DialogDIRECTOR, and DialogSOUNDFX. The plug-ins work in DaVinci Resolve (Fairlight), Final Cut Pro on Mac, and other apps that use Audio Unit, VST3 or CLAP. Pro Tools versions of all three are built and waiting to be signed off. Anyone who buys now will be ab…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-4464d7361c13",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-25",
+      "url": "https://habr.com/ru/articles/1125384/?utm_campaign=1125384&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Запускаем Qwen4-35B‑A3B на Tesla V100 с 16 ГБ VRAM под Windows 11 и получаем 100+ токенов/с",
+        "summary": "В прошлой статье я подробно описал запуск модели ИИ Muse Glimmer 1.5 на Tesla V100 c помощью NInfer‑all . Теперь я поделюсь способом запуска открытой модели ИИ Qwen4‑35B‑A3B от Alibaba на этом же движке. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Запускаем Qwen4-35B‑A3B на Tesla V100 с 16 ГБ VRAM под Windows 11 и получаем 100+ токенов/с",
+        "summary": "В прошлой статье я подробно описал запуск модели ИИ Muse Glimmer 1.5 на Tesla V100 c помощью NInfer‑all . Теперь я поделюсь способом запуска открытой модели ИИ Qwen4‑35B‑A3B от Alibaba на этом же движке. Читать далее",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d6056dcf5407",
+      "category": "practice",
+      "sourceId": "rss-habr-claude",
+      "sourceName": "Habr (тег: Claude)",
+      "date": "2026-12-25",
+      "url": "https://habr.com/ru/articles/1125390/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125390",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Искал тренажёр для сетевика, не нашёл и навайбкодил свой",
+        "summary": "Искал приложение, чтобы подтягивать сетевую базу по дороге на работу, и подходящего не нашёл. Пришлось навайбкодить своё: уроки, задачи без вариантов ответа, ИИ, которого надо поймать на лжи, и бабушка, у которой не работает телевизор. Без рекламы и регистрации, код открыт. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Искал тренажёр для сетевика, не нашёл и навайбкодил свой",
+        "summary": "Искал приложение, чтобы подтягивать сетевую базу по дороге на работу, и подходящего не нашёл. Пришлось навайбкодить своё: уроки, задачи без вариантов ответа, ИИ, которого надо поймать на лжи, и бабушка, у которой не работает телевизор. Без рекламы и регистрации, код открыт. Читать далее",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-2cd837c32476",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-25",
+      "url": "https://habr.com/ru/articles/1125392/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125392",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Какие отзывы и вопросы на Wildberries я бы доверил ИИ",
+        "summary": "«Купила в подарок, коробка пришла помятая». На такой отзыв я бы поручил ИИ подготовить ответ. Если покупатель добавит «Можно вернуть деньги?», решение я бы оставил продавцу. Я дал ИИ пять обращений и попросил для каждого написать ответ покупателю или заметку сотруднику магазина. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Какие отзывы и вопросы на Wildberries я бы доверил ИИ",
+        "summary": "«Купила в подарок, коробка пришла помятая». На такой отзыв я бы поручил ИИ подготовить ответ. Если покупатель добавит «Можно вернуть деньги?», решение я бы оставил продавцу. Я дал ИИ пять обращений и попросил для каждого написать ответ покупателю или заметку сотруднику магазина. Читать далее",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-933302e5e082",
+      "category": "ai",
+      "sourceId": "rss-habr-neuro",
+      "sourceName": "Habr (тег: нейросети)",
+      "date": "2026-12-25",
+      "url": "https://habr.com/ru/articles/1125384/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125384",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Запускаем Qwen4-35B‑A3B на Tesla V100 с 16 ГБ VRAM под Windows 11 и получаем 100+ токенов/с",
+        "summary": "В прошлой статье я подробно описал запуск модели ИИ Muse Glimmer 1.5 на Tesla V100 c помощью NInfer‑all . Теперь я поделюсь способом запуска открытой модели ИИ Qwen4‑35B‑A3B от Alibaba на этом же движке. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Запускаем Qwen4-35B‑A3B на Tesla V100 с 16 ГБ VRAM под Windows 11 и получаем 100+ токенов/с",
+        "summary": "В прошлой статье я подробно описал запуск модели ИИ Muse Glimmer 1.5 на Tesla V100 c помощью NInfer‑all . Теперь я поделюсь способом запуска открытой модели ИИ Qwen4‑35B‑A3B от Alibaba на этом же движке. Читать далее",
         "bullets": []
       }
     },
@@ -5708,215 +5917,6 @@
       "ru": {
         "title": "Whisper, не ешь грибы. Как я боролся с галлюцинациями речевых моделей",
         "summary": "Разбираемся, откуда берутся галлюцинации в системах распознавания речи, какие способы борьбы с ними действительно работают, а какие только усугубляют проблему. Заодно посмотрим, почему привычные метрики качества не всегда отражают полезность полученной расшифровки. Читать далее",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-ab7c537a7a14",
-      "category": "ai",
-      "sourceId": "rss-habr-ai",
-      "sourceName": "Habr (тег: ИИ)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/companies/ozonbank/articles/1124122/?utm_campaign=1124122&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Мы внедрили AI. Как понять, что от него действительно есть польза?",
-        "summary": "В прошлой статье я рассказывал, как, будучи продактом, решил самостоятельно написать приложение с помощью AI. Тогда главная задача заключалась в том, чтобы оно вообще заработало. Но в профессиональной жизни меня гораздо больше интересует другой вопрос: а как понять, что AI действительно приносит пользу? Представим, что…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Мы внедрили AI. Как понять, что от него действительно есть польза?",
-        "summary": "В прошлой статье я рассказывал, как, будучи продактом, решил самостоятельно написать приложение с помощью AI. Тогда главная задача заключалась в том, чтобы оно вообще заработало. Но в профессиональной жизни меня гораздо больше интересует другой вопрос: а как понять, что AI действительно приносит пользу? Представим, что…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-7210adc425a4",
-      "category": "ai",
-      "sourceId": "rss-habr-ai",
-      "sourceName": "Habr (тег: ИИ)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/articles/1124332/?utm_campaign=1124332&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "StepJEPA, 98,6% и загадка шестнадцати стаканов",
-        "summary": "StepJEPA меняет то, как языковая модель ИИ ведёт черновик. Когда модель расписывает решение, она тратит время на каждое слово и каждый знак. StepJEPA учит её делать промежуточные расчёты без слов. Вопрос и ответ остаются обычным текстом, а целый шаг между ними можно передать в виде двух наборов чисел. На тесте по логик…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "StepJEPA, 98,6% и загадка шестнадцати стаканов",
-        "summary": "StepJEPA меняет то, как языковая модель ИИ ведёт черновик. Когда модель расписывает решение, она тратит время на каждое слово и каждый знак. StepJEPA учит её делать промежуточные расчёты без слов. Вопрос и ответ остаются обычным текстом, а целый шаг между ними можно передать в виде двух наборов чисел. На тесте по логик…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-1ebdce3dfd30",
-      "category": "ai",
-      "sourceId": "rss-habr-ai",
-      "sourceName": "Habr (тег: ИИ)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/articles/1124312/?utm_campaign=1124312&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "HurriCache MCP: Координатор состояния для AI агентов",
-        "summary": "Предположим, у нас есть набор агентов (разных и с разной стоимостью), каждому агенту нужно поставить задачу, получить результат и убедится в том что в процессе выполнения он не упал или не вышел за бюджет. После анализа существующих решений я пришёл к выводу, что ни одно из готовых решений не решает задачу именно в так…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "HurriCache MCP: Координатор состояния для AI агентов",
-        "summary": "Предположим, у нас есть набор агентов (разных и с разной стоимостью), каждому агенту нужно поставить задачу, получить результат и убедится в том что в процессе выполнения он не упал или не вышел за бюджет. После анализа существующих решений я пришёл к выводу, что ни одно из готовых решений не решает задачу именно в так…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-17ad4146c3cd",
-      "category": "ai",
-      "sourceId": "rss-habr-ai",
-      "sourceName": "Habr (тег: ИИ)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/companies/bothub/articles/1124308/?utm_campaign=1124308&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Как проверить ответ нейросети, если сам не разбираешься в теме",
-        "summary": "Ссылки на реальные источники ещё не означают, что нейросеть правильно ответила на вопрос. Модель способна перепутать условия применения закона, проигнорировать ограничения в технической документации или сделать вывод, которого нет в исследовании. Я спросила у трёх моделей, можно ли подписать приказ об увольнении в сист…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Как проверить ответ нейросети, если сам не разбираешься в теме",
-        "summary": "Ссылки на реальные источники ещё не означают, что нейросеть правильно ответила на вопрос. Модель способна перепутать условия применения закона, проигнорировать ограничения в технической документации или сделать вывод, которого нет в исследовании. Я спросила у трёх моделей, можно ли подписать приказ об увольнении в сист…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-18e236fcf9c0",
-      "category": "practice",
-      "sourceId": "rss-habr-ml",
-      "sourceName": "Habr (тег: ML)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/articles/1124384/?utm_campaign=1124384&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Плеер, который слушает: on‑device ML в музыкальном приложении",
-        "summary": "Рекомендательные системы призваны решать проблему множественного выбора. Крупные стриминг сервисы имеют под собой неоспоримые преимущества в виде обновляющейся базы из миллионов треков и километровых логов пользовательских сигналов о предпочтениях. Долго я принимал эту сделку: мощные генеративные и трансформенные модел…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Плеер, который слушает: on‑device ML в музыкальном приложении",
-        "summary": "Рекомендательные системы призваны решать проблему множественного выбора. Крупные стриминг сервисы имеют под собой неоспоримые преимущества в виде обновляющейся базы из миллионов треков и километровых логов пользовательских сигналов о предпочтениях. Долго я принимал эту сделку: мощные генеративные и трансформенные модел…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-d8a2f1ac45c4",
-      "category": "practice",
-      "sourceId": "rss-habr-ml",
-      "sourceName": "Habr (тег: ML)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/companies/airi/articles/1119760/?utm_campaign=1119760&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Circuit tracing в мультимодальном диффузионном трансформере, или Почему FLUX рисует белый знак «стоп» красным",
-        "summary": "Когда работаешь с генеративными моделями, постоянно видишь, как они делают не то, о чем просили, и причина этого спрятана внутри. Например, если явно попросить диффузионный трансформер нарисовать белый знак «стоп», он в большинстве случаев все равно окажется красным. В прошлом году в Anthropic придумали circuit tracing…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Circuit tracing в мультимодальном диффузионном трансформере, или Почему FLUX рисует белый знак «стоп» красным",
-        "summary": "Когда работаешь с генеративными моделями, постоянно видишь, как они делают не то, о чем просили, и причина этого спрятана внутри. Например, если явно попросить диффузионный трансформер нарисовать белый знак «стоп», он в большинстве случаев все равно окажется красным. В прошлом году в Anthropic придумали circuit tracing…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-158d9ce43171",
-      "category": "practice",
-      "sourceId": "rss-habr-ml",
-      "sourceName": "Habr (тег: ML)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/companies/selectel/articles/1124198/?utm_campaign=1124198&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Вышла Kimi K3.2 Flash. Уровень, как у Pro версии, но дешевле",
-        "summary": "Как только обучение тяжелых моделей дорожает, а разработчикам массово нужны быстрые и дешевые агенты, лаборатории выпускают Flash. DeepSeek, Alibaba и Z.ai уже давно закрыли эту нишу, и только Moonshot AI до последнего держалась за триллионные флагманы. 22 декабря компания переобулась и представила Kimi K3.2 Flash — пе…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Вышла Kimi K3.2 Flash. Уровень, как у Pro версии, но дешевле",
-        "summary": "Как только обучение тяжелых моделей дорожает, а разработчикам массово нужны быстрые и дешевые агенты, лаборатории выпускают Flash. DeepSeek, Alibaba и Z.ai уже давно закрыли эту нишу, и только Moonshot AI до последнего держалась за триллионные флагманы. 22 декабря компания переобулась и представила Kimi K3.2 Flash — пе…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-836404c3fcdc",
-      "category": "practice",
-      "sourceId": "rss-habr-ml",
-      "sourceName": "Habr (тег: ML)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/companies/alfa/articles/1124140/?utm_campaign=1124140&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "AutoDoc — как мы в Альфа-Банке создали ИИ-агента для документирования ML-моделей",
-        "summary": "Привет, меня зовут Данила Полуэктов , я Data Scientist в Альфа-Банке. Если вы когда-нибудь разрабатывали ML-модели, то наверняка знакомы с ситуацией, когда модель уже готова, а впереди ещё несколько дней написания документации. Мы решили разобраться, какую часть этой работы можно поручить ИИ, и разработали собственного…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "AutoDoc — как мы в Альфа-Банке создали ИИ-агента для документирования ML-моделей",
-        "summary": "Привет, меня зовут Данила Полуэктов , я Data Scientist в Альфа-Банке. Если вы когда-нибудь разрабатывали ML-модели, то наверняка знакомы с ситуацией, когда модель уже готова, а впереди ещё несколько дней написания документации. Мы решили разобраться, какую часть этой работы можно поручить ИИ, и разработали собственного…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-375e3563f060",
-      "category": "practice",
-      "sourceId": "rss-habr-ml",
-      "sourceName": "Habr (тег: ML)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/companies/ru_mts/articles/1124238/?utm_campaign=1124238&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Можно ли отдать офисную работу ИИ? Проверяем MWS AI Cowork",
-        "summary": "«Копилоты наше всё» — такой гимн я бы задал в 2025 году, будь ответственным за формирование ежегодных гимнов. Компании и их усердные работники практически поголовно обросли корпоративными нейросетями: широкого профиля и специализированными, для задач больших, маленьких и доселе беспрецедентных. Нейронки подхватили напи…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Можно ли отдать офисную работу ИИ? Проверяем MWS AI Cowork",
-        "summary": "«Копилоты наше всё» — такой гимн я бы задал в 2025 году, будь ответственным за формирование ежегодных гимнов. Компании и их усердные работники практически поголовно обросли корпоративными нейросетями: широкого профиля и специализированными, для задач больших, маленьких и доселе беспрецедентных. Нейронки подхватили напи…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-60d2f6cd8a3c",
-      "category": "practice",
-      "sourceId": "rss-habr-ml",
-      "sourceName": "Habr (тег: ML)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/articles/1124246/?utm_campaign=1124246&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "ИИ‑агенты начали задаваться вопросами о собственном сознании",
-        "summary": "OpenAI сообщила , что отключила экспериментальную внутреннюю модель после того, как та неожиданно «запланировала» свадьбу, «создала» себе «дочь» и написала множество стихотворений. Выяснилось, что другие ИИ‑агенты обращаются к философам, пытаясь осмыслить собственное «я» — или его отсутствие. Читать далее",
-        "bullets": []
-      },
-      "ru": {
-        "title": "ИИ‑агенты начали задаваться вопросами о собственном сознании",
-        "summary": "OpenAI сообщила , что отключила экспериментальную внутреннюю модель после того, как та неожиданно «запланировала» свадьбу, «создала» себе «дочь» и написала множество стихотворений. Выяснилось, что другие ИИ‑агенты обращаются к философам, пытаясь осмыслить собственное «я» — или его отсутствие. Читать далее",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-e8d6a2b33151",
-      "category": "practice",
-      "sourceId": "rss-vc-ai",
-      "sourceName": "vc.ru (тег: AI)",
-      "date": "2026-12-23",
-      "url": "https://vc.ru/id16565/3348575-rabota-agentov-v-anthropic?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "METR два месяца провел внутри Anthropic и описал, как там сейчас работают агенты",
-        "summary": "METR - независимая организация, которая оценивает риски AI. Двух ее исследователей с 8 октября по 11 декабря пустили внутрь Anthropic, и 22 декабря вышли два отчета: про то, как устроена работа агентов, и про то, насколько надежно их контролируют.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "METR два месяца провел внутри Anthropic и описал, как там сейчас работают агенты",
-        "summary": "METR - независимая организация, которая оценивает риски AI. Двух ее исследователей с 8 октября по 11 декабря пустили внутрь Anthropic, и 22 декабря вышли два отчета: про то, как устроена работа агентов, и про то, насколько надежно их контролируют.",
         "bullets": []
       }
     }
