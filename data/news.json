@@ -341,15 +341,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-27",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261227T064431Z-v1.1.1",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent canary canary.20261227T064431Z-v1.1.1",
         "summary": "Hermes Agent v1.1.1+canary.20261227T064431Z (canary.20261227T064431Z-v1.1.1) Release Date: December 27, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent canary canary.20261227T064431Z-v1.1.1",
-        "summary": "Hermes Agent v1.1.1+canary.20261227T064431Z (canary.20261227T064431Z-v1.1.1) Release Date: December 27, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "title": "Выход Hermes Agent canary canary.20261227T064431Z-v1.1.1",
+        "summary": "Дата выхода Hermes Agent v1.1.1+canary.20261227T064431Z (canary.20261227T064431Z-v1.1.1): 27 декабря 2026 года. Скачать для Hermes Desktop: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления).",
         "bullets": []
       }
     },
@@ -360,15 +360,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-27",
       "url": "https://petapixel.com/2026/12/27/the-pope-uses-christmas-day-address-to-warn-of-dangers-posed-by-ai/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The Pope Uses Christmas Day Address to Warn of Dangers Posed by AI",
         "summary": "Pope Leo has renewed his warnings about the risks posed by artificial intelligence during his traditional Christmas Day address at the Vatican. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "The Pope Uses Christmas Day Address to Warn of Dangers Posed by AI",
-        "summary": "Pope Leo has renewed his warnings about the risks posed by artificial intelligence during his traditional Christmas Day address at the Vatican. [ Read More ]",
+        "title": "Папа Римский в обращении на Рождество предупредил об опасностях ИИ",
+        "summary": "Pope Leo вновь предупредил о рисках, связанных с искусственным интеллектом, во время своего традиционного обращения в Ватикане в Рождество.",
         "bullets": []
       }
     },
@@ -379,15 +379,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-27",
       "url": "https://petapixel.com/2026/12/27/photographer-henry-diltz-reveals-how-the-doors-snuck-into-a-hotel-to-shoot-iconic-album-cover/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Photographer Henry Diltz Reveals How The Doors Snuck Into a Hotel to Shoot Iconic Album Cover",
         "summary": "Legendary photographer Henry Diltz has revealed how he captured the iconic cover image for The Doors’ 1970 album Morrison Hotel in just five minutes, using one roll of film. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Photographer Henry Diltz Reveals How The Doors Snuck Into a Hotel to Shoot Iconic Album Cover",
-        "summary": "Legendary photographer Henry Diltz has revealed how he captured the iconic cover image for The Doors’ 1970 album Morrison Hotel in just five minutes, using one roll of film. [ Read More ]",
+        "title": "Фотограф Henry Diltz рассказал, как The Doors пробрались в отель для съемки культового обложки альбома",
+        "summary": "Легендарный фотограф Henry Diltz рассказал, как он запечатлел культовый кадр для альбома Morrison Hotel группы The Doors 1970 года всего за пять минут, использовав одну кассету пленки.",
         "bullets": []
       }
     },
@@ -398,15 +398,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-27",
       "url": "https://petapixel.com/2026/12/27/netflix-cuts-widely-ridiculed-ai-scene-from-new-david-fincher-film/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Netflix Cuts Widely Ridiculed AI Scene From New David Fincher Film",
         "summary": "Netflix has quietly removed a widely criticized AI-generated scene from David Fincher's new movie The Further Mis-Adventures of Cliff Booth, a sequel to Quentin Tarantino's 2019 film Once Upon a Time in Hollywood. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Netflix Cuts Widely Ridiculed AI Scene From New David Fincher Film",
-        "summary": "Netflix has quietly removed a widely criticized AI-generated scene from David Fincher's new movie The Further Mis-Adventures of Cliff Booth, a sequel to Quentin Tarantino's 2019 film Once Upon a Time in Hollywood. [ Read More ]",
+        "title": "Netflix удалила вызвавшую насмешки сцену с ИИ из нового фильма David Fincher",
+        "summary": "Netflix незаметно удалила широко критикуемую сцену, созданную с помощью ИИ, из нового фильма David Fincher The Further Mis-Adventures of Cliff Booth — сиквела картины Quentin Tarantino Once Upon a Time in Hollywood 2019 года.",
         "bullets": []
       }
     },
@@ -417,15 +417,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-27",
       "url": "https://petapixel.com/2026/12/27/apollo-8-captured-a-photo-of-a-nuclear-bomb-exploding-on-earth-that-nobody-knew-about/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Apollo 8 Captured a Photo of a Nuclear Bomb Exploding on Earth That Nobody Knew About",
         "summary": "Apollo 8 is perhaps most famous for returning with Bill Anders' iconic Earthrise photo. Yet it turns out the mission may have returned with another incredible photograph that everyone missed. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Apollo 8 Captured a Photo of a Nuclear Bomb Exploding on Earth That Nobody Knew About",
-        "summary": "Apollo 8 is perhaps most famous for returning with Bill Anders' iconic Earthrise photo. Yet it turns out the mission may have returned with another incredible photograph that everyone missed. [ Read More ]",
+        "title": "Apollo 8 запечатлела взрыв ядерной бомбы на Земле, о котором никто не знал",
+        "summary": "Apollo 8, пожалуй, больше всего известна тем, что привезла культовый снимок Earthrise Билла Андерса. Однако выяснилось, что миссия могла привезти еще одну невероятную фотографию, которую все пропустили.",
         "bullets": []
       }
     },
@@ -436,15 +436,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-27",
       "url": "https://www.dpreview.com/photography/smaller-cameras-bigger-batteries-2026s-emerging-camera-trends/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Smaller cameras, bigger batteries: 2026’s emerging camera trends",
         "summary": "Taking a look at the tech that defined the year.",
         "bullets": []
       },
       "ru": {
-        "title": "Smaller cameras, bigger batteries: 2026’s emerging camera trends",
-        "summary": "Taking a look at the tech that defined the year.",
+        "title": "Камеры меньше, батареи больше: новые тренды в фототехнике 2026 года",
+        "summary": "Обзор технологий, определивших этот год.",
         "bullets": []
       }
     },
@@ -455,15 +455,15 @@
       "sourceName": "CineD",
       "date": "2026-12-27",
       "url": "https://www.cined.com/vegas-pro-2027-0-2-released-faster-gpu-exports-smoother-mp4-playback/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Vegas Pro 2027.0.2 Released – Faster GPU Exports and Smoother MP4 Playback",
         "summary": "Boris FX has just released Vegas Pro 2027.0.2, the second maintenance update for the 2027 version of its Windows editing software. It speeds up GPU exports, fixes a frame-ordering fault that made exported MP4 files stutter in some players, shortens VST3 plug-in scans, and repairs a long list of problems in effects, tex…",
         "bullets": []
       },
       "ru": {
-        "title": "Vegas Pro 2027.0.2 Released – Faster GPU Exports and Smoother MP4 Playback",
-        "summary": "Boris FX has just released Vegas Pro 2027.0.2, the second maintenance update for the 2027 version of its Windows editing software. It speeds up GPU exports, fixes a frame-ordering fault that made exported MP4 files stutter in some players, shortens VST3 plug-in scans, and repairs a long list of problems in effects, tex…",
+        "title": "Вышел Vegas Pro 2027.0.2 с ускоренным экспортом через GPU и более плавным воспроизведением MP4",
+        "summary": "Компания Boris FX выпустила Vegas Pro 2027.0.2 — второе техническое обновление версии 2027 для своего видеоредактора на Windows. Обновление ускоряет экспорт через GPU, исправляет ошибку порядка кадров, из-за которой экспортированные файлы MP4 дергались в некоторых плеерах, сокращает время сканирования плагинов VST3 и устраняет длинный список проблем в эффектах, текстурах...",
         "bullets": []
       }
     },
@@ -474,15 +474,15 @@
       "sourceName": "CineD",
       "date": "2026-12-27",
       "url": "https://www.cined.com/nikon-patent-multi-track-recording-led-wall-virtual-production/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Nikon Patent Describes One Camera Recording Several LED Wall Scenes at Once",
         "summary": "Nikon has been granted a US patent for a cinema camera that records several LED wall scenes in a single take, for example day, night, and green screen, and saves each one as its own track. The camera in the drawings looks a lot like a RED, and at least three of the six inventors have RED on their résumé. RED already se…",
         "bullets": []
       },
       "ru": {
-        "title": "Nikon Patent Describes One Camera Recording Several LED Wall Scenes at Once",
-        "summary": "Nikon has been granted a US patent for a cinema camera that records several LED wall scenes in a single take, for example day, night, and green screen, and saves each one as its own track. The camera in the drawings looks a lot like a RED, and at least three of the six inventors have RED on their résumé. RED already se…",
+        "title": "Nikon запатентовала камеру, способную записывать несколько сцен на LED-экранах одновременно",
+        "summary": "Nikon получила американский патент на кинокамеру, которая позволяет записывать несколько сцен на LED-экранах в одном дубле — например, день, ночь и хромакей — сохраняя каждую из них в отдельную дорожку. Камера на чертежах очень похожа на RED, а как минимум трое из шести изобретателей имеют RED в своем резюме. RED уже се…",
         "bullets": []
       }
     },
@@ -493,15 +493,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-27",
       "url": "https://www.newsshooter.com/2026/12/26/save-800-usd-on-the-dell-ultrasharp-39-7-5k-hdr-120hz-curved-thunderbolt-hub-monitor/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Save $800 USD on the Dell UltraSharp 39.7″ 5K HDR 120Hz Curved Thunderbolt Hub Monitor",
         "summary": "You can save $800 USD on the Dell UltraSharp 39.7″ 5K HDR 120Hz Curved Thunderbolt Hub Monitor and purchase it for $1,499.99 USD. Key features The Dell UltraSharp 39.7″ 5K HDR 120Hz Curved Thunderbolt Hub Monitor is able to deliver video, data, network connectivity, daisy-chaining for a second 5K display, and charge yo…",
         "bullets": []
       },
       "ru": {
-        "title": "Save $800 USD on the Dell UltraSharp 39.7″ 5K HDR 120Hz Curved Thunderbolt Hub Monitor",
-        "summary": "You can save $800 USD on the Dell UltraSharp 39.7″ 5K HDR 120Hz Curved Thunderbolt Hub Monitor and purchase it for $1,499.99 USD. Key features The Dell UltraSharp 39.7″ 5K HDR 120Hz Curved Thunderbolt Hub Monitor is able to deliver video, data, network connectivity, daisy-chaining for a second 5K display, and charge yo…",
+        "title": "Сэкономьте $800 на мониторе Dell UltraSharp 39.7″ 5K HDR 120Hz Curved Thunderbolt Hub",
+        "summary": "Вы можете сэкономить $800 на мониторе Dell UltraSharp 39.7″ 5K HDR 120Hz Curved Thunderbolt Hub и приобрести его за $1,499.99. Ключевые особенности: монитор Dell UltraSharp 39.7″ 5K HDR 120Hz Curved Thunderbolt Hub способен обеспечивать передачу видео, данных, сетевое подключение, каскадное соединение для второго 5K-дисплея и зарядку...",
         "bullets": []
       }
     },
@@ -512,15 +512,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-27",
       "url": "https://www.newsshooter.com/2026/12/26/save-145-usd-on-the-delkin-devices-512gb-power-4-0-cfexpress-type-b-memory-card/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Save $145 USD on the Delkin Devices 512GB POWER 4.0 CFexpress Type B Memory Card",
         "summary": "You can save $145 USD on the Delkin Devices 512GB POWER 4.0 CFexpress Type B Memory Card and purchase it for $294.99 USD. Key features The 512GB POWER 4.0 CFexpress Type B Memory Card is designed for professional photographers, videographers, and high-end cinematic hosts. It is well-suited for raw and continuous-burst …",
         "bullets": []
       },
       "ru": {
-        "title": "Save $145 USD on the Delkin Devices 512GB POWER 4.0 CFexpress Type B Memory Card",
-        "summary": "You can save $145 USD on the Delkin Devices 512GB POWER 4.0 CFexpress Type B Memory Card and purchase it for $294.99 USD. Key features The 512GB POWER 4.0 CFexpress Type B Memory Card is designed for professional photographers, videographers, and high-end cinematic hosts. It is well-suited for raw and continuous-burst …",
+        "title": "Скидка $145 на карту памяти Delkin Devices 512GB POWER 4.0 CFexpress Type B",
+        "summary": "Вы можете сэкономить $145 на карте памяти Delkin Devices 512GB POWER 4.0 CFexpress Type B и приобрести её за $294.99. Ключевые особенности: карта памяти 512GB POWER 4.0 CFexpress Type B разработана для профессиональных фотографов, видеографов и создателей высокобюджетного киноконтента. Она отлично подходит для съемки в формате raw и непрерывной серийной съемки…",
         "bullets": []
       }
     },
@@ -531,7 +531,7 @@
       "sourceName": "Rock Paper Shotgun",
       "date": "2026-12-27",
       "url": "https://www.rockpapershotgun.com/the-third-rps-christmas-cracker-2026",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The third RPS Christmas Cracker 2026",
         "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
@@ -539,7 +539,7 @@
       },
       "ru": {
         "title": "The third RPS Christmas Cracker 2026",
-        "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
+        "summary": "В этих странных сумерках между Рождеством и следующим звездным путешествием RPS treehouse спешно замышляет недоброе. Перья скрипят, а пергаменты разлетаются, пока его паникующие обитатели сворачивают свои взрывные гамбиты: Christmas Crackers. Последний отчаянный шанс в этом году быть смешными. Время насладиться вашей прекрасной шуткой! Читайте далее",
         "bullets": []
       }
     },
@@ -550,15 +550,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-27",
       "url": "https://www.pcgamer.com/games/horror/silent-hill-townfall-was-robbed-of-its-rightful-place-in-the-limelight-this-awards-season-i-blame-myself/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Silent Hill: Townfall was robbed of its rightful place in the limelight this awards season—I blame myself",
         "summary": "Your smoke too tough. Your swag too different.",
         "bullets": []
       },
       "ru": {
-        "title": "Silent Hill: Townfall was robbed of its rightful place in the limelight this awards season—I blame myself",
-        "summary": "Your smoke too tough. Your swag too different.",
+        "title": "Silent Hill: Townfall лишили заслуженного внимания в этом сезоне наград — я виню себя",
+        "summary": "Твой дым слишком крутой. Твой стиль слишком особенный.",
         "bullets": []
       }
     },
@@ -569,15 +569,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-27",
       "url": "https://www.pcgamer.com/hardware/gaming-headsets/pc-gamer-hardware-awards-the-best-gaming-headset-of-2026-is-the-powera-lucidsound-ls500/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PC Gamer Hardware Awards: The best gaming headset of 2026 is... the PowerA LucidSound LS500",
         "summary": "Affordable gear with the right idea.",
         "bullets": []
       },
       "ru": {
-        "title": "PC Gamer Hardware Awards: The best gaming headset of 2026 is... the PowerA LucidSound LS500",
-        "summary": "Affordable gear with the right idea.",
+        "title": "PC Gamer Hardware Awards: лучшая игровая гарнитура 2026 года — PowerA LucidSound LS500",
+        "summary": "Доступное оборудование с правильной идеей.",
         "bullets": []
       }
     },
@@ -588,15 +588,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-27",
       "url": "https://www.pcgamer.com/hardware/there-were-some-positives-about-pc-hardware-in-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "There were some positives about PC hardware in 2026",
         "summary": "It's not all doom and gloom.",
         "bullets": []
       },
       "ru": {
-        "title": "There were some positives about PC hardware in 2026",
-        "summary": "It's not all doom and gloom.",
+        "title": "В 2026 году в сфере PC-железа есть и позитивные новости",
+        "summary": "Всё не так мрачно.",
         "bullets": []
       }
     },
@@ -607,15 +607,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-27",
       "url": "https://www.pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PC Gamer Hardware Awards: The best gaming keyboard of 2026 is... the Wooting 60HE v2",
         "summary": "Wooting pushed its gaming keyboard dominance to the next level this year.",
         "bullets": []
       },
       "ru": {
-        "title": "PC Gamer Hardware Awards: The best gaming keyboard of 2026 is... the Wooting 60HE v2",
-        "summary": "Wooting pushed its gaming keyboard dominance to the next level this year.",
+        "title": "PC Gamer Hardware Awards: лучшая игровая клавиатура 2026 года — Wooting 60HE v2",
+        "summary": "В этом году Wooting вывела свое доминирование на рынке игровых клавиатур на новый уровень.",
         "bullets": []
       }
     },
