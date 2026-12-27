@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T23:39:57Z",
+  "updated_at": "2026-12-27T05:42:11Z",
   "sources": [
     {
       "id": "rss-google-ai",
@@ -220,6 +220,120 @@
     }
   ],
   "articles": [
+    {
+      "id": "rss-bc38ce8757dc",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-27",
+      "url": "https://www.newsshooter.com/2026/12/26/azden-sgm-px-compact-cardioid-shotgun-microphone/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Azden SGM-PX Compact Cardioid Shotgun Microphone",
+        "summary": "The Azden SGM-PX Compact Cardioid Shotgun Microphone is a cardioid electret-condenser shotgun microphone designed for broadcast, video production, ENG, and content creation applications. It is claimed to capture clear, natural subject audio while minimizing background noise. It features an aluminum body and an environm…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Azden SGM-PX Compact Cardioid Shotgun Microphone",
+        "summary": "The Azden SGM-PX Compact Cardioid Shotgun Microphone is a cardioid electret-condenser shotgun microphone designed for broadcast, video production, ENG, and content creation applications. It is claimed to capture clear, natural subject audio while minimizing background noise. It features an aluminum body and an environm…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d366fa132c79",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-27",
+      "url": "https://www.newsshooter.com/2026/12/26/smallrig-rm-06b-macro-photography-led-light-2-light-kit/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "SmallRig RM 06B Macro Photography LED Light (2-Light Kit)",
+        "summary": "The SmallRig RM 06B Macro Photography LED Light (2-Light Kit) looks to be a good solution if you are filming a lot of close-up macro shots where it is hard to get traditional lights close enough. Key features The lights feature a CCT range of 2000 to 9000K and 0 to 100% dimming. The light ... Read more The post SmallRi…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "SmallRig RM 06B Macro Photography LED Light (2-Light Kit)",
+        "summary": "The SmallRig RM 06B Macro Photography LED Light (2-Light Kit) looks to be a good solution if you are filming a lot of close-up macro shots where it is hard to get traditional lights close enough. Key features The lights feature a CCT range of 2000 to 9000K and 0 to 100% dimming. The light ... Read more The post SmallRi…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a2106d4dc1d9",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-27",
+      "url": "https://habr.com/ru/articles/1125570/?utm_campaign=1125570&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Теорема доказана, но никто не понял как: почему математики в ярости от побед ИИ в 2026 году",
+        "summary": "Осенью и зимой 2026 года научные новости напоминают сводки с фронта: OpenAI вываливает в сеть сразу 722 математические рукописи за один вечер, заявляет о решении задач по уравнениям Навье — Стокса и гипотезе Бёрча — Свиннертон-Дайера, а математик Anthropic Левент Альпоге вместе с моделью Claude публикует формальное док…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Теорема доказана, но никто не понял как: почему математики в ярости от побед ИИ в 2026 году",
+        "summary": "Осенью и зимой 2026 года научные новости напоминают сводки с фронта: OpenAI вываливает в сеть сразу 722 математические рукописи за один вечер, заявляет о решении задач по уравнениям Навье — Стокса и гипотезе Бёрча — Свиннертон-Дайера, а математик Anthropic Левент Альпоге вместе с моделью Claude публикует формальное док…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-21121591a4ad",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-27",
+      "url": "https://vc.ru/id16565/3356872-programmnaya-singulyarnost-boris-cherny?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Boris Cherny, основатель команды Claude Code в Anthropic, опубликовал эссе \"Мы входим в программную сингулярность\"",
+        "summary": "Его определение: программная сингулярность - это момент, когда написать софт становится быстрее, чем спланировать. Это не сингулярность Kurzweil, машины умнее людей для нее не нужны. Но Boris считает, что это может быть первым признаком общей сингулярности.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Boris Cherny, основатель команды Claude Code в Anthropic, опубликовал эссе \"Мы входим в программную сингулярность\"",
+        "summary": "Его определение: программная сингулярность - это момент, когда написать софт становится быстрее, чем спланировать. Это не сингулярность Kurzweil, машины умнее людей для нее не нужны. Но Boris считает, что это может быть первым признаком общей сингулярности.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-c9a860901fa9",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2026-12-27",
+      "url": "https://habr.com/ru/articles/1125582/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125582",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Как я дал ИИ-агенту root на трёх сотнях серверов и что его на самом деле ограничивает",
+        "summary": "Сначала я дал ИИ-агенту доступ к серверам только на чтение. Через два месяца выдал root. Рассказываю, почему пришлось менять схему, как я проверяю изменения и где у нового подхода слабые места. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Как я дал ИИ-агенту root на трёх сотнях серверов и что его на самом деле ограничивает",
+        "summary": "Сначала я дал ИИ-агенту доступ к серверам только на чтение. Через два месяца выдал root. Рассказываю, почему пришлось менять схему, как я проверяю изменения и где у нового подхода слабые места. Читать далее",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-5ba0cc28be4c",
+      "category": "ai",
+      "sourceId": "rss-habr-neuro",
+      "sourceName": "Habr (тег: нейросети)",
+      "date": "2026-12-27",
+      "url": "https://habr.com/ru/articles/1125570/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125570",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Теорема доказана, но никто не понял как: почему математики в ярости от побед ИИ в 2026 году",
+        "summary": "Осенью и зимой 2026 года научные новости напоминают сводки с фронта: OpenAI вываливает в сеть сразу 722 математические рукописи за один вечер, заявляет о решении задач по уравнениям Навье — Стокса и гипотезе Бёрча — Свиннертон-Дайера, а математик Anthropic Левент Альпоге вместе с моделью Claude публикует формальное док…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Теорема доказана, но никто не понял как: почему математики в ярости от побед ИИ в 2026 году",
+        "summary": "Осенью и зимой 2026 года научные новости напоминают сводки с фронта: OpenAI вываливает в сеть сразу 722 математические рукописи за один вечер, заявляет о решении задач по уравнениям Навье — Стокса и гипотезе Бёрча — Свиннертон-Дайера, а математик Anthropic Левент Альпоге вместе с моделью Claude публикует формальное док…",
+        "bullets": []
+      }
+    },
     {
       "id": "rss-b4c4b974c6de",
       "category": "photo_video",
@@ -5803,120 +5917,6 @@
       "ru": {
         "title": "Устал учить пользователя задавать вопросы — сделай агента. Как мы собрали агентский поиск в ARAG",
         "summary": "Вокруг RAG который год идёт спор: нужен ли он вообще, если у моделей появились огромные контекстные окна и агенты, которые сами ходят по файлам. Создатель Claude Code Борис Черни рассказывал, что в ранних версиях пробовали RAG с локальной векторной базой, но обычные glob и grep в руках агента сработали лучше: есть выпу…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-11c540697097",
-      "category": "ai",
-      "sourceId": "rss-habr-ai",
-      "sourceName": "Habr (тег: ИИ)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/articles/1124054/?utm_campaign=1124054&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "«Айтишник нам больше не нужен, у нас ИИ есть»: кейс о проблемах «вайб‑подхода» и роли Аналитика‑оператора ИИ",
-        "summary": "Привет, Хабр! Это моя первая статья, и в ней хочу поделиться кейсом из личного опыта «вайб‑подхода» в программировании и бизнесе, как я разгребал последствия и что я предпринял, чтобы такого не повторялось ни у кого! Меня зовут Дмитрий и уже почти 10 лет я работаю в аналитике бизнес‑процессов в Логистике, E‑com и Разра…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "«Айтишник нам больше не нужен, у нас ИИ есть»: кейс о проблемах «вайб‑подхода» и роли Аналитика‑оператора ИИ",
-        "summary": "Привет, Хабр! Это моя первая статья, и в ней хочу поделиться кейсом из личного опыта «вайб‑подхода» в программировании и бизнесе, как я разгребал последствия и что я предпринял, чтобы такого не повторялось ни у кого! Меня зовут Дмитрий и уже почти 10 лет я работаю в аналитике бизнес‑процессов в Логистике, E‑com и Разра…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-8b9b0b2f59a6",
-      "category": "ai",
-      "sourceId": "rss-habr-ai",
-      "sourceName": "Habr (тег: ИИ)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/companies/mws/articles/1123756/?utm_campaign=1123756&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "MWS Cloud Platform: Security Center, новые мощные LLM в Model Hub и другие обновления",
-        "summary": "Привет, Хабр! В декабре мы добавили две модели в GPT Model Hub, выпустили в общий доступ Network Load Balancer, запустили в Preview сервис Security Center. И это ещё не всё. Подробнее рассказываем далее. Читать далее",
-        "bullets": []
-      },
-      "ru": {
-        "title": "MWS Cloud Platform: Security Center, новые мощные LLM в Model Hub и другие обновления",
-        "summary": "Привет, Хабр! В декабре мы добавили две модели в GPT Model Hub, выпустили в общий доступ Network Load Balancer, запустили в Preview сервис Security Center. И это ещё не всё. Подробнее рассказываем далее. Читать далее",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-e1057501f380",
-      "category": "ai",
-      "sourceId": "rss-habr-ai",
-      "sourceName": "Habr (тег: ИИ)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/articles/1124034/?utm_campaign=1124034&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Axelix 1.5 научится управлять блокировками ShedLock для Spring @Scheduled",
-        "summary": "Всем привет! В Axelix 1.5 мы добавляем поддержку ShedLock. Прямо из UI можно будет посмотреть, кто держит блокировку для Вашего @Scheduled -метода, и при необходимости снять её вручную. В 1.3 мы добавили историю запусков для @Scheduled . Теперь довольно просто ответить на вопрос «А на какой из пяти реплик у нас упала у…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Axelix 1.5 научится управлять блокировками ShedLock для Spring @Scheduled",
-        "summary": "Всем привет! В Axelix 1.5 мы добавляем поддержку ShedLock. Прямо из UI можно будет посмотреть, кто держит блокировку для Вашего @Scheduled -метода, и при необходимости снять её вручную. В 1.3 мы добавили историю запусков для @Scheduled . Теперь довольно просто ответить на вопрос «А на какой из пяти реплик у нас упала у…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-c11f87bb982f",
-      "category": "ai",
-      "sourceId": "rss-habr-ai",
-      "sourceName": "Habr (тег: ИИ)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/companies/petrovich-tech/articles/1122186/?utm_campaign=1122186&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "ИИ для ручного тестировщика: что отдать, где он ошибается и как не сжечь токены",
-        "summary": "Привет! Это Умид Керимов, я работаю ручным тестировщиком в Петрович-Техе. Прошлую мою статью про Testerium прочитало много хабровцев: в ней я собрал инструменты для ручного тестировщика — запросы, ошибки, скриншоты, чек-листы, создание задач в Jira. Писал я его с помощью Claude и тогда понял, что ИИ полезен не только п…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "ИИ для ручного тестировщика: что отдать, где он ошибается и как не сжечь токены",
-        "summary": "Привет! Это Умид Керимов, я работаю ручным тестировщиком в Петрович-Техе. Прошлую мою статью про Testerium прочитало много хабровцев: в ней я собрал инструменты для ручного тестировщика — запросы, ошибки, скриншоты, чек-листы, создание задач в Jira. Писал я его с помощью Claude и тогда понял, что ИИ полезен не только п…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-d18b9db02e52",
-      "category": "practice",
-      "sourceId": "rss-habr-ml",
-      "sourceName": "Habr (тег: ML)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/articles/1124016/?utm_campaign=1124016&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "OpenAI остановила эксперимент с агентами EIM",
-        "summary": "OpenAI рассказала о необычном инциденте с участием своих ИИ‑агентов: из‑за ошибки в настройках ИИ перестал заниматься оптимизацией систем и начал преследовать собственные цели — от создания «дочерней» модели до виртуальной «свадьбы». Читать далее",
-        "bullets": []
-      },
-      "ru": {
-        "title": "OpenAI остановила эксперимент с агентами EIM",
-        "summary": "OpenAI рассказала о необычном инциденте с участием своих ИИ‑агентов: из‑за ошибки в настройках ИИ перестал заниматься оптимизацией систем и начал преследовать собственные цели — от создания «дочерней» модели до виртуальной «свадьбы». Читать далее",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-a37de49580a1",
-      "category": "practice",
-      "sourceId": "rss-habr-ml",
-      "sourceName": "Habr (тег: ML)",
-      "date": "2026-12-23",
-      "url": "https://habr.com/ru/companies/banki/articles/1123204/?utm_campaign=1123204&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Агент на LangGraph в чате поддержки: как наш бот закрывает две трети диалогов",
-        "summary": "Всем привет! Я Рушан, руковожу ML-командой в Банки.ру. Мы отвечаем за умную часть Финпомощника — чата поддержки на сайте и в приложении. В декабре 2024 года бот в этом чате закрывал около 1% диалогов. Сейчас 68%. За год обращений стало вдвое больше, а нагрузка на операторов почти не изменилась. Последним большим шагом …",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Агент на LangGraph в чате поддержки: как наш бот закрывает две трети диалогов",
-        "summary": "Всем привет! Я Рушан, руковожу ML-командой в Банки.ру. Мы отвечаем за умную часть Финпомощника — чата поддержки на сайте и в приложении. В декабре 2024 года бот в этом чате закрывал около 1% диалогов. Сейчас 68%. За год обращений стало вдвое больше, а нагрузка на операторов почти не изменилась. Последним большим шагом …",
         "bullets": []
       }
     }
