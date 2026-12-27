@@ -949,15 +949,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-27",
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
         "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
         "bullets": []
       },
       "ru": {
-        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-        "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+        "title": "Google добавляет ограничения, чтобы Gemini не ослабляла криптографию",
+        "summary": "Для технологических компаний ограничение возможностей моделей ИИ в целях безопасности может стать непростым решением.",
         "bullets": []
       }
     },
@@ -968,15 +968,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-27",
       "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Asia-Pacific ends 2026 on high cyber alert",
         "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
         "bullets": []
       },
       "ru": {
-        "title": "Asia-Pacific ends 2026 on high cyber alert",
-        "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+        "title": "Asia-Pacific завершает 2026 год в состоянии повышенной киберугрозы",
+        "summary": "Asia завершает 2026 год в состоянии повышенной киберугрозы: предполагаемая атака с использованием ИИ ударила по платежному сектору Китая, а серия утечек данных поставила под удар личную информацию миллионов людей по всему региону.",
         "bullets": []
       }
     },
@@ -987,15 +987,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-27",
       "url": "https://petapixel.com/2026/12/27/analog-photographers-you-have-just-a-few-more-days-to-have-your-voice-heard/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Analog Photographers, You Have Just a Few More Days To Have Your Voice Heard",
         "summary": "FilmFocus and PetaPixel have teamed up to bring the annual film photography survey produced by Kimiyasu Morikawa to a global audience, and you have just a few more days to participate. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Analog Photographers, You Have Just a Few More Days To Have Your Voice Heard",
-        "summary": "FilmFocus and PetaPixel have teamed up to bring the annual film photography survey produced by Kimiyasu Morikawa to a global audience, and you have just a few more days to participate. [ Read More ]",
+        "title": "Аналоговые фотографы, у вас осталось всего несколько дней, чтобы высказать свое мнение",
+        "summary": "FilmFocus и PetaPixel объединились, чтобы представить результаты ежегодного опроса о пленочной фотографии, проведенного Kimiyasu Morikawa, мировой аудитории. У вас осталось всего несколько дней, чтобы принять участие.",
         "bullets": []
       }
     },
@@ -1006,15 +1006,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-27",
       "url": "https://petapixel.com/2026/12/27/photographer-loses-lawsuit-against-amazon-over-sellers-using-his-photos-without-permission/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Photographer Loses Lawsuit Against Amazon Over Sellers Using His Images Without Permission",
         "summary": "A photographer has lost his copyright lawsuit against Amazon over his images allegedly being used by sellers without his consent. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Photographer Loses Lawsuit Against Amazon Over Sellers Using His Images Without Permission",
-        "summary": "A photographer has lost his copyright lawsuit against Amazon over his images allegedly being used by sellers without his consent. [ Read More ]",
+        "title": "Фотограф проиграл суд с Amazon из-за использования его изображений продавцами без разрешения",
+        "summary": "Фотограф проиграл судебный иск против Amazon по поводу нарушения авторских прав: его изображения якобы использовались продавцами без его согласия.",
         "bullets": []
       }
     },
@@ -1025,15 +1025,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-27",
       "url": "https://petapixel.com/2026/12/27/aps-climate-coverage-exemplifies-the-age-of-multimedia-storytelling/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "AP’s Climate Coverage Exemplifies the Age of Multimedia Storytelling",
         "summary": "The Associated Press multimedia climate report from Miami, posted December 18, included video and 17 photos. Photojournalist Alie Skowronski wrote the text and shot the visuals on climate impacts to seabirds. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "AP’s Climate Coverage Exemplifies the Age of Multimedia Storytelling",
-        "summary": "The Associated Press multimedia climate report from Miami, posted December 18, included video and 17 photos. Photojournalist Alie Skowronski wrote the text and shot the visuals on climate impacts to seabirds. [ Read More ]",
+        "title": "Климатический репортаж AP как пример эпохи мультимедийного сторителлинга",
+        "summary": "Мультимедийный отчет Associated Press о климате из Miami, опубликованный 18 декабря, включает видео и 17 фотографий. Фотожурналист Alie Skowronski написал текст и подготовил визуальный ряд о влиянии изменения климата на морских птиц.",
         "bullets": []
       }
     },
@@ -1044,15 +1044,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-27",
       "url": "https://petapixel.com/2026/12/27/this-custom-limited-edition-rehoused-leica-lens-looks-amazing/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "This Custom, Limited Edition Rehoused Leica Lens Looks Amazing",
         "summary": "ATUMI Design and Japan Camera Hunter (JCH) have teamed up on a limited-edition titanium version of Leica's Summicron-M 35mm f/2 ASPH, pairing a revived classic barrel design with custom materials and detailing. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "This Custom, Limited Edition Rehoused Leica Lens Looks Amazing",
-        "summary": "ATUMI Design and Japan Camera Hunter (JCH) have teamed up on a limited-edition titanium version of Leica's Summicron-M 35mm f/2 ASPH, pairing a revived classic barrel design with custom materials and detailing. [ Read More ]",
+        "title": "Эта кастомная лимитированная версия переделанного объектива Leica выглядит потрясающе",
+        "summary": "ATUMI Design и Japan Camera Hunter (JCH) объединились для создания лимитированной титановой версии Leica Summicron-M 35mm f/2 ASPH, сочетающей возрожденный классический дизайн корпуса с кастомными материалами и деталями.",
         "bullets": []
       }
     },
@@ -1063,15 +1063,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-27",
       "url": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Doja Cat has spoken: 'Square Enix your website is so garbage'",
         "summary": "It's not the first time she's expressed her gaming frustrations on social media.",
         "bullets": []
       },
       "ru": {
-        "title": "Doja Cat has spoken: 'Square Enix your website is so garbage'",
-        "summary": "It's not the first time she's expressed her gaming frustrations on social media.",
+        "title": "Doja Cat высказалась: «Square Enix, ваш сайт — просто мусор»",
+        "summary": "Это не первый раз, когда она выражает свое недовольство играми в социальных сетях.",
         "bullets": []
       }
     },
@@ -1082,15 +1082,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-27",
       "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
         "summary": "The virtual hangout tool continues its tradition of smashing records right around the new year.",
         "bullets": []
       },
       "ru": {
-        "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
-        "summary": "The virtual hangout tool continues its tradition of smashing records right around the new year.",
+        "title": "VRChat установил новый исторический рекорд по количеству одновременных игроков в Steam в праздничные дни спустя почти десять лет после релиза",
+        "summary": "Инструмент для виртуальных встреч продолжает традицию бить рекорды как раз к Новому году.",
         "bullets": []
       }
     },
@@ -1101,15 +1101,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-27",
       "url": "https://www.pcgamer.com/games/life-sim/i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic-fascinating-folks-who-live-there/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "I have a crush on Nivalis Nights and all the saucy, sarcastic, fascinating folks who live there",
         "summary": "They aren't real, but my heart rate says otherwise.",
         "bullets": []
       },
       "ru": {
-        "title": "I have a crush on Nivalis Nights and all the saucy, sarcastic, fascinating folks who live there",
-        "summary": "They aren't real, but my heart rate says otherwise.",
+        "title": "Я влюбилась в Nivalis Nights и всех этих дерзких, саркастичных и потрясающих жителей",
+        "summary": "Они не настоящие, но пульс говорит об обратном.",
         "bullets": []
       }
     },
@@ -1120,15 +1120,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-27",
       "url": "https://www.pcgamer.com/games/pc-gamer-crafting-menace-andrea-shearons-top-10-games-of-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PC Gamer crafting menace Andrea Shearon's top 10 games of 2026",
         "summary": "Significantly less crafting than expected, but there's a theme here if you squint.",
         "bullets": []
       },
       "ru": {
-        "title": "PC Gamer crafting menace Andrea Shearon's top 10 games of 2026",
-        "summary": "Significantly less crafting than expected, but there's a theme here if you squint.",
+        "title": "PC Gamer crafting menace Andrea Shearon представляет топ-10 игр 2026 года",
+        "summary": "Крафтинга здесь значительно меньше, чем ожидалось, но если присмотреться, определенная тема прослеживается.",
         "bullets": []
       }
     },
@@ -1139,15 +1139,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-27",
       "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
         "summary": "A majestic but incredibly boujee beast.",
         "bullets": []
       },
       "ru": {
-        "title": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
-        "summary": "A majestic but incredibly boujee beast.",
+        "title": "Asus ROG Ally X20 может быть не самым мощным игровым портативом, который я тестировал в этом году, но он самый красивый и приятный в руках",
+        "summary": "Величественный, но невероятно роскошный зверь.",
         "bullets": []
       }
     },
@@ -1158,15 +1158,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-27",
       "url": "https://www.pcgamer.com/games/games-are-better-when-they-dont-worry-whether-youll-see-everything/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Games are better when they don't worry whether you'll see everything",
         "summary": "My three favorites of 2026 prove it.",
         "bullets": []
       },
       "ru": {
-        "title": "Games are better when they don't worry whether you'll see everything",
-        "summary": "My three favorites of 2026 prove it.",
+        "title": "Игры становятся лучше, когда они не беспокоятся о том, увидите ли вы всё",
+        "summary": "Мои три любимых проекта 2026 года это доказывают",
         "bullets": []
       }
     },
