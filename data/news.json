@@ -930,15 +930,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-28",
       "url": "https://www.dpreview.com/articles/the-camera-gear-dpreview-editors-have-loved-most-over-the-past-decade/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The camera gear DPReview editors have loved most over the past decade",
         "summary": "Our annual Gear of the Year awards have just one rule: write about the gear you most enjoyed using. Here's every pick from DPReview staff, past and present.",
         "bullets": []
       },
       "ru": {
-        "title": "The camera gear DPReview editors have loved most over the past decade",
-        "summary": "Our annual Gear of the Year awards have just one rule: write about the gear you most enjoyed using. Here's every pick from DPReview staff, past and present.",
+        "title": "Камеры и аксессуары, которые больше всего понравились редакторам DPReview за последнее десятилетие",
+        "summary": "У нашей ежегодной премии Gear of the Year есть всего одно правило: писать о технике, которой вам больше всего понравилось пользоваться. Вот каждый выбор сотрудников DPReview — как нынешних, так и бывших.",
         "bullets": []
       }
     },
@@ -949,15 +949,15 @@
       "sourceName": "CineD",
       "date": "2026-12-28",
       "url": "https://www.cined.com/arri-clearance-sale-ultra-primes-master-primes/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "ARRI Clearance Sale – Ultra Primes Almost 70% Off, Master Primes Up to 66%",
         "summary": "The ARRI clearance sale offers brand new, old stock of Ultra Prime and Master Prime cinema lenses at large discounts. The 93-page European clearance price list cuts some Ultra Primes by almost 70%, and the Master Prime 12mm T1.3 drops from €20,845 to €7,000. The list has 436 entries in total, including Master Anamorphi…",
         "bullets": []
       },
       "ru": {
-        "title": "ARRI Clearance Sale – Ultra Primes Almost 70% Off, Master Primes Up to 66%",
-        "summary": "The ARRI clearance sale offers brand new, old stock of Ultra Prime and Master Prime cinema lenses at large discounts. The 93-page European clearance price list cuts some Ultra Primes by almost 70%, and the Master Prime 12mm T1.3 drops from €20,845 to €7,000. The list has 436 entries in total, including Master Anamorphi…",
+        "title": "ARRI Clearance Sale: скидки почти 70% на Ultra Primes и до 66% на Master Primes",
+        "summary": "Распродажа остатков на складах ARRI предлагает новые кинообъективы Ultra Prime и Master Prime с большими скидками. 93-страничный европейский прайс-лист на уцененную продукцию снижает стоимость некоторых Ultra Primes почти на 70%, а Master Prime 12mm T1.3 дешевеет с €20 845 до €7 000. Всего в списке 436 позиций, включая Master Anamorphi…",
         "bullets": []
       }
     },
@@ -968,15 +968,15 @@
       "sourceName": "CineD",
       "date": "2026-12-28",
       "url": "https://www.cined.com/delight-iphone-app-recreates-35mm-film-looks-for-photos-only/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Delight iPhone App Recreates 35mm Film Looks – For Photos Only",
         "summary": "If you like the look of 35mm film but would rather not wait for the lab, here is something nice to try on your phone. The Delight iPhone app from GrayCat Labs captures RAW photos and develops them with profiles based on Kodak Gold 200, Portra 400, T-Max 400, and the ARRI ALEXA Mini LF. It is free for now, but it takes …",
         "bullets": []
       },
       "ru": {
-        "title": "Delight iPhone App Recreates 35mm Film Looks – For Photos Only",
-        "summary": "If you like the look of 35mm film but would rather not wait for the lab, here is something nice to try on your phone. The Delight iPhone app from GrayCat Labs captures RAW photos and develops them with profiles based on Kodak Gold 200, Portra 400, T-Max 400, and the ARRI ALEXA Mini LF. It is free for now, but it takes …",
+        "title": "Приложение Delight для iPhone воссоздает эстетику 35-мм пленки — только для фото",
+        "summary": "Если вам нравится вид 35-мм пленки, но вы не хотите ждать обработки в лаборатории, вот интересная вещь для вашего телефона. Приложение Delight от GrayCat Labs делает RAW-фотографии и обрабатывает их с использованием профилей Kodak Gold 200, Portra 400, T-Max 400 и ARRI ALEXA Mini LF. Сейчас оно бесплатно, но требует…",
         "bullets": []
       }
     },
@@ -987,15 +987,15 @@
       "sourceName": "Rock Paper Shotgun",
       "date": "2026-12-28",
       "url": "https://www.rockpapershotgun.com/the-fourth-rps-christmas-cracker-2026",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The fourth RPS Christmas Cracker 2026",
         "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
         "bullets": []
       },
       "ru": {
-        "title": "The fourth RPS Christmas Cracker 2026",
-        "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
+        "title": "Четвертый RPS Christmas Cracker 2026",
+        "summary": "В этих странных сумерках между Рождеством и следующим звездным путешествием RPS treehouse спешно замышляет недоброе. Перья скрипят, а пергаменты разлетаются, пока его паникующие обитатели сворачивают свои взрывчатые гамбиты: Christmas Crackers. Последний отчаянный шанс в этом году быть смешными. Время насладиться вашей прекрасной шуткой! Читайте далее",
         "bullets": []
       }
     },
@@ -1006,15 +1006,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-28",
       "url": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling",
         "summary": "Sometimes a game can hit all the right notes in a single session.",
         "bullets": []
       },
       "ru": {
-        "title": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling",
-        "summary": "Sometimes a game can hit all the right notes in a single session.",
+        "title": "В год масштабных игр на 80+ часов Creature Kitchen — компактная, но очень насыщенная",
+        "summary": "Иногда игра может зацепить все нужные аккорды всего за одну сессию.",
         "bullets": []
       }
     },
@@ -1025,15 +1025,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-28",
       "url": "https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PC Gamer's hardware reviews of 2026: The PC gear which scored the highest... and the pariahs which scored the lowest",
         "summary": "We've reviewed 205 different products this year. It was definitely not a fallow 12 months.",
         "bullets": []
       },
       "ru": {
-        "title": "PC Gamer's hardware reviews of 2026: The PC gear which scored the highest... and the pariahs which scored the lowest",
-        "summary": "We've reviewed 205 different products this year. It was definitely not a fallow 12 months.",
+        "title": "Обзоры оборудования для PC Gamer за 2026 год: устройства с самыми высокими оценками и аутсайдеры с самыми низкими",
+        "summary": "В этом году мы протестировали 205 различных продуктов. Это определенно были насыщенные 12 месяцев.",
         "bullets": []
       }
     },
@@ -1044,15 +1044,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-28",
       "url": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech",
         "summary": "I'm here for the tech if not fully for the mouse itself.",
         "bullets": []
       },
       "ru": {
-        "title": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech",
-        "summary": "I'm here for the tech if not fully for the mouse itself.",
+        "title": "Возможно, это не лучшая игровая мышь для запуска в 2026 году, но мое сердце принадлежит Logitech G Pro X2 Superstrike и её революционной технологии аналоговых кликов",
+        "summary": "Я здесь ради технологий, даже если сама мышь меня не полностью покорила.",
         "bullets": []
       }
     },
@@ -1063,15 +1063,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-28",
       "url": "https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'",
         "summary": "A time which now seems quite distant.",
         "bullets": []
       },
       "ru": {
-        "title": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'",
-        "summary": "A time which now seems quite distant.",
+        "title": "Один из сценаристов Deus Ex заявил, что игре пришлось бы «задуматься о марксизме», если бы она вышла в эпоху ИИ, но она появилась в «конце истории»",
+        "summary": "Времена, которые сейчас кажутся довольно далекими.",
         "bullets": []
       }
     },
@@ -1082,15 +1082,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-28",
       "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-of-deadlock-a-high-quality-live-service-antidote-lifted-high-by-the-power-of-fanart/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "2026 was the year of Deadlock—a high-quality live service antidote, lifted high by the power of fanart",
         "summary": "Never underestimate Ao3.",
         "bullets": []
       },
       "ru": {
-        "title": "2026 was the year of Deadlock—a high-quality live service antidote, lifted high by the power of fanart",
-        "summary": "Never underestimate Ao3.",
+        "title": "2026 год стал годом Deadlock — высококачественного live-service антидота, вознесенного силой fanart",
+        "summary": "Никогда не недооценивайте Ao3.",
         "bullets": []
       }
     },
@@ -1101,15 +1101,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-28",
       "url": "https://www.pcgamer.com/hardware/gaming-monitors/pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is-the-alienware-aw3426dw/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PC Gamer Hardware Awards: The best gaming monitor of 2026 is… the Alienware AW3426DW",
         "summary": "Alienware's again driving down prices and driving up gaming monitor quality. I know. Alienware.",
         "bullets": []
       },
       "ru": {
-        "title": "PC Gamer Hardware Awards: The best gaming monitor of 2026 is… the Alienware AW3426DW",
-        "summary": "Alienware's again driving down prices and driving up gaming monitor quality. I know. Alienware.",
+        "title": "PC Gamer Hardware Awards: лучшим игровым монитором 2026 года стал Alienware AW3426DW",
+        "summary": "Alienware снова снижает цены и повышает качество игровых мониторов. Я знаю. Alienware.",
         "bullets": []
       }
     },
@@ -1120,15 +1120,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-28",
       "url": "https://www.pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026",
         "summary": "How many Fallout games are in development, and how far along is The Elder Scrolls 6: Sentinel?",
         "bullets": []
       },
       "ru": {
-        "title": "The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026",
-        "summary": "How many Fallout games are in development, and how far along is The Elder Scrolls 6: Sentinel?",
+        "title": "Будущее Fallout и The Elder Scrolls: всё, что Bethesda объявила на 2026 год",
+        "summary": "Сколько игр Fallout находится в разработке и на каком этапе создания The Elder Scrolls 6: Sentinel?",
         "bullets": []
       }
     },
@@ -1139,15 +1139,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-28",
       "url": "https://www.pcgamer.com/hardware/graphics-cards/pc-gamer-hardware-awards-the-best-gpu-of-2026-is-the-amd-radeon-rx-9070-gre/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PC Gamer Hardware Awards: The best GPU of 2026 is... the AMD Radeon RX 9070 GRE",
         "summary": "The best of a bad year.",
         "bullets": []
       },
       "ru": {
-        "title": "PC Gamer Hardware Awards: The best GPU of 2026 is... the AMD Radeon RX 9070 GRE",
-        "summary": "The best of a bad year.",
+        "title": "PC Gamer Hardware Awards: лучшая GPU 2026 года — AMD Radeon RX 9070 GRE",
+        "summary": "Лучшее из плохого года.",
         "bullets": []
       }
     },
@@ -1158,15 +1158,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-28",
       "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
         "summary": "PlayStation UK has found itself corrected by its own returns policy after telling fans it's okay to throw away their PS5 boxes. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
-        "summary": "PlayStation UK has found itself corrected by its own returns policy after telling fans it's okay to throw away their PS5 boxes. Read more",
+        "title": "PlayStation UK призвала фанатов выбрасывать коробки от PS5, но столкнулась с противоречием в собственной политике возврата",
+        "summary": "PlayStation UK столкнулась с противоречием в собственной политике возврата после того, как сообщила фанатам, что коробки от PS5 можно выбрасывать. Подробнее",
         "bullets": []
       }
     },
@@ -1177,15 +1177,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-28",
       "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
         "summary": "Game Freak has revealed development on Pokémon Winds and Waves is \"still going strong\" but did not firm up either game's existing 2027 window. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
-        "summary": "Game Freak has revealed development on Pokémon Winds and Waves is \"still going strong\" but did not firm up either game's existing 2027 window. Read more",
+        "title": "Game Freak заявляет, что разработка Pokémon Winds and Waves «продолжается полным ходом» на фоне утечек геймплея в Рождество",
+        "summary": "Game Freak сообщила, что разработка Pokémon Winds and Waves «все еще идет полным ходом», однако не подтвердила сроки выхода обеих игр в 2027 году. Подробнее",
         "bullets": []
       }
     },
@@ -1196,15 +1196,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-28",
       "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
         "summary": "It's happening: Kingdom Hearts 4 co-director Tai Yasue has confirmed that 2027 will be the year the hugely anticipated game will finally launch. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
-        "summary": "It's happening: Kingdom Hearts 4 co-director Tai Yasue has confirmed that 2027 will be the year the hugely anticipated game will finally launch. Read more",
+        "title": "Содиректор сообщил, что Kingdom Hearts 4 будет завершена и выпущена в 2027 году",
+        "summary": "Это свершилось: содиректор Kingdom Hearts 4 Tai Yasue подтвердил, что 2027 год станет годом выхода долгожданной игры. Подробнее",
         "bullets": []
       }
     },
