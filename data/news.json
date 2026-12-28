@@ -645,15 +645,15 @@
       "sourceName": "Google AI Blog",
       "date": "2026-12-28",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "6 ways to stick to your 2027 resolutions with Search",
         "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
         "bullets": []
       },
       "ru": {
-        "title": "6 ways to stick to your 2027 resolutions with Search",
-        "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+        "title": "6 способов достичь своих целей в 2027 году с помощью Search",
+        "summary": "Узнайте, как AI Mode, Search Live, Personal Intelligence и Google Flights помогут вам выполнить новогодние обещания в 2027 году.",
         "bullets": []
       }
     },
@@ -664,15 +664,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-28",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
         "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\"…",
         "bullets": []
       },
       "ru": {
-        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-        "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\"…",
+        "title": "Trump отказывается подписывать законопроект ужесточения экспортного контроля ИИ, но позволит ему стать законом",
+        "summary": "Президент Donald Trump заявил, что не подпишет законопроект об экспортном контроле, ограничивающий доступ Китая к продвинутым ИИ-чипам, но позволит ему вступить в силу, как ранее сообщило CNBC. В посте в Truth Social в воскресенье Trump написал, что новое законодательство является «ошибочным» и нанесет «серьезный ущерб нашим отношениям с Китаем».",
         "bullets": []
       }
     },
@@ -683,15 +683,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-28",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "I’m ready to hand my inbox over to AI",
         "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
         "bullets": []
       },
       "ru": {
-        "title": "I’m ready to hand my inbox over to AI",
-        "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+        "title": "Я готов доверить свою почту ИИ",
+        "summary": "Я больше не хочу заглядывать в свой почтовый ящик. Я удаляю письма, а они тут же появляются на следующий день. Я отписываюсь от рассылки, и каким-то образом меня снова подписывают. Управление почтой — это рутина, которая редко того стоит. Но я думаю, время пришло [...]",
         "bullets": []
       }
     },
@@ -702,15 +702,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-28",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T065539Z-v1.1.2",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent canary canary.20261228T065539Z-v1.1.2",
         "summary": "Hermes Agent v1.1.2+canary.20261228T065539Z (canary.20261228T065539Z-v1.1.2) Release Date: December 28, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent canary canary.20261228T065539Z-v1.1.2",
-        "summary": "Hermes Agent v1.1.2+canary.20261228T065539Z (canary.20261228T065539Z-v1.1.2) Release Date: December 28, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "title": "Выход Hermes Agent canary canary.20261228T065539Z-v1.1.2",
+        "summary": "Дата выхода Hermes Agent v1.1.2+canary.20261228T065539Z (canary.20261228T065539Z-v1.1.2): 28 декабря 2026 года. Скачать для Hermes Desktop: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления)",
         "bullets": []
       }
     },
@@ -721,15 +721,15 @@
       "sourceName": "GitHub Blog",
       "date": "2026-12-28",
       "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
         "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .",
         "bullets": []
       },
       "ru": {
-        "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-        "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .",
+        "title": "Реинжиниринг DNS в GitHub: создание более простого и отказоустойчивого стека",
+        "summary": "Когда в GitHub возникали сбои внутреннего DNS-запроса, определение первопричины не всегда было простым процессом. Проблема могла быть в резолвере, авторитетном DNS-сервере или системе синхронизации записей. Пост Re-architecting GitHub’s DNS: Building a simpler, more resilient stack впервые появился в The GitHub Blog.",
         "bullets": []
       }
     },
@@ -740,15 +740,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-28",
       "url": "https://petapixel.com/2026/12/28/fcc-finalizes-import-and-sales-ban-on-rebranded-dji-products-including-xtra/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "FCC Finalizes Import and Sales Ban On Rebranded DJI Products, Including Xtra",
         "summary": "The FCC has finalized restrictions on importing and marketing previously authorized cameras and drones it identifies as rebranded DJI products, giving affected companies and retailers 60 days to comply. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "FCC Finalizes Import and Sales Ban On Rebranded DJI Products, Including Xtra",
-        "summary": "The FCC has finalized restrictions on importing and marketing previously authorized cameras and drones it identifies as rebranded DJI products, giving affected companies and retailers 60 days to comply. [ Read More ]",
+        "title": "FCC вводит запрет на импорт и продажу ребрендинговых продуктов DJI, включая Xtra",
+        "summary": "FCC утвердила ограничения на импорт и маркетинг ранее разрешенных камер и дронов, которые были идентифицированы как ребрендинговые продукты DJI. Затронутым компаниям и ритейлерам дано 60 дней на приведение деятельности в соответствие с новыми правилами.",
         "bullets": []
       }
     },
@@ -759,15 +759,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-28",
       "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound From a Vinyl Record",
         "summary": "Even in the digital age, vinyl records remain a popular, analog way to enjoy music. Listeners value their tactility and warm sound—there's just something genuinely enjoyable about putting on a record. Now, a researcher has used an iPhone camera and AI to reproduce the sound of a vinyl record from pixel data. [ Read Mor…",
         "bullets": []
       },
       "ru": {
-        "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound From a Vinyl Record",
-        "summary": "Even in the digital age, vinyl records remain a popular, analog way to enjoy music. Listeners value their tactility and warm sound—there's just something genuinely enjoyable about putting on a record. Now, a researcher has used an iPhone camera and AI to reproduce the sound of a vinyl record from pixel data. [ Read Mor…",
+        "title": "Исследователь использовал камеру iPhone и ИИ для реконструкции звука виниловой пластинки",
+        "summary": "Даже в цифровую эпоху виниловые пластинки остаются популярным аналоговым способом прослушивания музыки. Слушатели ценят их тактильность и теплое звучание — в процессе проигрывания пластинки есть нечто по-настоящему приятное. Теперь исследователь использовал камеру iPhone и ИИ, чтобы воспроизвести звук виниловой пластинки на основе данных пикселей.",
         "bullets": []
       }
     },
@@ -778,15 +778,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-28",
       "url": "https://petapixel.com/2026/12/28/kim-jong-un-poses-with-over-5000-soldiers-in-potentially-record-breaking-group-photo/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Kim Jong Un Poses With Over 5,000 Soldiers in Potentially Record-Breaking Group Photo",
         "summary": "North Korea, no stranger to using photography as part of its broader propaganda efforts, recently published what could be the world's largest group photo. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Kim Jong Un Poses With Over 5,000 Soldiers in Potentially Record-Breaking Group Photo",
-        "summary": "North Korea, no stranger to using photography as part of its broader propaganda efforts, recently published what could be the world's largest group photo. [ Read More ]",
+        "title": "Kim Jong Un позирует с более чем 5 000 солдат на возможно рекордном групповом фото",
+        "summary": "Северная Корея, не чуждая использованию фотографии в своих пропагандистских целях, недавно опубликовала то, что может стать самым масштабным групповым фото в мире.",
         "bullets": []
       }
     },
@@ -797,15 +797,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-28",
       "url": "https://petapixel.com/2026/12/28/how-werewulf-got-its-unique-bone-chilling-look-and-feel/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "How ‘Werewulf’ Got its Unique, Bone-Chilling Look and Feel",
         "summary": "Award-winning filmmaker Robert Eggers' new historical horror film, \"Werewulf,\" just hit theaters on Christmas with a striking, nearly black-and-white look. Yet its distinctiveness goes far beyond simple desaturation. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "How ‘Werewulf’ Got its Unique, Bone-Chilling Look and Feel",
-        "summary": "Award-winning filmmaker Robert Eggers' new historical horror film, \"Werewulf,\" just hit theaters on Christmas with a striking, nearly black-and-white look. Yet its distinctiveness goes far beyond simple desaturation. [ Read More ]",
+        "title": "Как «Werewulf» обрел свой уникальный и пугающий визуальный стиль",
+        "summary": "Новый исторический хоррор от отмеченного наградами режиссера Robert Eggers под названием «Werewulf» вышел в кинотеатры на Рождество с поразительным, почти черно-белым визуальным рядом. Однако его самобытность выходит далеко за рамки простой десатурации.",
         "bullets": []
       }
     },
@@ -816,15 +816,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-28",
       "url": "https://petapixel.com/2026/12/28/you-can-build-this-open-source-film-processor-at-home/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "You Can Build This Open-Source Film Processor at Home",
         "summary": "PanterLA 1.1 is an open-source rotary film processor designed to make temperature-controlled home development more affordable using readily available components and 3D-printed parts. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "You Can Build This Open-Source Film Processor at Home",
-        "summary": "PanterLA 1.1 is an open-source rotary film processor designed to make temperature-controlled home development more affordable using readily available components and 3D-printed parts. [ Read More ]",
+        "title": "Вы можете собрать этот open-source процессор для обработки кинопленки дома",
+        "summary": "PanterLA 1.1 — это open-source роторный процессор для обработки кинопленки, созданный для того, чтобы сделать домашнюю проявку с контролем температуры более доступной с помощью общедоступных компонентов и деталей, напечатанных на 3D-принтере.",
         "bullets": []
       }
     },
@@ -835,15 +835,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-28",
       "url": "https://petapixel.com/2026/12/28/photographer-captures-heart-stopping-moment-leopard-leaps-over-crocodile-to-escape-its-jaws/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Photographer Captures Heart-Stopping Moment Leopard Leaps Over Crocodile to Escape its Jaws",
         "summary": "A photographer captured the astonishing moment a leopard leaped over a crocodile to escape its jaws. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Photographer Captures Heart-Stopping Moment Leopard Leaps Over Crocodile to Escape its Jaws",
-        "summary": "A photographer captured the astonishing moment a leopard leaped over a crocodile to escape its jaws. [ Read More ]",
+        "title": "Фотограф запечатлел захватывающий момент, когда леопард перепрыгнул через крокодила, чтобы спастись от его челюстей",
+        "summary": "Фотограф запечатлел поразительный момент, когда леопард перепрыгнул через крокодила, чтобы спастись от его челюстей.",
         "bullets": []
       }
     },
@@ -854,15 +854,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-28",
       "url": "https://petapixel.com/2026/12/28/photojournalists-reflect-on-the-most-powerful-images-they-took-in-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Photojournalists Reflect on the Most Powerful Images They Took in 2026",
         "summary": "The year 2026 is almost in the books, and as is customary, people and organizations are looking back at what went down during the 27th year of the third millennium. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Photojournalists Reflect on the Most Powerful Images They Took in 2026",
-        "summary": "The year 2026 is almost in the books, and as is customary, people and organizations are looking back at what went down during the 27th year of the third millennium. [ Read More ]",
+        "title": "Фотожурналисты вспоминают самые сильные кадры, сделанные в 2026 году",
+        "summary": "2026 год подходит к концу, и, как водится, люди и организации оглядываются на события 27-го года третьего тысячелетия.",
         "bullets": []
       }
     },
@@ -873,15 +873,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-28",
       "url": "https://petapixel.com/2026/12/28/younger-people-are-increasingly-rejecting-ai-generated-content/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Younger People Are Increasingly Rejecting AI-Generated Content",
         "summary": "Good news for humans: a growing number of consumers are rejecting AI-generated content, with younger audiences emerging as some of its strongest critics, according to new research from management consultancy Bain & Company. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Younger People Are Increasingly Rejecting AI-Generated Content",
-        "summary": "Good news for humans: a growing number of consumers are rejecting AI-generated content, with younger audiences emerging as some of its strongest critics, according to new research from management consultancy Bain & Company. [ Read More ]",
+        "title": "Молодежь всё чаще отказывается от контента, созданного ИИ",
+        "summary": "Хорошие новости для людей: по данным нового исследования консалтинговой компании Bain & Company, всё больше потребителей отвергают контент, созданный ИИ, при этом молодая аудитория становится одним из самых активных критиков этой технологии.",
         "bullets": []
       }
     },
@@ -892,15 +892,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-28",
       "url": "https://www.dpreview.com/news/leica-says-it-was-working-on-a-mirrorless-camera-years-before-the-panasonic-g1/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Leica says it was working on a mirrorless camera years before the Panasonic G1",
         "summary": "What if the first mirrorless camera had come out in 2001, rather than 2008?",
         "bullets": []
       },
       "ru": {
-        "title": "Leica says it was working on a mirrorless camera years before the Panasonic G1",
-        "summary": "What if the first mirrorless camera had come out in 2001, rather than 2008?",
+        "title": "Leica утверждает, что работала над беззеркальной камерой за годы до появления Panasonic G1",
+        "summary": "Что было бы, если бы первая беззеркальная камера вышла в 2001 году, а не в 2008?",
         "bullets": []
       }
     },
@@ -911,15 +911,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-28",
       "url": "https://www.dpreview.com/photography/the-leica-q3-43-monochrom-incredible-sensor-sharp-lens-any-questions/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The Leica Q3 43 Monochrom: incredible sensor, sharp lens. Any questions?",
         "summary": "It’s rare that we get the chance to put a camera with a monochrome sensor in front of our studio scene, so it’s a treat when one comes around. We recently had the chance to test out the ultra-niche Leica Q3 43 Monochrom, which features a 61MP full-frame sensor, sans color filter array, and during […]",
         "bullets": []
       },
       "ru": {
-        "title": "The Leica Q3 43 Monochrom: incredible sensor, sharp lens. Any questions?",
-        "summary": "It’s rare that we get the chance to put a camera with a monochrome sensor in front of our studio scene, so it’s a treat when one comes around. We recently had the chance to test out the ultra-niche Leica Q3 43 Monochrom, which features a 61MP full-frame sensor, sans color filter array, and during […]",
+        "title": "Leica Q3 43 Monochrom: невероятный сенсор и резкий объектив. Есть вопросы?",
+        "summary": "Редко выпадает возможность протестировать камеру с монохромным сенсором в нашей студии, поэтому такая возможность — настоящий подарок. Недавно нам удалось опробовать ультранишевую Leica Q3 43 Monochrom, оснащенную 61-мегапиксельным полнокадровым сенсором без цветового фильтра, и в ходе […]",
         "bullets": []
       }
     },
