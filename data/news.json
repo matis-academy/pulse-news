@@ -227,15 +227,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-28",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent v1.1.2",
         "summary": "Hermes Agent v1.1.2 Release Date: December 27, 2026 Patch release. This tag rolls up the 343 PRs merged since v1.1.1 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this wi…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent v1.1.2",
-        "summary": "Hermes Agent v1.1.2 Release Date: December 27, 2026 Patch release. This tag rolls up the 343 PRs merged since v1.1.1 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this wi…",
+        "title": "Выход Hermes Agent v1.1.2",
+        "summary": "Дата выхода Hermes Agent v1.1.2: 27 декабря 2026 года. Это патч-релиз, который объединяет 343 PR, объединенных с версии v1.1.1, в стабильный релиз для всех каналов: десктопных приложений (macOS .dmg/.zip, установщики для Windows, Linux AppImages), приложения в Microsoft Store, CLI, Docker и Hermes Cloud. Полные структурированные заметки для этого...",
         "bullets": []
       }
     },
@@ -246,7 +246,7 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-28",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.1.2",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "rc.1-v1.1.2",
         "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1798421770,\"commit\":\"d8…",
@@ -254,7 +254,7 @@
       },
       "ru": {
         "title": "rc.1-v1.1.2",
-        "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1798421770,\"commit\":\"d8…",
+        "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1798421770,\"commit\":\"d8…}",
         "bullets": []
       }
     },
@@ -265,15 +265,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-28",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T024322Z-v1.1.2",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent canary canary.20261228T024322Z-v1.1.2",
         "summary": "Hermes Agent v1.1.2+canary.20261228T024322Z (canary.20261228T024322Z-v1.1.2) Release Date: December 28, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent canary canary.20261228T024322Z-v1.1.2",
-        "summary": "Hermes Agent v1.1.2+canary.20261228T024322Z (canary.20261228T024322Z-v1.1.2) Release Date: December 28, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "title": "Выход Hermes Agent canary canary.20261228T024322Z-v1.1.2",
+        "summary": "Дата выхода Hermes Agent v1.1.2+canary.20261228T024322Z (canary.20261228T024322Z-v1.1.2): 28 декабря 2026 года. Скачать для Hermes Desktop: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления)",
         "bullets": []
       }
     },
@@ -284,15 +284,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-28",
       "url": "https://www.newsshooter.com/2026/12/27/save-910-usd-on-the-colbor-cl600-bi-color-led-monolight/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Save $910 USD on the COLBOR CL600 Bi-Color LED Monolight",
         "summary": "You can save a whopping $910 USD on the COLBOR CL600 Bi-Color LED Monolight and purchase it for $389 USD. Key features The CL600 Bi-Color LED Monolight features a 2700-6500K COB LED lamp with an impressive CRI rating of 97 for accurate color rendering. This bright 600W-equivalent LED light delivers 2750 lux at 3.3′, wh…",
         "bullets": []
       },
       "ru": {
-        "title": "Save $910 USD on the COLBOR CL600 Bi-Color LED Monolight",
-        "summary": "You can save a whopping $910 USD on the COLBOR CL600 Bi-Color LED Monolight and purchase it for $389 USD. Key features The CL600 Bi-Color LED Monolight features a 2700-6500K COB LED lamp with an impressive CRI rating of 97 for accurate color rendering. This bright 600W-equivalent LED light delivers 2750 lux at 3.3′, wh…",
+        "title": "Скидка $910 на COLBOR CL600 Bi-Color LED Monolight",
+        "summary": "Вы можете сэкономить внушительные $910 на COLBOR CL600 Bi-Color LED Monolight и приобрести его всего за $389. Ключевые характеристики: COLBOR CL600 Bi-Color LED Monolight оснащен COB LED лампой с цветовой температурой 2700–6500K и впечатляющим индексом CRI 97 для точной цветопередачи. Этот яркий светодиодный прибор эквивалентный 600 Вт выдает 2750 люкс на расстоянии 3,3 фута, что...",
         "bullets": []
       }
     },
@@ -303,15 +303,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-28",
       "url": "https://www.newsshooter.com/2026/12/27/save-2500-usd-on-the-smallhd-ultra-7-bolt-6-rx-1500-monitor/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Save $2,500 USD on the SmallHD ULTRA 7 Bolt 6 RX 1500 Monitor",
         "summary": "You can save $2,500 USD on the SmallHD ULTRA 7 Bolt 6 RX 1500 Monitor and purchase it for $3,099 USD. It is available in either Gold Mount or V-Mount versions. Key features The SmallHD ULTRA 7 Bolt 6 RX 1500 Monitor features an ULTRA 7 bright 7″ on-camera monitor, an integrated Bolt 6 receiver ... Read more The post Sa…",
         "bullets": []
       },
       "ru": {
-        "title": "Save $2,500 USD on the SmallHD ULTRA 7 Bolt 6 RX 1500 Monitor",
-        "summary": "You can save $2,500 USD on the SmallHD ULTRA 7 Bolt 6 RX 1500 Monitor and purchase it for $3,099 USD. It is available in either Gold Mount or V-Mount versions. Key features The SmallHD ULTRA 7 Bolt 6 RX 1500 Monitor features an ULTRA 7 bright 7″ on-camera monitor, an integrated Bolt 6 receiver ... Read more The post Sa…",
+        "title": "Сэкономьте $2 500 на мониторе SmallHD ULTRA 7 Bolt 6 RX 1500",
+        "summary": "Вы можете сэкономить $2 500 на мониторе SmallHD ULTRA 7 Bolt 6 RX 1500 и приобрести его за $3 099. Модель доступна в версиях Gold Mount и V-Mount. Ключевые особенности: монитор SmallHD ULTRA 7 Bolt 6 RX 1500 оснащен ярким 7-дюймовым монитором ULTRA 7 для установки на камеру, встроенным приемником Bolt 6...",
         "bullets": []
       }
     },
@@ -322,15 +322,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-28",
       "url": "https://www.newsshooter.com/2026/12/27/the-process-of-remastering-the-sopranos-in-4k/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The process of remastering The Sopranos in 4K",
         "summary": "HBO has a nice little video that shows you a bit of the process of remastering The Sopranos in 4K. We have seen a lot of popular TV shows from the 90s and early 2000s being upscaled and remastered, with mixed results. The post The process of remastering The Sopranos in 4K appeared first on Newsshooter .",
         "bullets": []
       },
       "ru": {
-        "title": "The process of remastering The Sopranos in 4K",
-        "summary": "HBO has a nice little video that shows you a bit of the process of remastering The Sopranos in 4K. We have seen a lot of popular TV shows from the 90s and early 2000s being upscaled and remastered, with mixed results. The post The process of remastering The Sopranos in 4K appeared first on Newsshooter .",
+        "title": "Процесс ремастеринга The Sopranos в 4K",
+        "summary": "HBO опубликовало небольшое видео, демонстрирующее процесс ремастеринга сериала The Sopranos в 4K. Мы уже видели много популярных телешоу 90-х и начала 2000-х годов в апскейле и ремастеринге с неоднозначными результатами. Материал о процессе ремастеринга The Sopranos в 4K впервые появился на Newsshooter.",
         "bullets": []
       }
     },
@@ -1823,15 +1823,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-27",
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
         "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
         "bullets": []
       },
       "ru": {
-        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-        "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+        "title": "Trump предупредил республиканцев, что законопроект об экспорте чипов сделает атаку на Taiwan «неизбежной»",
+        "summary": "Сообщение, отправленное от имени президента Donald Trump, якобы предупредило республиканцев в Конгрессе, что новые меры контроля экспорта чипов «могут в буквальном смысле привести к Третьей мировой войне».",
         "bullets": []
       }
     },
@@ -1842,15 +1842,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-27",
       "url": "https://www.newsshooter.com/2026/12/27/bolo-bolotie-a-digitally-controlled-motor-for-bolex-cameras/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Bolo BoloTie– a  digitally controlled motor for Bolex cameras",
         "summary": "The Bolo BoloTie is a next-generation digitally controlled motor for Bolex cameras. It will be available in the Northern Hemisphere spring in 2027. Its designers, Nathaniel Draper and Antonios Lagarias, were recently awarded a technical innovation grant from the CNC, France’s national film centre, which will help them …",
         "bullets": []
       },
       "ru": {
-        "title": "Bolo BoloTie– a  digitally controlled motor for Bolex cameras",
-        "summary": "The Bolo BoloTie is a next-generation digitally controlled motor for Bolex cameras. It will be available in the Northern Hemisphere spring in 2027. Its designers, Nathaniel Draper and Antonios Lagarias, were recently awarded a technical innovation grant from the CNC, France’s national film centre, which will help them …",
+        "title": "Bolo BoloTie — цифровой мотор для камер Bolex",
+        "summary": "Bolo BoloTie — это цифровой мотор нового поколения для камер Bolex. Он поступит в продажу в Северном полушарии весной 2027 года. Его разработчики, Nathaniel Draper и Antonios Lagarias, недавно получили грант на технические инновации от CNC, национального киноцентра Франции, который поможет им…",
         "bullets": []
       }
     },
