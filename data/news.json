@@ -1120,15 +1120,15 @@
       "sourceName": "Google AI Blog",
       "date": "2026-12-29",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "60 of our biggest announcements in 2026",
         "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
         "bullets": []
       },
       "ru": {
-        "title": "60 of our biggest announcements in 2026",
-        "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+        "title": "60 наших крупнейших анонсов в 2026 году",
+        "summary": "Помесячный график 60 главных запусков Google ИИ в 2026 году, включая Gemini 4, Gemini Omni, Pixel 11 и другие.",
         "bullets": []
       }
     },
@@ -1139,15 +1139,15 @@
       "sourceName": "Google AI Blog",
       "date": "2026-12-29",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The latest AI news we announced in December 2026",
         "summary": "Here are Google’s latest AI updates from December 2026",
         "bullets": []
       },
       "ru": {
-        "title": "The latest AI news we announced in December 2026",
-        "summary": "Here are Google’s latest AI updates from December 2026",
+        "title": "Последние новости ИИ, анонсированные в декабре 2026 года",
+        "summary": "Вот последние обновления ИИ от Google за декабрь 2026 года",
         "bullets": []
       }
     },
@@ -1158,15 +1158,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-29",
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
         "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
         "bullets": []
       },
       "ru": {
-        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-        "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+        "title": "CEO XPeng заявил, что человекоподобные роботы могут стать прибыльнее его автомобилей",
+        "summary": "Основатель и CEO XPeng Xiaopeng He сообщил TechCrunch, что ожидает, что бизнес компании в сфере человекоподобной робототехники принесет больше прибыли, чем автомобильный бизнес, в течение трех-четырех лет.",
         "bullets": []
       }
     },
@@ -1177,15 +1177,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-29",
       "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
         "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
         "bullets": []
       },
       "ru": {
-        "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-        "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+        "title": "Самые крупные инвестиции Nvidia в стартапы с 2023 года: от ИИ-лабораторий до робототехники",
+        "summary": "За последние несколько лет Nvidia использовала свои стремительно растущие доходы для инвестирования в более чем 100 ИИ-стартапов. Вот крупнейшие вложения полупроводникового гиганта.",
         "bullets": []
       }
     },
@@ -1196,15 +1196,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-29",
       "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "AI will get cheaper to use, and pricier to build, in 2027",
         "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
         "bullets": []
       },
       "ru": {
-        "title": "AI will get cheaper to use, and pricier to build, in 2027",
-        "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+        "title": "Использование ИИ станет дешевле, а его создание — дороже к 2027 году",
+        "summary": "Инвесторы и основатели в сфере ИИ прогнозируют удешевление технологий, консолидацию инфраструктуры и давление на ценовую политику ведущих лабораторий к 2027 году, что изменит принципы конкуренции между ИИ-компаниями и приоритеты инвесторов.",
         "bullets": []
       }
     },
@@ -1215,15 +1215,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-29",
       "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PlayStation has been training AI on your personal data for months",
         "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated …",
         "bullets": []
       },
       "ru": {
-        "title": "PlayStation has been training AI on your personal data for months",
-        "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated …",
+        "title": "PlayStation в течение нескольких месяцев обучала ИИ на ваших персональных данных",
+        "summary": "Sony могла использовать персональные данные, которые она автоматически собирает из аккаунтов PlayStation, для обучения своих систем ИИ в течение последних нескольких месяцев, хотя уведомила пользователей об этом изменении только на прошлой неделе. Согласно уведомлению, разосланному владельцам PlayStation (включая редактора Verge Tom Warren) 26 декабря, обновленная политика Sony...",
         "bullets": []
       }
     },
@@ -1234,15 +1234,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-29",
       "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "A guide to Congress’ big plans for Big Tech",
         "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rat…",
         "bullets": []
       },
       "ru": {
-        "title": "A guide to Congress’ big plans for Big Tech",
-        "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rat…",
+        "title": "Гайд по масштабным планам Конгресса в отношении Big Tech",
+        "summary": "Демократы много говорили о регулировании Big Tech и ИИ в ходе промежуточных выборов 2026 года. 3 января у них появится возможность воплотить эти планы в жизнь. Выборы прошли под знаком тем об ответственности и доступности, часть из которых была связана с опасениями по поводу роста энергопотребления дата-центров ИИ...",
         "bullets": []
       }
     },
@@ -1253,15 +1253,15 @@
       "sourceName": "GitHub Blog",
       "date": "2026-12-29",
       "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
         "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
         "bullets": []
       },
       "ru": {
-        "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-        "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+        "title": "Niels Provos о bcrypt, honeypots, ИИ-агентах и воображении того, как всё может пойти не так",
+        "summary": "Соавтор bcrypt рассказывает о написании криптографического кода в Канаде, предполагаемом рождении хакатонов, Google Safe Browsing, обеспечении безопасности ИИ-агентов, кибербезопасности в EDM и forge. Пост Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong впервые появился в The GitHub Blog.",
         "bullets": []
       }
     },
@@ -1272,15 +1272,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-29",
       "url": "https://petapixel.com/2026/12/29/canon-in-2026-exciting-ultra-wides-and-a-winning-entry-level-camera/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Canon in 2026: Exciting Ultra-Wides and a Winning Entry-Level Camera",
         "summary": "Canon had a pretty busy 2026, releasing a diverse range of new cameras and a few exciting new lenses. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Canon in 2026: Exciting Ultra-Wides and a Winning Entry-Level Camera",
-        "summary": "Canon had a pretty busy 2026, releasing a diverse range of new cameras and a few exciting new lenses. [ Read More ]",
+        "title": "Canon в 2026 году: впечатляющие ультраширокоугольники и хитовый фотоаппарат начального уровня",
+        "summary": "У Canon выдался насыщенный 2026 год: компания выпустила широкий ассортимент новых камер и несколько интересных объективов.",
         "bullets": []
       }
     },
@@ -1291,15 +1291,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-29",
       "url": "https://petapixel.com/2026/12/29/these-30-award-winning-photographers-carry-george-masas-conservation-legacy-forward/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "These 30 Award-Winning Photographers Carry George Masa’s Conservation Legacy Forward",
         "summary": "The George Masa Foundation inspires future generations of photographers to follow in the footsteps of its namesake, Shoji Endo \"George Masa,\" a self-taught photographer and committed conservationist (1885–1933). As part of that mission, the foundation holds an annual Youth Conservation Photography Prize, whose winners …",
         "bullets": []
       },
       "ru": {
-        "title": "These 30 Award-Winning Photographers Carry George Masa’s Conservation Legacy Forward",
-        "summary": "The George Masa Foundation inspires future generations of photographers to follow in the footsteps of its namesake, Shoji Endo \"George Masa,\" a self-taught photographer and committed conservationist (1885–1933). As part of that mission, the foundation holds an annual Youth Conservation Photography Prize, whose winners …",
+        "title": "Эти 30 отмеченных наградами фотографов продолжают наследие George Masa в области охраны природы",
+        "summary": "George Masa Foundation вдохновляет будущие поколения фотографов следовать по стопам своего одноименного покровителя, Shoji Endo «George Masa» — autodidact-фотографа и преданного защитника природы (1885–1933). В рамках этой миссии фонд ежегодно проводит Youth Conservation Photography Prize, победители которой…",
         "bullets": []
       }
     },
@@ -1310,15 +1310,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-29",
       "url": "https://petapixel.com/2026/12/29/years-before-micro-four-thirds-leica-had-a-mirrorless-camera-that-went-up-in-smoke/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Years Before Micro Four Thirds, Leica Had a Mirrorless Camera That Went Up In Smoke",
         "summary": "On Christmas, I wrote about Leica's fun (and educational) advent calendar video series, in which Leica celebrated its history across 24 days of short-form video. On December 19, Leica showed off a very rare prototype camera—and it's worth another look. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Years Before Micro Four Thirds, Leica Had a Mirrorless Camera That Went Up In Smoke",
-        "summary": "On Christmas, I wrote about Leica's fun (and educational) advent calendar video series, in which Leica celebrated its history across 24 days of short-form video. On December 19, Leica showed off a very rare prototype camera—and it's worth another look. [ Read More ]",
+        "title": "За годы до появления Micro Four Thirds у Leica была беззеркальная камера, которая превратилась в дым",
+        "summary": "На Рождество я писал о забавной (и познавательной) серии видео в формате адвент-календаря от Leica, в которой бренд чествовал свою историю в течение 24 дней через короткие ролики. 19 декабря Leica показала очень редкий прототип камеры — и на него стоит взглянуть еще раз.",
         "bullets": []
       }
     },
@@ -1329,15 +1329,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-29",
       "url": "https://petapixel.com/2026/12/29/telesin-launches-camera-grip-for-iphone-18-pro-with-optional-400mm-telephoto-lens/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Telesin Launches Camera Grip for iPhone 18 Pro With Optional 400mm Telephoto Lens",
         "summary": "Telesin's updated Master Grip Kit adds DSLR-inspired physical controls, wireless charging, and optional telephoto lenses to the iPhone 18 Pro and Pro Max for a more versatile mobile photography setup. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Telesin Launches Camera Grip for iPhone 18 Pro With Optional 400mm Telephoto Lens",
-        "summary": "Telesin's updated Master Grip Kit adds DSLR-inspired physical controls, wireless charging, and optional telephoto lenses to the iPhone 18 Pro and Pro Max for a more versatile mobile photography setup. [ Read More ]",
+        "title": "Telesin выпустила камерный грип для iPhone 18 Pro с опциональным телеобъективом 400mm",
+        "summary": "Обновленный Master Grip Kit от Telesin добавляет физические элементы управления в стиле DSLR, беспроводную зарядку и опциональные телеобъективы для iPhone 18 Pro и Pro Max, обеспечивая более универсальную мобильную систему для фотосъемки.",
         "bullets": []
       }
     },
@@ -1348,15 +1348,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-29",
       "url": "https://petapixel.com/2026/12/29/5-classic-portrait-lighting-setups-using-one-light-a-window-or-a-cloudy-sky/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "5 Classic Portrait Lighting Setups Using One Light, a Window, or a Cloudy Sky",
         "summary": "On an overcast city street, the light falling on the woman’s face is so soft and even that photographer Alec Watson decides to take some of it away. He uses the black side of a reflector to block part of the sky, leaving most of the light coming from in front of her. After adjusting his exposure, Watson is surprised by…",
         "bullets": []
       },
       "ru": {
-        "title": "5 Classic Portrait Lighting Setups Using One Light, a Window, or a Cloudy Sky",
-        "summary": "On an overcast city street, the light falling on the woman’s face is so soft and even that photographer Alec Watson decides to take some of it away. He uses the black side of a reflector to block part of the sky, leaving most of the light coming from in front of her. After adjusting his exposure, Watson is surprised by…",
+        "title": "5 классических схем портретного освещения с использованием одного источника, окна или облачного неба",
+        "summary": "На затянутой облаками городской улице свет, падающий на лицо женщины, настолько мягкий и равномерный, что фотограф Alec Watson решает его немного уменьшить. Он использует черную сторону отражателя, чтобы закрыть часть неба, оставляя большую часть света перед ней. После настройки экспозиции Watson поражен тем, что...",
         "bullets": []
       }
     },
@@ -1367,15 +1367,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-29",
       "url": "https://petapixel.com/2026/12/29/usgs-cameras-captured-record-setting-kilauea-volcanic-eruption/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "USGS Cameras Captured Record-Setting Kīlauea Volcanic Eruption",
         "summary": "In Hawaiʻi, Kīlauea's latest summit eruption lasted just two hours on December 28—setting a record for the shortest fountaining episode of its ongoing sequence while delivering its highest peak lava effusion rate. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "USGS Cameras Captured Record-Setting Kīlauea Volcanic Eruption",
-        "summary": "In Hawaiʻi, Kīlauea's latest summit eruption lasted just two hours on December 28—setting a record for the shortest fountaining episode of its ongoing sequence while delivering its highest peak lava effusion rate. [ Read More ]",
+        "title": "Камеры USGS зафиксировали рекордное извержение вулкана Kīlauea",
+        "summary": "На Гавайях последнее извержение на вершине Kīlauea 28 декабря длилось всего два часа, установив рекорд самого короткого эпизода фонтанирования в текущей серии, при этом зафиксирована самая высокая пиковая скорость излияния лавы.",
         "bullets": []
       }
     },
@@ -1386,15 +1386,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-29",
       "url": "https://petapixel.com/2026/12/29/save-up-to-10-on-used-photo-gear-in-kehs-final-overstock-sale-of-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Save Up to 10% on Used Photo Gear in KEH’s Final Overstock Sale of 2026",
         "summary": "KEH's final Overstock Sale of the year is in full swing, and photographers have until the end of the day tomorrow to grab pre-owned gear with extra discounts. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Save Up to 10% on Used Photo Gear in KEH’s Final Overstock Sale of 2026",
-        "summary": "KEH's final Overstock Sale of the year is in full swing, and photographers have until the end of the day tomorrow to grab pre-owned gear with extra discounts. [ Read More ]",
+        "title": "Сэкономьте до 10% на подержанной фототехнике на финальной распродаже Overstock от KEH в 2026 году",
+        "summary": "Финальная распродажа Overstock от KEH в этом году уже идет полным ходом, и у фотографов есть время до конца завтрашнего дня, чтобы приобрести подержанное оборудование с дополнительными скидками.",
         "bullets": []
       }
     },
