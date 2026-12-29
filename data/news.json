@@ -303,15 +303,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-29",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Anthropic removes Claude feature that silently scanned your devices",
         "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it per…",
         "bullets": []
       },
       "ru": {
-        "title": "Anthropic removes Claude feature that silently scanned your devices",
-        "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it per…",
+        "title": "Anthropic удалила функцию Claude, которая скрытно сканировала ваши устройства",
+        "summary": "Anthropic удалила инвазивный модуль из приложения Claude Desktop, который использовался для скрытного сбора информации об устройствах некоторых пользователей. Решение было принято после волны критики, в которой функцию проверки назвали «шпионским ПО». Нераскрытый модуль «Umber Finch» был обнаружен китайским разработчиком WildVariable, который выяснил, что он...",
         "bullets": []
       }
     },
@@ -322,15 +322,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-29",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261229T064713Z-v1.1.2",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent canary canary.20261229T064713Z-v1.1.2",
         "summary": "Hermes Agent v1.1.2+canary.20261229T064713Z (canary.20261229T064713Z-v1.1.2) Release Date: December 29, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent canary canary.20261229T064713Z-v1.1.2",
-        "summary": "Hermes Agent v1.1.2+canary.20261229T064713Z (canary.20261229T064713Z-v1.1.2) Release Date: December 29, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "title": "Выход Hermes Agent canary canary.20261229T064713Z-v1.1.2",
+        "summary": "Дата выхода Hermes Agent v1.1.2+canary.20261229T064713Z (canary.20261229T064713Z-v1.1.2): 29 декабря 2026 года. Скачать для Hermes Desktop: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления).",
         "bullets": []
       }
     },
@@ -341,15 +341,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-29",
       "url": "https://petapixel.com/2026/12/29/wildlife-cameraman-says-he-witnessed-animals-being-mistreated-on-major-shoot/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Wildlife Cameraman Says He Witnessed Animals Being Mistreated on Major Shoot",
         "summary": "A wildlife cameraman claims he witnessed animal cruelty on a \"major wildlife shoot,\" saying that a written script took priority over a creature's welfare. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Wildlife Cameraman Says He Witnessed Animals Being Mistreated on Major Shoot",
-        "summary": "A wildlife cameraman claims he witnessed animal cruelty on a \"major wildlife shoot,\" saying that a written script took priority over a creature's welfare. [ Read More ]",
+        "title": "Оператор дикой природы заявил, что стал свидетелем жестокого обращения с животными на съемках крупного проекта",
+        "summary": "Оператор дикой природы утверждает, что стал свидетелем жестокого обращения с животными во время «крупных съемок», заявив, что письменный сценарий оказался важнее благополучия существа.",
         "bullets": []
       }
     },
@@ -360,7 +360,7 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-29",
       "url": "https://www.newsshooter.com/2026/12/29/bright-tangerine-15mm-sideways-rod-mount-m4-x-10mm/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Bright Tangerine 15mm Sideways Rod Mount (M4 X 10mm)",
         "summary": "The Bright Tangerine 15mm Sideways Rod Mount (M4 X 10mm) was designed to provide a low-profile accessory that can be attached to a compatible camera cage, rig, or cheese plate via two M4 x 10mm screws (spaced 10mm apart) to provide a lateral clamp mount for standard 15mm rods. Key features It can be tightened ... Read …",
@@ -368,7 +368,7 @@
       },
       "ru": {
         "title": "Bright Tangerine 15mm Sideways Rod Mount (M4 X 10mm)",
-        "summary": "The Bright Tangerine 15mm Sideways Rod Mount (M4 X 10mm) was designed to provide a low-profile accessory that can be attached to a compatible camera cage, rig, or cheese plate via two M4 x 10mm screws (spaced 10mm apart) to provide a lateral clamp mount for standard 15mm rods. Key features It can be tightened ... Read …",
+        "summary": "Bright Tangerine 15mm Sideways Rod Mount (M4 X 10mm) — это низкопрофильное крепление, которое можно закрепить на совместимую камеру, риг или cheese plate с помощью двух винтов M4 x 10mm (на расстоянии 10 мм друг от друга). Оно служит боковым зажимом для стандартных 15-мм стержней. Ключевые особенности: его можно затянуть...",
         "bullets": []
       }
     },
@@ -379,15 +379,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-29",
       "url": "https://www.newsshooter.com/2026/12/29/7artisans-floral-bloom-t2-9-3-lens-kit/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "7Artisans Floral Bloom T2.9 3-Lens Kit",
         "summary": "The 7Artisans Floral Bloom T2.9 3-Lens Kit comes with the 23, 37, and 57mm T2.9 PL mount lenses and a hard case. Key features The ARRI PL-mount Floral Bloom lenses from 7Artisans were designed for creating distorted looks and dreamlike visuals. They can produce light trails, spirals, and swirling, conical, or explosive…",
         "bullets": []
       },
       "ru": {
-        "title": "7Artisans Floral Bloom T2.9 3-Lens Kit",
-        "summary": "The 7Artisans Floral Bloom T2.9 3-Lens Kit comes with the 23, 37, and 57mm T2.9 PL mount lenses and a hard case. Key features The ARRI PL-mount Floral Bloom lenses from 7Artisans were designed for creating distorted looks and dreamlike visuals. They can produce light trails, spirals, and swirling, conical, or explosive…",
+        "title": "Набор из 3 линз 7Artisans Floral Bloom T2.9",
+        "summary": "Набор 7Artisans Floral Bloom T2.9 включает в себя линзы 23, 37 и 57 мм с креплением PL и жесткий кейс. Ключевые особенности: линзы Floral Bloom с креплением ARRI PL от 7Artisans были разработаны для создания искаженных эффектов и сказочных визуальных образов. Они способны создавать световые шлейфы, спирали, а также вихревые, конические или взрывные...",
         "bullets": []
       }
     },
@@ -398,15 +398,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-29",
       "url": "https://www.newsshooter.com/2026/12/28/save-700-usd-on-the-apple-mac-studio-with-m4-max/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Save $700 USD on the Apple Mac Studio with M4 Max",
         "summary": "You can save $700 USD on the Apple Mac Studio with M4 Max and purchase it for $1,799 USD. Key features With the M4 Max 14-core processor, 36GB of unified memory, and a 512GB SSD, the compact Apple Mac Studio is the ultimate pro desktop, delivering the speed and capability for pro workloads and creative ... Read more Th…",
         "bullets": []
       },
       "ru": {
-        "title": "Save $700 USD on the Apple Mac Studio with M4 Max",
-        "summary": "You can save $700 USD on the Apple Mac Studio with M4 Max and purchase it for $1,799 USD. Key features With the M4 Max 14-core processor, 36GB of unified memory, and a 512GB SSD, the compact Apple Mac Studio is the ultimate pro desktop, delivering the speed and capability for pro workloads and creative ... Read more Th…",
+        "title": "Сэкономьте $700 на Apple Mac Studio с чипом M4 Max",
+        "summary": "Вы можете сэкономить $700 на Apple Mac Studio с чипом M4 Max и приобрести устройство за $1,799. Ключевые характеристики: компактный Apple Mac Studio с 14-ядерным процессором M4 Max, 36 ГБ объединенной памяти и SSD на 512 ГБ — это идеальный десктоп для профессионалов, обеспечивающий скорость и возможности для рабочих задач и творчества...",
         "bullets": []
       }
     },
@@ -417,15 +417,15 @@
       "sourceName": "Rock Paper Shotgun",
       "date": "2026-12-29",
       "url": "https://www.rockpapershotgun.com/the-fifth-rps-christmas-cracker-2026",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The fifth RPS Christmas Cracker 2026",
         "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
         "bullets": []
       },
       "ru": {
-        "title": "The fifth RPS Christmas Cracker 2026",
-        "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
+        "title": "Пятый RPS Christmas Cracker 2026",
+        "summary": "В этих странных сумерках между Рождеством и следующим звездным путешествием RPS treehouse спешно замышляет недоброе. Перья скрипят, а пергаменты разлетаются, пока его паникующие обитатели сворачивают свои взрывчатые гамбиты: Christmas Crackers. Последний отчаянный шанс в этом году быть смешными. Время насладиться вашей прекрасной шуткой! Читайте далее",
         "bullets": []
       }
     },
@@ -436,15 +436,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-29",
       "url": "https://www.pcgamer.com/hardware/gaming-mice/pc-gamer-hardware-awards-the-best-gaming-mouse-of-2026-is-the-razer-viper-v4-pro/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PC Gamer Hardware Awards: The best gaming mouse of 2026 is... the Razer Viper V4 Pro",
         "summary": "There are plenty of contenders for the best gaming mouse released this year, but this Razer one is almost flawless.",
         "bullets": []
       },
       "ru": {
-        "title": "PC Gamer Hardware Awards: The best gaming mouse of 2026 is... the Razer Viper V4 Pro",
-        "summary": "There are plenty of contenders for the best gaming mouse released this year, but this Razer one is almost flawless.",
+        "title": "PC Gamer Hardware Awards: лучшая игровая мышь 2026 года — Razer Viper V4 Pro",
+        "summary": "В этом году было выпущено много претендентов на звание лучшей игровой мыши, но эта модель от Razer практически безупречна.",
         "bullets": []
       }
     },
