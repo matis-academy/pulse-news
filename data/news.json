@@ -1405,15 +1405,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-29",
       "url": "https://petapixel.com/2026/12/29/nasa-photographer-captures-osprey-as-massive-space-launch-system-rolls-by/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "NASA Photographer Captures Osprey as Massive Space Launch System Rolls By",
         "summary": "As the Space Launch System (SLS) rolled out to its launch pad yesterday, a NASA photographer captured a small osprey just relaxing in the grass. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "NASA Photographer Captures Osprey as Massive Space Launch System Rolls By",
-        "summary": "As the Space Launch System (SLS) rolled out to its launch pad yesterday, a NASA photographer captured a small osprey just relaxing in the grass. [ Read More ]",
+        "title": "Фотограф NASA запечатлел скопу, пролетающую мимо системы Space Launch System",
+        "summary": "Когда вчера система Space Launch System выезжала к стартовой площадке, фотограф NASA заснял маленькую скопу, отдыхающую в траве.",
         "bullets": []
       }
     },
@@ -1424,15 +1424,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-29",
       "url": "https://www.dpreview.com/news/insta360s-mirrorless-camera-might-not-be-micro-four-thirds-after-all/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Insta360’s mirrorless camera might not be Micro Four Thirds after all",
         "summary": "A recent financial filing says the camera will have a \"self-developed quick-release lens mount.\"",
         "bullets": []
       },
       "ru": {
-        "title": "Insta360’s mirrorless camera might not be Micro Four Thirds after all",
-        "summary": "A recent financial filing says the camera will have a \"self-developed quick-release lens mount.\"",
+        "title": "Беззеркальная камера Insta360 может оказаться не системой Micro Four Thirds",
+        "summary": "Согласно недавнему финансовому отчету, камера будет оснащена «собственным быстросъемным креплением для объективов».",
         "bullets": []
       }
     },
@@ -1443,15 +1443,15 @@
       "sourceName": "CineD",
       "date": "2026-12-29",
       "url": "https://www.cined.com/guy-raz-the-chef-black-and-white-fujifilm-gfx-eterna-55/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Why “The Chef” Went Black and White on the FUJIFILM ETERNA 55",
         "summary": "Israeli series “The Chef” moves to Paris for one episode of its third season, and it drops its color to get there. Cinematographer Guy Raz has explained why he shot the episode in black and white on the FUJIFILM GFX ETERNA 55, how Tel Aviv doubled for a Paris restaurant, and why a series known for its digital Super 16 …",
         "bullets": []
       },
       "ru": {
-        "title": "Why “The Chef” Went Black and White on the FUJIFILM ETERNA 55",
-        "summary": "Israeli series “The Chef” moves to Paris for one episode of its third season, and it drops its color to get there. Cinematographer Guy Raz has explained why he shot the episode in black and white on the FUJIFILM GFX ETERNA 55, how Tel Aviv doubled for a Paris restaurant, and why a series known for its digital Super 16 …",
+        "title": "Почему сериал «The Chef» перешел на черно-белую съемку на FUJIFILM ETERNA 55",
+        "summary": "Израильский сериал «The Chef» переносится в Париж на одну серию третьего сезона, и ради этого он отказывается от цвета. Оператор Guy Raz объяснил, почему он снял эту серию в черно-белом цвете на FUJIFILM GFX ETERNA 55, как Тель-Авив заменил парижский ресторан и почему сериал, известный своей цифровой съемкой Super 16...",
         "bullets": []
       }
     },
@@ -1462,15 +1462,15 @@
       "sourceName": "CineD",
       "date": "2026-12-29",
       "url": "https://www.cined.com/stranger-things-season-5-vfx-how-weta-fx-rebuilt-vecna-and-the-demogorgons/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "“Stranger Things” Season 5 VFX – How Wētā FX Rebuilt Vecna and the Demogorgons",
         "summary": "The final season of “Stranger Things” gave the Netflix cult series a spectacular finale. Senior VFX Supervisor Martin Hill and Lead Creatures Technical Director Jonathan Dysart from Wētā FX explain how the visual effects supported the story: from a Demogorgon in a brightly lit house to a Mind Flayer that started out wi…",
         "bullets": []
       },
       "ru": {
-        "title": "“Stranger Things” Season 5 VFX – How Wētā FX Rebuilt Vecna and the Demogorgons",
-        "summary": "The final season of “Stranger Things” gave the Netflix cult series a spectacular finale. Senior VFX Supervisor Martin Hill and Lead Creatures Technical Director Jonathan Dysart from Wētā FX explain how the visual effects supported the story: from a Demogorgon in a brightly lit house to a Mind Flayer that started out wi…",
+        "title": "VFX 5-го сезона «Stranger Things»: как Wētā FX воссоздали Vecna и Demogorgons",
+        "summary": "Финальный сезон «Stranger Things» подарил культовому сериалу Netflix эффектное завершение. Старший VFX-супервайзер Martin Hill и ведущий технический директор по существам Jonathan Dysart из Wētā FX объясняют, как визуальные эффекты поддерживали сюжет: от Demogorgon в ярко освещенном доме до Mind Flayer, который начинался с...",
         "bullets": []
       }
     },
@@ -1481,15 +1481,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-29",
       "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
         "summary": "Over 35,000 games released on Steam this year. Where do we go from here?",
         "bullets": []
       },
       "ru": {
-        "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
-        "summary": "Over 35,000 games released on Steam this year. Where do we go from here?",
+        "title": "Steam slop — это проблема, но ужесточение кураторства Valve — рискованное решение",
+        "summary": "В этом году на Steam вышло более 35 000 игр. Что делать дальше?",
         "bullets": []
       }
     },
@@ -1500,15 +1500,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-29",
       "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
         "summary": "I am altering the deal, pray I don't alter it any further.",
         "bullets": []
       },
       "ru": {
-        "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
-        "summary": "I am altering the deal, pray I don't alter it any further.",
+        "title": "Sony обновила политику конфиденциальности PlayStation, разрешив компании «разрабатывать и обучать ИИ» на данных пользователей без возможности отказа",
+        "summary": "Я меняю сделку, молюсь, чтобы не изменить её больше.",
         "bullets": []
       }
     },
@@ -1519,15 +1519,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-29",
       "url": "https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "GTA 6 just made me love Crimson Desert even more",
         "summary": "Pywel is just fantasy Florida.",
         "bullets": []
       },
       "ru": {
-        "title": "GTA 6 just made me love Crimson Desert even more",
-        "summary": "Pywel is just fantasy Florida.",
+        "title": "GTA 6 заставила меня полюбить Crimson Desert еще больше",
+        "summary": "Pywel — это просто фэнтезийная Флорида.",
         "bullets": []
       }
     },
@@ -1538,15 +1538,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-29",
       "url": "https://www.pcgamer.com/hardware/gaming-laptops/ive-loved-a-few-painfully-expensive-laptops-this-year-but-the-utterly-endearing-framework-13-pro-still-has-hold-of-my-heart/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "I've loved a few painfully expensive laptops this year, but the utterly endearing Framework 13 Pro still has hold of my heart",
         "summary": "There's only one thing I would change… aside from the price.",
         "bullets": []
       },
       "ru": {
-        "title": "I've loved a few painfully expensive laptops this year, but the utterly endearing Framework 13 Pro still has hold of my heart",
-        "summary": "There's only one thing I would change… aside from the price.",
+        "title": "В этом году я обожал несколько мучительно дорогих ноутбуков, но совершенно очаровательный Framework 13 Pro всё ещё владеет моим сердцем",
+        "summary": "Есть только одна вещь, которую я бы изменил… не считая цены.",
         "bullets": []
       }
     },
@@ -1557,15 +1557,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-29",
       "url": "https://www.pcgamer.com/games/2026-was-an-all-timer-year-for-classic-games-including-some-that-seemed-totally-dead/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "2026 was an all-timer year for classic games, including some that seemed totally dead",
         "summary": "What's old is new again.",
         "bullets": []
       },
       "ru": {
-        "title": "2026 was an all-timer year for classic games, including some that seemed totally dead",
-        "summary": "What's old is new again.",
+        "title": "2026 год стал легендарным для классических игр, включая те, что казались совершенно мертвыми",
+        "summary": "Старое снова становится новым.",
         "bullets": []
       }
     },
@@ -1576,15 +1576,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-29",
       "url": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
         "summary": "Its greatest achievement is taking the hassle out of virtual reality.",
         "bullets": []
       },
       "ru": {
-        "title": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
-        "summary": "Its greatest achievement is taking the hassle out of virtual reality.",
+        "title": "PC Gamer Hardware Awards: лучшая VR-гарнитура 2026 года — Steam Frame",
+        "summary": "Её главное достижение — избавление от сложностей виртуальной реальности.",
         "bullets": []
       }
     },
@@ -1595,15 +1595,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-29",
       "url": "https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027",
         "summary": "*in private, off-the-record conversations only.",
         "bullets": []
       },
       "ru": {
-        "title": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027",
-        "summary": "*in private, off-the-record conversations only.",
+        "title": "Правильно предсказав каждый шаг в PC gaming в 2026 году, я снова использую свои пророческие способности, чтобы призвать крутой 2027",
+        "summary": "*только в частных беседах без права публикации",
         "bullets": []
       }
     },
@@ -1614,15 +1614,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-29",
       "url": "https://www.pcgamer.com/games/pc-gamer-survival-dweeb-christopher-livingstons-top-10-games-of-the-year/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PC Gamer survival sicko Christopher Livingston's top 10 games of the year",
         "summary": "Note that not all of them came out in 2026, most of them aren't actually in the survival genre, and a couple aren't even videogames.",
         "bullets": []
       },
       "ru": {
-        "title": "PC Gamer survival sicko Christopher Livingston's top 10 games of the year",
-        "summary": "Note that not all of them came out in 2026, most of them aren't actually in the survival genre, and a couple aren't even videogames.",
+        "title": "Топ-10 игр года от фаната жанра survival Christopher Livingston",
+        "summary": "Обратите внимание, что не все из них вышли в 2026 году, большинство не относятся к жанру survival, а пара даже не являются видеоиграми.",
         "bullets": []
       }
     },
@@ -1633,15 +1633,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-29",
       "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
         "summary": "The CEO of Marbles on Stream developer Pixel by Pixel Studios has insisted the studio won't stop using AI tools despite a backlash from players and streamers over the game's use of generative AI. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
-        "summary": "The CEO of Marbles on Stream developer Pixel by Pixel Studios has insisted the studio won't stop using AI tools despite a backlash from players and streamers over the game's use of generative AI. Read more",
+        "title": "Разработчик Marbles on Stream заявил, что не «откажется» от инструментов ИИ после бойкота на Twitch и негативных отзывов в Steam",
+        "summary": "CEO студии Pixel by Pixel Studios, разработчика Marbles on Stream, подчеркнул, что студия не прекратит использование инструментов ИИ, несмотря на критику со стороны игроков и стримеров из-за применения генеративного ИИ в игре. Подробнее",
         "bullets": []
       }
     },
@@ -1652,15 +1652,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-29",
       "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
         "summary": "An actor who worked on GTA 6 is suing Rockstar Games , claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
-        "summary": "An actor who worked on GTA 6 is suing Rockstar Games , claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor. Read more",
+        "title": "Актер, упомянутый в титрах GTA 6, ответил на иск о том, что персонаж Boobie Ike основан на другом человеке",
+        "summary": "Актер, работавший над GTA 6, подал в суд на Rockstar Games, утверждая, что студия использовала его внешность для создания персонажа Boobie Ike, который в титрах указан как работа другого актера. Подробнее",
         "bullets": []
       }
     },
@@ -1671,15 +1671,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-29",
       "url": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
         "summary": "Konami has confirmed it hopes to extend its Silent Hill revival with \"second and third waves\" of games. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
-        "summary": "Konami has confirmed it hopes to extend its Silent Hill revival with \"second and third waves\" of games. Read more",
+        "title": "Konami планирует «вторую и третью волны» игр Silent Hill и обещает новости о ремейке Silent Hill 1",
+        "summary": "Konami подтвердила, что надеется продолжить возрождение серии Silent Hill с выпуском «второй и третьей волн» игр. Подробнее",
         "bullets": []
       }
     },
