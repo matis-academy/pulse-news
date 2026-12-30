@@ -721,15 +721,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-30",
       "url": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
         "summary": "With another year behind us, we're rounding up the biggest news stories of the year—and boy, you sure did read a lot about Fallout.",
         "bullets": []
       },
       "ru": {
-        "title": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
-        "summary": "With another year behind us, we're rounding up the biggest news stories of the year—and boy, you sure did read a lot about Fallout.",
+        "title": "Самые читаемые новости PC Gamer за 2026 год: Fallout, сокращения, преступность и еще больше Fallout",
+        "summary": "Завершая очередной год, мы подводим итоги главных новостей — и, надо признать, вы прочитали очень много материалов о Fallout.",
         "bullets": []
       }
     },
@@ -740,15 +740,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-30",
       "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
         "summary": "A classic reborn and better than ever.",
         "bullets": []
       },
       "ru": {
-        "title": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
-        "summary": "A classic reborn and better than ever.",
+        "title": "PC Gamer Hardware Awards: лучшим корпусом для ПК 2026 года стал Corsair Air 5400",
+        "summary": "Классика в новом воплощении и лучше, чем когда-либо.",
         "bullets": []
       }
     },
@@ -759,15 +759,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-30",
       "url": "https://www.pcgamer.com/hardware/webcams/pc-gamer-hardware-awards-the-best-webcam-of-2026-is-the-yololiv-yolocam-s3/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PC Gamer Hardware Awards: The best webcam of 2026 is... the Yololiv Yolocam S3",
         "summary": "A webcam you could easily shoot a video on.",
         "bullets": []
       },
       "ru": {
-        "title": "PC Gamer Hardware Awards: The best webcam of 2026 is... the Yololiv Yolocam S3",
-        "summary": "A webcam you could easily shoot a video on.",
+        "title": "PC Gamer Hardware Awards: лучшая веб-камера 2026 года — Yololiv Yolocam S3",
+        "summary": "Веб-камера, на которую можно легко снять видео.",
         "bullets": []
       }
     },
@@ -778,15 +778,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-30",
       "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
         "summary": "Valve's Best of 2026 list shows that Steam players spent much of 2026 going back to older games. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
-        "summary": "Valve's Best of 2026 list shows that Steam players spent much of 2026 going back to older games. Read more",
+        "title": "Список Best of 2026 от Valve подтверждает, что самыми популярными играми в Steam в 2026 году были в основном старые проекты",
+        "summary": "Список Best of 2026 от Valve показывает, что игроки Steam большую часть 2026 года проводили в старых играх. Подробнее",
         "bullets": []
       }
     },
@@ -5851,15 +5851,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-28",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
         "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volt…",
         "bullets": []
       },
       "ru": {
-        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-        "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volt…",
+        "title": "Nvidia профинансировала бум ИИ-компаний — теперь она может оставить их на произвол судьбы",
+        "summary": "Neoclouds — компании, которые закупают чипы Nvidia и сдают вычислительные мощности компаниям, разрабатывающим и запускающим ИИ-модели, — готовятся к непростому 2027 году. Индустрия была построена при значительной поддержке Nvidia. Чипмейкер инвестировал в такие neoclouds, как CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volt…",
         "bullets": []
       }
     },
