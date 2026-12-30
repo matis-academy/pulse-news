@@ -1481,15 +1481,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-30",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Claude’s office suite is a logical step toward workplace slopification",
         "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
         "bullets": []
       },
       "ru": {
-        "title": "Claude’s office suite is a logical step toward workplace slopification",
-        "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+        "title": "Офисный пакет Claude — логичный шаг к «засорению» рабочего пространства",
+        "summary": "Версия Google Docs от Claude вполне логична. Если вы много времени проводите с Claude на работе — а я знаю людей, которые так делают, — то почему бы не иметь удобного места для создания общих документов прямо рядом с чат-ботом? Но что-то смущающее не давало мне покоя, когда я пытался использовать офисный пакет Claude поверх […]",
         "bullets": []
       }
     },
@@ -1500,15 +1500,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-30",
       "url": "https://petapixel.com/2026/12/30/pgytechs-new-sd-card-reader-clips-to-your-camera-bag/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PGYTech’s New SD Card Reader Clips To Your Camera Bag",
         "summary": "PGYTech has introduced the LinkPod Card Reader, a compact USB-C accessory that supports simultaneous SD and microSD card reading, with SD 3.0 and SD 4.0 versions offering different transfer speeds. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "PGYTech’s New SD Card Reader Clips To Your Camera Bag",
-        "summary": "PGYTech has introduced the LinkPod Card Reader, a compact USB-C accessory that supports simultaneous SD and microSD card reading, with SD 3.0 and SD 4.0 versions offering different transfer speeds. [ Read More ]",
+        "title": "Новый картридер от PGYTech крепится к сумке для камеры",
+        "summary": "PGYTech представила LinkPod Card Reader — компактный аксессуар USB-C, поддерживающий одновременное чтение карт SD и microSD. Модели SD 3.0 и SD 4.0 отличаются скоростью передачи данных.",
         "bullets": []
       }
     },
@@ -1519,15 +1519,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-30",
       "url": "https://petapixel.com/2026/12/30/after-five-million-wildlife-camera-trap-photos-in-15-years-researchers-spot-a-sixth-jaguar/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "After Five Million Wildlife Camera Trap Photos in 15 Years, Researchers Spot a Sixth Jaguar",
         "summary": "The University of Arizona's camera traps have captured their third new jaguar in less than 18 months. It's an exciting development for researchers studying the long-term viability and health of ultra-elusive jaguars in southern Arizona. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "After Five Million Wildlife Camera Trap Photos in 15 Years, Researchers Spot a Sixth Jaguar",
-        "summary": "The University of Arizona's camera traps have captured their third new jaguar in less than 18 months. It's an exciting development for researchers studying the long-term viability and health of ultra-elusive jaguars in southern Arizona. [ Read More ]",
+        "title": "После пяти миллионов снимков с фотоловушек за 15 лет исследователи заметили шестого ягуара",
+        "summary": "Фотоловушки University of Arizona запечатлели третьего нового ягуара менее чем за 18 месяцев. Это важное событие для исследователей, изучающих долгосрочную жизнеспособность и здоровье крайне скрытных ягуаров в южной части Arizona.",
         "bullets": []
       }
     },
@@ -1538,15 +1538,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-30",
       "url": "https://petapixel.com/2026/12/30/women-in-south-korea-compete-to-share-the-worst-photos-their-boyfriends-ever-took/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Women in South Korea Compete to Share the Worst Photos Their Boyfriends Ever Took",
         "summary": "You can't go anywhere popular without running into a guy trying to frame up the perfect shot of his girlfriend for social media. However, as a viral trend on social media shows, some of these boyfriends are disastrously inept at photography, sometimes to hilarious result. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Women in South Korea Compete to Share the Worst Photos Their Boyfriends Ever Took",
-        "summary": "You can't go anywhere popular without running into a guy trying to frame up the perfect shot of his girlfriend for social media. However, as a viral trend on social media shows, some of these boyfriends are disastrously inept at photography, sometimes to hilarious result. [ Read More ]",
+        "title": "Женщины в Южной Корее соревнуются в выборе худших фотографий, которые когда-либо делали их парни",
+        "summary": "Невозможно отправиться в популярное место и не встретить парня, пытающегося сделать идеальный кадр своей девушки для социальных сетей. Однако, как показывает вирусный тренд в соцсетях, некоторые из этих парней совершенно не умеют фотографировать, что порой приводит к уморительным результатам.",
         "bullets": []
       }
     },
@@ -1557,15 +1557,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-30",
       "url": "https://petapixel.com/2026/12/30/library-of-congress-finishes-digitizing-historic-photo-archive-documenting-the-great-depression/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Library of Congress Finishes Digitizing Historic Photo Archive Documenting the Great Depression",
         "summary": "The Library of Congress has almost finished digitizing the enormous, historic photograph archive belonging to the now-defunct Farm Security Administration (FSA). [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Library of Congress Finishes Digitizing Historic Photo Archive Documenting the Great Depression",
-        "summary": "The Library of Congress has almost finished digitizing the enormous, historic photograph archive belonging to the now-defunct Farm Security Administration (FSA). [ Read More ]",
+        "title": "Library of Congress завершила оцифровку исторического фотоархива о Великой депрессии",
+        "summary": "Library of Congress почти завершила оцифровку огромного исторического фотоархива, принадлежавшего ныне несуществующей организации Farm Security Administration (FSA).",
         "bullets": []
       }
     },
@@ -1576,15 +1576,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-30",
       "url": "https://petapixel.com/2026/12/30/unoscra-lets-you-view-the-world-through-a-camera-lens-without-taking-photos/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Unoscra Lets You View the World Through a Camera Lens Without Taking Photos",
         "summary": "Shinkogeisha has two sleek new camera obscuras that let people enjoy seeing a lens form an image without whipping out a phone or dedicated digital camera. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Unoscra Lets You View the World Through a Camera Lens Without Taking Photos",
-        "summary": "Shinkogeisha has two sleek new camera obscuras that let people enjoy seeing a lens form an image without whipping out a phone or dedicated digital camera. [ Read More ]",
+        "title": "Unoscra позволяет смотреть на мир через объектив камеры без создания снимков",
+        "summary": "Shinkogeisha представила две стильные новые camera obscura, которые позволяют наслаждаться процессом формирования изображения через линзу, не доставая при этом телефон или цифровую камеру.",
         "bullets": []
       }
     },
@@ -1595,15 +1595,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-30",
       "url": "https://petapixel.com/2026/12/30/snap-to-pay-up-to-500-million-and-overhaul-child-safety-measures/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Snap to Pay Up to $500 Million and Overhaul Child Safety Measures",
         "summary": "Snap has agreed to pay up to $500 million to settle claims from dozens of U.S. states that Snapchat's design and safety practices contributed to harm among young users, while committing to significant changes to how teenagers use the platform. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Snap to Pay Up to $500 Million and Overhaul Child Safety Measures",
-        "summary": "Snap has agreed to pay up to $500 million to settle claims from dozens of U.S. states that Snapchat's design and safety practices contributed to harm among young users, while committing to significant changes to how teenagers use the platform. [ Read More ]",
+        "title": "Snap согласилась выплатить до $500 млн и обновить меры безопасности для детей",
+        "summary": "Snap согласилась выплатить до $500 млн для урегулирования претензий десятков штатов США, утверждающих, что дизайн и методы обеспечения безопасности Snapchat способствовали причинению вреда молодым пользователям. Компания также обязалась внести значительные изменения в то, как подростки используют платформу.",
         "bullets": []
       }
     },
@@ -1614,15 +1614,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-30",
       "url": "https://petapixel.com/2026/12/30/satellite-captures-astronaut-as-he-spacewalks-outside-the-iss/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Satellite Captures Astronaut As He Spacewalks Outside the ISS",
         "summary": "A satellite captured a photo of an astronaut while he was spacewalking outside of the International Space Station. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Satellite Captures Astronaut As He Spacewalks Outside the ISS",
-        "summary": "A satellite captured a photo of an astronaut while he was spacewalking outside of the International Space Station. [ Read More ]",
+        "title": "Спутник запечатлел астронавта во время выхода в открытый космос за пределами ISS",
+        "summary": "Спутник сделал снимок астронавта во время выхода в открытый космос за пределами Международной космической станции ISS.",
         "bullets": []
       }
     },
@@ -1633,15 +1633,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-30",
       "url": "https://www.pcgamer.com/games/my-favorite-game-of-2026-looks-like-it-comes-from-1996/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "My favorite game of 2026 looks like it comes from 1996",
         "summary": "Underkeep brings the feeling of classic dungeon crawlers into the 21st century.",
         "bullets": []
       },
       "ru": {
-        "title": "My favorite game of 2026 looks like it comes from 1996",
-        "summary": "Underkeep brings the feeling of classic dungeon crawlers into the 21st century.",
+        "title": "Моя любимая игра 2026 года выглядит так, будто вышла в 1996-м",
+        "summary": "Underkeep переносит атмосферу классических dungeon crawler в XXI век.",
         "bullets": []
       }
     },
@@ -1652,15 +1652,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-30",
       "url": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The definition of a PC is changing, and I don't mind",
         "summary": "Linux, Arm, Proton, the Steam Frame, RTX Spark… heck, Apple even slapped a keyboard on a phone chip and called it a laptop this year.",
         "bullets": []
       },
       "ru": {
-        "title": "The definition of a PC is changing, and I don't mind",
-        "summary": "Linux, Arm, Proton, the Steam Frame, RTX Spark… heck, Apple even slapped a keyboard on a phone chip and called it a laptop this year.",
+        "title": "Определение PC меняется, и мне это нравится",
+        "summary": "Linux, Arm, Proton, Steam Frame, RTX Spark… к тому же Apple даже установила клавиатуру на мобильный чип и назвала это ноутбуком в этом году.",
         "bullets": []
       }
     },
@@ -1671,15 +1671,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-30",
       "url": "https://www.pcgamer.com/games/mmo/its-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was-a-restart-of-a-22-year-old-game/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "It's not a great sign that the most exciting MMO of 2026 was a restart of a 22 year old game",
         "summary": "The 2025 'MMO massacre' is still being felt.",
         "bullets": []
       },
       "ru": {
-        "title": "It's not a great sign that the most exciting MMO of 2026 was a restart of a 22 year old game",
-        "summary": "The 2025 'MMO massacre' is still being felt.",
+        "title": "Не самый хороший знак: самой ожидаемой MMO 2026 года стал перезапуск игры 22-летней давности",
+        "summary": "Последствия «резни MMO» 2025 года всё еще ощущаются.",
         "bullets": []
       }
     },
@@ -1690,15 +1690,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-30",
       "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
         "summary": "Owlcat Games has delayed Warhammer 40,000: Dark Heresy by four weeks. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
-        "summary": "Owlcat Games has delayed Warhammer 40,000: Dark Heresy by four weeks. Read more",
+        "title": "Выход Warhammer 40,000: Dark Heresy перенесен на четыре недели, так как Owlcat Games хочет больше времени на полировку",
+        "summary": "Owlcat Games перенесла релиз Warhammer 40,000: Dark Heresy на четыре недели. Подробнее",
         "bullets": []
       }
     },
@@ -1709,15 +1709,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-30",
       "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
         "summary": "If you have a PlayStation account, Sony can now use your personal information to help develop and train AI, and there's no dedicated way to opt out. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
-        "summary": "If you have a PlayStation account, Sony can now use your personal information to help develop and train AI, and there's no dedicated way to opt out. Read more",
+        "title": "Новая политика конфиденциальности PlayStation позволяет Sony использовать ваши данные для обучения ИИ без возможности отказа",
+        "summary": "Если у вас есть аккаунт PlayStation, Sony теперь может использовать вашу личную информацию для разработки и обучения ИИ, и специального способа отказаться от этого нет. Подробнее",
         "bullets": []
       }
     },
