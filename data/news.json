@@ -227,15 +227,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-30",
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
         "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
         "bullets": []
       },
       "ru": {
-        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-        "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "title": "Meta продавала позитивную историю об ИИ, но в частной беседе её главный директор по ИИ нарисовал иную картину",
+        "summary": "Если вы думаете, что приватности больше не существует, спросите у Alexandr Wang, как проходит его день.",
         "bullets": []
       }
     },
@@ -246,15 +246,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-30",
       "url": "https://www.dpreview.com/opinion/opinion-reports-of-photographys-death-are-greatly-exaggerated/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Opinion: reports of photography’s death are greatly exaggerated",
         "summary": "The New York Times published an obituary for the medium. It might be premature.",
         "bullets": []
       },
       "ru": {
-        "title": "Opinion: reports of photography’s death are greatly exaggerated",
-        "summary": "The New York Times published an obituary for the medium. It might be premature.",
+        "title": "Мнение: сообщения о смерти фотографии сильно преувеличены",
+        "summary": "The New York Times опубликовала некролог в честь этого вида искусства. Возможно, это преждевременно.",
         "bullets": []
       }
     },
@@ -265,15 +265,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-30",
       "url": "https://www.newsshooter.com/2026/12/29/smallrig-auto-deploy-mini-tripod-for-stabilizers/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "SmallRig Auto-Deploy Mini Tripod for Stabilizers",
         "summary": "The SmallRig Auto-Deploy Mini Tripod for Stabilizers looks to be an inexpensive solution for keeping your gimbal steady when it needs to be placed on a flat surface. The mini tripod mounts onto the base of any gimbal handle using its 1/4″-20 screw. When you set your gimbal down with the mini tripod attached, its ... Re…",
         "bullets": []
       },
       "ru": {
-        "title": "SmallRig Auto-Deploy Mini Tripod for Stabilizers",
-        "summary": "The SmallRig Auto-Deploy Mini Tripod for Stabilizers looks to be an inexpensive solution for keeping your gimbal steady when it needs to be placed on a flat surface. The mini tripod mounts onto the base of any gimbal handle using its 1/4″-20 screw. When you set your gimbal down with the mini tripod attached, its ... Re…",
+        "title": "Mini-штатив SmallRig Auto-Deploy для стабилизаторов",
+        "summary": "Mini-штатив SmallRig Auto-Deploy для стабилизаторов — это бюджетное решение для фиксации вашего gimbal на плоской поверхности. Мини-штатив крепится к основанию любой рукоятки gimbal с помощью резьбы 1/4″-20. Когда вы ставите gimbal с установленным мини-штативом, его...",
         "bullets": []
       }
     },
@@ -284,7 +284,7 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-30",
       "url": "https://www.newsshooter.com/2026/12/29/shape-dry-camera-bag-36l/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "SHAPE Dry Camera Bag (36L)",
         "summary": "The SHAPE Dry Camera Bag (36L) was designed to provide users with organized storage for accessories. It also includes three removable pouches and MOLLE loops for tools, cables, and pens. Key features It has a silent, magnetic lid, dual-zippered front exterior pockets, a slate/flag pocket, a bottle pocket for canned air…",
@@ -292,7 +292,7 @@
       },
       "ru": {
         "title": "SHAPE Dry Camera Bag (36L)",
-        "summary": "The SHAPE Dry Camera Bag (36L) was designed to provide users with organized storage for accessories. It also includes three removable pouches and MOLLE loops for tools, cables, and pens. Key features It has a silent, magnetic lid, dual-zippered front exterior pockets, a slate/flag pocket, a bottle pocket for canned air…",
+        "summary": "Сумка SHAPE Dry Camera Bag (36L) разработана для удобного хранения аксессуаров. Она также оснащена тремя съемными чехлами и петлями MOLLE для инструментов, кабелей и ручек. Ключевые особенности: бесшумная магнитная крышка, внешние передние карманы с двойной молнией, карман для планшета/флагмана и карман для баллончика со сжатым воздухом…",
         "bullets": []
       }
     },
@@ -303,15 +303,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-30",
       "url": "https://www.newsshooter.com/2026/12/29/thank-you-to-our-readers-7/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Thank You To Our Readers",
         "summary": "With AI knocking loudly on the door and budgets being cut, 2026 was undoubtedly a struggle for a lot of people as our industry continues to go through changes. There were advancements and improvements in existing technology, as well as some new and innovative products. Just like every year, there were a lot of products…",
         "bullets": []
       },
       "ru": {
-        "title": "Thank You To Our Readers",
-        "summary": "With AI knocking loudly on the door and budgets being cut, 2026 was undoubtedly a struggle for a lot of people as our industry continues to go through changes. There were advancements and improvements in existing technology, as well as some new and innovative products. Just like every year, there were a lot of products…",
+        "title": "Благодарность нашим читателям",
+        "summary": "С учетом того, что ИИ активно стучится в двери, а бюджеты сокращаются, 2026 год, несомненно, стал непростым для многих, пока наша индустрия продолжает претерпевать изменения. Были достижения и улучшения в существующих технологиях, а также некоторые новые и инновационные продукты. Как и каждый год, было много продуктов…",
         "bullets": []
       }
     },
@@ -2450,15 +2450,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-29",
       "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "We dug, we pestered, we published: our favorite scoops of 2026",
         "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
         "bullets": []
       },
       "ru": {
-        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-        "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+        "title": "Мы копали, донимали и публиковали: наши любимые эксклюзивы 2026 года",
+        "summary": "Ниже представлен список наших фаворитов в категориях кибербезопасности и обороны, ИИ, электромобилей и беспилотного транспорта, венчурного капитала и климатических технологий.",
         "bullets": []
       }
     },
@@ -2469,15 +2469,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-29",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
         "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are…",
         "bullets": []
       },
       "ru": {
-        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-        "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are…",
+        "title": "Глава ИИ в Meta назвал людей «глупыми» и предсказал общество будущего без человеческого труда",
+        "summary": "29-летний глава ИИ в Meta Alexandr Wang на закрытом мероприятии для основателей стартапов в этом году заявил, что ИИ, который разрабатывают его компания и другие, в какой-то момент «очевидно» превзойдет человеческие возможности, сообщает The New York Times. На записи, полученной изданием, он сказал: «Мы такие дебилы. Люди — это...»",
         "bullets": []
       }
     },
@@ -2488,15 +2488,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-29",
       "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
         "summary": "Patrick Gibson talks being Bond in videogame form.",
         "bullets": []
       },
       "ru": {
-        "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
-        "summary": "Patrick Gibson talks being Bond in videogame form.",
+        "title": "Игра за James Bond в видеоигре «похожа на театр», говорит Patrick Gibson, лид-разработчик 007: First Light",
+        "summary": "Patrick Gibson рассказывает о роли Bond в видеоигре.",
         "bullets": []
       }
     },
