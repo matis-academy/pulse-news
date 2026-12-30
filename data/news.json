@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:13:25Z",
+  "updated_at": "2026-12-30T06:20:24Z",
   "sources": [
     {
       "id": "rss-google-ai",
@@ -220,6 +220,215 @@
     }
   ],
   "articles": [
+    {
+      "id": "rss-fe00794231f4",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-30",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-f8cdfff2b72a",
+      "category": "photo_video",
+      "sourceId": "rss-dpreview",
+      "sourceName": "DPReview",
+      "date": "2026-12-30",
+      "url": "https://www.dpreview.com/opinion/opinion-reports-of-photographys-death-are-greatly-exaggerated/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Opinion: reports of photography’s death are greatly exaggerated",
+        "summary": "The New York Times published an obituary for the medium. It might be premature.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Opinion: reports of photography’s death are greatly exaggerated",
+        "summary": "The New York Times published an obituary for the medium. It might be premature.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-f453d3f4da3b",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-30",
+      "url": "https://www.newsshooter.com/2026/12/29/smallrig-auto-deploy-mini-tripod-for-stabilizers/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "SmallRig Auto-Deploy Mini Tripod for Stabilizers",
+        "summary": "The SmallRig Auto-Deploy Mini Tripod for Stabilizers looks to be an inexpensive solution for keeping your gimbal steady when it needs to be placed on a flat surface. The mini tripod mounts onto the base of any gimbal handle using its 1/4″-20 screw. When you set your gimbal down with the mini tripod attached, its ... Re…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "SmallRig Auto-Deploy Mini Tripod for Stabilizers",
+        "summary": "The SmallRig Auto-Deploy Mini Tripod for Stabilizers looks to be an inexpensive solution for keeping your gimbal steady when it needs to be placed on a flat surface. The mini tripod mounts onto the base of any gimbal handle using its 1/4″-20 screw. When you set your gimbal down with the mini tripod attached, its ... Re…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-251e9394e6e8",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-30",
+      "url": "https://www.newsshooter.com/2026/12/29/shape-dry-camera-bag-36l/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "SHAPE Dry Camera Bag (36L)",
+        "summary": "The SHAPE Dry Camera Bag (36L) was designed to provide users with organized storage for accessories. It also includes three removable pouches and MOLLE loops for tools, cables, and pens. Key features It has a silent, magnetic lid, dual-zippered front exterior pockets, a slate/flag pocket, a bottle pocket for canned air…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "SHAPE Dry Camera Bag (36L)",
+        "summary": "The SHAPE Dry Camera Bag (36L) was designed to provide users with organized storage for accessories. It also includes three removable pouches and MOLLE loops for tools, cables, and pens. Key features It has a silent, magnetic lid, dual-zippered front exterior pockets, a slate/flag pocket, a bottle pocket for canned air…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-5705c886be5e",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-30",
+      "url": "https://www.newsshooter.com/2026/12/29/thank-you-to-our-readers-7/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Thank You To Our Readers",
+        "summary": "With AI knocking loudly on the door and budgets being cut, 2026 was undoubtedly a struggle for a lot of people as our industry continues to go through changes. There were advancements and improvements in existing technology, as well as some new and innovative products. Just like every year, there were a lot of products…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Thank You To Our Readers",
+        "summary": "With AI knocking loudly on the door and budgets being cut, 2026 was undoubtedly a struggle for a lot of people as our industry continues to go through changes. There were advancements and improvements in existing technology, as well as some new and innovative products. Just like every year, there were a lot of products…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d135d2886cb5",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-30",
+      "url": "https://habr.com/ru/articles/1126870/?utm_campaign=1126870&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Qwen4 написала Sega, но чтобы эмулятор нормально заработал, мне пришлось вспомнить ассемблер",
+        "summary": "Сейчас мне для игры в Соника нужно открыть в Chrome локальный index.html и выбрать картридж. Но чтобы дойти до этого состояния, ушло несколько дней работы, два интерпретатора процессоров и изрядное количество сообщений \"Продолжай\" в OpenCode. Ещё мне пришлось объяснять локальной Qwen4-35B-A3B, как работает Sega. Самое …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Qwen4 написала Sega, но чтобы эмулятор нормально заработал, мне пришлось вспомнить ассемблер",
+        "summary": "Сейчас мне для игры в Соника нужно открыть в Chrome локальный index.html и выбрать картридж. Но чтобы дойти до этого состояния, ушло несколько дней работы, два интерпретатора процессоров и изрядное количество сообщений \"Продолжай\" в OpenCode. Ещё мне пришлось объяснять локальной Qwen4-35B-A3B, как работает Sega. Самое …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-db0ad3c41bf5",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-30",
+      "url": "https://habr.com/ru/articles/1126862/?utm_campaign=1126862&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "внимание",
+        "summary": "ВНИМАНИЕ станет основной хайповой ценностью. Внимание как ограниченный но возобновляемый ресурс. Не классический engagement/вовлечение, а именно как ресурс: у человека есть 100 внимания, он потратил 3 штуки на тебя. Или точнее даже не на тебя, а на что-то, что ты хочешь показать. мысль закончена, конец внимания",
+        "bullets": []
+      },
+      "ru": {
+        "title": "внимание",
+        "summary": "ВНИМАНИЕ станет основной хайповой ценностью. Внимание как ограниченный но возобновляемый ресурс. Не классический engagement/вовлечение, а именно как ресурс: у человека есть 100 внимания, он потратил 3 штуки на тебя. Или точнее даже не на тебя, а на что-то, что ты хочешь показать. мысль закончена, конец внимания",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-80dbf36239e1",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-30",
+      "url": "https://vc.ru/id16565/3364511-sozdanie-video-s-neurosietyu-reklama-termokruzhki?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Как сделать видео с помощью нейросети: 7 шагов на примере рекламы термокружки. Запись вебинара",
+        "summary": "29 декабря я провел бесплатный вебинар о том, как делать видео с AI. Запись смонтировал: 27 минут, с таймкодами и субтитрами. Ниже главное из нее.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Как сделать видео с помощью нейросети: 7 шагов на примере рекламы термокружки. Запись вебинара",
+        "summary": "29 декабря я провел бесплатный вебинар о том, как делать видео с AI. Запись смонтировал: 27 минут, с таймкодами и субтитрами. Ниже главное из нее.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-d69244f1e7db",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-30",
+      "url": "https://vc.ru/ai/3364460-itogi-goda-tsifrovye-pitomtsy-i-bezopasnost-v-mire-ii?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Дети со спичками во вложенной песочнице: системные итоги 2026 года без иллюзий и финальных точек. TLLGeek",
+        "summary": "Инфоповоды в конце декабря 2026 года сыплются как из рога изобилия:",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Дети со спичками во вложенной песочнице: системные итоги 2026 года без иллюзий и финальных точек. TLLGeek",
+        "summary": "Инфоповоды в конце декабря 2026 года сыплются как из рога изобилия:",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-10cee008b1a8",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-30",
+      "url": "https://vc.ru/id16565/3364427-domashnyaya-biblioteka-s-katalogom?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Домашняя библиотека с поиском: теперь достаточно снять полки на айфон",
+        "summary": "Для меня годами было проблемой держать домашнюю библиотеку в порядке: чтобы был каталог, поиск и было понятно, где какая книга стоит.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Домашняя библиотека с поиском: теперь достаточно снять полки на айфон",
+        "summary": "Для меня годами было проблемой держать домашнюю библиотеку в порядке: чтобы был каталог, поиск и было понятно, где какая книга стоит.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-9fcfaab8807f",
+      "category": "practice",
+      "sourceId": "rss-vc-neuro",
+      "sourceName": "vc.ru (тег: нейросети)",
+      "date": "2026-12-30",
+      "url": "https://vc.ru/id5859627/3364380-neyroseti-i-vliyanie-na-biznes-problemy-i-riski?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Нейросеть не обманывает умышленно. Она просто дорисовывает то, чего нет — а платит за это бизнес.",
+        "summary": "В декабре 2026 года суды в России дошли до реальных штрафов за выдуманные ИИ ссылки, а эксперимент на 15 000 долларов показал, как автономные модели сжигают бюджет и обещают несуществующие функции. Разбираем цену слепого доверия и контур приёмки.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Нейросеть не обманывает умышленно. Она просто дорисовывает то, чего нет — а платит за это бизнес.",
+        "summary": "В декабре 2026 года суды в России дошли до реальных штрафов за выдуманные ИИ ссылки, а эксперимент на 15 000 долларов показал, как автономные модели сжигают бюджет и обещают несуществующие функции. Разбираем цену слепого доверия и контур приёмки.",
+        "bullets": []
+      }
+    },
     {
       "id": "rss-7d48a6ae0829",
       "category": "photo_video",
@@ -2231,6 +2440,82 @@
       "ru": {
         "title": "Собрал SaaS сервис-индексатор на нейросетях, а потом спасал прод по инфе из 90-х",
         "summary": "Некоторое время назад, я делился своими мыслями по поводу экономии при использовании нейросетей при выполнении задач по созданию SaaS-сервиса. Интересно было увидеть реакции читателей и публикуя статью, я со стороны еще раз просмотрел данную ситуацию и сделал соответсвующие выводы)) Так как программистом я не стал – то…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-64ebc72ed8fe",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-29",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+        "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+        "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-f8c877cc7fa4",
+      "category": "practice",
+      "sourceId": "rss-verge-ai",
+      "sourceName": "The Verge AI",
+      "date": "2026-12-29",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-979c511056c9",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-29",
+      "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
+        "summary": "Patrick Gibson talks being Bond in videogame form.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
+        "summary": "Patrick Gibson talks being Bond in videogame form.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-77b0e5c73041",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-29",
+      "url": "https://habr.com/ru/articles/1126854/?utm_campaign=1126854&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Металл против архитектуры — как я с DeepSeek починил компиляцию DOSBox 0.63 для Visual C++ 6.0 и понял, что это тупик",
+        "summary": "После переноса DOSBox 0.50 на Windows NT 3.1 возник закономерный вопрос: а можно ли с помощью ИИ поставить такие бэкпорты на поток и поэтапно спустить на платформу 1993 года более свежую версию — DOSBox 0.63 ? За 15 часов на выходных в обычном браузерном чате с DeepSeek я прошёл этот путь по ступеням компиляторов: за 8…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Металл против архитектуры — как я с DeepSeek починил компиляцию DOSBox 0.63 для Visual C++ 6.0 и понял, что это тупик",
+        "summary": "После переноса DOSBox 0.50 на Windows NT 3.1 возник закономерный вопрос: а можно ли с помощью ИИ поставить такие бэкпорты на поток и поэтапно спустить на платформу 1993 года более свежую версию — DOSBox 0.63 ? За 15 часов на выходных в обычном браузерном чате с DeepSeek я прошёл этот путь по ступеням компиляторов: за 8…",
         "bullets": []
       }
     },
@@ -5632,291 +5917,6 @@
       "ru": {
         "title": "Шесть моделей написали тетрис с ботом. Три вспомнили одни и те же коэффициенты",
         "summary": "Шесть языковых моделей получили один и тот же промпт: написать тетрис и бота, который сам в него играет. Ответы разошлись в цене в 151 раз, а результаты почти совпали. Причина нашлась в коде: пять ботов из шести опираются на два известных набора весов, которым больше десяти лет. Почему я вообще это проверяю? При выходе…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-764383a9716a",
-      "category": "practice",
-      "sourceId": "rss-vc-ai",
-      "sourceName": "vc.ru (тег: AI)",
-      "date": "2026-12-27",
-      "url": "https://vc.ru/ai/3357898-kak-effektivno-planirovat-god-s-pomoshchyu-ii?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Почему 90% целей на год сливаются к февралю — и как я настроил ИИ, который реально не даёт их забыть",
-        "summary": "Каждый декабрь происходит один и тот же сценарий. Ты садишься с хорошим настроем, открываешь заметки и пишешь список из 20 пунктов: выучить язык, накопить подушку, наладить сон, запустить пет-проект, прочитать 30 книг.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Почему 90% целей на год сливаются к февралю — и как я настроил ИИ, который реально не даёт их забыть",
-        "summary": "Каждый декабрь происходит один и тот же сценарий. Ты садишься с хорошим настроем, открываешь заметки и пишешь список из 20 пунктов: выучить язык, накопить подушку, наладить сон, запустить пет-проект, прочитать 30 книг.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-df121a0d50bf",
-      "category": "practice",
-      "sourceId": "rss-vc-neuro",
-      "sourceName": "vc.ru (тег: нейросети)",
-      "date": "2026-12-27",
-      "url": "https://vc.ru/ai/3357393-ekonomiya-na-foto-i-video-dlya-marketpleysov-s-pomoshchyu-ii?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Фото и видео товара без студии за ~54 ₽: на каких ИИ-моделях сэкономить в 3-4 раза",
-        "summary": "Если гнать весь контент для маркетплейсов на старших моделях, один тест карточки и пары роликов легко уходит за 600-800 ₽. На практике половину кадров можно делать на базовых моделях по ~5-9 ₽ за фото и ~54 ₽ за 5-секундный ролик со звуком.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Фото и видео товара без студии за ~54 ₽: на каких ИИ-моделях сэкономить в 3-4 раза",
-        "summary": "Если гнать весь контент для маркетплейсов на старших моделях, один тест карточки и пары роликов легко уходит за 600-800 ₽. На практике половину кадров можно делать на базовых моделях по ~5-9 ₽ за фото и ~54 ₽ за 5-секундный ролик со звуком.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-9a9632209b2c",
-      "category": "practice",
-      "sourceId": "rss-habr-claude",
-      "sourceName": "Habr (тег: Claude)",
-      "date": "2026-12-27",
-      "url": "https://habr.com/ru/articles/1125784/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125784",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Как мы разложили историю российского IT на 11 тыс эпизодов",
-        "summary": "Представьте, что вы записываете историю целой отрасли. Два издания называют разную сумму одной и той же сделки. О заметном конструкторе известно многое, кроме пяти лет его жизни. А ИИ, который помогает собирать факты, уверенно приносит ссылку, составленную по догадке. Что из этого записать в справочник и как? С этими в…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Как мы разложили историю российского IT на 11 тыс эпизодов",
-        "summary": "Представьте, что вы записываете историю целой отрасли. Два издания называют разную сумму одной и той же сделки. О заметном конструкторе известно многое, кроме пяти лет его жизни. А ИИ, который помогает собирать факты, уверенно приносит ссылку, составленную по догадке. Что из этого записать в справочник и как? С этими в…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-9649f3a02548",
-      "category": "practice",
-      "sourceId": "rss-habr-claude",
-      "sourceName": "Habr (тег: Claude)",
-      "date": "2026-12-27",
-      "url": "https://habr.com/ru/articles/1125778/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125778",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Шесть моделей написали тетрис с ботом. Три вспомнили одни и те же коэффициенты",
-        "summary": "Шесть языковых моделей получили один и тот же промпт: написать тетрис и бота, который сам в него играет. Ответы разошлись в цене в 151 раз, а результаты почти совпали. Причина нашлась в коде: пять ботов из шести опираются на два известных набора весов, которым больше десяти лет. Почему я вообще это проверяю? При выходе…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Шесть моделей написали тетрис с ботом. Три вспомнили одни и те же коэффициенты",
-        "summary": "Шесть языковых моделей получили один и тот же промпт: написать тетрис и бота, который сам в него играет. Ответы разошлись в цене в 151 раз, а результаты почти совпали. Причина нашлась в коде: пять ботов из шести опираются на два известных набора весов, которым больше десяти лет. Почему я вообще это проверяю? При выходе…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-9c96e181c491",
-      "category": "ai",
-      "sourceId": "rss-tc-ai",
-      "sourceName": "TechCrunch AI",
-      "date": "2026-12-27",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-        "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Trump предупредил республиканцев, что законопроект об экспорте чипов сделает атаку на Taiwan «неизбежной»",
-        "summary": "Сообщение, отправленное от имени президента Donald Trump, якобы предупредило республиканцев в Конгрессе, что новые меры контроля экспорта чипов «могут в буквальном смысле привести к Третьей мировой войне».",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-319b6576c0f3",
-      "category": "photo_video",
-      "sourceId": "rss-newsshooter",
-      "sourceName": "Newsshooter",
-      "date": "2026-12-27",
-      "url": "https://www.newsshooter.com/2026/12/27/bolo-bolotie-a-digitally-controlled-motor-for-bolex-cameras/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Bolo BoloTie– a  digitally controlled motor for Bolex cameras",
-        "summary": "The Bolo BoloTie is a next-generation digitally controlled motor for Bolex cameras. It will be available in the Northern Hemisphere spring in 2027. Its designers, Nathaniel Draper and Antonios Lagarias, were recently awarded a technical innovation grant from the CNC, France’s national film centre, which will help them …",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Bolo BoloTie — цифровой мотор для камер Bolex",
-        "summary": "Bolo BoloTie — это цифровой мотор нового поколения для камер Bolex. Он поступит в продажу в Северном полушарии весной 2027 года. Его разработчики, Nathaniel Draper и Antonios Lagarias, недавно получили грант на технические инновации от CNC, национального киноцентра Франции, который поможет им…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-3ddc08866375",
-      "category": "ai",
-      "sourceId": "rss-habr-ai",
-      "sourceName": "Habr (тег: ИИ)",
-      "date": "2026-12-27",
-      "url": "https://habr.com/ru/articles/1125866/?utm_campaign=1125866&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "TinyASR от Telegram против Whisper и GigaAM: тест на 1 015 русских записях и одной планёрке",
-        "summary": "Сможет ли крошечная модель от Telegram обогнать Whisper и GigaAM, если ей оставить только процессор, а соперникам дать видеокарту? На 775 коротких записях TinyASR справилась быстрее обеих моделей. Дали им одну длинную планёрку, и порядок на финише поменялся. А потом мы всё-таки дали TinyASR видеокарту. Сравнить результ…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "TinyASR от Telegram против Whisper и GigaAM: тест на 1 015 русских записях и одной планёрке",
-        "summary": "Сможет ли крошечная модель от Telegram обогнать Whisper и GigaAM, если ей оставить только процессор, а соперникам дать видеокарту? На 775 коротких записях TinyASR справилась быстрее обеих моделей. Дали им одну длинную планёрку, и порядок на финише поменялся. А потом мы всё-таки дали TinyASR видеокарту. Сравнить результ…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-319406e4949c",
-      "category": "ai",
-      "sourceId": "rss-habr-ai",
-      "sourceName": "Habr (тег: ИИ)",
-      "date": "2026-12-27",
-      "url": "https://habr.com/ru/articles/1125852/?utm_campaign=1125852&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Feature engineering на буровой и модель жесткой нити: как XGBoost слышит забой по устью",
-        "summary": "Привет, это снова Рамиль Максютов. В прошлой статье я рассказывал, как я делал софт для буровиков. За кадром осталась самая болезненная часть: как пришлось добывать признаки для детекции прихватов из-за осыпей. Кода и дампов снова не будет: NDA, всё железо и исходники остались у заказчика. Зато будут физика, провал наи…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Feature engineering на буровой и модель жесткой нити: как XGBoost слышит забой по устью",
-        "summary": "Привет, это снова Рамиль Максютов. В прошлой статье я рассказывал, как я делал софт для буровиков. За кадром осталась самая болезненная часть: как пришлось добывать признаки для детекции прихватов из-за осыпей. Кода и дампов снова не будет: NDA, всё железо и исходники остались у заказчика. Зато будут физика, провал наи…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-cbe21d905605",
-      "category": "skills",
-      "sourceId": "rss-habr-agents",
-      "sourceName": "Habr (тег: ИИ-агенты)",
-      "date": "2026-12-27",
-      "url": "https://habr.com/ru/articles/1125856/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125856",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Я решил проверить, на что способны ИИ-агенты в 3D — через 14 дней пришлось писать свой движок на Rust и WebGPU",
-        "summary": "Вечером 13 декабря я не поверил, что нейросеть способна собрать приличную 3D-сцену в браузере, и решил проверить сам — без Unity и Blender. Через 14 дней спор вышел из-под контроля: пришлось чистить нейросетевой UI, чинить физику по стандартам ISO и писать свой рендерер на Rust и WebGPU, потому что Three.js сломался об…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Я решил проверить, на что способны ИИ-агенты в 3D — через 14 дней пришлось писать свой движок на Rust и WebGPU",
-        "summary": "Вечером 13 декабря я не поверил, что нейросеть способна собрать приличную 3D-сцену в браузере, и решил проверить сам — без Unity и Blender. Через 14 дней спор вышел из-под контроля: пришлось чистить нейросетевой UI, чинить физику по стандартам ISO и писать свой рендерер на Rust и WebGPU, потому что Three.js сломался об…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-40b5c52fed07",
-      "category": "skills",
-      "sourceId": "rss-habr-agents",
-      "sourceName": "Habr (тег: ИИ-агенты)",
-      "date": "2026-12-27",
-      "url": "https://habr.com/ru/articles/1125820/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125820",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Почему ИИ никогда не будет нести ответственность",
-        "summary": "Давеча на Хабре наткнулся на интересную дискуссию об ответственности ИИ и решил стряхнуть пыль со своего юридического образования. Как руководителю компании мне очень нравится идея, что искусственный интеллект будет самостоятельно нести ответственность за свои ошибки. А вот как клиенту компании, руководителю которой то…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Почему ИИ никогда не будет нести ответственность",
-        "summary": "Давеча на Хабре наткнулся на интересную дискуссию об ответственности ИИ и решил стряхнуть пыль со своего юридического образования. Как руководителю компании мне очень нравится идея, что искусственный интеллект будет самостоятельно нести ответственность за свои ошибки. А вот как клиенту компании, руководителю которой то…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-b4c4b974c6de",
-      "category": "photo_video",
-      "sourceId": "rss-newsshooter",
-      "sourceName": "Newsshooter",
-      "date": "2026-12-26",
-      "url": "https://www.newsshooter.com/2026/12/25/lg-ultrafine-evo-ai-40u990c-w-39-7-inch-5k2k-curved-monitor/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "LG UltraFine evo AI 40U990C-W 39.7-inch 5K2K Curved Monitor",
-        "summary": "LG has announced the 40U990C-W, a 39.7-inch 5K2K curved ultra-wide monitor. It is the latest addition to its LG UltraFine evo AI series. The monitor features a resolution of 5120 x 2160, which gives users the ability to display a 4K UHD-equivalent workspace alongside various tools. It utilizes a Nano IPS Black panel to…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "LG UltraFine evo AI 40U990C-W — 39,7-дюймовый изогнутый монитор 5K2K",
-        "summary": "LG анонсировала 40U990C-W — 39,7-дюймовый изогнутый ультраширокий монитор 5K2K. Это последнее дополнение к серии LG UltraFine evo AI. Монитор обладает разрешением 5120 x 2160, что позволяет пользователям отображать рабочее пространство, эквивалентное 4K UHD, вместе с различными инструментами. В нем используется панель Nano IPS Black для...",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-60685cef3146",
-      "category": "ai",
-      "sourceId": "rss-habr-ai",
-      "sourceName": "Habr (тег: ИИ)",
-      "date": "2026-12-26",
-      "url": "https://habr.com/ru/articles/1125398/?utm_campaign=1125398&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Пять инженеров, больше трёхсот серверов и нулевой бюджет: зачем мы пустили ИИ к серверам",
-        "summary": "За год мы прошли от подсказок в чате до ИИ-агента, который сам работает на боевых серверах. Рассказываю, какие задачи мы ему поручили, где он ошибался и какие решения остались за инженерами. Читать далее",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Пять инженеров, больше трёхсот серверов и нулевой бюджет: зачем мы пустили ИИ к серверам",
-        "summary": "За год мы прошли от подсказок в чате до ИИ-агента, который сам работает на боевых серверах. Рассказываю, какие задачи мы ему поручили, где он ошибался и какие решения остались за инженерами. Читать далее",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-7099b2bedc93",
-      "category": "practice",
-      "sourceId": "rss-vc-ai",
-      "sourceName": "vc.ru (тег: AI)",
-      "date": "2026-12-26",
-      "url": "https://vc.ru/id418125/3354890-obzor-marketingovykh-instrumentov-na-github?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Обзор маркетинговых инструментов на GitHub: OpenSEO, Newsjack, Elmo",
-        "summary": "Главное за неделю среди маркетинговых репозиториев на GitHub:",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Обзор маркетинговых инструментов на GitHub: OpenSEO, Newsjack, Elmo",
-        "summary": "Главное за неделю среди маркетинговых репозиториев на GitHub:",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-baf2b3759f34",
-      "category": "skills",
-      "sourceId": "rss-habr-agents",
-      "sourceName": "Habr (тег: ИИ-агенты)",
-      "date": "2026-12-26",
-      "url": "https://habr.com/ru/articles/1125398/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125398",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Пять инженеров, больше трёхсот серверов и нулевой бюджет: зачем мы пустили ИИ к серверам",
-        "summary": "За год мы прошли от подсказок в чате до ИИ-агента, который сам работает на боевых серверах. Рассказываю, какие задачи мы ему поручили, где он ошибался и какие решения остались за инженерами. Читать далее",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Пять инженеров, больше трёхсот серверов и нулевой бюджет: зачем мы пустили ИИ к серверам",
-        "summary": "За год мы прошли от подсказок в чате до ИИ-агента, который сам работает на боевых серверах. Рассказываю, какие задачи мы ему поручили, где он ошибался и какие решения остались за инженерами. Читать далее",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-8c1c6ca5677b",
-      "category": "skills",
-      "sourceId": "rss-hermes",
-      "sourceName": "NousResearch / Hermes Agent",
-      "date": "2026-12-26",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T064437Z-v1.1.1",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Hermes Agent canary canary.20261226T064437Z-v1.1.1",
-        "summary": "Hermes Agent v1.1.1+canary.20261226T064437Z (canary.20261226T064437Z-v1.1.1) Release Date: December 26, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Выход Hermes Agent canary canary.20261226T064437Z-v1.1.1",
-        "summary": "Дата выхода Hermes Agent v1.1.1+canary.20261226T064437Z (canary.20261226T064437Z-v1.1.1): 26 декабря 2026 года. Доступно для скачивания для Hermes Desktop. Архитектуры: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления).",
         "bullets": []
       }
     }
