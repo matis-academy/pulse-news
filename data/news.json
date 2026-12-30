@@ -436,15 +436,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-30",
       "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "How to get the AI pop-ups in your Google Docs to go away",
         "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
         "bullets": []
       },
       "ru": {
-        "title": "How to get the AI pop-ups in your Google Docs to go away",
-        "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+        "title": "Как отключить всплывающие окна ИИ в Google Docs",
+        "summary": "Вот что нужно сделать, чтобы избавиться от назойливых уведомлений «write with Gemini».",
         "bullets": []
       }
     },
@@ -455,15 +455,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-30",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Google’s Gemini AI code breach is being investigated by the FBI",
         "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen …",
         "bullets": []
       },
       "ru": {
-        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-        "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen …",
+        "title": "FBI расследует утечку кода Gemini AI у Google",
+        "summary": "Сообщается, что FBI расследует кибератаку на Google, в результате которой хакеры смогли украсть код двух недавно выпущенных моделей Gemini AI. Издание Financial Times, ссылаясь на «источник, знакомый с ситуацией», сообщает, что Google сотрудничает с агентством для решения инцидента, хотя объем украденных данных...",
         "bullets": []
       }
     },
@@ -474,15 +474,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-30",
       "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
         "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
         "bullets": []
       },
       "ru": {
-        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-        "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+        "title": "Google удаляет очередную функцию ИИ для Pixel, которую активно рекламировала на запуске",
+        "summary": "После дебюта на Pixel 10 в прошлом году Google отказывается от функции Camera Coach, предназначенной для помощи в создании лучших фотографий. В письме пользователям Pixel компания сообщает, что Camera Coach будет автоматически удален из приложения Camera на устройствах Pixel 10 и Pixel 11 31 января, [...]",
         "bullets": []
       }
     },
@@ -493,15 +493,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-30",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent canary canary.20261230T064714Z-v1.1.2",
         "summary": "Hermes Agent v1.1.2+canary.20261230T064714Z (canary.20261230T064714Z-v1.1.2) Release Date: December 30, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent canary canary.20261230T064714Z-v1.1.2",
-        "summary": "Hermes Agent v1.1.2+canary.20261230T064714Z (canary.20261230T064714Z-v1.1.2) Release Date: December 30, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "title": "Выход Hermes Agent canary canary.20261230T064714Z-v1.1.2",
+        "summary": "Дата выхода Hermes Agent v1.1.2+canary.20261230T064714Z (canary.20261230T064714Z-v1.1.2): 30 декабря 2026 года. Скачать для Hermes Desktop: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления)",
         "bullets": []
       }
     },
@@ -512,15 +512,15 @@
       "sourceName": "GitHub Blog",
       "date": "2026-12-30",
       "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
         "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
         "bullets": []
       },
       "ru": {
-        "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-        "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+        "title": "Coding agents, автоматизация и внутреннее устройство Git: лучшие статьи блога 2026 года",
+        "summary": "Вспомните истории, к которым обращались читатели GitHub Blog для создания агентов и автоматизации рутинных задач. Статья Coding agents, automation, and Git under the hood: Top blog posts of 2026 впервые появилась на The GitHub Blog.",
         "bullets": []
       }
     },
@@ -531,15 +531,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-30",
       "url": "https://petapixel.com/2026/12/30/insta360s-long-awaited-mirrorless-camera-eyes-the-entry-level-market/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Insta360’s Long-Awaited Mirrorless Camera Eyes the Entry-Level Market",
         "summary": "Recent financial filings shed additional light on Insta360's mysterious mirrorless cameras, which the company has teased and vaguely discussed off and on for the past year. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Insta360’s Long-Awaited Mirrorless Camera Eyes the Entry-Level Market",
-        "summary": "Recent financial filings shed additional light on Insta360's mysterious mirrorless cameras, which the company has teased and vaguely discussed off and on for the past year. [ Read More ]",
+        "title": "Долгожданная беззеркальная камера от Insta360 нацелена на начальный сегмент",
+        "summary": "Последние финансовые отчеты проливают свет на загадочные беззеркальные камеры от Insta360, которые компания анонсировала и неоднократно обсуждала в общих чертах в течение последнего года.",
         "bullets": []
       }
     },
@@ -550,15 +550,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-30",
       "url": "https://petapixel.com/2026/12/30/photographer-david-lachapelle-sues-ebay-for-14-4-million-over-listings-of-his-celebrity-photos/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Photographer David LaChapelle Sues eBay for $14.4 Million Over Listings of His Celebrity Photos",
         "summary": "Fashion and celebrity photographer David LaChapelle has sued eBay, claiming the site failed to take down listings selling unauthorized reproductions of his photographs. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Photographer David LaChapelle Sues eBay for $14.4 Million Over Listings of His Celebrity Photos",
-        "summary": "Fashion and celebrity photographer David LaChapelle has sued eBay, claiming the site failed to take down listings selling unauthorized reproductions of his photographs. [ Read More ]",
+        "title": "Фотограф David LaChapelle подал в суд на eBay на 14,4 млн долларов из-за продажи его фотографий с участием знаменитостей",
+        "summary": "Фотограф моды и знаменитостей David LaChapelle подал в суд на eBay, утверждая, что сайт не удалил объявления с несанкционированными копиями его фотографий.",
         "bullets": []
       }
     },
@@ -569,15 +569,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-30",
       "url": "https://petapixel.com/2026/12/30/google-is-removing-the-legitimately-helpful-camera-coach-from-pixel-phones/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Google Is Removing the ‘Legitimately Helpful’ Camera Coach From Pixel Phones",
         "summary": "In unfortunate news, Google is removing its \"Camera Coach\" feature from the Pixel 10 and Pixel 11 series smartphones, citing lack of adoption. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Google Is Removing the ‘Legitimately Helpful’ Camera Coach From Pixel Phones",
-        "summary": "In unfortunate news, Google is removing its \"Camera Coach\" feature from the Pixel 10 and Pixel 11 series smartphones, citing lack of adoption. [ Read More ]",
+        "title": "Google удаляет «полезного» Camera Coach с телефонов Pixel",
+        "summary": "Плохие новости: Google удаляет функцию Camera Coach из смартфонов серий Pixel 10 и Pixel 11, ссылаясь на низкую популярность инструмента.",
         "bullets": []
       }
     },
@@ -588,15 +588,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-30",
       "url": "https://www.dpreview.com/articles/what-are-your-2027-new-years-photography-resolutions/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "New year, new shots: What are your 2027 resolutions?",
         "summary": "In this edition of our Question of the week series, we're interested in hearing what your 2027 New Year's photography resolutions are!",
         "bullets": []
       },
       "ru": {
-        "title": "New year, new shots: What are your 2027 resolutions?",
-        "summary": "In this edition of our Question of the week series, we're interested in hearing what your 2027 New Year's photography resolutions are!",
+        "title": "Новый год — новые кадры: какие у вас цели в фотографии на 2027 год?",
+        "summary": "В этом выпуске нашей рубрики Question of the week мы хотим узнать, какие цели в фотографии вы поставили себе на 2027 год!",
         "bullets": []
       }
     },
@@ -607,15 +607,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-30",
       "url": "https://www.dpreview.com/articles/2026-by-the-numbers-13-cameras-one-new-site-and-almost-a-thousand-articles/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "2026 by the numbers: 13 cameras, one new site, and almost a thousand articles",
         "summary": "A look at the stats that explain the year that DPReview, and the camera industry at large, had.",
         "bullets": []
       },
       "ru": {
-        "title": "2026 by the numbers: 13 cameras, one new site, and almost a thousand articles",
-        "summary": "A look at the stats that explain the year that DPReview, and the camera industry at large, had.",
+        "title": "2026 в цифрах: 13 камер, один новый сайт и почти тысяча статей",
+        "summary": "Обзор статистики, которая объясняет итоги года для DPReview и всей индустрии камер в целом.",
         "bullets": []
       }
     },
@@ -626,15 +626,15 @@
       "sourceName": "CineD",
       "date": "2026-12-30",
       "url": "https://www.cined.com/shooting-documentaries-alone-lukas-wunschik-on-sound-risk-and-crew-size/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Shooting Documentaries Alone – Lukas Wunschik on Sound, Risk, and Crew Size",
         "summary": "Shrinking budgets and more powerful technology are changing documentary work. Cinematographer Lukas Wunschik regularly travels the world with a minimal crew, without an assistant or a sound recordist. In this interview, he explains how this is technically possible today, why he still prefers to work with sound professi…",
         "bullets": []
       },
       "ru": {
-        "title": "Shooting Documentaries Alone – Lukas Wunschik on Sound, Risk, and Crew Size",
-        "summary": "Shrinking budgets and more powerful technology are changing documentary work. Cinematographer Lukas Wunschik regularly travels the world with a minimal crew, without an assistant or a sound recordist. In this interview, he explains how this is technically possible today, why he still prefers to work with sound professi…",
+        "title": "Съемка документальных фильмов в одиночку: Lukas Wunschik о звуке, рисках и размере команды",
+        "summary": "Сокращение бюджетов и более мощные технологии меняют работу над документальным кино. Оператор Lukas Wunschik регулярно путешествует по миру с минимальной командой, без ассистента или звукорежиссера. В этом интервью он объясняет, как это стало технически возможным сегодня и почему он по-прежнему предпочитает работать со звукоре...",
         "bullets": []
       }
     },
@@ -645,15 +645,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-30",
       "url": "https://www.newsshooter.com/2026/12/29/save-600-usd-on-the-fotodiox-pro-factor-radius2-2x2-curved-bi-color-dimmable-led-studio-light/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Save $600 USD on the FotodioX Pro FACTOR Radius2 2×2′ Curved Bi-Color Dimmable LED Studio Light",
         "summary": "You can save $600 USD on the FotodioX Pro FACTOR Radius2 2×2′ Curved Bi-Color Dimmable LED Studio Light and purchase it for $299.95 USD. Key features Ideal for green screen work, fast setups, immersive VR capture, multi-cam setups, and wide-angle shots, the Pro FACTOR Radius2 2×2′ Curved Bi-Color Dimmable LED Studio Li…",
         "bullets": []
       },
       "ru": {
-        "title": "Save $600 USD on the FotodioX Pro FACTOR Radius2 2×2′ Curved Bi-Color Dimmable LED Studio Light",
-        "summary": "You can save $600 USD on the FotodioX Pro FACTOR Radius2 2×2′ Curved Bi-Color Dimmable LED Studio Light and purchase it for $299.95 USD. Key features Ideal for green screen work, fast setups, immersive VR capture, multi-cam setups, and wide-angle shots, the Pro FACTOR Radius2 2×2′ Curved Bi-Color Dimmable LED Studio Li…",
+        "title": "Скидка $600 на студийный светодиодный светильник FotodioX Pro FACTOR Radius2 2×2′ Curved Bi-Color Dimmable LED Studio Light",
+        "summary": "Вы можете сэкономить $600 на студийном светодиодном светильнике FotodioX Pro FACTOR Radius2 2×2′ Curved Bi-Color Dimmable LED Studio Light и приобрести его за $299.95. Ключевые особенности: идеально подходит для работы с хромакеем, быстрой установки, иммерсивного VR-захвата, многокамерных сетапов и широкоугольных планов, Pro FACTOR Radius2 2×2′ Curved Bi-Color Dimmable LED Studio Li…",
         "bullets": []
       }
     },
@@ -664,15 +664,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-30",
       "url": "https://www.newsshooter.com/2026/12/29/save-280-usd-on-the-nanuk-933-hard-case-pro-photo-kit-yellow-36-4l/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Save $280 USD on the Nanuk 933 Hard Case Pro Photo Kit (Yellow, 36.4L)",
         "summary": "You can save $280 USD on the Nanuk 933 Hard Case Pro Photo Kit (Yellow, 36.4L) and purchase it for $119.95 USD. Key features The Nanuk 933 Hard Case Pro Photo Kit yellow, 36.4L case, features two PowerClaw latches that accept user-supplied padlocks. The automatic purge valve and bezel system work together to prevent wa…",
         "bullets": []
       },
       "ru": {
-        "title": "Save $280 USD on the Nanuk 933 Hard Case Pro Photo Kit (Yellow, 36.4L)",
-        "summary": "You can save $280 USD on the Nanuk 933 Hard Case Pro Photo Kit (Yellow, 36.4L) and purchase it for $119.95 USD. Key features The Nanuk 933 Hard Case Pro Photo Kit yellow, 36.4L case, features two PowerClaw latches that accept user-supplied padlocks. The automatic purge valve and bezel system work together to prevent wa…",
+        "title": "Скидка $280 на Nanuk 933 Hard Case Pro Photo Kit (Yellow, 36.4L)",
+        "summary": "Вы можете сэкономить $280 на Nanuk 933 Hard Case Pro Photo Kit (Yellow, 36.4L) и приобрести его за $119.95. Ключевые особенности: чехол Nanuk 933 Hard Case Pro Photo Kit yellow объемом 36.4L оснащен двумя защелками PowerClaw, в которые можно установить пользовательские навесные замки. Автоматический клапан выпуска воздуха и система безеля работают вместе, чтобы предотвратить...",
         "bullets": []
       }
     },
@@ -683,15 +683,15 @@
       "sourceName": "Rock Paper Shotgun",
       "date": "2026-12-30",
       "url": "https://www.rockpapershotgun.com/the-sixth-rps-christmas-cracker-2026",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The sixth RPS Christmas Cracker 2026",
         "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
         "bullets": []
       },
       "ru": {
-        "title": "The sixth RPS Christmas Cracker 2026",
-        "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
+        "title": "Шестая серия RPS Christmas Cracker 2026",
+        "summary": "В этих странных сумерках между Рождеством и следующим звездным путешествием RPS treehouse спешно замышляет недоброе. Перья скрипят, а пергаменты разлетаются, пока его паникующие обитатели сворачивают свои взрывчатые гамбиты: Christmas Crackers. Последний отчаянный шанс в этом году быть смешными. Время насладиться вашей прекрасной шуткой! Читайте далее",
         "bullets": []
       }
     },
@@ -702,15 +702,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-30",
       "url": "https://www.pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026",
         "summary": "It's 9 cozy games and one RPG that may be one of the least cozy things of the entire year.",
         "bullets": []
       },
       "ru": {
-        "title": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026",
-        "summary": "It's 9 cozy games and one RPG that may be one of the least cozy things of the entire year.",
+        "title": "Топ-10 игр 2026 года от Lauren Morton, главного уютного сотрудника PC Gamer",
+        "summary": "В списке 9 уютных игр и одна RPG, которая может оказаться самым не уютным проектом за весь год.",
         "bullets": []
       }
     },
