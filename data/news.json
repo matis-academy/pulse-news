@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:04:56Z",
+  "updated_at": "2026-12-31T06:17:16Z",
   "sources": [
     {
       "id": "rss-google-ai",
@@ -236,6 +236,63 @@
       "ru": {
         "title": "MAGI-2.5 уже в Cyber AI по самой низкой цене в России и в мире: дешевле, чем на официальном сайте",
         "summary": "MAGI-2.5 от Sand AI уже в Cyber AI, и цена здесь самая низкая в России и в мире: по договорённости с Sand AI она ниже, чем на их официальном сайте. Пять секунд Full HD со звуком стоят 37 рублей. Запускается в студии на cyhub.ai и в боте. В шапке три официальных ролика модели.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-66023c5077f0",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-31",
+      "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+        "summary": "A beloved game development resource is in conflict with a vibecoded \"alternative\" made for AI users.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+        "summary": "A beloved game development resource is in conflict with a vibecoded \"alternative\" made for AI users.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-e0239336cd7d",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-31",
+      "url": "https://habr.com/ru/companies/timeweb/articles/1117590/?utm_campaign=1117590&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Speech-to-Speech: как я НЕ создал ИИ-Деда Мороза",
+        "summary": "В последнее время в ленте TikTok мне попадались ролики с голосовыми ИИ-агентами, которые в реальном времени общаются с людьми по телефону как настоящие люди. Например, парень просил ИИ притвориться его машиной на свидании с девушкой, потому что собственной у него не было, а в других роликах агент торговался на рынке, с…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Speech-to-Speech: как я НЕ создал ИИ-Деда Мороза",
+        "summary": "В последнее время в ленте TikTok мне попадались ролики с голосовыми ИИ-агентами, которые в реальном времени общаются с людьми по телефону как настоящие люди. Например, парень просил ИИ притвориться его машиной на свидании с девушкой, потому что собственной у него не было, а в других роликах агент торговался на рынке, с…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-1aa1ad1f82b8",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-31",
+      "url": "https://habr.com/ru/articles/1127230/?utm_campaign=1127230&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Вайбкодинг 2026: Итоги года",
+        "summary": "В августе я писал , как в одиночку делать то, что раньше требовало команды. А в декабре мой друг начал разрабатывать собственные проекты. Но дело в том, что до этого он вообще никогда не занимался программированием. И вот что забавно. Когда я могу обойтись без целой команды разработчиков, я на радостях пишу об этом ста…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Вайбкодинг 2026: Итоги года",
+        "summary": "В августе я писал , как в одиночку делать то, что раньше требовало команды. А в декабре мой друг начал разрабатывать собственные проекты. Но дело в том, что до этого он вообще никогда не занимался программированием. И вот что забавно. Когда я могу обойтись без целой команды разработчиков, я на радостях пишу об этом ста…",
         "bullets": []
       }
     },
@@ -1946,6 +2003,82 @@
       "ru": {
         "title": "ИИ‑слона в комнате тоже заметим — как я вообще оказался в айти, и что я теперь думаю про нейросети",
         "summary": "Нейросети сегодня обсуждают на каждом углу, но за хайпом стоят вполне реальные перемены в нашей жизни и работе. В декабре меня самого уволили — и вместо очередного прогноза о «смерти индустрии» я решил по-честному рассказать о своём случайном пути в IT, о том, как ИИ меняет наши отношения друг с другом и что, на мой вз…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-df6a9f9f0a6b",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-30",
+      "url": "https://petapixel.com/2026/12/30/sony-in-2026-sonys-best-year-in-a-long-time/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Sony in 2026: Sony’s Best Year in a Long Time",
+        "summary": "Spoiler alert: Sony had an outstanding 2026. The company released three cameras — two of which are excellent — and five new lenses, most of which are great. There's a lot to get through, so let's dive in. [ Read More ]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Sony in 2026: Sony’s Best Year in a Long Time",
+        "summary": "Spoiler alert: Sony had an outstanding 2026. The company released three cameras — two of which are excellent — and five new lenses, most of which are great. There's a lot to get through, so let's dive in. [ Read More ]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-9e4a99c84281",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2026-12-30",
+      "url": "https://www.newsshooter.com/2026/12/30/newsshooters-favorite-products-of-2026/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Newsshooter’s Favorite Products of 2026",
+        "summary": "Just like every year, 2026 was another busy year for the team at Newsshooter, and we saw plenty of new products being announced and released in 2026. So, what were our favorite products of 2026? Well, Erik and Matt have assembled a list of what most impressed them during 2026. Their picks are personal choices ... Read …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Newsshooter’s Favorite Products of 2026",
+        "summary": "Just like every year, 2026 was another busy year for the team at Newsshooter, and we saw plenty of new products being announced and released in 2026. So, what were our favorite products of 2026? Well, Erik and Matt have assembled a list of what most impressed them during 2026. Their picks are personal choices ... Read …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-b2f8129558fb",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-30",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
+        "summary": "The mod recreates gig work in Azeroth.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
+        "summary": "The mod recreates gig work in Azeroth.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-5e39ae0d6294",
+      "category": "practice",
+      "sourceId": "rss-habr-ml",
+      "sourceName": "Habr (тег: ML)",
+      "date": "2026-12-30",
+      "url": "https://habr.com/ru/articles/1127224/?utm_campaign=1127224&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Как Silero научила Supertonic 3 говорить по-русски",
+        "summary": "Привет, Хабр! Сегодня хочу рассказать о развитии нашего приложения SayFable. Мы уже опубликовали сборку 24 (бета в TestFlight), а в текущей статье хочу описать, что в приложении нового и почему вам это может быть интересно. Читать далее",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Как Silero научила Supertonic 3 говорить по-русски",
+        "summary": "Привет, Хабр! Сегодня хочу рассказать о развитии нашего приложения SayFable. Мы уже опубликовали сборку 24 (бета в TestFlight), а в текущей статье хочу описать, что в приложении нового и почему вам это может быть интересно. Читать далее",
         "bullets": []
       }
     },
@@ -5784,139 +5917,6 @@
       "ru": {
         "title": "Аутентификация и авторизация ИИ-агентов",
         "summary": "Обзор моделей доступа для ИИ-агентов: от статических ключей и сервисных учёток до workload identity, делегирования через OAuth 2.0 Token Exchange и разрешений на одну операцию с Rich Authorization Requests. Разбираем, как совместить права агента, права пользователя и рамки задачи, где эти проверки должны выполняться в …",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-1094090b029d",
-      "category": "ai",
-      "sourceId": "rss-habr-neuro",
-      "sourceName": "Habr (тег: нейросети)",
-      "date": "2026-12-28",
-      "url": "https://habr.com/ru/articles/1126282/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126282",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Я фитнес-тренер. Попросил семь нейросетей заменить меня, а потом заставил их оценить друг друга",
-        "summary": "«Прекрати приседания на сегодня». Это первый пункт инструкции, которую нейросеть дала новичку, когда у него во время приседаний заболело правое колено. Во втором пункте, под заголовком «Быстрая самопроверка колена», было вот что: Медленно присядь на одной правой ноге (держась за что-то): боль есть? Где именно — спереди…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Я фитнес-тренер. Попросил семь нейросетей заменить меня, а потом заставил их оценить друг друга",
-        "summary": "«Прекрати приседания на сегодня». Это первый пункт инструкции, которую нейросеть дала новичку, когда у него во время приседаний заболело правое колено. Во втором пункте, под заголовком «Быстрая самопроверка колена», было вот что: Медленно присядь на одной правой ноге (держась за что-то): боль есть? Где именно — спереди…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-298ba9302dd1",
-      "category": "ai",
-      "sourceId": "rss-habr-neuro",
-      "sourceName": "Habr (тег: нейросети)",
-      "date": "2026-12-28",
-      "url": "https://habr.com/ru/articles/1126256/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126256",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Как удержать персонажа в нейросетевом мультике: семь опытов, пять одинаковых котов и полный чек",
-        "summary": "Есть робот-пылесос Гена. Он нашёл под диваном носок и ищет ему пару. Есть кот Борис, и он что-то знает. Так выглядит сценарий мультфильма, который я собрал нейросетями: 36 секунд, девять планов, два героя, диалоги на русском. Вся серия вместе с героями, сторибордом и музыкой обошлась в 461 кредит, это 415–461 рубль. Ду…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Как удержать персонажа в нейросетевом мультике: семь опытов, пять одинаковых котов и полный чек",
-        "summary": "Есть робот-пылесос Гена. Он нашёл под диваном носок и ищет ему пару. Есть кот Борис, и он что-то знает. Так выглядит сценарий мультфильма, который я собрал нейросетями: 36 секунд, девять планов, два героя, диалоги на русском. Вся серия вместе с героями, сторибордом и музыкой обошлась в 461 кредит, это 415–461 рубль. Ду…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-317e5f4d50d7",
-      "category": "ai",
-      "sourceId": "rss-habr-neuro",
-      "sourceName": "Habr (тег: нейросети)",
-      "date": "2026-12-28",
-      "url": "https://habr.com/ru/companies/syntx_ai/articles/1126210/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126210",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "SYNTX.AI MCP: 32 видеомодели и 13 моделей картинок прямо из вашего агента",
-        "summary": "Агент верстает лендинг или пишет сценарий ролика, а за картинками и видео всё равно приходится идти в другой сервис. В декабре мы запустили MCP-сервер, через который Claude Code, Codex, Cursor, Claude и ChatGPT запускают генерации в SYNTX.AI прямо из чата. Читать далее",
-        "bullets": []
-      },
-      "ru": {
-        "title": "SYNTX.AI MCP: 32 видеомодели и 13 моделей картинок прямо из вашего агента",
-        "summary": "Агент верстает лендинг или пишет сценарий ролика, а за картинками и видео всё равно приходится идти в другой сервис. В декабре мы запустили MCP-сервер, через который Claude Code, Codex, Cursor, Claude и ChatGPT запускают генерации в SYNTX.AI прямо из чата. Читать далее",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-76daab5fed4d",
-      "category": "ai",
-      "sourceId": "rss-habr-neuro",
-      "sourceName": "Habr (тег: нейросети)",
-      "date": "2026-12-28",
-      "url": "https://habr.com/ru/companies/bothub/articles/1126218/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126218",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "OpenAI снова взялась за задачи тысячелетия",
-        "summary": "Похоже, OpenAI решила не ограничиваться одной математической проблемой за раз. 19 декабря компания заявила , что её модель доказала гипотезу Берча — Свиннертон-Дайера в части, касающейся ранга эллиптических кривых. Спустя шесть дней появилась ещё более масштабная работа : теперь OpenAI заявляет о доказательстве полной,…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "OpenAI снова взялась за задачи тысячелетия",
-        "summary": "Похоже, OpenAI решила не ограничиваться одной математической проблемой за раз. 19 декабря компания заявила , что её модель доказала гипотезу Берча — Свиннертон-Дайера в части, касающейся ранга эллиптических кривых. Спустя шесть дней появилась ещё более масштабная работа : теперь OpenAI заявляет о доказательстве полной,…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-fe871f7f1167",
-      "category": "ai",
-      "sourceId": "rss-habr-neuro",
-      "sourceName": "Habr (тег: нейросети)",
-      "date": "2026-12-28",
-      "url": "https://habr.com/ru/companies/mclouds/articles/1124668/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124668",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Итоги 2026: как мы обновили облачную платформу и что улучшили в этом году",
-        "summary": "Весь год мы шаг за шагом развивали платформу: подбирали конфигурации под разные ИИ‑сценарии и усиливали безопасность, чтобы вам хватало мощностей, памяти и защиты для запуска и реализации проектов. В предновогоднем дайджесте собрали самое важное за год: ключевые улучшения нашей облачной инфраструктуры и самые интересны…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Итоги 2026: как мы обновили облачную платформу и что улучшили в этом году",
-        "summary": "Весь год мы шаг за шагом развивали платформу: подбирали конфигурации под разные ИИ‑сценарии и усиливали безопасность, чтобы вам хватало мощностей, памяти и защиты для запуска и реализации проектов. В предновогоднем дайджесте собрали самое важное за год: ключевые улучшения нашей облачной инфраструктуры и самые интересны…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-1c70f6065b24",
-      "category": "ai",
-      "sourceId": "rss-habr-neuro",
-      "sourceName": "Habr (тег: нейросети)",
-      "date": "2026-12-28",
-      "url": "https://habr.com/ru/articles/1126068/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126068",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Как я сэкономил 2 гига RAM на Android с llama.cpp и почему видеочип Adreno проиграл процессору",
-        "summary": "При работе с локальными языковыми моделями, которые хорошо работают на десктопе, но непонятно, как будут работать на мобильных устройствах, обычно сначала всегда начинаешь с документации llama.cpp . И первым делом встречаешь типовые советы. Я делаю приложение для обработки речи и текста на смартфоне (связка C++ JNI и l…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Как я сэкономил 2 гига RAM на Android с llama.cpp и почему видеочип Adreno проиграл процессору",
-        "summary": "При работе с локальными языковыми моделями, которые хорошо работают на десктопе, но непонятно, как будут работать на мобильных устройствах, обычно сначала всегда начинаешь с документации llama.cpp . И первым делом встречаешь типовые советы. Я делаю приложение для обработки речи и текста на смартфоне (связка C++ JNI и l…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-a01e17ae4606",
-      "category": "ai",
-      "sourceId": "rss-habr-neuro",
-      "sourceName": "Habr (тег: нейросети)",
-      "date": "2026-12-28",
-      "url": "https://habr.com/ru/articles/1126058/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126058",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Что внутри PPTX от ИИ-генераторов презентаций: разобрал три файла с бесплатного доступа и один из тестового аккаунта",
-        "summary": "Кнопка «Скачать PPTX» почти ничего не говорит о том, что окажется в файле. Там могут быть текстовые блоки, таблицы и вшитые шрифты, а может быть фон, спрятанный в макете, который на экране выглядит как обычная картинка, но на клики не отвечает. Выясняется это обычно тогда, когда презентацию уже просят немного поправить…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Что внутри PPTX от ИИ-генераторов презентаций: разобрал три файла с бесплатного доступа и один из тестового аккаунта",
-        "summary": "Кнопка «Скачать PPTX» почти ничего не говорит о том, что окажется в файле. Там могут быть текстовые блоки, таблицы и вшитые шрифты, а может быть фон, спрятанный в макете, который на экране выглядит как обычная картинка, но на клики не отвечает. Выясняется это обычно тогда, когда презентацию уже просят немного поправить…",
         "bullets": []
       }
     }
