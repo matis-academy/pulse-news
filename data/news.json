@@ -303,15 +303,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2026-12-31",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent canary canary.20261231T064742Z-v1.1.2",
         "summary": "Hermes Agent v1.1.2+canary.20261231T064742Z (canary.20261231T064742Z-v1.1.2) Release Date: December 31, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent canary canary.20261231T064742Z-v1.1.2",
-        "summary": "Hermes Agent v1.1.2+canary.20261231T064742Z (canary.20261231T064742Z-v1.1.2) Release Date: December 31, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
+        "title": "Выход Hermes Agent canary canary.20261231T064742Z-v1.1.2",
+        "summary": "Дата выхода Hermes Agent v1.1.2+canary.20261231T064742Z (canary.20261231T064742Z-v1.1.2): 31 декабря 2026 года. Скачать Hermes Desktop. Архитектура: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления).",
         "bullets": []
       }
     },
@@ -322,15 +322,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-31",
       "url": "https://petapixel.com/2026/12/31/the-sony-a7-v-is-the-best-selling-camera-of-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The Sony a7 V Is the Best-Selling Camera of 2026",
         "summary": "Major Japanese photography retailer Map Camera has unveiled its list of best-selling cameras of 2026, an eclectic mix of new and old, expensive and affordable. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "The Sony a7 V Is the Best-Selling Camera of 2026",
-        "summary": "Major Japanese photography retailer Map Camera has unveiled its list of best-selling cameras of 2026, an eclectic mix of new and old, expensive and affordable. [ Read More ]",
+        "title": "Sony a7 V стала самой продаваемой камерой 2026 года",
+        "summary": "Крупный японский ритейлер фототехники Map Camera опубликовал список самых продаваемых камер 2026 года — эклектичную подборку из новых и старых, дорогих и доступных моделей.",
         "bullets": []
       }
     },
@@ -341,15 +341,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-31",
       "url": "https://petapixel.com/2026/12/31/former-toolmaker-david-bailey-awarded-mbe-for-wildlife-photography/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Former Toolmaker David Bailey Awarded MBE for Wildlife Photography",
         "summary": "Wildlife photographer David Bailey has been awarded a Member of the Order of the British Empire (MBE) in the UK's 2027 New Year Honors list in recognition of his contributions to wildlife photography. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Former Toolmaker David Bailey Awarded MBE for Wildlife Photography",
-        "summary": "Wildlife photographer David Bailey has been awarded a Member of the Order of the British Empire (MBE) in the UK's 2027 New Year Honors list in recognition of his contributions to wildlife photography. [ Read More ]",
+        "title": "Бывший мастер инструментов David Bailey удостоен звания MBE за съемку дикой природы",
+        "summary": "Фотограф дикой природы David Bailey был удостоен звания Member of the Order of the British Empire (MBE) в списке новогодних наград Великобритании 2027 года в знак признания его вклада в фотографию дикой природы.",
         "bullets": []
       }
     },
@@ -360,15 +360,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-31",
       "url": "https://petapixel.com/2026/12/31/gpixels-new-52mp-micro-four-thirds-sensor-could-fix-the-formats-resolution-problem/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Gpixel’s New 52MP Micro Four Thirds Sensor Could Fix the Format’s Resolution Problem",
         "summary": "Chinese image sensor company Gpixel has announced a new 52-megapixel Micro Four Thirds sensor. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Gpixel’s New 52MP Micro Four Thirds Sensor Could Fix the Format’s Resolution Problem",
-        "summary": "Chinese image sensor company Gpixel has announced a new 52-megapixel Micro Four Thirds sensor. [ Read More ]",
+        "title": "Новый 52-мегапиксельный сенсор Micro Four Thirds от Gpixel может решить проблему разрешения формата",
+        "summary": "Китайская компания Gpixel, специализирующаяся на производстве матриц, анонсировала новый 52-мегапиксельный сенсор Micro Four Thirds.",
         "bullets": []
       }
     },
@@ -379,15 +379,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-31",
       "url": "https://petapixel.com/2026/12/31/the-best-of-the-rest-2026-gear-we-love-but-didnt-talk-about/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The Best of the Rest 2026: Gear We Love But Didn’t Talk About",
         "summary": "We see a ton of gear throughout a calendar year here at PetaPixel, and that means we simply can't get to everything. But just because we didn't do full reviews or videos on something doesn't mean we didn't like it. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "The Best of the Rest 2026: Gear We Love But Didn’t Talk About",
-        "summary": "We see a ton of gear throughout a calendar year here at PetaPixel, and that means we simply can't get to everything. But just because we didn't do full reviews or videos on something doesn't mean we didn't like it. [ Read More ]",
+        "title": "The Best of the Rest 2026: техника, которая нам понравилась, но о которой мы не рассказывали",
+        "summary": "За год в PetaPixel мы видим огромное количество техники, и мы просто не можем охватить всё. Но тот факт, что мы не делали полных обзоров или видео о каком-то устройстве, не означает, что оно нам не понравилось.",
         "bullets": []
       }
     },
@@ -398,15 +398,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-31",
       "url": "https://petapixel.com/2026/12/31/legendary-photographer-bill-cunninghams-early-new-york-images-to-go-on-display/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Legendary Photographer Bill Cunningham’s Early New York Images to Go on Display",
         "summary": "An exhibition will showcase images of New York City’s streets and nightlife taken by renowned fashion photographer Bill Cunningham during the early years of his career. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Legendary Photographer Bill Cunningham’s Early New York Images to Go on Display",
-        "summary": "An exhibition will showcase images of New York City’s streets and nightlife taken by renowned fashion photographer Bill Cunningham during the early years of his career. [ Read More ]",
+        "title": "Ранние снимки Нью-Йорка легендарного фотографа Bill Cunningham будут представлены на выставке",
+        "summary": "На выставке будут представлены фотографии улиц и ночной жизни Нью-Йорка, сделанные известным модным фотографом Bill Cunningham в начале его карьеры.",
         "bullets": []
       }
     },
@@ -417,15 +417,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-31",
       "url": "https://petapixel.com/2026/12/31/20-awe-inspiring-winners-from-the-global-lens-photography-awards/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "20 Winners From the Global Lens Photography Awards That You’ll Love",
         "summary": "The winners of the Global Lens Photography Awards have been announced, with Samir Kamat being named Photographer of the Year 2026. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "20 Winners From the Global Lens Photography Awards That You’ll Love",
-        "summary": "The winners of the Global Lens Photography Awards have been announced, with Samir Kamat being named Photographer of the Year 2026. [ Read More ]",
+        "title": "20 победителей Global Lens Photography Awards, которые вам понравятся",
+        "summary": "Объявлены победители Global Lens Photography Awards: Samir Kamat был признан Photographer of the Year 2026.",
         "bullets": []
       }
     },
@@ -436,15 +436,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-31",
       "url": "https://www.dpreview.com/articles/from-paris-to-the-grand-canyon-this-reader-has-photographed-whatever-catches-his-eye-for-66-years/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "From Paris to the Grand Canyon, this reader has photographed whatever catches his eye for 66 years",
         "summary": "Community member BratPix got his start with a Kodak Brownie Flash at age 10. Now he shares the Sony and Nikon gear he carries, from weddings to U.S. national parks.",
         "bullets": []
       },
       "ru": {
-        "title": "From Paris to the Grand Canyon, this reader has photographed whatever catches his eye for 66 years",
-        "summary": "Community member BratPix got his start with a Kodak Brownie Flash at age 10. Now he shares the Sony and Nikon gear he carries, from weddings to U.S. national parks.",
+        "title": "От Парижа до Гранд-Каньона: этот фотограф снимает всё, что ему нравится, на протяжении 66 лет",
+        "summary": "Участник сообщества BratPix начал свой путь с Kodak Brownie Flash в возрасте 10 лет. Теперь он делится техникой Sony и Nikon, которую берет с собой на свадьбы и в национальные парки США.",
         "bullets": []
       }
     },
@@ -455,15 +455,15 @@
       "sourceName": "DPReview",
       "date": "2026-12-31",
       "url": "https://www.dpreview.com/opinion/looking-for-something-to-do-try-watching-a-documentary-about-photography/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Looking for something to do? Try watching a documentary about photography",
         "summary": "Many of our picks are available to watch for free.",
         "bullets": []
       },
       "ru": {
-        "title": "Looking for something to do? Try watching a documentary about photography",
-        "summary": "Many of our picks are available to watch for free.",
+        "title": "Ищете чем заняться? Посмотрите документальный фильм о фотографии",
+        "summary": "Многие из наших рекомендаций доступны для бесплатного просмотра.",
         "bullets": []
       }
     },
@@ -474,15 +474,15 @@
       "sourceName": "CineD",
       "date": "2026-12-31",
       "url": "https://www.cined.com/camera-lab-tests-2026-the-best-the-worst-and-a-16-stop-surprise-focus-check-ep149/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Camera Lab Tests 2026: The Best, the Worst and a 16-Stop Surprise – Focus Check ep149",
         "summary": "Every year, Nino asks Gunther to lab test a new device with a small sensor and a fixed lens, and every year Gunther says no. But this year, he finally said yes, and the DJI Osmo Pocket 4P showed 16 stops above the noise floor. We had never seen that before, not even from the ARRI ALEXA 35. We go through all eleven Lab …",
         "bullets": []
       },
       "ru": {
-        "title": "Camera Lab Tests 2026: The Best, the Worst and a 16-Stop Surprise – Focus Check ep149",
-        "summary": "Every year, Nino asks Gunther to lab test a new device with a small sensor and a fixed lens, and every year Gunther says no. But this year, he finally said yes, and the DJI Osmo Pocket 4P showed 16 stops above the noise floor. We had never seen that before, not even from the ARRI ALEXA 35. We go through all eleven Lab …",
+        "title": "Camera Lab Tests 2026: Лучшее, худшее и сюрприз в 16 стопов — Focus Check ep149",
+        "summary": "Каждый год Nino просит Gunther провести лабораторное тестирование нового устройства с маленьким сенсором и фиксированным объективом, и каждый год Gunther отказывается. Но в этом году он наконец согласился, и DJI Osmo Pocket 4P показала 16 стопов выше уровня шума. Мы никогда не видели такого раньше, даже у ARRI ALEXA 35. Мы разбираем все одиннадцать результатов Lab...",
         "bullets": []
       }
     },
@@ -493,15 +493,15 @@
       "sourceName": "CineD",
       "date": "2026-12-31",
       "url": "https://www.cined.com/insta360-mirrorless-camera-quick-release-lens-mount/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Insta360 Mirrorless Camera Planned With Its Own Quick-Release Lens Mount",
         "summary": "Insta360 is developing its first interchangeable-lens mirrorless camera, together with a matching set of lenses and a quick-release mount of its own design. The plan appears in a Shanghai Stock Exchange filing by parent company Arashi Vision, which describes a very light, entry-level body with in-house sensor stabiliza…",
         "bullets": []
       },
       "ru": {
-        "title": "Insta360 Mirrorless Camera Planned With Its Own Quick-Release Lens Mount",
-        "summary": "Insta360 is developing its first interchangeable-lens mirrorless camera, together with a matching set of lenses and a quick-release mount of its own design. The plan appears in a Shanghai Stock Exchange filing by parent company Arashi Vision, which describes a very light, entry-level body with in-house sensor stabiliza…",
+        "title": "Insta360 планирует выпуск беззеркальной камеры с собственной байонетом быстросъемного крепления",
+        "summary": "Insta360 разрабатывает свою первую беззеркальную камеру с interchangeable-lens, а также соответствующий комплект объективов и байонет быстросъемного крепления собственной разработки. План содержится в документации для Shanghai Stock Exchange от материнской компании Arashi Vision, где описывается очень легкий корпус начального уровня с собственной системой стабилизации сенсора...",
         "bullets": []
       }
     },
@@ -512,15 +512,15 @@
       "sourceName": "CineD",
       "date": "2026-12-31",
       "url": "https://www.cined.com/lumafold-iphone-duo-foldable-two-color-light-app/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "LumaFold Turns the iPhone Duo Into a Foldable Two-Color Light",
         "summary": "LumaFold is a creative light app for the iPhone Duo that gives each half of the folding display its own color and brightness. You fold the phone to aim the light at a small object, then film with a second phone or camera. The app also has animated gradients, and you can now pause them to hold a look. The basic version …",
         "bullets": []
       },
       "ru": {
-        "title": "LumaFold Turns the iPhone Duo Into a Foldable Two-Color Light",
-        "summary": "LumaFold is a creative light app for the iPhone Duo that gives each half of the folding display its own color and brightness. You fold the phone to aim the light at a small object, then film with a second phone or camera. The app also has animated gradients, and you can now pause them to hold a look. The basic version …",
+        "title": "LumaFold превращает iPhone Duo в складной двухцветный светильник",
+        "summary": "LumaFold — это креативное приложение для iPhone Duo, которое позволяет задать отдельный цвет и яркость для каждой половины складного дисплея. Вы складываете телефон, чтобы направить свет на небольшой объект, а затем снимаете его на второй телефон или камеру. В приложении также есть анимированные градиенты, которые теперь можно ставить на паузу, чтобы зафиксировать кадр. Базовая версия...",
         "bullets": []
       }
     },
@@ -531,15 +531,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-31",
       "url": "https://www.newsshooter.com/2026/12/30/panterla-an-open-machine-for-developing-film-at-home/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PanterLA: an open machine for developing film at home",
         "summary": "The PanterLA is an open-source machine that was developed with the sole goal of developing film at home with the best quality, for as little cost as possible. It can process black and white, C-41, E-6, ECN-2, 35 mm, 120 and other formats on JOBO 1500 reels, with tanks up to 5 reels long. Color ... Read more The post Pa…",
         "bullets": []
       },
       "ru": {
-        "title": "PanterLA: an open machine for developing film at home",
-        "summary": "The PanterLA is an open-source machine that was developed with the sole goal of developing film at home with the best quality, for as little cost as possible. It can process black and white, C-41, E-6, ECN-2, 35 mm, 120 and other formats on JOBO 1500 reels, with tanks up to 5 reels long. Color ... Read more The post Pa…",
+        "title": "PanterLA: открытая машина для проявки пленки дома",
+        "summary": "PanterLA — это устройство с открытым исходным кодом, разработанное с единственной целью: обеспечить максимально качественную проявку пленки дома при минимальных затратах. Она способна обрабатывать черно-белую пленку, а также форматы C-41, E-6, ECN-2, 35 mm, 120 и другие на катушках JOBO 1500 с баками длиной до 5 катушек. Цвет...",
         "bullets": []
       }
     },
@@ -550,15 +550,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-31",
       "url": "https://www.newsshooter.com/2026/12/30/sennheiser-profile-2-person-clip-on-wireless-microphone-system-recorder-for-camera-smartphone-2-4-ghz-on-sale-for-159-usd/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Sennheiser Profile 2-Person Clip-On Wireless Microphone System/Recorder for Camera & Smartphone (2.4 GHz) on sale for $159 USD",
         "summary": "You can get the Sennheiser Profile 2-Person Clip-On Wireless Microphone System/Recorder for Camera & Smartphone (2.4 GHz) on sale for $159 USD, which is a discount of $180 USD. Key features The Sennheiser Profile is a two-person wireless microphone system that features 32-bit float “no-clip” backup recording and a char…",
         "bullets": []
       },
       "ru": {
-        "title": "Sennheiser Profile 2-Person Clip-On Wireless Microphone System/Recorder for Camera & Smartphone (2.4 GHz) on sale for $159 USD",
-        "summary": "You can get the Sennheiser Profile 2-Person Clip-On Wireless Microphone System/Recorder for Camera & Smartphone (2.4 GHz) on sale for $159 USD, which is a discount of $180 USD. Key features The Sennheiser Profile is a two-person wireless microphone system that features 32-bit float “no-clip” backup recording and a char…",
+        "title": "Sennheiser Profile 2-Person Clip-On Wireless Microphone System/Recorder для камер и смартфонов (2.4 GHz) продается за $159",
+        "summary": "Вы можете приобрести Sennheiser Profile 2-Person Clip-On Wireless Microphone System/Recorder для камер и смартфонов (2.4 GHz) по акции за $159, что составляет скидку в $180. Ключевые особенности: Sennheiser Profile — это двухканальная беспроводная микрофонная система с функцией резервной записи «no-clip» с поддержкой 32-bit float и...",
         "bullets": []
       }
     },
@@ -569,15 +569,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-31",
       "url": "https://www.newsshooter.com/2026/12/30/save-190-usd-on-the-lexar-1tb-professional-go-usb-3-2-gen-2-portable-ssd/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Save $190 USD on the Lexar 1TB Professional Go USB 3.2 Gen 2 Portable SSD",
         "summary": "You can save $190 USD on the Lexar 1TB Professional Go USB 3.2 Gen 2 Portable SSD and purchase it for $189.99 USD. Key features The 1TB Professional Go USB 3.2 Gen 2 Portable SSD is an innovative, compact drive that plugs directly into your USB-C device and lets you directly capture Apple ProRes 4K ... Read more The po…",
         "bullets": []
       },
       "ru": {
-        "title": "Save $190 USD on the Lexar 1TB Professional Go USB 3.2 Gen 2 Portable SSD",
-        "summary": "You can save $190 USD on the Lexar 1TB Professional Go USB 3.2 Gen 2 Portable SSD and purchase it for $189.99 USD. Key features The 1TB Professional Go USB 3.2 Gen 2 Portable SSD is an innovative, compact drive that plugs directly into your USB-C device and lets you directly capture Apple ProRes 4K ... Read more The po…",
+        "title": "Скидка $190 на портативный SSD Lexar 1TB Professional Go USB 3.2 Gen 2",
+        "summary": "Вы можете сэкономить $190 на портативном SSD Lexar 1TB Professional Go USB 3.2 Gen 2 и приобрести его за $189.99. Ключевые особенности: портативный SSD Lexar 1TB Professional Go USB 3.2 Gen 2 — это инновационный компактный накопитель, который подключается напрямую к вашему устройству с USB-C и позволяет напрямую записывать Apple ProRes 4K...",
         "bullets": []
       }
     },
