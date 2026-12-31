@@ -246,15 +246,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-31",
       "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
         "summary": "A beloved game development resource is in conflict with a vibecoded \"alternative\" made for AI users.",
         "bullets": []
       },
       "ru": {
-        "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
-        "summary": "A beloved game development resource is in conflict with a vibecoded \"alternative\" made for AI users.",
+        "title": "«Это призыв к действию», — заявил создатель Game UI Database после появления сайта-клона на базе ИИ",
+        "summary": "Популярный ресурс для разработчиков игр столкнулся с «альтернативой» в стиле vibecode, созданной для пользователей ИИ.",
         "bullets": []
       }
     },
@@ -2013,15 +2013,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-30",
       "url": "https://petapixel.com/2026/12/30/sony-in-2026-sonys-best-year-in-a-long-time/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Sony in 2026: Sony’s Best Year in a Long Time",
         "summary": "Spoiler alert: Sony had an outstanding 2026. The company released three cameras — two of which are excellent — and five new lenses, most of which are great. There's a lot to get through, so let's dive in. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Sony in 2026: Sony’s Best Year in a Long Time",
-        "summary": "Spoiler alert: Sony had an outstanding 2026. The company released three cameras — two of which are excellent — and five new lenses, most of which are great. There's a lot to get through, so let's dive in. [ Read More ]",
+        "title": "Sony в 2026 году: лучший год компании за долгое время",
+        "summary": "Спойлер: 2026 год выдался для Sony выдающимся. Компания выпустила три камеры — две из которых отличные — и пять новых объективов, большинство из которых великолепны. Нам предстоит многое обсудить, так что давайте приступим.",
         "bullets": []
       }
     },
@@ -2032,15 +2032,15 @@
       "sourceName": "Newsshooter",
       "date": "2026-12-30",
       "url": "https://www.newsshooter.com/2026/12/30/newsshooters-favorite-products-of-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Newsshooter’s Favorite Products of 2026",
         "summary": "Just like every year, 2026 was another busy year for the team at Newsshooter, and we saw plenty of new products being announced and released in 2026. So, what were our favorite products of 2026? Well, Erik and Matt have assembled a list of what most impressed them during 2026. Their picks are personal choices ... Read …",
         "bullets": []
       },
       "ru": {
-        "title": "Newsshooter’s Favorite Products of 2026",
-        "summary": "Just like every year, 2026 was another busy year for the team at Newsshooter, and we saw plenty of new products being announced and released in 2026. So, what were our favorite products of 2026? Well, Erik and Matt have assembled a list of what most impressed them during 2026. Their picks are personal choices ... Read …",
+        "title": "Любимые продукты 2026 года по версии Newsshooter",
+        "summary": "Как и каждый год, 2026-й выдался насыщенным для команды Newsshooter: мы увидели множество анонсов и релизов новых продуктов. Так какие из них стали нашими фаворитами? Erik и Matt составили список того, что впечатлило их больше всего в 2026 году. Их выбор — это личные предпочтения... Читайте далее…",
         "bullets": []
       }
     },
@@ -2051,15 +2051,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-30",
       "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
         "summary": "The mod recreates gig work in Azeroth.",
         "bullets": []
       },
       "ru": {
-        "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
-        "summary": "The mod recreates gig work in Azeroth.",
+        "title": "WoW: мод на такси в стиле Uber дает преимущества платящим игрокам",
+        "summary": "Мод воссоздает систему гиг-работы в Azeroth.",
         "bullets": []
       }
     },
