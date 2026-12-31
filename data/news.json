@@ -588,15 +588,15 @@
       "sourceName": "Rock Paper Shotgun",
       "date": "2026-12-31",
       "url": "https://www.rockpapershotgun.com/the-seventh-rps-christmas-cracker-2026",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The seventh RPS Christmas Cracker 2026",
         "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
         "bullets": []
       },
       "ru": {
-        "title": "The seventh RPS Christmas Cracker 2026",
-        "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
+        "title": "Седьмой RPS Christmas Cracker 2026",
+        "summary": "В этих странных сумерках между Рождеством и следующим звездным путешествием RPS treehouse спешно замышляет недоброе. Перья скрежещут, а пергаменты разлетаются, пока его паникующие обитатели сворачивают свои взрывчатые гамбиты: Christmas Crackers. Последний отчаянный шанс в этом году быть смешными. Время насладиться вашей прекрасной шуткой! Читайте далее",
         "bullets": []
       }
     },
@@ -607,15 +607,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-31",
       "url": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026",
         "summary": "We do the weird stuff.",
         "bullets": []
       },
       "ru": {
-        "title": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026",
-        "summary": "We do the weird stuff.",
+        "title": "Топ-10 игр 2026 года от инди-фаната PC Gamer Jody Macgregor",
+        "summary": "Мы делаем странные вещи.",
         "bullets": []
       }
     },
@@ -626,15 +626,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-31",
       "url": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers",
         "summary": "There's no sugar-coating it, 2026 has been a tough one for PC gaming hardware and most especially PC gamers. But there have been some outstanding hardware releases over the past 12 months.",
         "bullets": []
       },
       "ru": {
-        "title": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers",
-        "summary": "There's no sugar-coating it, 2026 has been a tough one for PC gaming hardware and most especially PC gamers. But there have been some outstanding hardware releases over the past 12 months.",
+        "title": "PC Gamer Hardware Awards 2026: Лучшее оборудование в непростой год для PC-геймеров",
+        "summary": "Без прикрас: 2026 год выдался сложным для игрового оборудования и, в особенности, для самих PC-геймеров. Тем не менее, за последние 12 месяцев вышло несколько выдающихся новинок.",
         "bullets": []
       }
     },
@@ -645,15 +645,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-31",
       "url": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Stalker 2's next chapter teased in cryptic New Year video pointing to 2027",
         "summary": "GSC Game World has released a cryptic New Year teaser for Stalker 2: Heart of Chornobyl , offering a glimpse of the game's next chapter. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Stalker 2's next chapter teased in cryptic New Year video pointing to 2027",
-        "summary": "GSC Game World has released a cryptic New Year teaser for Stalker 2: Heart of Chornobyl , offering a glimpse of the game's next chapter. Read more",
+        "title": "В загадочном новогоднем видео намекнули на следующую главу Stalker 2, указывая на 2027 год",
+        "summary": "GSC Game World выпустила загадочный новогодний тизер Stalker 2: Heart of Chornobyl, в котором можно увидеть фрагменты следующей главы игры. Подробнее",
         "bullets": []
       }
     },
@@ -664,15 +664,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-31",
       "url": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Warren Spector's Thick as Thieves goes open source now that development has ended",
         "summary": "Warren Spector's stealth heist game Thick as Thieves has gone open source now developer OtherSide Entertainment has ended active development. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Warren Spector's Thick as Thieves goes open source now that development has ended",
-        "summary": "Warren Spector's stealth heist game Thick as Thieves has gone open source now developer OtherSide Entertainment has ended active development. Read more",
+        "title": "Игра Thick as Thieves от Warren Spector стала open source после завершения разработки",
+        "summary": "Стелс-экшен Thick as Thieves от Warren Spector перешел в open source, так как студия OtherSide Entertainment прекратила активную разработку игры. Подробнее",
         "bullets": []
       }
     },
@@ -683,15 +683,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-31",
       "url": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
         "summary": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG prototype on his own using AI and Unreal Engine. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
-        "summary": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG prototype on his own using AI and Unreal Engine. Read more",
+        "title": "Daniel Vávra, режиссер Kingdom Come: Deliverance 2, создает собственную RPG в открытом мире с помощью ИИ",
+        "summary": "Daniel Vávra, режиссер Kingdom Come: Deliverance 2, самостоятельно разрабатывает прототип RPG в открытом мире, используя ИИ и Unreal Engine. Подробнее",
         "bullets": []
       }
     },
