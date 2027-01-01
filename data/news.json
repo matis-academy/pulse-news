@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:24:07Z",
+  "updated_at": "2027-01-01T12:47:53Z",
   "sources": [
     {
       "id": "rss-google-ai",
@@ -220,6 +220,348 @@
     }
   ],
   "articles": [
+    {
+      "id": "rss-74b96f1d9bc6",
+      "category": "skills",
+      "sourceId": "rss-hermes",
+      "sourceName": "NousResearch / Hermes Agent",
+      "date": "2027-01-01",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20270101T064715Z-v1.1.2",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Hermes Agent canary canary.20270101T064715Z-v1.1.2",
+        "summary": "Hermes Agent v1.1.2+canary.20270101T064715Z (canary.20270101T064715Z-v1.1.2) Release Date: January 01, 2027 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updat…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Hermes Agent canary canary.20270101T064715Z-v1.1.2",
+        "summary": "Hermes Agent v1.1.2+canary.20270101T064715Z (canary.20270101T064715Z-v1.1.2) Release Date: January 01, 2027 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updat…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-8f3e3dad55aa",
+      "category": "photo_video",
+      "sourceId": "rss-cined",
+      "sourceName": "CineD",
+      "date": "2027-01-01",
+      "url": "https://www.cined.com/edit-room-vs-editroom-free-video-editors-premiere-final-cut-pro/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Edit Room vs. Editroom – Can Two Free Video Editors Challenge Premiere?",
+        "summary": "Two developers, two new apps, and almost the same name. Edit Room by Yoav Levavi and Editroom by Robbie Tilton are both made for Macs with Apple silicon, both cost nothing at the moment, and both let an AI assistant like Claude work directly on your timeline. So which free video editor fits which kind of work? And shou…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Edit Room vs. Editroom – Can Two Free Video Editors Challenge Premiere?",
+        "summary": "Two developers, two new apps, and almost the same name. Edit Room by Yoav Levavi and Editroom by Robbie Tilton are both made for Macs with Apple silicon, both cost nothing at the moment, and both let an AI assistant like Claude work directly on your timeline. So which free video editor fits which kind of work? And shou…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-66539666ea92",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2027-01-01",
+      "url": "https://www.newsshooter.com/2026/12/31/3d-film-parts-tilta-nucleus-m2-hand-unit-ergo-grip/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "3D Film Parts Tilta Nucleus M2 hand unit ergo grip",
+        "summary": "The 3D Film Parts Tilta Nucleus M2 hand unit ergo grip bolts on to the back using the unit’s own screw points. It features a soft, textured pad shaped for your hand and an accessory mount on the top. It looks to be a good solution, considering the Tilta Nucleus M2 hand unit isn’t the ... Read more The post 3D Film Part…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "3D Film Parts Tilta Nucleus M2 hand unit ergo grip",
+        "summary": "The 3D Film Parts Tilta Nucleus M2 hand unit ergo grip bolts on to the back using the unit’s own screw points. It features a soft, textured pad shaped for your hand and an accessory mount on the top. It looks to be a good solution, considering the Tilta Nucleus M2 hand unit isn’t the ... Read more The post 3D Film Part…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-2ef4935ba90d",
+      "category": "photo_video",
+      "sourceId": "rss-newsshooter",
+      "sourceName": "Newsshooter",
+      "date": "2027-01-01",
+      "url": "https://www.newsshooter.com/2026/12/31/typhoon-diy-digital-cinema-camera/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "TYPHOON DIY digital cinema camera",
+        "summary": "TYPHOON is a DIY digital cinema camera in a 3D-printed body that utilizes a Raspberry Pi 5 and a Sony IMX585 sensor (1/1.2”) on a StarlightEye board. Italian production company Disgrazia has shared some examples of the off-the-shelf camera build on their social media channels. It is capable of capturing 4K 12-bit Cinem…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "TYPHOON DIY digital cinema camera",
+        "summary": "TYPHOON is a DIY digital cinema camera in a 3D-printed body that utilizes a Raspberry Pi 5 and a Sony IMX585 sensor (1/1.2”) on a StarlightEye board. Italian production company Disgrazia has shared some examples of the off-the-shelf camera build on their social media channels. It is capable of capturing 4K 12-bit Cinem…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-8c59a0453d4d",
+      "category": "games",
+      "sourceId": "rss-rps",
+      "sourceName": "Rock Paper Shotgun",
+      "date": "2027-01-01",
+      "url": "https://www.rockpapershotgun.com/the-final-rps-christmas-cracker-2026",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "The final RPS Christmas Cracker 2026",
+        "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
+        "bullets": []
+      },
+      "ru": {
+        "title": "The final RPS Christmas Cracker 2026",
+        "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-7dc18af87b3d",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2027-01-01",
+      "url": "https://habr.com/ru/articles/1127412/?utm_campaign=1127412&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "43 билета по матану, или как я превратил Raspberry Pi в семейный сервер ИИ-агентов",
+        "summary": "Моя дочь учится на первом курсе в университете. До недавнего времени ИИшка в виде чата вполне справлялась со всеми её запросами о помощи. Но в последнее время всё чаще стали появляться задачи, требующие уже полноценных агентов. Например, загнать в нейронку сорок три билета по матану и попросить по каждому билету сделат…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "43 билета по матану, или как я превратил Raspberry Pi в семейный сервер ИИ-агентов",
+        "summary": "Моя дочь учится на первом курсе в университете. До недавнего времени ИИшка в виде чата вполне справлялась со всеми её запросами о помощи. Но в последнее время всё чаще стали появляться задачи, требующие уже полноценных агентов. Например, загнать в нейронку сорок три билета по матану и попросить по каждому билету сделат…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-c1df3bef1c26",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2027-01-01",
+      "url": "https://habr.com/ru/articles/1127400/?utm_campaign=1127400&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Claude AI помог вернуть к жизни Linux на рабочих станциях Sun Microsystems конца 1980-х годов",
+        "summary": "В этом году ядро ​​Linux лишилось поддержки многих устаревших аппаратных платформ. Однако в сфере поддержки «винтажного» оборудования для Linux есть исключение — архитектура Motorola 68 000 (m68k), работа над которой продолжается. Благодаря помощи ИИ и больших языковых моделей, в том числе Claude, поддержку рабочих ста…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Claude AI помог вернуть к жизни Linux на рабочих станциях Sun Microsystems конца 1980-х годов",
+        "summary": "В этом году ядро ​​Linux лишилось поддержки многих устаревших аппаратных платформ. Однако в сфере поддержки «винтажного» оборудования для Linux есть исключение — архитектура Motorola 68 000 (m68k), работа над которой продолжается. Благодаря помощи ИИ и больших языковых моделей, в том числе Claude, поддержку рабочих ста…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-1c4f66572dfc",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2027-01-01",
+      "url": "https://habr.com/ru/companies/bothub/articles/1127398/?utm_campaign=1127398&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Принципы Loop Enginering: построение стабильных агентских циклов",
+        "summary": "Возьмите обычный агентный цикл — этак строк тридцать на каком-нибудь Python. Цикл while True , вызов модели, два-три инструмента, всё как у людей! На демо он безупречен, как слеза младенца. Всего пять шагов, нужный файл найден, отчёт собран - все довольны. Но попробуйте дать ему настоящую работу. Может быть, рефактор н…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Принципы Loop Enginering: построение стабильных агентских циклов",
+        "summary": "Возьмите обычный агентный цикл — этак строк тридцать на каком-нибудь Python. Цикл while True , вызов модели, два-три инструмента, всё как у людей! На демо он безупречен, как слеза младенца. Всего пять шагов, нужный файл найден, отчёт собран - все довольны. Но попробуйте дать ему настоящую работу. Может быть, рефактор н…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-1554c309a151",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2027-01-01",
+      "url": "https://habr.com/ru/articles/1127378/?utm_campaign=1127378&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Модульная архитектура, за которой следит агент",
+        "summary": "Архитектура традиционно остаётся одной из самых сложных сторон разработки, отсюда и такое количество паттернов и подходов к ней. Flutter, с которым я работаю больше всего, здесь не исключение. К тому же фреймворк довольно молодой, и хороших материалов по организации проекта для него немного, а по модульной структуре и …",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Модульная архитектура, за которой следит агент",
+        "summary": "Архитектура традиционно остаётся одной из самых сложных сторон разработки, отсюда и такое количество паттернов и подходов к ней. Flutter, с которым я работаю больше всего, здесь не исключение. К тому же фреймворк довольно молодой, и хороших материалов по организации проекта для него немного, а по модульной структуре и …",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-63813a44c65f",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2027-01-01",
+      "url": "https://habr.com/ru/articles/1127370/?utm_campaign=1127370&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "SpaceX представили Grok 5: модель обошла Claude Opus 5.6 и Fable 5.2",
+        "summary": "SpaceX представили Grok 5 . На задачах по программированию в CodeBench 4.1 модель набрала 67,5% против 67,7% у GPT-6.3 Astra. При этом средняя стоимость задачи составила $8,25 у Grok и $11,36 у GPT. Ещё пару дней назад команда тестировала Grok 4.8. По словам Илона Маска , на части внутренних инженерных задач Tesla и Sp…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "SpaceX представили Grok 5: модель обошла Claude Opus 5.6 и Fable 5.2",
+        "summary": "SpaceX представили Grok 5 . На задачах по программированию в CodeBench 4.1 модель набрала 67,5% против 67,7% у GPT-6.3 Astra. При этом средняя стоимость задачи составила $8,25 у Grok и $11,36 у GPT. Ещё пару дней назад команда тестировала Grok 4.8. По словам Илона Маска , на части внутренних инженерных задач Tesla и Sp…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-43b8543dc761",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2027-01-01",
+      "url": "https://habr.com/ru/articles/1127348/?utm_campaign=1127348&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Как я запустил модель весом 32 ГБ на Mac с 16 ГБ памяти и получил 40 токенов в секунду",
+        "summary": "Первая версия нашего движка за 50 секунд могла прочитать примерно 12 тысяч токенов или написать пятнадцать. На следующий день та же модель на том же маке писала код на Python со скоростью около 40 токенов в секунду. Причём в одном из опытов мы ускорили генерацию кода на 21%, поручив видеокарте выполнить вычисления, рез…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Как я запустил модель весом 32 ГБ на Mac с 16 ГБ памяти и получил 40 токенов в секунду",
+        "summary": "Первая версия нашего движка за 50 секунд могла прочитать примерно 12 тысяч токенов или написать пятнадцать. На следующий день та же модель на том же маке писала код на Python со скоростью около 40 токенов в секунду. Причём в одном из опытов мы ускорили генерацию кода на 21%, поручив видеокарте выполнить вычисления, рез…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-920b96f39b3c",
+      "category": "practice",
+      "sourceId": "rss-habr-ml",
+      "sourceName": "Habr (тег: ML)",
+      "date": "2027-01-01",
+      "url": "https://habr.com/ru/articles/1116578/?utm_campaign=1116578&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Цифровые двойники, стиральная машина и реальный завод: зачем производству классическая математика",
+        "summary": "Последнее время очень много внимания уделяется \"Heavy Digital\" и цифровизации производства в целом. Эта тема стала по-настоящему популярной, однако на практике между громкими заявлениями и реальным положением дел всё ещё остаётся заметный разрыв. Всё-таки в производственных процессах по-прежнему хватает непрозрачных уч…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Цифровые двойники, стиральная машина и реальный завод: зачем производству классическая математика",
+        "summary": "Последнее время очень много внимания уделяется \"Heavy Digital\" и цифровизации производства в целом. Эта тема стала по-настоящему популярной, однако на практике между громкими заявлениями и реальным положением дел всё ещё остаётся заметный разрыв. Всё-таки в производственных процессах по-прежнему хватает непрозрачных уч…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-73c3be38f776",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2027-01-01",
+      "url": "https://vc.ru/ai/3368297-budushchee-ii-prognozy-uchenyh-o-razvitii-tekhnologiy?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Каким будет ИИ в 2027 году: взгляд ученых",
+        "summary": "Что ждёт ИИ (и нас) в новом году? Своими прогнозами уже делились технологические гиганты, инвесторы и бизнес-аналитики. Интересно, каким видят будущее ИИ учёные? Некоторые их прогнозы заставляют по-новому взглянуть на привычные представления о технологическом прогрессе.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Каким будет ИИ в 2027 году: взгляд ученых",
+        "summary": "Что ждёт ИИ (и нас) в новом году? Своими прогнозами уже делились технологические гиганты, инвесторы и бизнес-аналитики. Интересно, каким видят будущее ИИ учёные? Некоторые их прогнозы заставляют по-новому взглянуть на привычные представления о технологическом прогрессе.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-288cad91ece8",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2027-01-01",
+      "url": "https://vc.ru/dev/3368093-desyat-populyarnykh-proyektov-s-github?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "10 проектов с GitHub, которые взорвали интернет в 2026 году",
+        "summary": "ИИ, который самостоятельно проводит научные эксперименты, генерация видео с помощью HTML, собственная база данных с нуля и агент, который научился говорить как пещерный человек ради экономии токенов.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "10 проектов с GitHub, которые взорвали интернет в 2026 году",
+        "summary": "ИИ, который самостоятельно проводит научные эксперименты, генерация видео с помощью HTML, собственная база данных с нуля и агент, который научился говорить как пещерный человек ради экономии токенов.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-58efd0f9f623",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2027-01-01",
+      "url": "https://vc.ru/ai/3368034-sozdanie-ai-operatora-i-admin-paneli-dlya-biznesa?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Сделать AI-оператора оказалось проще, чем объяснить его предпринимателю",
+        "summary": "AI-оператор у меня уже создан. Но на этом работа не кончается: человеку, который получит инструмент, надо понимать, что с ним делать. Сейчас я проектирую админ-панель, где это понятно без инструкции. Это прототип в разработке, не готовый продукт.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Сделать AI-оператора оказалось проще, чем объяснить его предпринимателю",
+        "summary": "AI-оператор у меня уже создан. Но на этом работа не кончается: человеку, который получит инструмент, надо понимать, что с ним делать. Сейчас я проектирую админ-панель, где это понятно без инструкции. Это прототип в разработке, не готовый продукт.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-4f731323aa74",
+      "category": "practice",
+      "sourceId": "rss-vc-neuro",
+      "sourceName": "vc.ru (тег: нейросети)",
+      "date": "2027-01-01",
+      "url": "https://vc.ru/id1456499/3368253-ii-i-ego-primenenie-v-robototehnike-vazhnye-aspekty?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "ИИ хорошо, но важнее его применение",
+        "summary": "ИИ пузырь в Китает сдулся недели назад, на очереди сдувание производства роботов-гуманоидов. Об этом уже говорят эксперты.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "ИИ хорошо, но важнее его применение",
+        "summary": "ИИ пузырь в Китает сдулся недели назад, на очереди сдувание производства роботов-гуманоидов. Об этом уже говорят эксперты.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-babee41d51b5",
+      "category": "skills",
+      "sourceId": "rss-habr-agents",
+      "sourceName": "Habr (тег: ИИ-агенты)",
+      "date": "2027-01-01",
+      "url": "https://habr.com/ru/articles/1127412/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127412",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "43 билета по матану, или как я превратил Raspberry Pi в семейный сервер ИИ-агентов",
+        "summary": "Моя дочь учится на первом курсе в университете. До недавнего времени ИИшка в виде чата вполне справлялась со всеми её запросами о помощи. Но в последнее время всё чаще стали появляться задачи, требующие уже полноценных агентов. Например, загнать в нейронку сорок три билета по матану и попросить по каждому билету сделат…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "43 билета по матану, или как я превратил Raspberry Pi в семейный сервер ИИ-агентов",
+        "summary": "Моя дочь учится на первом курсе в университете. До недавнего времени ИИшка в виде чата вполне справлялась со всеми её запросами о помощи. Но в последнее время всё чаще стали появляться задачи, требующие уже полноценных агентов. Например, загнать в нейронку сорок три билета по матану и попросить по каждому билету сделат…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a81b5386d8f3",
+      "category": "ai",
+      "sourceId": "rss-habr-neuro",
+      "sourceName": "Habr (тег: нейросети)",
+      "date": "2027-01-01",
+      "url": "https://habr.com/ru/articles/1127370/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127370",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "SpaceX представили Grok 5: модель обошла Claude Opus 5.6 и Fable 5.2",
+        "summary": "SpaceX представили Grok 5 . На задачах по программированию в CodeBench 4.1 модель набрала 67,5% против 67,7% у GPT-6.3 Astra. При этом средняя стоимость задачи составила $8,25 у Grok и $11,36 у GPT. Ещё пару дней назад команда тестировала Grok 4.8. По словам Илона Маска , на части внутренних инженерных задач Tesla и Sp…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "SpaceX представили Grok 5: модель обошла Claude Opus 5.6 и Fable 5.2",
+        "summary": "SpaceX представили Grok 5 . На задачах по программированию в CodeBench 4.1 модель набрала 67,5% против 67,7% у GPT-6.3 Astra. При этом средняя стоимость задачи составила $8,25 у Grok и $11,36 у GPT. Ещё пару дней назад команда тестировала Grok 4.8. По словам Илона Маска , на части внутренних инженерных задач Tesla и Sp…",
+        "bullets": []
+      }
+    },
     {
       "id": "rss-c94647025ab6",
       "category": "practice",
@@ -5575,348 +5917,6 @@
       "ru": {
         "title": "Как я создал сайт для ИИ, а не для людей",
         "summary": "Привет, Хабр! Многие, наверное, из здесь присутствующих любят нейросети, и все знают, что сейчас тренд оптимизировать сайты под нейросети. Но никто не делает сайты для самих нейросетей. В этой статье я решил рассказать, как я создал продуктовую категорию для рынка Беларуси, используя все свои знания о работе поисковых …",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-70c5b6ee65bc",
-      "category": "practice",
-      "sourceId": "rss-habr-ml",
-      "sourceName": "Habr (тег: ML)",
-      "date": "2026-12-28",
-      "url": "https://habr.com/ru/articles/1125872/?utm_campaign=1125872&utm_source=habrahabr&utm_medium=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Домашняя генерация на Qwen4: ~23 ток/с. Рабочее место за 6 368 рублей",
-        "summary": "Вместо вступления Куплено на Авито: Материнка Tyan S2932 с двумя CPU Opteron и 64 гб DDR2 - 3 868 руб. P104-100 8 гб, это майнинговая GTX 1070 - 2 500 руб. Итого: 6 368 руб. На Хабре постоянно выходят статьи про локальные нейросети. Почти всегда там рассказывают про барское железо, которое стоит конь и ждать его тоже к…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Домашняя генерация на Qwen4: ~23 ток/с. Рабочее место за 6 368 рублей",
-        "summary": "Вместо вступления Куплено на Авито: Материнка Tyan S2932 с двумя CPU Opteron и 64 гб DDR2 - 3 868 руб. P104-100 8 гб, это майнинговая GTX 1070 - 2 500 руб. Итого: 6 368 руб. На Хабре постоянно выходят статьи про локальные нейросети. Почти всегда там рассказывают про барское железо, которое стоит конь и ждать его тоже к…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-9d088076dc85",
-      "category": "practice",
-      "sourceId": "rss-vc-ai",
-      "sourceName": "vc.ru (тег: AI)",
-      "date": "2026-12-28",
-      "url": "https://vc.ru/ai/3357938-tsifrovoe-gosudarstvo-otchet-metr-po-anthropic?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Цифровое государство в чёрном ящике: как отчёт METR по Anthropic подтвердил три системных бага из хроники TLLGeek",
-        "summary": "Пока ИТ-индустрия обсуждает праздничные прогнозы главы Figma Дилана Филда о катастрофах 2027 года и призывы Сэма Альтмана создать федеральное агентство по контролю за ИИ, некоммерческая организация METR опубликовала сухой аудит внутренней инфраструктуры Anthropic.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Цифровое государство в чёрном ящике: как отчёт METR по Anthropic подтвердил три системных бага из хроники TLLGeek",
-        "summary": "Пока ИТ-индустрия обсуждает праздничные прогнозы главы Figma Дилана Филда о катастрофах 2027 года и призывы Сэма Альтмана создать федеральное агентство по контролю за ИИ, некоммерческая организация METR опубликовала сухой аудит внутренней инфраструктуры Anthropic.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-b2042e727b3d",
-      "category": "practice",
-      "sourceId": "rss-vc-neuro",
-      "sourceName": "vc.ru (тег: нейросети)",
-      "date": "2026-12-28",
-      "url": "https://vc.ru/media/3358575-sozdanie-muzyki-s-neyrosetyu?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "«Нейросеть всё сделала за тебя!» — развенчиваю мифы и показываю полную кухню создания моих треков: от записи живого голоса и работы в Suno до мастеринга в AudioLab",
-        "summary": "Привет, мои хорошие! ☕🎶 Сегодня хочу затронуть тему, с которой сталкивается каждый современный артист, работающий с новыми технологиями.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "«Нейросеть всё сделала за тебя!» — развенчиваю мифы и показываю полную кухню создания моих треков: от записи живого голоса и работы в Suno до мастеринга в AudioLab",
-        "summary": "Привет, мои хорошие! ☕🎶 Сегодня хочу затронуть тему, с которой сталкивается каждый современный артист, работающий с новыми технологиями.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-c4d15f9e3311",
-      "category": "practice",
-      "sourceId": "rss-vc-neuro",
-      "sourceName": "vc.ru (тег: нейросети)",
-      "date": "2026-12-28",
-      "url": "https://vc.ru/ai/3358522-sozdanie-klipov-s-neyrosetyami?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Как я создаю клипы для своих песен с помощью нейросетей бесплатно: полный разбор от идеи и сценария до финального монтажа в CapCut",
-        "summary": "Доброе утро, мои родные! ☕✨ Как ваше настроение? Наливайте большую кружку любимого кофе или ароматного чая, устраивайтесь поудобнее — сегодня я подготовила для вас не просто утренний привет, а настоящее погружение в закулисье моего творчества.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Как я создаю клипы для своих песен с помощью нейросетей бесплатно: полный разбор от идеи и сценария до финального монтажа в CapCut",
-        "summary": "Доброе утро, мои родные! ☕✨ Как ваше настроение? Наливайте большую кружку любимого кофе или ароматного чая, устраивайтесь поудобнее — сегодня я подготовила для вас не просто утренний привет, а настоящее погружение в закулисье моего творчества.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-efbd95361165",
-      "category": "practice",
-      "sourceId": "rss-vc-neuro",
-      "sourceName": "vc.ru (тег: нейросети)",
-      "date": "2026-12-28",
-      "url": "https://vc.ru/id5321842/3358278-priklyuchata-itogi-i-malenkie-pobedy?from=rss",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "«Приключата». Итоги и наши маленькие победы 2026 года",
-        "summary": "Вот и подходит к концу 2026 год…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "«Приключата». Итоги и наши маленькие победы 2026 года",
-        "summary": "Вот и подходит к концу 2026 год…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-95a4c3e594b7",
-      "category": "practice",
-      "sourceId": "rss-habr-claude",
-      "sourceName": "Habr (тег: Claude)",
-      "date": "2026-12-28",
-      "url": "https://habr.com/ru/articles/1125878/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125878",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Opus рисует по моей дизайн-системе и все равно промахивается. Разбор на живом SaaS",
-        "summary": "У Opus были токены, сетка, кнопки и файл с правилами. Он все прочитал, все соблюл и вынес на самый верх «Все пять нейросетей работают». Почему пять, не знает никто. Показываю на экранах живого SaaS, где Claude промахнулся, что я просил переделать и почему дизайн-система от этого не спасает. Читать далее",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Opus рисует по моей дизайн-системе и все равно промахивается. Разбор на живом SaaS",
-        "summary": "У Opus были токены, сетка, кнопки и файл с правилами. Он все прочитал, все соблюл и вынес на самый верх «Все пять нейросетей работают». Почему пять, не знает никто. Показываю на экранах живого SaaS, где Claude промахнулся, что я просил переделать и почему дизайн-система от этого не спасает. Читать далее",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-ec85690d4499",
-      "category": "skills",
-      "sourceId": "rss-habr-agents",
-      "sourceName": "Habr (тег: ИИ-агенты)",
-      "date": "2026-12-28",
-      "url": "https://habr.com/ru/companies/psb/articles/1125374/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125374",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "ИИ в реальной разработке: от собственного агента до продакшена – итоги «Нейродня»",
-        "summary": "Как написать собственного ИИ-агента для VS Code? Можно ли разработать полноценный сервис с помощью LLM? Почему одного защитного фильтра недостаточно для безопасности агентных систем и как построить умный поиск на PostgreSQL? 28 ноября мы провели в Ярославле конференцию «Нейродень: ИИ, тренды, нетворкинг» , которая объе…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "ИИ в реальной разработке: от собственного агента до продакшена – итоги «Нейродня»",
-        "summary": "Как написать собственного ИИ-агента для VS Code? Можно ли разработать полноценный сервис с помощью LLM? Почему одного защитного фильтра недостаточно для безопасности агентных систем и как построить умный поиск на PostgreSQL? 28 ноября мы провели в Ярославле конференцию «Нейродень: ИИ, тренды, нетворкинг» , которая объе…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-59dbda163efa",
-      "category": "ai",
-      "sourceId": "rss-habr-neuro",
-      "sourceName": "Habr (тег: нейросети)",
-      "date": "2026-12-28",
-      "url": "https://habr.com/ru/articles/1125770/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125770",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Перестаньте мне отправлять письма, написанные ChatGPT. Я все равно отправлю их в ChatGPT",
-        "summary": "Сизиф толкает камень, я толкаю токены. С тех пор как на моей работе появился ChatGPT, мне все чаще стали присылать сгенерированные сообщения, ставить сгенерированные таски, проводить созвоны по сгенерированной повестке и требовать отчеты, которые тоже, ВИДИМО, предполагается генерировать. И закрывать все это надо на не…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Перестаньте мне отправлять письма, написанные ChatGPT. Я все равно отправлю их в ChatGPT",
-        "summary": "Сизиф толкает камень, я толкаю токены. С тех пор как на моей работе появился ChatGPT, мне все чаще стали присылать сгенерированные сообщения, ставить сгенерированные таски, проводить созвоны по сгенерированной повестке и требовать отчеты, которые тоже, ВИДИМО, предполагается генерировать. И закрывать все это надо на не…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-0958d71712c9",
-      "category": "ai",
-      "sourceId": "rss-habr-neuro",
-      "sourceName": "Habr (тег: нейросети)",
-      "date": "2026-12-28",
-      "url": "https://habr.com/ru/companies/ddosguard/articles/1125142/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125142",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Итоги года-2026 в нашем блоге",
-        "summary": "Дорогие читатели и подписчики нашего блога! Спасибо, что были с нами весь этот год, и поздравляем вас с наступающими новогодними праздниками. Поделимся некоторыми итогами корпоративного блога DDoS-Guard за 2026-й год (вы читали нас в полтора раза активнее, чем в прошлом году, а количество подписчиков и вовсе выросло в …",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Итоги года-2026 в нашем блоге",
-        "summary": "Дорогие читатели и подписчики нашего блога! Спасибо, что были с нами весь этот год, и поздравляем вас с наступающими новогодними праздниками. Поделимся некоторыми итогами корпоративного блога DDoS-Guard за 2026-й год (вы читали нас в полтора раза активнее, чем в прошлом году, а количество подписчиков и вовсе выросло в …",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-4489be778a72",
-      "category": "ai",
-      "sourceId": "rss-google-ai",
-      "sourceName": "Google AI Blog",
-      "date": "2026-12-28",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "6 ways to stick to your 2027 resolutions with Search",
-        "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "6 способов достичь своих целей в 2027 году с помощью Search",
-        "summary": "Узнайте, как AI Mode, Search Live, Personal Intelligence и Google Flights помогут вам выполнить новогодние обещания в 2027 году.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-15b7a4e9afca",
-      "category": "practice",
-      "sourceId": "rss-verge-ai",
-      "sourceName": "The Verge AI",
-      "date": "2026-12-28",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-        "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\"…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Trump отказывается подписывать законопроект ужесточения экспортного контроля ИИ, но позволит ему стать законом",
-        "summary": "Президент Donald Trump заявил, что не подпишет законопроект об экспортном контроле, ограничивающий доступ Китая к продвинутым ИИ-чипам, но позволит ему вступить в силу, как ранее сообщило CNBC. В посте в Truth Social в воскресенье Trump написал, что новое законодательство является «ошибочным» и нанесет «серьезный ущерб нашим отношениям с Китаем».",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-a99654489733",
-      "category": "practice",
-      "sourceId": "rss-verge-ai",
-      "sourceName": "The Verge AI",
-      "date": "2026-12-28",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "I’m ready to hand my inbox over to AI",
-        "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Я готов доверить свою почту ИИ",
-        "summary": "Я больше не хочу заглядывать в свой почтовый ящик. Я удаляю письма, а они тут же появляются на следующий день. Я отписываюсь от рассылки, и каким-то образом меня снова подписывают. Управление почтой — это рутина, которая редко того стоит. Но я думаю, время пришло [...]",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-a3eccef9ebcf",
-      "category": "skills",
-      "sourceId": "rss-hermes",
-      "sourceName": "NousResearch / Hermes Agent",
-      "date": "2026-12-28",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T065539Z-v1.1.2",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Hermes Agent canary canary.20261228T065539Z-v1.1.2",
-        "summary": "Hermes Agent v1.1.2+canary.20261228T065539Z (canary.20261228T065539Z-v1.1.2) Release Date: December 28, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and upda…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Выход Hermes Agent canary canary.20261228T065539Z-v1.1.2",
-        "summary": "Дата выхода Hermes Agent v1.1.2+canary.20261228T065539Z (canary.20261228T065539Z-v1.1.2): 28 декабря 2026 года. Скачать для Hermes Desktop: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления)",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-f02b72afedb9",
-      "category": "github",
-      "sourceId": "rss-github-blog",
-      "sourceName": "GitHub Blog",
-      "date": "2026-12-28",
-      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-        "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Реинжиниринг DNS в GitHub: создание более простого и отказоустойчивого стека",
-        "summary": "Когда в GitHub возникали сбои внутреннего DNS-запроса, определение первопричины не всегда было простым процессом. Проблема могла быть в резолвере, авторитетном DNS-сервере или системе синхронизации записей. Пост Re-architecting GitHub’s DNS: Building a simpler, more resilient stack впервые появился в The GitHub Blog.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-d4c3a5102dc4",
-      "category": "photo_video",
-      "sourceId": "rss-petapixel",
-      "sourceName": "PetaPixel",
-      "date": "2026-12-28",
-      "url": "https://petapixel.com/2026/12/28/fcc-finalizes-import-and-sales-ban-on-rebranded-dji-products-including-xtra/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "FCC Finalizes Import and Sales Ban On Rebranded DJI Products, Including Xtra",
-        "summary": "The FCC has finalized restrictions on importing and marketing previously authorized cameras and drones it identifies as rebranded DJI products, giving affected companies and retailers 60 days to comply. [ Read More ]",
-        "bullets": []
-      },
-      "ru": {
-        "title": "FCC вводит запрет на импорт и продажу ребрендинговых продуктов DJI, включая Xtra",
-        "summary": "FCC утвердила ограничения на импорт и маркетинг ранее разрешенных камер и дронов, которые были идентифицированы как ребрендинговые продукты DJI. Затронутым компаниям и ритейлерам дано 60 дней на приведение деятельности в соответствие с новыми правилами.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-7ebc7c7e5796",
-      "category": "photo_video",
-      "sourceId": "rss-petapixel",
-      "sourceName": "PetaPixel",
-      "date": "2026-12-28",
-      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound From a Vinyl Record",
-        "summary": "Even in the digital age, vinyl records remain a popular, analog way to enjoy music. Listeners value their tactility and warm sound—there's just something genuinely enjoyable about putting on a record. Now, a researcher has used an iPhone camera and AI to reproduce the sound of a vinyl record from pixel data. [ Read Mor…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Исследователь использовал камеру iPhone и ИИ для реконструкции звука виниловой пластинки",
-        "summary": "Даже в цифровую эпоху виниловые пластинки остаются популярным аналоговым способом прослушивания музыки. Слушатели ценят их тактильность и теплое звучание — в процессе проигрывания пластинки есть нечто по-настоящему приятное. Теперь исследователь использовал камеру iPhone и ИИ, чтобы воспроизвести звук виниловой пластинки на основе данных пикселей.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-211c4f338114",
-      "category": "photo_video",
-      "sourceId": "rss-petapixel",
-      "sourceName": "PetaPixel",
-      "date": "2026-12-28",
-      "url": "https://petapixel.com/2026/12/28/kim-jong-un-poses-with-over-5000-soldiers-in-potentially-record-breaking-group-photo/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Kim Jong Un Poses With Over 5,000 Soldiers in Potentially Record-Breaking Group Photo",
-        "summary": "North Korea, no stranger to using photography as part of its broader propaganda efforts, recently published what could be the world's largest group photo. [ Read More ]",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Kim Jong Un позирует с более чем 5 000 солдат на возможно рекордном групповом фото",
-        "summary": "Северная Корея, не чуждая использованию фотографии в своих пропагандистских целях, недавно опубликовала то, что может стать самым масштабным групповым фото в мире.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-ce206b48948f",
-      "category": "photo_video",
-      "sourceId": "rss-petapixel",
-      "sourceName": "PetaPixel",
-      "date": "2026-12-28",
-      "url": "https://petapixel.com/2026/12/28/how-werewulf-got-its-unique-bone-chilling-look-and-feel/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "How ‘Werewulf’ Got its Unique, Bone-Chilling Look and Feel",
-        "summary": "Award-winning filmmaker Robert Eggers' new historical horror film, \"Werewulf,\" just hit theaters on Christmas with a striking, nearly black-and-white look. Yet its distinctiveness goes far beyond simple desaturation. [ Read More ]",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Как «Werewulf» обрел свой уникальный и пугающий визуальный стиль",
-        "summary": "Новый исторический хоррор от отмеченного наградами режиссера Robert Eggers под названием «Werewulf» вышел в кинотеатры на Рождество с поразительным, почти черно-белым визуальным рядом. Однако его самобытность выходит далеко за рамки простой десатурации.",
         "bullets": []
       }
     }
