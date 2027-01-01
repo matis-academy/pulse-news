@@ -227,15 +227,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2027-01-01",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20270101T064715Z-v1.1.2",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent canary canary.20270101T064715Z-v1.1.2",
         "summary": "Hermes Agent v1.1.2+canary.20270101T064715Z (canary.20270101T064715Z-v1.1.2) Release Date: January 01, 2027 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updat…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent canary canary.20270101T064715Z-v1.1.2",
-        "summary": "Hermes Agent v1.1.2+canary.20270101T064715Z (canary.20270101T064715Z-v1.1.2) Release Date: January 01, 2027 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updat…",
+        "title": "Выход Hermes Agent canary canary.20270101T064715Z-v1.1.2",
+        "summary": "Дата выхода Hermes Agent v1.1.2+canary.20270101T064715Z (canary.20270101T064715Z-v1.1.2): 1 января 2027 года. Скачать Hermes Desktop. Архитектура: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления).",
         "bullets": []
       }
     },
@@ -246,15 +246,15 @@
       "sourceName": "CineD",
       "date": "2027-01-01",
       "url": "https://www.cined.com/edit-room-vs-editroom-free-video-editors-premiere-final-cut-pro/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Edit Room vs. Editroom – Can Two Free Video Editors Challenge Premiere?",
         "summary": "Two developers, two new apps, and almost the same name. Edit Room by Yoav Levavi and Editroom by Robbie Tilton are both made for Macs with Apple silicon, both cost nothing at the moment, and both let an AI assistant like Claude work directly on your timeline. So which free video editor fits which kind of work? And shou…",
         "bullets": []
       },
       "ru": {
-        "title": "Edit Room vs. Editroom – Can Two Free Video Editors Challenge Premiere?",
-        "summary": "Two developers, two new apps, and almost the same name. Edit Room by Yoav Levavi and Editroom by Robbie Tilton are both made for Macs with Apple silicon, both cost nothing at the moment, and both let an AI assistant like Claude work directly on your timeline. So which free video editor fits which kind of work? And shou…",
+        "title": "Edit Room против Editroom: смогут ли два бесплатных видеоредактора составить конкуренцию Premiere?",
+        "summary": "Два разработчика, два новых приложения и почти одинаковые названия. Edit Room от Yoav Levavi и Editroom от Robbie Tilton оба созданы для Mac на Apple silicon, оба сейчас бесплатны и оба позволяют ИИ-ассистенту, такому как Claude, работать напрямую с вашей таймлайном. Так какой бесплатный видеоредактор подходит для какого типа задач? И что...",
         "bullets": []
       }
     },
@@ -265,15 +265,15 @@
       "sourceName": "Newsshooter",
       "date": "2027-01-01",
       "url": "https://www.newsshooter.com/2026/12/31/3d-film-parts-tilta-nucleus-m2-hand-unit-ergo-grip/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "3D Film Parts Tilta Nucleus M2 hand unit ergo grip",
         "summary": "The 3D Film Parts Tilta Nucleus M2 hand unit ergo grip bolts on to the back using the unit’s own screw points. It features a soft, textured pad shaped for your hand and an accessory mount on the top. It looks to be a good solution, considering the Tilta Nucleus M2 hand unit isn’t the ... Read more The post 3D Film Part…",
         "bullets": []
       },
       "ru": {
-        "title": "3D Film Parts Tilta Nucleus M2 hand unit ergo grip",
-        "summary": "The 3D Film Parts Tilta Nucleus M2 hand unit ergo grip bolts on to the back using the unit’s own screw points. It features a soft, textured pad shaped for your hand and an accessory mount on the top. It looks to be a good solution, considering the Tilta Nucleus M2 hand unit isn’t the ... Read more The post 3D Film Part…",
+        "title": "Ergo grip для hand unit Tilta Nucleus M2 от 3D Film Parts",
+        "summary": "Ergo grip от 3D Film Parts для hand unit Tilta Nucleus M2 крепится к задней панели с помощью штатных резьбовых отверстий устройства. Он оснащен мягкой текстурированной подставкой, повторяющей форму руки, и креплением для аксессуаров сверху. Это выглядит как хорошее решение, учитывая, что hand unit Tilta Nucleus M2 не является...",
         "bullets": []
       }
     },
@@ -284,15 +284,15 @@
       "sourceName": "Newsshooter",
       "date": "2027-01-01",
       "url": "https://www.newsshooter.com/2026/12/31/typhoon-diy-digital-cinema-camera/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "TYPHOON DIY digital cinema camera",
         "summary": "TYPHOON is a DIY digital cinema camera in a 3D-printed body that utilizes a Raspberry Pi 5 and a Sony IMX585 sensor (1/1.2”) on a StarlightEye board. Italian production company Disgrazia has shared some examples of the off-the-shelf camera build on their social media channels. It is capable of capturing 4K 12-bit Cinem…",
         "bullets": []
       },
       "ru": {
-        "title": "TYPHOON DIY digital cinema camera",
-        "summary": "TYPHOON is a DIY digital cinema camera in a 3D-printed body that utilizes a Raspberry Pi 5 and a Sony IMX585 sensor (1/1.2”) on a StarlightEye board. Italian production company Disgrazia has shared some examples of the off-the-shelf camera build on their social media channels. It is capable of capturing 4K 12-bit Cinem…",
+        "title": "DIY-камера TYPHOON для цифрового кино",
+        "summary": "TYPHOON — это DIY-камера для цифрового кино в корпусе из 3D-печати, использующая Raspberry Pi 5 и сенсор Sony IMX585 (1/1.2”) на плате StarlightEye. Итальянская производственная компания Disgrazia поделилась примерами сборки этой камеры из готовых компонентов в своих социальных сетях. Она способна записывать 4K 12-bit Cinem...",
         "bullets": []
       }
     },
@@ -303,7 +303,7 @@
       "sourceName": "Rock Paper Shotgun",
       "date": "2027-01-01",
       "url": "https://www.rockpapershotgun.com/the-final-rps-christmas-cracker-2026",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The final RPS Christmas Cracker 2026",
         "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
@@ -311,7 +311,7 @@
       },
       "ru": {
         "title": "The final RPS Christmas Cracker 2026",
-        "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
+        "summary": "В этих странных сумерках между Рождеством и следующим звездным путешествием RPS treehouse спешно замышляет недоброе. Перья скрипят, а пергаменты разлетаются, пока его паникующие обитатели сворачивают свои взрывные гамбиты: Christmas Crackers. Последний в этом году отчаянный шанс быть смешными. Время насладиться вашей прекрасной шуткой! Читайте далее",
         "bullets": []
       }
     },
