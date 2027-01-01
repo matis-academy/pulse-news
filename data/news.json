@@ -569,15 +569,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2027-01-01",
       "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "How to regain control of your feed if you’re sticking with social media",
         "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
         "bullets": []
       },
       "ru": {
-        "title": "How to regain control of your feed if you’re sticking with social media",
-        "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+        "title": "Как вернуть контроль над лентой, если вы решили остаться в социальных сетях",
+        "summary": "Отказ от социальных сетей проще сказать, чем сделать. Но если вы устали от того, что видите в ленте, и не готовы полностью от них отказаться, можно предпринять шаги, чтобы вернуть контроль над контентом и заставить его работать на вас снова.",
         "bullets": []
       }
     },
@@ -588,15 +588,15 @@
       "sourceName": "The Verge AI",
       "date": "2027-01-01",
       "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Plaud says a hacker may have accessed your private recordings and conversations",
         "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
         "bullets": []
       },
       "ru": {
-        "title": "Plaud says a hacker may have accessed your private recordings and conversations",
-        "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+        "title": "Plaud предупреждает: хакер мог получить доступ к вашим личным записям и разговорам",
+        "summary": "Вас когда-нибудь записывали на диктофон Plaud AI? Возможно, теперь у хакера есть полная запись, транскрипция и / или ИИ-саммари ваших слов. Компания Plaud только что объявила об утечке данных, в ходе которой хакер действительно получил доступ к информации. Plaud — один из самых популярных брендов автономных [...]",
         "bullets": []
       }
     },
@@ -607,15 +607,15 @@
       "sourceName": "The Verge AI",
       "date": "2027-01-01",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
         "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sif…",
         "bullets": []
       },
       "ru": {
-        "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-        "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sif…",
+        "title": "Anthropic признала, что «непреднамеренно» передавала данные чатов и местоположения третьей стороне",
+        "summary": "Компания Anthropic заявила, что в течение более двух лет «непреднамеренно» передавала названия чатов Claude и данные о местоположении сторонней платформе по предотвращению мошенничества Sift. В обновлении в пятницу Anthropic написала, что «Sift не нуждается во всех этих данных, и мы не должны были их отправлять», как ранее сообщали Axios и Business Insider. Sif…",
         "bullets": []
       }
     },
@@ -626,15 +626,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2027-01-01",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent v1.1.3",
         "summary": "Hermes Agent v1.1.3 Release Date: January 1, 2027 Patch release. This tag rolls up the 1,691 PRs merged since v1.1.2 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this wi…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent v1.1.3",
-        "summary": "Hermes Agent v1.1.3 Release Date: January 1, 2027 Patch release. This tag rolls up the 1,691 PRs merged since v1.1.2 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this wi…",
+        "title": "Выход Hermes Agent v1.1.3",
+        "summary": "Дата выхода Hermes Agent v1.1.3: 1 января 2027 года. Это патч-релиз, который объединяет 1691 PR, объединенных с версии v1.1.2, в стабильный релиз для всех каналов: десктопных приложений (macOS .dmg/.zip, установщики для Windows, Linux AppImages), приложения в Microsoft Store, CLI, Docker и Hermes Cloud. Полные структурированные заметки для этого...",
         "bullets": []
       }
     },
@@ -645,7 +645,7 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2027-01-01",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.1.3",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "rc.1-v1.1.3",
         "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1798826246,\"commit\":\"29…",
@@ -653,7 +653,7 @@
       },
       "ru": {
         "title": "rc.1-v1.1.3",
-        "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1798826246,\"commit\":\"29…",
+        "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1798826246,\"commit\":\"29…}",
         "bullets": []
       }
     },
@@ -664,15 +664,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2027-01-01",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20270101T192859Z-v1.1.3",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent canary canary.20270101T192859Z-v1.1.3",
         "summary": "Hermes Agent v1.1.3+canary.20270101T192859Z (canary.20270101T192859Z-v1.1.3) Release Date: January 01, 2027 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updat…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent canary canary.20270101T192859Z-v1.1.3",
-        "summary": "Hermes Agent v1.1.3+canary.20270101T192859Z (canary.20270101T192859Z-v1.1.3) Release Date: January 01, 2027 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updat…",
+        "title": "Выход Hermes Agent canary canary.20270101T192859Z-v1.1.3",
+        "summary": "Дата выхода Hermes Agent v1.1.3+canary.20270101T192859Z (canary.20270101T192859Z-v1.1.3): 1 января 2027 года. Доступно для скачивания для Hermes Desktop OS. Архитектуры: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления).",
         "bullets": []
       }
     },
@@ -683,15 +683,15 @@
       "sourceName": "PetaPixel",
       "date": "2027-01-01",
       "url": "https://petapixel.com/2027/01/01/one-camera-i-want-every-brand-to-launch-in-2027/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "One Camera I Want Every Brand to Launch in 2027",
         "summary": "2026 was a great year for cameras. The Sony a7R VI, Sony FX5, Canon EOS R8 II, Fujifilm X-T6, and Nikon Z70 are just a handful of the excellent launches of the year. But what about 2027? Here's one camera I want each company to release this year. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "One Camera I Want Every Brand to Launch in 2027",
-        "summary": "2026 was a great year for cameras. The Sony a7R VI, Sony FX5, Canon EOS R8 II, Fujifilm X-T6, and Nikon Z70 are just a handful of the excellent launches of the year. But what about 2027? Here's one camera I want each company to release this year. [ Read More ]",
+        "title": "Одна камера, которую я хочу видеть от каждого бренда в 2027 году",
+        "summary": "2026 год стал отличным для камер. Sony a7R VI, Sony FX5, Canon EOS R8 II, Fujifilm X-T6 и Nikon Z70 — это лишь малая часть впечатляющих новинок года. Но что нас ждет в 2027 году? Вот одна камера, которую я хочу видеть от каждой компании в этом году.",
         "bullets": []
       }
     },
@@ -702,15 +702,15 @@
       "sourceName": "PetaPixel",
       "date": "2027-01-01",
       "url": "https://petapixel.com/2027/01/01/two-sony-g-master-zooms-lead-the-list-of-best-selling-lenses-in-2026/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Two Sony G Master Zooms Lead the List of Best-Selling Lenses in 2026",
         "summary": "Alongside its list of the 10 best-selling digital cameras of 2026, major Japanese photo retailer Map Camera also shared the most popular lenses of the year. The list reflects just how much photographers value the convenience of zoom lenses. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Two Sony G Master Zooms Lead the List of Best-Selling Lenses in 2026",
-        "summary": "Alongside its list of the 10 best-selling digital cameras of 2026, major Japanese photo retailer Map Camera also shared the most popular lenses of the year. The list reflects just how much photographers value the convenience of zoom lenses. [ Read More ]",
+        "title": "Два зума Sony G Master возглавили список самых продаваемых объективов 2026 года",
+        "summary": "Наряду со списком из 10 самых продаваемых цифровых камер 2026 года, крупный японский ритейлер фототехники Map Camera поделился самыми популярными объективами года. Список показывает, насколько высоко фотографы ценят удобство зум-объективов.",
         "bullets": []
       }
     },
@@ -721,15 +721,15 @@
       "sourceName": "PetaPixel",
       "date": "2027-01-01",
       "url": "https://petapixel.com/2027/01/01/start-2027-with-these-camera-and-photography-gear-deals/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Start 2027 With These Camera and Photography Gear Deals",
         "summary": "Getting into photography in 2027 doesn't have to mean spending a fortune on a camera system right away. Whether you're looking for your first interchangeable-lens camera, putting together a simple setup for video and social content, or exploring aerial and action photography, there are plenty of ways to get started wit…",
         "bullets": []
       },
       "ru": {
-        "title": "Start 2027 With These Camera and Photography Gear Deals",
-        "summary": "Getting into photography in 2027 doesn't have to mean spending a fortune on a camera system right away. Whether you're looking for your first interchangeable-lens camera, putting together a simple setup for video and social content, or exploring aerial and action photography, there are plenty of ways to get started wit…",
+        "title": "Начните 2027 год с выгодных предложений на камеры и фототехнику",
+        "summary": "Начало пути в фотографии в 2027 году не обязательно должно означать трату целого состояния на систему камер сразу. Ищете ли вы свою первую камеру с interchangeable-lens объективами, собираете простую установку для видео и контента в соцсетях или изучаете аэрофотосъемку и экшн-фотографию — есть множество способов начать...",
         "bullets": []
       }
     },
@@ -740,15 +740,15 @@
       "sourceName": "DPReview",
       "date": "2027-01-01",
       "url": "https://www.dpreview.com/articles/photography-new-years-resolutions-2027/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Take fewer photos, make more prints: DPReview staff’s 2027 photography resolutions",
         "summary": "Happy New Year, and welcome to 2027! It's hard to believe another year is already in the history books, but that already has us thinking about our photography goals for the one ahead.",
         "bullets": []
       },
       "ru": {
-        "title": "Take fewer photos, make more prints: DPReview staff’s 2027 photography resolutions",
-        "summary": "Happy New Year, and welcome to 2027! It's hard to believe another year is already in the history books, but that already has us thinking about our photography goals for the one ahead.",
+        "title": "Меньше фотографируй, больше печатай: цели DPReview в фотографии на 2027 год",
+        "summary": "С Новым годом! Добро пожаловать в 2027-й! Трудно поверить, что еще один год уже остался в истории, но это заставляет нас задуматься о наших целях в фотографии на предстоящий год.",
         "bullets": []
       }
     },
@@ -759,15 +759,15 @@
       "sourceName": "CineD",
       "date": "2027-01-01",
       "url": "https://www.cined.com/fujifilm-x-t5-discontinued-body-only-kits-discounted/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Is the FUJIFILM X-T5 Being Discontinued? Body Only Gone at B&H, Lens Kits Discounted",
         "summary": "Is it time to say goodbye to the FUJIFILM X-T5? B&H now lists the body-only version as discontinued, in black and in silver, and CVP does not show the camera at all. FUJIFILM itself has not published a discontinuation notice that we could find. What you can still buy new at B&H are six black X-T5 kits with a lens, all …",
         "bullets": []
       },
       "ru": {
-        "title": "Is the FUJIFILM X-T5 Being Discontinued? Body Only Gone at B&H, Lens Kits Discounted",
-        "summary": "Is it time to say goodbye to the FUJIFILM X-T5? B&H now lists the body-only version as discontinued, in black and in silver, and CVP does not show the camera at all. FUJIFILM itself has not published a discontinuation notice that we could find. What you can still buy new at B&H are six black X-T5 kits with a lens, all …",
+        "title": "Прекращают ли производство FUJIFILM X-T5? Модель без объектива исчезла из B&H, а комплекты с линзами получили скидки",
+        "summary": "Пора ли прощаться с FUJIFILM X-T5? В магазине B&H версия только корпуса (body-only) в черном и серебристом цветах теперь отмечена как снятая с производства, а на сайте CVP камера вообще не отображается. Сама компания FUJIFILM пока не публиковала официального уведомления о прекращении продаж. Из того, что еще можно купить новым в B&H, остались шесть комплектов FUJIFILM X-T5 в черном цвете с объективом, все они...",
         "bullets": []
       }
     },
@@ -778,15 +778,15 @@
       "sourceName": "PC Gamer",
       "date": "2027-01-01",
       "url": "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "What we expect to see at CES 2027 – from next-gen Intel and AMD CPUs to stunning new OLED gaming monitors, I'm off to Vegas to cover the lot",
         "summary": "Place your bets.",
         "bullets": []
       },
       "ru": {
-        "title": "What we expect to see at CES 2027 – from next-gen Intel and AMD CPUs to stunning new OLED gaming monitors, I'm off to Vegas to cover the lot",
-        "summary": "Place your bets.",
+        "title": "Чего ожидать от CES 2027: от процессоров нового поколения от Intel и AMD до впечатляющих OLED-мониторов для гейминга",
+        "summary": "Делайте свои прогнозы.",
         "bullets": []
       }
     },
@@ -797,15 +797,15 @@
       "sourceName": "PC Gamer",
       "date": "2027-01-01",
       "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "It's happening! Skyblivion finally has a release date",
         "summary": "And since it's Skyblivion, there's also over 30 minutes of new footage to gawk at.",
         "bullets": []
       },
       "ru": {
-        "title": "It's happening! Skyblivion finally has a release date",
-        "summary": "And since it's Skyblivion, there's also over 30 minutes of new footage to gawk at.",
+        "title": "Это свершилось! У Skyblivion наконец-то появилась дата выхода",
+        "summary": "И так как это Skyblivion, в придачу к этому есть более 30 минут нового футажа, на который можно полюбоваться.",
         "bullets": []
       }
     },
@@ -816,15 +816,15 @@
       "sourceName": "PC Gamer",
       "date": "2027-01-01",
       "url": "https://www.pcgamer.com/games/pc-gamer-crusty-rpg-obsessive-ted-litchfields-top-10-games-of-the-year/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PC Gamer crusty RPG obsessive Ted Litchfield's top 10 games of the year",
         "summary": "Number six will ASTONISH you. Just kidding, it's Bloodborne.",
         "bullets": []
       },
       "ru": {
-        "title": "PC Gamer crusty RPG obsessive Ted Litchfield's top 10 games of the year",
-        "summary": "Number six will ASTONISH you. Just kidding, it's Bloodborne.",
+        "title": "Топ-10 игр года от одержимого RPG PC Gamer Ted Litchfield",
+        "summary": "Номер шесть вас ПОРАЗИТ. Шутка, это Bloodborne.",
         "bullets": []
       }
     },
@@ -835,15 +835,15 @@
       "sourceName": "PC Gamer",
       "date": "2027-01-01",
       "url": "https://www.pcgamer.com/games/new-cozy-games-january-2027/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The cozy game launches in January are bringing all the flavors of simulation from godly prophecies to animal villages",
         "summary": "Run a restaurant, become a priestess, and restore ships from the bottom of the sea. It's sims all the way down this month.",
         "bullets": []
       },
       "ru": {
-        "title": "The cozy game launches in January are bringing all the flavors of simulation from godly prophecies to animal villages",
-        "summary": "Run a restaurant, become a priestess, and restore ships from the bottom of the sea. It's sims all the way down this month.",
+        "title": "Уютные игры в январе предлагают все виды симуляторов: от божественных пророчеств до деревень животных",
+        "summary": "Управляйте рестораном, станьте жрицей или восстанавливайте корабли с морского дна. В этом месяце вас ждут симуляторы во всех проявлениях.",
         "bullets": []
       }
     },
