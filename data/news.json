@@ -1139,15 +1139,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-31",
       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "AI is coming up with math that even experts find strange",
         "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
         "bullets": []
       },
       "ru": {
-        "title": "AI is coming up with math that even experts find strange",
-        "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "title": "ИИ создает математику, которая кажется странной даже экспертам",
+        "summary": "ИИ может начать генерировать собственные идеи, включая новый странный вид математики.",
         "bullets": []
       }
     },
@@ -1158,15 +1158,15 @@
       "sourceName": "TechCrunch AI",
       "date": "2026-12-31",
       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
         "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
         "bullets": []
       },
       "ru": {
-        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-        "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+        "title": "Кладбище ИИ: список проектов и стартапов, которые не взлетели",
+        "summary": "От постоянно откладываемого ИИ Siri от Apple до сумбурного запуска «супер-приложения» от OpenAI — обзор ИИ-проектов, которые закрылись или не оправдали ожиданий.",
         "bullets": []
       }
     },
@@ -1177,15 +1177,15 @@
       "sourceName": "The Verge AI",
       "date": "2026-12-31",
       "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "2026’s biggest power play",
         "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
         "bullets": []
       },
       "ru": {
-        "title": "2026’s biggest power play",
-        "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+        "title": "Самая масштабная энергетическая сделка 2026 года",
+        "summary": "В начале года ожидалось, что новый дата-центр Meta для ИИ в сельской местности Луизианы будет потреблять в три раза больше электроэнергии в год, чем весь город New Orleans. Местная коммунальная компания Entergy планировала построить три новые газовые электростанции, чтобы удовлетворить энергетические потребности проекта стоимостью $27 млрд. Эти планы были более [...]",
         "bullets": []
       }
     },
@@ -1196,15 +1196,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-31",
       "url": "https://petapixel.com/2026/12/31/open-source-79-osmocam-claims-to-be-the-worlds-smallest-cinema-camera/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Open-Source, $79 Osmocam Claims to Be the ‘World’s Smallest Cinema Camera’",
         "summary": "Technology company Osmo is working on an open-source cinema camera, Osmocam. Priced at just $79, the camera is described as \"the world's smallest cinema camera.\" It's like a Kodak Charmera if the Charmera had an SDK. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Open-Source, $79 Osmocam Claims to Be the ‘World’s Smallest Cinema Camera’",
-        "summary": "Technology company Osmo is working on an open-source cinema camera, Osmocam. Priced at just $79, the camera is described as \"the world's smallest cinema camera.\" It's like a Kodak Charmera if the Charmera had an SDK. [ Read More ]",
+        "title": "Open-Source Osmocam за $79 претендует на звание «самой маленькой кинокамеры в мире»",
+        "summary": "Технологическая компания Osmo работает над Osmocam — кинокамерой с открытым исходным кодом. Камера стоимостью всего $79 описывается как «самая маленькая кинокамера в мире». Она напоминает Kodak Charmera, если бы у Charmera был SDK.",
         "bullets": []
       }
     },
@@ -1215,15 +1215,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-31",
       "url": "https://petapixel.com/2026/12/31/smugmug-adds-support-for-content-credentials/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "SmugMug Adds Support for Content Credentials",
         "summary": "SmugMug is ringing in the new year with a rather substantial update to its platform. The company has added support for Content Credentials for compatible photo and video files. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "SmugMug Adds Support for Content Credentials",
-        "summary": "SmugMug is ringing in the new year with a rather substantial update to its platform. The company has added support for Content Credentials for compatible photo and video files. [ Read More ]",
+        "title": "SmugMug добавил поддержку Content Credentials",
+        "summary": "SmugMug встречает новый год довольно масштабным обновлением платформы. Компания добавила поддержку Content Credentials для совместимых файлов фото и видео.",
         "bullets": []
       }
     },
@@ -1234,15 +1234,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-31",
       "url": "https://petapixel.com/2026/12/31/can-nikon-afford-a-seven-year-flagship-cycle/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Can Nikon Afford a Seven-Year Flagship Cycle?",
         "summary": "When the Nikon Z9 arrived in October 2021, it reset expectations for what a flagship mirrorless camera could do. Five years later, its longevity has shifted from a badge of honor to a strategic liability. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Can Nikon Afford a Seven-Year Flagship Cycle?",
-        "summary": "When the Nikon Z9 arrived in October 2021, it reset expectations for what a flagship mirrorless camera could do. Five years later, its longevity has shifted from a badge of honor to a strategic liability. [ Read More ]",
+        "title": "Может ли Nikon позволить себе семилетний цикл выпуска флагманов?",
+        "summary": "Когда в октябре 2021 года вышла Nikon Z9, она изменила ожидания от возможностей флагманской беззеркальной камеры. Спустя пять лет её долговечность превратилась из повод для гордости в стратегическое обременение.",
         "bullets": []
       }
     },
@@ -1253,15 +1253,15 @@
       "sourceName": "PetaPixel",
       "date": "2026-12-31",
       "url": "https://petapixel.com/2026/12/31/the-p-35-pinhole-camera-promises-dreamy-analog-photos-for-photographers-of-all-skill-levels/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "The P-35 Pinhole Camera Promises Dreamy Analog Photos for Photographers of All Skill Levels",
         "summary": "Pinhole cameras have remained popular for a very long time, with new ones popping up on the market all the time. Slower Things' new 3D-printed P-35 pinhole camera sports a relatively modern, compact design. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "The P-35 Pinhole Camera Promises Dreamy Analog Photos for Photographers of All Skill Levels",
-        "summary": "Pinhole cameras have remained popular for a very long time, with new ones popping up on the market all the time. Slower Things' new 3D-printed P-35 pinhole camera sports a relatively modern, compact design. [ Read More ]",
+        "title": "P-35 Pinhole Camera обещает мечтательные аналоговые снимки для фотографов любого уровня мастерства",
+        "summary": "Камеры с отверстием (pinhole) остаются популярными очень долгое время, и на рынке постоянно появляются новые модели. Новая 3D-печатная камера P-35 от Slower Things отличается относительно современным компактным дизайном.",
         "bullets": []
       }
     },
@@ -1272,15 +1272,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-31",
       "url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
         "summary": "Thick as Thieves will live on through the community.",
         "bullets": []
       },
       "ru": {
-        "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
-        "summary": "Thick as Thieves will live on through the community.",
+        "title": "Отмененная stealth-игра Warren Spector становится open source, пока судьба студии остается неизвестной",
+        "summary": "Thick as Thieves будет жить благодаря сообществу.",
         "bullets": []
       }
     },
@@ -1291,15 +1291,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-31",
       "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
         "summary": "Eric Berger thinks the world needs more survival action games and he's not wrong.",
         "bullets": []
       },
       "ru": {
-        "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
-        "summary": "Eric Berger thinks the world needs more survival action games and he's not wrong.",
+        "title": "Разработчики Queen's Domain отказались от сиквелов, но хотят создать игру в стиле Resident Evil",
+        "summary": "Eric Berger считает, что миру нужно больше survival action игр, и он прав.",
         "bullets": []
       }
     },
@@ -1310,15 +1310,15 @@
       "sourceName": "PC Gamer",
       "date": "2026-12-31",
       "url": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back",
         "summary": "We haven't seen the mass migration to Linux that many expected.",
         "bullets": []
       },
       "ru": {
-        "title": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back",
-        "summary": "We haven't seen the mass migration to Linux that many expected.",
+        "title": "2026 должен был стать годом Linux, но я полагаю, что 2027-й станет годом возвращения Windows в форму",
+        "summary": "Мы так и не увидели массового перехода на Linux, которого многие ожидали.",
         "bullets": []
       }
     },
@@ -1329,15 +1329,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-31",
       "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
         "summary": "GTA 6 has reportedly sold more than 65 million copies since launch. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
-        "summary": "GTA 6 has reportedly sold more than 65 million copies since launch. Read more",
+        "title": "По новым оценкам аналитиков, GTA 6 продано более 65 миллионов копий",
+        "summary": "Сообщается, что с момента выхода GTA 6 продано более 65 миллионов копий. Подробнее",
         "bullets": []
       }
     },
@@ -1348,15 +1348,15 @@
       "sourceName": "Eurogamer",
       "date": "2026-12-31",
       "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
         "summary": "Russia has declared Metro 2039 developer 4A Games an \"undesirable\" organisation. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
-        "summary": "Russia has declared Metro 2039 developer 4A Games an \"undesirable\" organisation. Read more",
+        "title": "Россия признала разработчика Metro — компанию 4A Games «нежелательной» за несколько недель до выхода Metro 2039",
+        "summary": "Россия признала разработчика Metro 2039 — компанию 4A Games «нежелательной» организацией. Подробнее",
         "bullets": []
       }
     },
@@ -3229,14 +3229,14 @@
       "sourceName": "Hugging Face Blog",
       "date": "2026-12-30",
       "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       },
       "ru": {
-        "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+        "title": "Agentic Resource Discovery 1.0 и Banyan: подключение агентов к открытым данным мира",
         "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       }
