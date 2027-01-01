@@ -854,15 +854,15 @@
       "sourceName": "PC Gamer",
       "date": "2027-01-01",
       "url": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
         "summary": "Josh is going off on one about MUDs again, lads.",
         "bullets": []
       },
       "ru": {
-        "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
-        "summary": "Josh is going off on one about MUDs again, lads.",
+        "title": "EverQuest Legends и WoW: Forever убедили хейтера MMO, напомнив о лучших сторонах MUD",
+        "summary": "Josh снова разносит MUD в пух и прах, ребята.",
         "bullets": []
       }
     },
@@ -873,15 +873,15 @@
       "sourceName": "PC Gamer",
       "date": "2027-01-01",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
         "summary": "I didn't think Cyberleek would elude capture this long, and now I'm wondering if they're actually going to get away with it.",
         "bullets": []
       },
       "ru": {
-        "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
-        "summary": "I didn't think Cyberleek would elude capture this long, and now I'm wondering if they're actually going to get away with it.",
+        "title": "Появился ли у гейминга свой D.B. Cooper? Спустя 4 месяца и многочисленные дерзкие утечки Cyberleek остается анонимным и на свободе",
+        "summary": "Я не думал, что Cyberleek сможет скрываться так долго, и теперь задаюсь вопросом, удастся ли им в итоге избежать наказания.",
         "bullets": []
       }
     },
