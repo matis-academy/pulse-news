@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:24:29Z",
+  "updated_at": "2027-01-01T01:24:07Z",
   "sources": [
     {
       "id": "rss-google-ai",
@@ -1129,6 +1129,310 @@
       "ru": {
         "title": "Токены вдвое дешевле: новогодняя акция в Token Factory",
         "summary": "Привет, Хабр! С 31 декабря до 11 января все модели из каталога Token Factory доступны со скидкой 50%. Предложение действует круглосуточно и распространяется на все типы токенов, воспользоваться им могут как новые, так и действующие клиенты Selectel. Читать далее",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a1e8725328a2",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-31",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "AI is coming up with math that even experts find strange",
+        "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "AI is coming up with math that even experts find strange",
+        "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-787488f77b6e",
+      "category": "ai",
+      "sourceId": "rss-tc-ai",
+      "sourceName": "TechCrunch AI",
+      "date": "2026-12-31",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-c6effd7a310e",
+      "category": "practice",
+      "sourceId": "rss-verge-ai",
+      "sourceName": "The Verge AI",
+      "date": "2026-12-31",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "2026’s biggest power play",
+        "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "2026’s biggest power play",
+        "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-ff3bee43a339",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-31",
+      "url": "https://petapixel.com/2026/12/31/open-source-79-osmocam-claims-to-be-the-worlds-smallest-cinema-camera/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Open-Source, $79 Osmocam Claims to Be the ‘World’s Smallest Cinema Camera’",
+        "summary": "Technology company Osmo is working on an open-source cinema camera, Osmocam. Priced at just $79, the camera is described as \"the world's smallest cinema camera.\" It's like a Kodak Charmera if the Charmera had an SDK. [ Read More ]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Open-Source, $79 Osmocam Claims to Be the ‘World’s Smallest Cinema Camera’",
+        "summary": "Technology company Osmo is working on an open-source cinema camera, Osmocam. Priced at just $79, the camera is described as \"the world's smallest cinema camera.\" It's like a Kodak Charmera if the Charmera had an SDK. [ Read More ]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-cb3abac4528f",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-31",
+      "url": "https://petapixel.com/2026/12/31/smugmug-adds-support-for-content-credentials/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "SmugMug Adds Support for Content Credentials",
+        "summary": "SmugMug is ringing in the new year with a rather substantial update to its platform. The company has added support for Content Credentials for compatible photo and video files. [ Read More ]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "SmugMug Adds Support for Content Credentials",
+        "summary": "SmugMug is ringing in the new year with a rather substantial update to its platform. The company has added support for Content Credentials for compatible photo and video files. [ Read More ]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-f769b5f7c19f",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-31",
+      "url": "https://petapixel.com/2026/12/31/can-nikon-afford-a-seven-year-flagship-cycle/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Can Nikon Afford a Seven-Year Flagship Cycle?",
+        "summary": "When the Nikon Z9 arrived in October 2021, it reset expectations for what a flagship mirrorless camera could do. Five years later, its longevity has shifted from a badge of honor to a strategic liability. [ Read More ]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Can Nikon Afford a Seven-Year Flagship Cycle?",
+        "summary": "When the Nikon Z9 arrived in October 2021, it reset expectations for what a flagship mirrorless camera could do. Five years later, its longevity has shifted from a badge of honor to a strategic liability. [ Read More ]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-169d2d26049b",
+      "category": "photo_video",
+      "sourceId": "rss-petapixel",
+      "sourceName": "PetaPixel",
+      "date": "2026-12-31",
+      "url": "https://petapixel.com/2026/12/31/the-p-35-pinhole-camera-promises-dreamy-analog-photos-for-photographers-of-all-skill-levels/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "The P-35 Pinhole Camera Promises Dreamy Analog Photos for Photographers of All Skill Levels",
+        "summary": "Pinhole cameras have remained popular for a very long time, with new ones popping up on the market all the time. Slower Things' new 3D-printed P-35 pinhole camera sports a relatively modern, compact design. [ Read More ]",
+        "bullets": []
+      },
+      "ru": {
+        "title": "The P-35 Pinhole Camera Promises Dreamy Analog Photos for Photographers of All Skill Levels",
+        "summary": "Pinhole cameras have remained popular for a very long time, with new ones popping up on the market all the time. Slower Things' new 3D-printed P-35 pinhole camera sports a relatively modern, compact design. [ Read More ]",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-8485062d5305",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-31",
+      "url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
+        "summary": "Thick as Thieves will live on through the community.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
+        "summary": "Thick as Thieves will live on through the community.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-f084cbbf0eaa",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-31",
+      "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
+        "summary": "Eric Berger thinks the world needs more survival action games and he's not wrong.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
+        "summary": "Eric Berger thinks the world needs more survival action games and he's not wrong.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a343bc12334b",
+      "category": "games",
+      "sourceId": "rss-pcgamer",
+      "sourceName": "PC Gamer",
+      "date": "2026-12-31",
+      "url": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back",
+        "summary": "We haven't seen the mass migration to Linux that many expected.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back",
+        "summary": "We haven't seen the mass migration to Linux that many expected.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-8e94c01f9bf7",
+      "category": "games",
+      "sourceId": "rss-eurogamer",
+      "sourceName": "Eurogamer",
+      "date": "2026-12-31",
+      "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
+        "summary": "GTA 6 has reportedly sold more than 65 million copies since launch. Read more",
+        "bullets": []
+      },
+      "ru": {
+        "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
+        "summary": "GTA 6 has reportedly sold more than 65 million copies since launch. Read more",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-79dbf15249e8",
+      "category": "games",
+      "sourceId": "rss-eurogamer",
+      "sourceName": "Eurogamer",
+      "date": "2026-12-31",
+      "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
+        "summary": "Russia has declared Metro 2039 developer 4A Games an \"undesirable\" organisation. Read more",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
+        "summary": "Russia has declared Metro 2039 developer 4A Games an \"undesirable\" organisation. Read more",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-5a5c5b654dfc",
+      "category": "ai",
+      "sourceId": "rss-habr-ai",
+      "sourceName": "Habr (тег: ИИ)",
+      "date": "2026-12-31",
+      "url": "https://habr.com/ru/articles/1127350/?utm_campaign=1127350&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Как я ускорил повторную обработку системного промпта и редактуру текста в llama.cpp на Android",
+        "summary": "В прошлой статье я разобрал базовую настройку llama.cpp на трёх устройствах с чипами Qualcomm: отключение OpenCL на Adreno, отказ от mmap при перепаковке весов и привязку потоков к быстрым ядрам. После этого 4B-модели заработали на Android стабильно, но в реальной работе с речью и текстом остались две задержки. Разобра…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Как я ускорил повторную обработку системного промпта и редактуру текста в llama.cpp на Android",
+        "summary": "В прошлой статье я разобрал базовую настройку llama.cpp на трёх устройствах с чипами Qualcomm: отключение OpenCL на Adreno, отказ от mmap при перепаковке весов и привязку потоков к быстрым ядрам. После этого 4B-модели заработали на Android стабильно, но в реальной работе с речью и текстом остались две задержки. Разобра…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-a318a3d8deb1",
+      "category": "practice",
+      "sourceId": "rss-habr-ml",
+      "sourceName": "Habr (тег: ML)",
+      "date": "2026-12-31",
+      "url": "https://habr.com/ru/articles/1127354/?utm_campaign=1127354&utm_source=habrahabr&utm_medium=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Почему градиентный спуск идёт зигзагами и когда помогает стандартизация",
+        "summary": "Почему градиентный спуск движется зигзагами, хотя градиент на каждой итерации указывает направление наискорейшего роста функции? На примере линейной регрессии разберём, как масштаб признаков меняет геометрию функции потерь, при чём здесь число обусловленности гессиана и почему после стандартизации для достижения той же…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Почему градиентный спуск идёт зигзагами и когда помогает стандартизация",
+        "summary": "Почему градиентный спуск движется зигзагами, хотя градиент на каждой итерации указывает направление наискорейшего роста функции? На примере линейной регрессии разберём, как масштаб признаков меняет геометрию функции потерь, при чём здесь число обусловленности гессиана и почему после стандартизации для достижения той же…",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-cd1241c71c7b",
+      "category": "practice",
+      "sourceId": "rss-vc-ai",
+      "sourceName": "vc.ru (тег: AI)",
+      "date": "2026-12-31",
+      "url": "https://vc.ru/id16565/3367518-nvidia-nauchila-claude-sozdat-3d-stsena-iz-video?from=rss",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "NVIDIA научила Claude собирать из одного видео 3D-сцену, которую можно редактировать в Blender",
+        "summary": "На днях я писал про домашнюю библиотеку, которую сняли на видео и превратили в 3D-каталог. А вот NVIDIA показала SceneAnything: снимаешь один ролик на телефон или дрон, и агенты строят по нему целую сцену, от комнаты до панорамы Праги.",
+        "bullets": []
+      },
+      "ru": {
+        "title": "NVIDIA научила Claude собирать из одного видео 3D-сцену, которую можно редактировать в Blender",
+        "summary": "На днях я писал про домашнюю библиотеку, которую сняли на видео и превратили в 3D-каталог. А вот NVIDIA показала SceneAnything: снимаешь один ролик на телефон или дрон, и агенты строят по нему целую сцену, от комнаты до панорамы Праги.",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-c5c9971bb80f",
+      "category": "ai",
+      "sourceId": "rss-habr-neuro",
+      "sourceName": "Habr (тег: нейросети)",
+      "date": "2026-12-31",
+      "url": "https://habr.com/ru/articles/1127350/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127350",
+      "needsRuTranslate": false,
+      "en": {
+        "title": "Как я ускорил повторную обработку системного промпта и редактуру текста в llama.cpp на Android",
+        "summary": "В прошлой статье я разобрал базовую настройку llama.cpp на трёх устройствах с чипами Qualcomm: отключение OpenCL на Adreno, отказ от mmap при перепаковке весов и привязку потоков к быстрым ядрам. После этого 4B-модели заработали на Android стабильно, но в реальной работе с речью и текстом остались две задержки. Разобра…",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Как я ускорил повторную обработку системного промпта и редактуру текста в llama.cpp на Android",
+        "summary": "В прошлой статье я разобрал базовую настройку llama.cpp на трёх устройствах с чипами Qualcomm: отключение OpenCL на Adreno, отказ от mmap при перепаковке весов и привязку потоков к быстрым ядрам. После этого 4B-модели заработали на Android стабильно, но в реальной работе с речью и текстом остались две задержки. Разобра…",
         "bullets": []
       }
     },
@@ -2915,6 +3219,25 @@
       "ru": {
         "title": "Как Silero научила Supertonic 3 говорить по-русски",
         "summary": "Привет, Хабр! Сегодня хочу рассказать о развитии нашего приложения SayFable. Мы уже опубликовали сборку 24 (бета в TestFlight), а в текущей статье хочу описать, что в приложении нового и почему вам это может быть интересно. Читать далее",
+        "bullets": []
+      }
+    },
+    {
+      "id": "rss-5ad9c8e16bd3",
+      "category": "ai",
+      "sourceId": "rss-hf",
+      "sourceName": "Hugging Face Blog",
+      "date": "2026-12-30",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "needsRuTranslate": true,
+      "en": {
+        "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+        "summary": "Открыть материал на Hugging Face Blog",
+        "bullets": []
+      },
+      "ru": {
+        "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+        "summary": "Открыть материал на Hugging Face Blog",
         "bullets": []
       }
     },
@@ -5594,329 +5917,6 @@
       "ru": {
         "title": "Как «Werewulf» обрел свой уникальный и пугающий визуальный стиль",
         "summary": "Новый исторический хоррор от отмеченного наградами режиссера Robert Eggers под названием «Werewulf» вышел в кинотеатры на Рождество с поразительным, почти черно-белым визуальным рядом. Однако его самобытность выходит далеко за рамки простой десатурации.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-a89c183adb92",
-      "category": "photo_video",
-      "sourceId": "rss-petapixel",
-      "sourceName": "PetaPixel",
-      "date": "2026-12-28",
-      "url": "https://petapixel.com/2026/12/28/you-can-build-this-open-source-film-processor-at-home/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "You Can Build This Open-Source Film Processor at Home",
-        "summary": "PanterLA 1.1 is an open-source rotary film processor designed to make temperature-controlled home development more affordable using readily available components and 3D-printed parts. [ Read More ]",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Вы можете собрать этот open-source процессор для обработки кинопленки дома",
-        "summary": "PanterLA 1.1 — это open-source роторный процессор для обработки кинопленки, созданный для того, чтобы сделать домашнюю проявку с контролем температуры более доступной с помощью общедоступных компонентов и деталей, напечатанных на 3D-принтере.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-c91de01710ff",
-      "category": "photo_video",
-      "sourceId": "rss-petapixel",
-      "sourceName": "PetaPixel",
-      "date": "2026-12-28",
-      "url": "https://petapixel.com/2026/12/28/photographer-captures-heart-stopping-moment-leopard-leaps-over-crocodile-to-escape-its-jaws/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Photographer Captures Heart-Stopping Moment Leopard Leaps Over Crocodile to Escape its Jaws",
-        "summary": "A photographer captured the astonishing moment a leopard leaped over a crocodile to escape its jaws. [ Read More ]",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Фотограф запечатлел захватывающий момент, когда леопард перепрыгнул через крокодила, чтобы спастись от его челюстей",
-        "summary": "Фотограф запечатлел поразительный момент, когда леопард перепрыгнул через крокодила, чтобы спастись от его челюстей.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-2f215e607e0c",
-      "category": "photo_video",
-      "sourceId": "rss-petapixel",
-      "sourceName": "PetaPixel",
-      "date": "2026-12-28",
-      "url": "https://petapixel.com/2026/12/28/photojournalists-reflect-on-the-most-powerful-images-they-took-in-2026/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Photojournalists Reflect on the Most Powerful Images They Took in 2026",
-        "summary": "The year 2026 is almost in the books, and as is customary, people and organizations are looking back at what went down during the 27th year of the third millennium. [ Read More ]",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Фотожурналисты вспоминают самые сильные кадры, сделанные в 2026 году",
-        "summary": "2026 год подходит к концу, и, как водится, люди и организации оглядываются на события 27-го года третьего тысячелетия.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-35c1797210e0",
-      "category": "photo_video",
-      "sourceId": "rss-petapixel",
-      "sourceName": "PetaPixel",
-      "date": "2026-12-28",
-      "url": "https://petapixel.com/2026/12/28/younger-people-are-increasingly-rejecting-ai-generated-content/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Younger People Are Increasingly Rejecting AI-Generated Content",
-        "summary": "Good news for humans: a growing number of consumers are rejecting AI-generated content, with younger audiences emerging as some of its strongest critics, according to new research from management consultancy Bain & Company. [ Read More ]",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Молодежь всё чаще отказывается от контента, созданного ИИ",
-        "summary": "Хорошие новости для людей: по данным нового исследования консалтинговой компании Bain & Company, всё больше потребителей отвергают контент, созданный ИИ, при этом молодая аудитория становится одним из самых активных критиков этой технологии.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-5467083cff99",
-      "category": "photo_video",
-      "sourceId": "rss-dpreview",
-      "sourceName": "DPReview",
-      "date": "2026-12-28",
-      "url": "https://www.dpreview.com/news/leica-says-it-was-working-on-a-mirrorless-camera-years-before-the-panasonic-g1/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Leica says it was working on a mirrorless camera years before the Panasonic G1",
-        "summary": "What if the first mirrorless camera had come out in 2001, rather than 2008?",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Leica утверждает, что работала над беззеркальной камерой за годы до появления Panasonic G1",
-        "summary": "Что было бы, если бы первая беззеркальная камера вышла в 2001 году, а не в 2008?",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-097be2c53985",
-      "category": "photo_video",
-      "sourceId": "rss-dpreview",
-      "sourceName": "DPReview",
-      "date": "2026-12-28",
-      "url": "https://www.dpreview.com/photography/the-leica-q3-43-monochrom-incredible-sensor-sharp-lens-any-questions/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "The Leica Q3 43 Monochrom: incredible sensor, sharp lens. Any questions?",
-        "summary": "It’s rare that we get the chance to put a camera with a monochrome sensor in front of our studio scene, so it’s a treat when one comes around. We recently had the chance to test out the ultra-niche Leica Q3 43 Monochrom, which features a 61MP full-frame sensor, sans color filter array, and during […]",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Leica Q3 43 Monochrom: невероятный сенсор и резкий объектив. Есть вопросы?",
-        "summary": "Редко выпадает возможность протестировать камеру с монохромным сенсором в нашей студии, поэтому такая возможность — настоящий подарок. Недавно нам удалось опробовать ультранишевую Leica Q3 43 Monochrom, оснащенную 61-мегапиксельным полнокадровым сенсором без цветового фильтра, и в ходе […]",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-c9cb859aa126",
-      "category": "photo_video",
-      "sourceId": "rss-dpreview",
-      "sourceName": "DPReview",
-      "date": "2026-12-28",
-      "url": "https://www.dpreview.com/articles/the-camera-gear-dpreview-editors-have-loved-most-over-the-past-decade/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "The camera gear DPReview editors have loved most over the past decade",
-        "summary": "Our annual Gear of the Year awards have just one rule: write about the gear you most enjoyed using. Here's every pick from DPReview staff, past and present.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Камеры и аксессуары, которые больше всего понравились редакторам DPReview за последнее десятилетие",
-        "summary": "У нашей ежегодной премии Gear of the Year есть всего одно правило: писать о технике, которой вам больше всего понравилось пользоваться. Вот каждый выбор сотрудников DPReview — как нынешних, так и бывших.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-7131a403acd0",
-      "category": "photo_video",
-      "sourceId": "rss-cined",
-      "sourceName": "CineD",
-      "date": "2026-12-28",
-      "url": "https://www.cined.com/arri-clearance-sale-ultra-primes-master-primes/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "ARRI Clearance Sale – Ultra Primes Almost 70% Off, Master Primes Up to 66%",
-        "summary": "The ARRI clearance sale offers brand new, old stock of Ultra Prime and Master Prime cinema lenses at large discounts. The 93-page European clearance price list cuts some Ultra Primes by almost 70%, and the Master Prime 12mm T1.3 drops from €20,845 to €7,000. The list has 436 entries in total, including Master Anamorphi…",
-        "bullets": []
-      },
-      "ru": {
-        "title": "ARRI Clearance Sale: скидки почти 70% на Ultra Primes и до 66% на Master Primes",
-        "summary": "Распродажа остатков на складах ARRI предлагает новые кинообъективы Ultra Prime и Master Prime с большими скидками. 93-страничный европейский прайс-лист на уцененную продукцию снижает стоимость некоторых Ultra Primes почти на 70%, а Master Prime 12mm T1.3 дешевеет с €20 845 до €7 000. Всего в списке 436 позиций, включая Master Anamorphi…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-86dc84844da9",
-      "category": "photo_video",
-      "sourceId": "rss-cined",
-      "sourceName": "CineD",
-      "date": "2026-12-28",
-      "url": "https://www.cined.com/delight-iphone-app-recreates-35mm-film-looks-for-photos-only/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Delight iPhone App Recreates 35mm Film Looks – For Photos Only",
-        "summary": "If you like the look of 35mm film but would rather not wait for the lab, here is something nice to try on your phone. The Delight iPhone app from GrayCat Labs captures RAW photos and develops them with profiles based on Kodak Gold 200, Portra 400, T-Max 400, and the ARRI ALEXA Mini LF. It is free for now, but it takes …",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Приложение Delight для iPhone воссоздает эстетику 35-мм пленки — только для фото",
-        "summary": "Если вам нравится вид 35-мм пленки, но вы не хотите ждать обработки в лаборатории, вот интересная вещь для вашего телефона. Приложение Delight от GrayCat Labs делает RAW-фотографии и обрабатывает их с использованием профилей Kodak Gold 200, Portra 400, T-Max 400 и ARRI ALEXA Mini LF. Сейчас оно бесплатно, но требует…",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-f91c6ecf134d",
-      "category": "games",
-      "sourceId": "rss-rps",
-      "sourceName": "Rock Paper Shotgun",
-      "date": "2026-12-28",
-      "url": "https://www.rockpapershotgun.com/the-fourth-rps-christmas-cracker-2026",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "The fourth RPS Christmas Cracker 2026",
-        "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Четвертый RPS Christmas Cracker 2026",
-        "summary": "В этих странных сумерках между Рождеством и следующим звездным путешествием RPS treehouse спешно замышляет недоброе. Перья скрипят, а пергаменты разлетаются, пока его паникующие обитатели сворачивают свои взрывчатые гамбиты: Christmas Crackers. Последний отчаянный шанс в этом году быть смешными. Время насладиться вашей прекрасной шуткой! Читайте далее",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-681bdb698c0d",
-      "category": "games",
-      "sourceId": "rss-pcgamer",
-      "sourceName": "PC Gamer",
-      "date": "2026-12-28",
-      "url": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling",
-        "summary": "Sometimes a game can hit all the right notes in a single session.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "В год масштабных игр на 80+ часов Creature Kitchen — компактная, но очень насыщенная",
-        "summary": "Иногда игра может зацепить все нужные аккорды всего за одну сессию.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-ed448c2a632f",
-      "category": "games",
-      "sourceId": "rss-pcgamer",
-      "sourceName": "PC Gamer",
-      "date": "2026-12-28",
-      "url": "https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "PC Gamer's hardware reviews of 2026: The PC gear which scored the highest... and the pariahs which scored the lowest",
-        "summary": "We've reviewed 205 different products this year. It was definitely not a fallow 12 months.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Обзоры оборудования для PC Gamer за 2026 год: устройства с самыми высокими оценками и аутсайдеры с самыми низкими",
-        "summary": "В этом году мы протестировали 205 различных продуктов. Это определенно были насыщенные 12 месяцев.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-0288b38bad5d",
-      "category": "games",
-      "sourceId": "rss-pcgamer",
-      "sourceName": "PC Gamer",
-      "date": "2026-12-28",
-      "url": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech",
-        "summary": "I'm here for the tech if not fully for the mouse itself.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Возможно, это не лучшая игровая мышь для запуска в 2026 году, но мое сердце принадлежит Logitech G Pro X2 Superstrike и её революционной технологии аналоговых кликов",
-        "summary": "Я здесь ради технологий, даже если сама мышь меня не полностью покорила.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-539e81873d2e",
-      "category": "games",
-      "sourceId": "rss-pcgamer",
-      "sourceName": "PC Gamer",
-      "date": "2026-12-28",
-      "url": "https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'",
-        "summary": "A time which now seems quite distant.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Один из сценаристов Deus Ex заявил, что игре пришлось бы «задуматься о марксизме», если бы она вышла в эпоху ИИ, но она появилась в «конце истории»",
-        "summary": "Времена, которые сейчас кажутся довольно далекими.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-18232b519444",
-      "category": "games",
-      "sourceId": "rss-pcgamer",
-      "sourceName": "PC Gamer",
-      "date": "2026-12-28",
-      "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-of-deadlock-a-high-quality-live-service-antidote-lifted-high-by-the-power-of-fanart/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "2026 was the year of Deadlock—a high-quality live service antidote, lifted high by the power of fanart",
-        "summary": "Never underestimate Ao3.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "2026 год стал годом Deadlock — высококачественного live-service антидота, вознесенного силой fanart",
-        "summary": "Никогда не недооценивайте Ao3.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-19057746d58f",
-      "category": "games",
-      "sourceId": "rss-pcgamer",
-      "sourceName": "PC Gamer",
-      "date": "2026-12-28",
-      "url": "https://www.pcgamer.com/hardware/gaming-monitors/pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is-the-alienware-aw3426dw/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "PC Gamer Hardware Awards: The best gaming monitor of 2026 is… the Alienware AW3426DW",
-        "summary": "Alienware's again driving down prices and driving up gaming monitor quality. I know. Alienware.",
-        "bullets": []
-      },
-      "ru": {
-        "title": "PC Gamer Hardware Awards: лучшим игровым монитором 2026 года стал Alienware AW3426DW",
-        "summary": "Alienware снова снижает цены и повышает качество игровых мониторов. Я знаю. Alienware.",
-        "bullets": []
-      }
-    },
-    {
-      "id": "rss-2c275e28b079",
-      "category": "games",
-      "sourceId": "rss-pcgamer",
-      "sourceName": "PC Gamer",
-      "date": "2026-12-28",
-      "url": "https://www.pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026/",
-      "needsRuTranslate": false,
-      "en": {
-        "title": "The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026",
-        "summary": "How many Fallout games are in development, and how far along is The Elder Scrolls 6: Sentinel?",
-        "bullets": []
-      },
-      "ru": {
-        "title": "Будущее Fallout и The Elder Scrolls: всё, что Bethesda объявила на 2026 год",
-        "summary": "Сколько игр Fallout находится в разработке и на каком этапе создания The Elder Scrolls 6: Sentinel?",
         "bullets": []
       }
     }
