@@ -246,15 +246,15 @@
       "sourceName": "NousResearch / Hermes Agent",
       "date": "2027-01-02",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20270102T064450Z-v1.1.3",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Hermes Agent canary canary.20270102T064450Z-v1.1.3",
         "summary": "Hermes Agent v1.1.3+canary.20270102T064450Z (canary.20270102T064450Z-v1.1.3) Release Date: January 02, 2027 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updat…",
         "bullets": []
       },
       "ru": {
-        "title": "Hermes Agent canary canary.20270102T064450Z-v1.1.3",
-        "summary": "Hermes Agent v1.1.3+canary.20270102T064450Z (canary.20270102T064450Z-v1.1.3) Release Date: January 02, 2027 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updat…",
+        "title": "Выход Hermes Agent canary canary.20270102T064450Z-v1.1.3",
+        "summary": "Дата выхода Hermes Agent v1.1.3+canary.20270102T064450Z (canary.20270102T064450Z-v1.1.3): 2 января 2027 года. Скачать для Hermes Desktop: macOS Apple Silicon (M-series) DMG, Windows x86 (64-bit) MSIXBUNDLE (ручная установка и обновления), Windows ARM (arm64 / aarch64) MSIXBUNDLE (ручная установка и обновления...)",
         "bullets": []
       }
     },
@@ -265,15 +265,15 @@
       "sourceName": "PetaPixel",
       "date": "2027-01-02",
       "url": "https://petapixel.com/2027/01/02/anamophic-study/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "A Crash Course on Anamorphic Lenses: What They Are and How to Use Them",
         "summary": "If you have ever wondered why anamorphic glass looks the way it does, or what you need to watch for when you film with them, then allow me to take you on a crash course of the characteristics, the best practices, and the small caveats worth planning around. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "A Crash Course on Anamorphic Lenses: What They Are and How to Use Them",
-        "summary": "If you have ever wondered why anamorphic glass looks the way it does, or what you need to watch for when you film with them, then allow me to take you on a crash course of the characteristics, the best practices, and the small caveats worth planning around. [ Read More ]",
+        "title": "Курс по анаморфотным линзам: что это такое и как ими пользоваться",
+        "summary": "Если вы когда-либо задумывались, почему анаморфотная оптика выглядит именно так или на что стоит обратить внимание при съемке на нее, позвольте мне провести для вас краткий курс по характеристикам, лучшим практикам и нюансам, которые стоит учитывать при планировании.",
         "bullets": []
       }
     },
@@ -284,15 +284,15 @@
       "sourceName": "PetaPixel",
       "date": "2027-01-02",
       "url": "https://petapixel.com/2027/01/02/photographer-documents-the-lasting-impact-of-northern-irelands-troubles/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Photographer Documents the Lasting Impact of Northern Ireland’s Troubles",
         "summary": "A photographer returned to Belfast, Ireland, more than 30 years after first visiting the city during the Troubles, documenting how decades of conflict have shaped its people, communities, and hopes for the future. [ Read More ]",
         "bullets": []
       },
       "ru": {
-        "title": "Photographer Documents the Lasting Impact of Northern Ireland’s Troubles",
-        "summary": "A photographer returned to Belfast, Ireland, more than 30 years after first visiting the city during the Troubles, documenting how decades of conflict have shaped its people, communities, and hopes for the future. [ Read More ]",
+        "title": "Фотограф задокументировал последствия конфликта в Северной Ирландии",
+        "summary": "Фотограф вернулся в Belfast в Ирландии спустя более 30 лет после первого визита в город во время Troubles, запечатлев то, как десятилетия конфликта повлияли на людей, сообщества и надежды на будущее.",
         "bullets": []
       }
     },
@@ -303,15 +303,15 @@
       "sourceName": "DPReview",
       "date": "2027-01-02",
       "url": "https://www.dpreview.com/photography/through-the-lens-what-you-dont-notice-until-you-pick-up-a-camera/",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Through the lens: what you don’t notice until you pick up a camera",
         "summary": "Our readers share stories of subjects and moments they saw differently through a lens.",
         "bullets": []
       },
       "ru": {
-        "title": "Through the lens: what you don’t notice until you pick up a camera",
-        "summary": "Our readers share stories of subjects and moments they saw differently through a lens.",
+        "title": "Через объектив: что вы не замечаете, пока не возьмете в руки камеру",
+        "summary": "Наши читатели делятся историями о том, как они по-новому увидели объекты и моменты через объектив.",
         "bullets": []
       }
     },
@@ -322,15 +322,15 @@
       "sourceName": "Eurogamer",
       "date": "2027-01-02",
       "url": "https://www.eurogamer.net/sony-sues-us-government-tariff-refund-playstation",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Sony sues US government for \"prompt\" tariff refund, after arguing PS5 buyers aren't owed a share",
         "summary": "Sony is suing the US government to get back all of the tariffs it paid while President Trump's 2025 import taxes were in effect. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Sony sues US government for \"prompt\" tariff refund, after arguing PS5 buyers aren't owed a share",
-        "summary": "Sony is suing the US government to get back all of the tariffs it paid while President Trump's 2025 import taxes were in effect. Read more",
+        "title": "Sony подает в суд на правительство США из-за возврата тарифов, утверждая, что покупатели PS5 не имеют права на долю",
+        "summary": "Sony подает в суд на правительство США, чтобы вернуть все тарифы, выплаченные в период действия импортных налогов президента Trump в 2025 году. Подробнее",
         "bullets": []
       }
     },
@@ -341,15 +341,15 @@
       "sourceName": "Eurogamer",
       "date": "2027-01-02",
       "url": "https://www.eurogamer.net/xbox-asha-sharma-ai-superintelligence-new-year-2027",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "Xbox CEO Asha Sharma believes gaming's \"bigger story\" in 2027 will be how it helps \"advance superintelligence\"",
         "summary": "Xbox CEO Asha Sharma has used her New Year message to suggest that the \"bigger story\" for gaming in 2027 will be how it \"continues to advance superintelligence\". Read more",
         "bullets": []
       },
       "ru": {
-        "title": "Xbox CEO Asha Sharma believes gaming's \"bigger story\" in 2027 will be how it helps \"advance superintelligence\"",
-        "summary": "Xbox CEO Asha Sharma has used her New Year message to suggest that the \"bigger story\" for gaming in 2027 will be how it \"continues to advance superintelligence\". Read more",
+        "title": "CEO Xbox Asha Sharma считает, что «главная история» гейминга в 2027 году будет связана с тем, как он помогает «развивать суперинтеллект»",
+        "summary": "CEO Xbox Asha Sharma в своем новогоднем послании предположила, что «главная история» гейминга в 2027 году будет заключаться в том, как он «продолжает способствовать развитию суперинтеллекта». Подробнее",
         "bullets": []
       }
     },
@@ -360,15 +360,15 @@
       "sourceName": "Eurogamer",
       "date": "2027-01-02",
       "url": "https://www.eurogamer.net/playstation-plus-january-2027-ghost-of-yotei-legends-kena-party-animals",
-      "needsRuTranslate": true,
+      "needsRuTranslate": false,
       "en": {
         "title": "PlayStation Plus January 2027 games include Ghost of Yōtei Legends and Kena: Bridge of Spirits",
         "summary": "PlayStation has revealed its first PlayStation Plus Monthly Games of 2027, including Kena: Bridge of Spirits and Ghost of Yōtei Legends. Read more",
         "bullets": []
       },
       "ru": {
-        "title": "PlayStation Plus January 2027 games include Ghost of Yōtei Legends and Kena: Bridge of Spirits",
-        "summary": "PlayStation has revealed its first PlayStation Plus Monthly Games of 2027, including Kena: Bridge of Spirits and Ghost of Yōtei Legends. Read more",
+        "title": "В список игр PlayStation Plus на январь 2027 года вошли Ghost of Yōtei Legends и Kena: Bridge of Spirits",
+        "summary": "PlayStation представила первые Monthly Games на январь 2027 года, в которые вошли Kena: Bridge of Spirits и Ghost of Yōtei Legends. Подробнее",
         "bullets": []
       }
     },
